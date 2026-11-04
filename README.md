@@ -13,6 +13,38 @@ The main scientific conclusion is deliberately conservative: the exploratory ada
 
 Current notation/proof exposition (October 15, 2026) uses one final-count symbol $\ell$, dominant rank $k$, risk difference $\Delta$, an explicit pair decomposition, and direct Cantelli for the squared-deviation component. The existing quadratic-chaos moment bound 15 sharpens the norm-prior per-pair variance constant 164 to 32; the valid historical construction and implementation remain unchanged. The direct component bound does not cover the complete sample variance, and finite prior-based confidence does not establish useful acceptance or paid-fallback safety. See the active [sample-variance](docs/proof_rademacher_sample_variance_confidence.md) and [structural](docs/proof_structural_paired_difference_confidence.md) proof notes.
 
+<!-- BEGIN portfolio-project-animations -->
+## Recorded project interactions
+
+These previews record interaction with original project figures, saved notebook outputs, source tests, or the actual project interface. They do not represent new experiments, model inference, or benchmark runs. Pointer-driven inspection, saved-result selection, and browser controls are captured below.
+
+### Inspect the real research figures
+
+![Inspect the real research figures - recorded project interaction](docs/portfolio-previews/matrix-vector-trace-estimation.gif)
+
+Original figures and talk slides from the repository. Hover to inspect details; switch figures to compare recorded findings. No benchmark was rerun.
+
+[Original project material](https://github.com/Ztang-Yit-Xiaang/Matrix-vector_queries_estimation)
+
+### Explore the saved notebook output
+
+![Explore the saved notebook output - recorded project interaction](docs/portfolio-previews/randomized-sketching.gif)
+
+Exact saved output from the local leverage-score notebook, cell 10. Filter datasets and inspect algorithm metrics; no experiment was rerun. The public repository is related trace-estimation work.
+
+[Original project material](https://github.com/Ztang-Yit-Xiaang/Matrix-vector_queries_estimation)
+
+<!-- END portfolio-project-animations -->
+
+## Latest presentation — October 20, 2026
+
+The ten-slide Beamer v21 research talk includes the held-out allocation results and the median non-power example on slide 8. These are finite-sample empirical findings; the quarter-budget cap remains an offline existence result.
+
+- [Presentation PDF](reports/adaptive_hutchpp_talk_20261020/output/Adaptive_Hutchpp_Oct20_2026_Beamer_v21.pdf)
+- [Portable source ZIP](reports/adaptive_hutchpp_talk_20261020/output/Adaptive_Hutchpp_Oct20_2026_Beamer_v21_Source.zip)
+- [Slide 8 preview](reports/adaptive_hutchpp_talk_20261020/output/Adaptive_Hutchpp_Oct20_2026_Beamer_v21_Slide08.png)
+- [Editable source and compilation instructions](reports/adaptive_hutchpp_talk_20261020/Beamer_v21_20261020/README.md), [speaker notes](reports/adaptive_hutchpp_talk_20261020/Beamer_v21_20261020/SPEAKER_NOTES.md), and [numerical provenance](reports/adaptive_hutchpp_talk_20261020/Beamer_v21_20261020/SOURCES.md).
+
 ## Research status
 
 - The fixed Hutch++ baselines, query accounting, rank-aware risk identities, and several certification limits are documented and tested.
