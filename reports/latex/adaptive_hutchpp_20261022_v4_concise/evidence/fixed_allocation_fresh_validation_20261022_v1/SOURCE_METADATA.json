@@ -1,0 +1,40 @@
+{
+  "purpose": "Existing finished study; source tables read, not rerun in this editorial revision. The main report adds one scoped paragraph.",
+  "files": [
+    {
+      "source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/fixed_allocation_fresh_validation_20261022_v1/policy_summary.csv",
+      "copy": "policy_summary.csv",
+      "sha256": "568381a40600f24c08b48b7a1463336f46478a88eddb5dda144cdbb50b3dd69f"
+    },
+    {
+      "source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/fixed_allocation_fresh_validation_20261022_v1/comparisons.csv",
+      "copy": "comparisons.csv",
+      "sha256": "924226dda548056173cc53024c2ab57f3fda8600cab8ee13b10e4309bde7c872"
+    },
+    {
+      "source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/fixed_allocation_fresh_validation_20261022_v1/config.json",
+      "copy": "config.json",
+      "sha256": "3fd6dac4b8b934e0e22031afd5ecdd5904a1844a38f6f1a53716d2e85f7a494d"
+    },
+    {
+      "source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/fixed_allocation_fresh_validation_20261022_v1/PREREGISTRATION.md",
+      "copy": "PREREGISTRATION.md",
+      "sha256": "1732ff860b9d8edc2601b3a02aaf54b2c6d634c5a77b8ede70a90eb0483fe42b"
+    },
+    {
+      "source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/fixed_allocation_fresh_validation_20261022_v1/REPORT.md",
+      "copy": "REPORT.md",
+      "sha256": "86c725afd748e52c8a148e6b48c83d38a0379df10f8c821d6b750d0372b01479"
+    },
+    {
+      "source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/fixed_allocation_fresh_validation_20261022_v1/FRESHNESS.json",
+      "copy": "FRESHNESS.json",
+      "sha256": "1990ccf2d50d0a2c168d6df2e33a199a35679e6943ee9e52a5ec339d92dad06c"
+    },
+    {
+      "source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/fixed_allocation_fresh_validation_20261022_v1/ANALYSIS_SUMMARY.json",
+      "copy": "ANALYSIS_SUMMARY.json",
+      "sha256": "e74792f435e250a56fc11ebf9b117cb135ce6105abbcebbfab1b0f3e04f49efb"
+    }
+  ]
+}

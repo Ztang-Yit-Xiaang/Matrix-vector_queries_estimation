@@ -1,0 +1,180 @@
+{
+  "date": "2026-10-22",
+  "status": "PASS",
+  "old_record_snapshots": 21,
+  "living_entrypoints_plus_tracker": 12,
+  "source_metadata_and_records": [
+    {
+      "path": "README.md",
+      "snapshot": "provenance/living_records_before/workspace/README.md",
+      "before_sha256": "e5a7a2e5479102a9aaa4f01454a552942974f8736559d3f62aa85d2f76637f1e",
+      "final_sha256": "d86cb5f1c0275afa9ce1c38befd7b45f08d288c1a10dd718973d3df6b64a68e8",
+      "exists": true
+    },
+    {
+      "path": "deliverables/README.md",
+      "snapshot": "provenance/living_records_before/workspace/deliverables/README.md",
+      "before_sha256": "706c00a58926c3542e3daf271e757332b4ebe86db56e257412c93889d2c55b8b",
+      "final_sha256": "09682581f843fe45fda62924970a075720eea2f96b72d1ea1a163f86403fd2a4",
+      "exists": true
+    },
+    {
+      "path": "presentations/README.md",
+      "snapshot": "provenance/living_records_before/workspace/presentations/README.md",
+      "before_sha256": "a34568dfff6604ccf69a0cfa09267890ece703edb0e8bd8af128594f92a9af53",
+      "final_sha256": "0854eebd44e1cd6057218b2373b25b170f628d09b9cb202a9329e916231fc41b",
+      "exists": true
+    },
+    {
+      "path": "memory.md",
+      "snapshot": "provenance/living_records_before/workspace/memory.md",
+      "before_sha256": "988f25c810f2aa8b4c77bcdfd1c21571dfaab706325120e18ee14cd6041ffc5d",
+      "final_sha256": "6d23c2074de9535ee6ae3f992d7394432fb283f0854325ae75990eb91463e524",
+      "exists": true
+    },
+    {
+      "path": "docs/README.md",
+      "snapshot": "provenance/living_records_before/workspace/docs/README.md",
+      "before_sha256": "5f4cf2ea362d1963dfde05bfe79b8717891d24f8a7ebb10cf5bff9abb41f71f5",
+      "final_sha256": "f800fc417591330d9e033fefa889b74a7e3f5f9670068a9fa665ac39cce4dc62",
+      "exists": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/README.md",
+      "snapshot": "provenance/living_records_before/workspace/Hutch++/Matrix-vector_queries_estimation/README.md",
+      "before_sha256": "612c9ee34e23ac7d44b5fbefb6f5165101ac8c3bcfc1c86c0d0e9dae5444ff02",
+      "final_sha256": "e7b45cef36cfddcf5abd1baeb50e063953eb004ec4c8868ae3319e012a7458d8",
+      "exists": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/CURRENT_STATE.md",
+      "snapshot": "provenance/living_records_before/workspace/Hutch++/Matrix-vector_queries_estimation/CURRENT_STATE.md",
+      "before_sha256": "48051e0853d7668beb788203e70718ea60627d5539b433174cc8560d382edf1e",
+      "final_sha256": "f126b7e2495c2fd5947b9691fa8fd467f4975b2c1be18b0884eba0f7d0badc2c",
+      "exists": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/docs/proof_notation.md",
+      "snapshot": "provenance/living_records_before/workspace/Hutch++/Matrix-vector_queries_estimation/docs/proof_notation.md",
+      "before_sha256": "0bfa7fdbf52cd430bf7845804110194af7188ce71e92cff50ac6eab74bc73d0e",
+      "final_sha256": "26724234ebdd923b42d02f65291d4bdc6ef2677573f691c4247c19f8cbba93d7",
+      "exists": true
+    },
+    {
+      "path": "lean/README.md",
+      "snapshot": "provenance/living_records_before/workspace/lean/README.md",
+      "before_sha256": "e4a3e1031830b21368400daca3563cbe6580ed31af0e2f5beb511c97f16bce83",
+      "final_sha256": "286900146cb55974d0a97386502b8273b38c67b46f0d54880e275ecfd974af44",
+      "exists": true
+    },
+    {
+      "path": "lean/VALIDATION.md",
+      "snapshot": "provenance/living_records_before/workspace/lean/VALIDATION.md",
+      "before_sha256": "54dab0bbb9ff8ec57c73ba6a7aa53477a0a7adbfee7e4cc9019ab0e84b08b9fc",
+      "final_sha256": "f6a6290c8cb70b190dadde9c8f0e36cfdc3a13a68808bbe6bf7bcfba2a8a9a76",
+      "exists": true
+    },
+    {
+      "path": "lean/TRANSLATION_PLAN.md",
+      "snapshot": "provenance/living_records_before/workspace/lean/TRANSLATION_PLAN.md",
+      "before_sha256": "073726faa77d69e446cebb9b47f8fec09226e504f5e4550f7edb553bb93ff787",
+      "final_sha256": "8db2a4bf0619560aec0e89030bb5416b9a08762c3e4fad6daf85f9f6207d4967",
+      "exists": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/README.md",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/README.md",
+      "before_sha256": "88ddc1c626aeb853214e91e59131e05944885abca6894bac5edf4896ae1ab1bd",
+      "final_sha256": "b15ae8b7746133935ee0e3b0cebeb8eb59adca96aa8818c3a17e1b00e159c879",
+      "exists": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/SOURCE_MAP.md",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/SOURCE_MAP.md",
+      "before_sha256": "971c7fbc848d5b2edb166b22db2151c0d1c10c8d214a288235c6a5ef20470f01",
+      "final_sha256": "4a04e3168afc742ab8374f69af0532b44b2d67df14b1f8818708a69fec7fe9b2",
+      "exists": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/INTEGRATION_NOTES.md",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/INTEGRATION_NOTES.md",
+      "before_sha256": "aff1ae7606f799182feed09a9fddccb834b8ae9d216ec110384ce7b96057c16d",
+      "final_sha256": "09e8018dae26add800e97fe1e335c2c2da977d9e8527fd84cbdac3aa9863cff1",
+      "exists": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/CHANGELOG.md",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/CHANGELOG.md",
+      "before_sha256": "e3cfe48347cdd8383a6aa8f9066d42720d763350d11267de6c85ffa0b6e42d1f",
+      "final_sha256": "419274bd292a55ae3f7793a587ff4af616ba684745e24da56707ad2bb56e5473",
+      "exists": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/CLAIM_TO_SOURCE.md",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/CLAIM_TO_SOURCE.md",
+      "before_sha256": "3110ed7b60a159c629d0da3bafb1e480d0f4af076460bc158a79e0df0e70d2e9",
+      "final_sha256": "347de2fccfbeeeb0c738f70a6103aa21a52c2fdf752001f9686e1bc23795c691",
+      "exists": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/CLAIM_TO_SOURCE.csv",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/CLAIM_TO_SOURCE.csv",
+      "before_sha256": "d6b0c6d71ba49c42144fe8cb09f67b272b2ea41b5b047ecd1997a14cb351acda",
+      "final_sha256": "ed10e1e8ddb2016578568add3971763d31c8a86ced1d471e34bb5fb364bf543c",
+      "exists": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/STATEMENT_CROSSWALK.md",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/STATEMENT_CROSSWALK.md",
+      "before_sha256": "31925e9d99cd7dc9ae856ae0cf001cf476f483a6ea4e691b877af20277d78d1e",
+      "final_sha256": "c738528c6b0eb24cedfb21365e428258f945e2d86c23cf59f2f5366b18b22a62",
+      "exists": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/STATEMENT_LEAN_FIDELITY.md",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/STATEMENT_LEAN_FIDELITY.md",
+      "before_sha256": "d66a1609617c29f96adae318ed638a487fd64fe5a8abe21f41d0bff2e7bdc991",
+      "final_sha256": "47641005e5ecfb06401550cd5f302cb34d2b9d1c6cefcc77387bb17cf03c5950",
+      "exists": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/STATEMENT_LEAN_FIDELITY.csv",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/STATEMENT_LEAN_FIDELITY.csv",
+      "before_sha256": "120d1e5db8a4ddb7cc824e75a9b03f6167a6a07e1a29a3c472a02430f0f2d507",
+      "final_sha256": "36d2f9c6be7aba6c58ab532c686a55e66a862f272a2f0ce2aca0bf76abec9c50",
+      "exists": true
+    },
+    {
+      "path": "UROP_TRACKER.md",
+      "snapshot": "provenance/living_records_before/workspace/UROP_TRACKER.md",
+      "before_sha256": "b28d34855c2532e412fee97a1cbac7f32a08b41ae1a2aef23968fd51d3cd9a4e",
+      "final_sha256": "508beabce1b94ef5ea332d6171c7973633abbc4a97bb5df93aa59f2a25507fc7",
+      "exists": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/NOTATION_REGISTER.md",
+      "final_sha256": "de4505cb7a5284f2ebc20fe75946d3046b1c4a36001a77f6421b07db5371933e",
+      "new_or_replaced_current_record": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/NOTATION_ERRATA_20261022.md",
+      "final_sha256": "74f8cb9123f3cc370e2e381a6fb30770db802370f1486c62c993eb2d24a461a6",
+      "new_or_replaced_current_record": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/VALIDATION_RECORD.md",
+      "final_sha256": "57fa7c89089584ad070ffecfecf7b5634cdd2996493bf00e2b3d2bdb89e0ab65",
+      "new_or_replaced_current_record": true
+    }
+  ],
+  "claim_rows": 49,
+  "public_signature_rows": 36,
+  "old_signature_types_unchanged": true,
+  "old_v1_inputs_untouched": true,
+  "historical_records_policy": "Dated correction and typed correspondence; preserve audited source spellings and prior receipts.",
+  "final_additional_receipts": [
+    "validation/negative_u_fidelity.json",
+    "validation/delta_fidelity.json"
+  ],
+  "all_current_reader_validation_references_exist": true
+}

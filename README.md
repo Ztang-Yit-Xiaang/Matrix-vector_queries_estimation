@@ -1,8 +1,17 @@
 # Adaptive Hutch++ trace estimation research
 
+## Current research report — 2026-10-22 (v5, average-case addition)
+
+The [concise report](../../deliverables/UROP_Final_Deliverables_20261022_v5_Average_Case/Adaptive_Hutchpp_Concise_Report_20261022_v5.pdf) and [technical supplement](../../deliverables/UROP_Final_Deliverables_20261022_v5_Average_Case/Adaptive_Hutchpp_Technical_Supplement_20261022_v5.pdf) add the conditional average-allocation result with minimal expansion. The [editable source](reports/latex/adaptive_hutchpp_20261022_v5_average_case/README.md) and [evidence companion](reports/latex/adaptive_hutchpp_20261022_v5_average_case/AVERAGE_CASE_EVIDENCE.md) distinguish mean-shape assumptions, recorded averages, missing population uncertainty and the existing finite-scalar Lean scope.
+
+Earlier editions, data, figures and proof interfaces remain preserved. No new experiment, bootstrap, oracle query or Lean build was run. Earlier current-version pointers below are historical where superseded. The [tracker](../../UROP_TRACKER.md) remains the scientific source of truth.
+
+
 This repository contains the Hutch++ research track from the UROP Summer 2026 project with Swati Padmanabhan. It studies adaptive matrix-vector query allocation, realized Gaussian/Rademacher residual risk, and the limits of finite-sample risk certification.
 
 The main scientific conclusion is deliberately conservative: the exploratory adaptive gates are useful research prototypes, but this repository does not claim a universally safe or confidence-certified online allocator.
+
+Current notation/proof exposition (October 15, 2026) uses one final-count symbol $\ell$, dominant rank $k$, risk difference $\Delta$, an explicit pair decomposition, and direct Cantelli for the squared-deviation component. The existing quadratic-chaos moment bound 15 sharpens the norm-prior per-pair variance constant 164 to 32; the valid historical construction and implementation remain unchanged. The direct component bound does not cover the complete sample variance, and finite prior-based confidence does not establish useful acceptance or paid-fallback safety. See the active [sample-variance](docs/proof_rademacher_sample_variance_confidence.md) and [structural](docs/proof_structural_paired_difference_confidence.md) proof notes.
 
 ## Research status
 

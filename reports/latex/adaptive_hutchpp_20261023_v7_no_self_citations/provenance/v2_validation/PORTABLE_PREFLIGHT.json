@@ -1,0 +1,462 @@
+{
+  "date": "2026-10-22",
+  "status": "PASS",
+  "pdf_sha256": "b45ed64a999fed79609562d38570162afc6d3733da36c957d3f6f49e35107018",
+  "archive_sha256_at_this_preflight": "3aa921948d95ec639ce83921bae2fad77380b5bf6c608b04c3f4e457671d989f",
+  "archive_entries": 389,
+  "all_manifest_files_match_before_rebuild": true,
+  "extracted_directory": "/private/tmp/urop_v2_portable_0hpq5mhz/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation",
+  "fresh_latexmk_build": true,
+  "no_network_or_figure_regeneration": true,
+  "page_count": 74,
+  "page_text_and_pixel_matches": [
+    {
+      "page": 1,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "28d854380018c133d7379df80865c5169ac639c4776c7aedd0c4acc7c992b8c7"
+    },
+    {
+      "page": 2,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "7efcb296f3795a0d4c4020f69925835f8c616e1144aee0418c32d2261867fee0"
+    },
+    {
+      "page": 3,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "a14d7a07fc4852d222e8db0ced477b35f9e9bd0302f83b4d66c2c45edb04ce46"
+    },
+    {
+      "page": 4,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "ef018df4c422abd9c5920e63337ccaff4a2fdc56b0b0369d2233617636a40cc8"
+    },
+    {
+      "page": 5,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "a1a7a0b597e239e4c6d25c112336ae3d36ec7a3fc89140c8d4ca06fb51d5669e"
+    },
+    {
+      "page": 6,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "420d82726c2bc071035733f1f5452fe77a1fa7df7c5f278efcf2c0455d689474"
+    },
+    {
+      "page": 7,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "1447cea7ae2f134fe4959772f3d8b9c3f2b1aef4e33585ab0b0fa6a72a1cfe4e"
+    },
+    {
+      "page": 8,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "8e8ead833aa82b9a56865914c6d53c2f3decfe1f3cd8b1de73f59c5de9057a0f"
+    },
+    {
+      "page": 9,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "2829b1662365a0c29c227ab75684c125aa002cf3e09fb6cb07357cfe03b2fa9a"
+    },
+    {
+      "page": 10,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "b98c4a6ac6fef3ccc74d0eec44ac7abc0e92245a01f7fe5d9b61d132f733e836"
+    },
+    {
+      "page": 11,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "1cc2cdb2a6cb0b07c576783946d90da53338c4a01caf60c5291d607211e676b7"
+    },
+    {
+      "page": 12,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "eeec0e31bceb47c023b0a854874e765155d75bda342777c31516897495eb8fd2"
+    },
+    {
+      "page": 13,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "41c91fcb38cf95dc1f889ece2f2bfe1d17d9572f796610ed80d3ea85d7fa2e58"
+    },
+    {
+      "page": 14,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "b4810bb83d1b325c4e2a5251c1ed734966043a003666afd2a01ea5fcd9c3fdbb"
+    },
+    {
+      "page": 15,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "49c0a47c4cd3c0f9325334aafdfbaec51197244cb9686143c7c30799d7381962"
+    },
+    {
+      "page": 16,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "3f3f3e0ce72210c790a22a69a222b2aad7e9aab957ef258aad10e073a2553e04"
+    },
+    {
+      "page": 17,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "4287e2565f6d3cdb3946dbf5b99a15efb9868ddf09e0447bc9c87655bb3ba2d8"
+    },
+    {
+      "page": 18,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "becdceed8987f8cd3b5658021a420fd46e58b08ba86dc84612d109228e7bb887"
+    },
+    {
+      "page": 19,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "2f1b77f71233195111d7febd5707e73af78c1d58a58044fa82b38937f05bc026"
+    },
+    {
+      "page": 20,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "819ce7003474433cf6452534ea8e45d7331c1619dfbc46a98c4785d3123d4e02"
+    },
+    {
+      "page": 21,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "812f796c02ae9aeb489bedf558f38b2577f2d9f044adb9e433aa07faa6bbdef9"
+    },
+    {
+      "page": 22,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "e5b7f75bbf21c22d1bb413795b38590be7493bbb8220f5ef897be32af3262eeb"
+    },
+    {
+      "page": 23,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "92084e0ac965d8b39ff0ce34a3b5e170da4ff5e21a6577580d2f2dcd6d499504"
+    },
+    {
+      "page": 24,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "ee84a6fcc276f3bfd9c2f45194a5575dad9f5b0d69e2d8e1357ca920bd05fd22"
+    },
+    {
+      "page": 25,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "7d5206651f75c832648358962b2fb32a1b5da59d21c45a5d02b158af1d1b72e0"
+    },
+    {
+      "page": 26,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "0c2ed569da6233bf41ede2800ac7ca92e90c2acf14ad6a814007caa2286a9886"
+    },
+    {
+      "page": 27,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "0f529f9cc27c0adce371274d8b9f3ed38e12a429276f156b407f38fc0cc22f7e"
+    },
+    {
+      "page": 28,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "20609f8a41093c990da6e48f48a028f72e0bbecb664e49deb64917e08ed63730"
+    },
+    {
+      "page": 29,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "a871a217c840683d21dbeb743f2269aca2a76dea47d6b01b82045fa925761c99"
+    },
+    {
+      "page": 30,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "3b09b82596146d75e5dd0a1e5c32168ced7e8d1d2583da8cb36041b00a71d894"
+    },
+    {
+      "page": 31,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "352fa00838896f96d0402ff6831a01ecb3119e24065b69ce4f7c363e609a4d0a"
+    },
+    {
+      "page": 32,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "6941273e0ba7ecb4cf7ff21c6ce997c4815b41980ecb2f70945866e9df4079c9"
+    },
+    {
+      "page": 33,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "06c5a5af8da7198d2900d5ae0e5d8d1e1a9ddcf03dedf346714a7f84cd16db57"
+    },
+    {
+      "page": 34,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "1206a628d9ec0a26bc2e5ac32270f5565f9cc76eab090cc981603fbb3a4ab793"
+    },
+    {
+      "page": 35,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "99caec1a6afc209a72fdebd0200005588dab66f6bf3860cf9f79636f5bc0030b"
+    },
+    {
+      "page": 36,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "63cdf2094fc3d8df6371b0a8720989489505b6fb39cff56b559b75f70dbc5339"
+    },
+    {
+      "page": 37,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "9a00a01d41e70d005f2d098fd8717af93fec89ff9171d3ab78b813c26abab15c"
+    },
+    {
+      "page": 38,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "8868453edde5d267aaf17a3a32940e03597fc914291494a7301aa3df0dfed46a"
+    },
+    {
+      "page": 39,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "39c62c1426ba227173402b5c87743162e9fc2749afd1079ebb97b2d210b593f3"
+    },
+    {
+      "page": 40,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "3f8144b6d85d6efbd00c1909e6d6538bdebd73c913dc8410f1add424bd7df238"
+    },
+    {
+      "page": 41,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "7e2d51537ebae9f558e9031ffb68d74328f66e1d1386688c1431cdb9b42e6106"
+    },
+    {
+      "page": 42,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "f2ab58d2ac809f980a450bad03710ff9f458caa155a0ae0c4db38fe2172a7d8f"
+    },
+    {
+      "page": 43,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "cbcd4a50359046f962ac5164ae2fcafd1a44e98d6b95ad3f8e296d4ff8047037"
+    },
+    {
+      "page": 44,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "8b9cb58d9b50bf1898bd012c0b318f9339e80d8be8bb37c1ead08eb4ae57a822"
+    },
+    {
+      "page": 45,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "aca8a327775bef307d777069a505a2aacf0b4e0287f96dea2c7a984bfa601660"
+    },
+    {
+      "page": 46,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "adff7f6c826f90663205dffb8ed145a841dc29385575be0aed8e6f7c8d0727dc"
+    },
+    {
+      "page": 47,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "93270025b3cd583e448f0f8827413ff667ef1d5deeaee8898adabcc95566421f"
+    },
+    {
+      "page": 48,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "a076c0c2ab0a8d3d4492747bf4a0481518794af6c6bf6bee858c9f16adbfe294"
+    },
+    {
+      "page": 49,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "e6c00eb2192200ce126f32869090c819abc5ea9557a39423360a9e270482bc6b"
+    },
+    {
+      "page": 50,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "9f2095610659b009aabb1c9509d9f00fdf0b874f2ac6fb17b84e8d796c06aeb0"
+    },
+    {
+      "page": 51,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "e144a5b51c3f114b7b6047085e38b14d8dd3b897cabff65d9e9b0202540a8ea0"
+    },
+    {
+      "page": 52,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "d6485ef309e8c923189b13e40696fc93a452d35ea99c81ed869d487105333cea"
+    },
+    {
+      "page": 53,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "f9ba12708a2a8bde71a2c8b0ae5b5ba82ff70b763ba648b7d777abd2333cb47c"
+    },
+    {
+      "page": 54,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "11c39992e29e08dfdec64855474f71c88a79ed451c1e805f904a697f8aa988b5"
+    },
+    {
+      "page": 55,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "b9a2be81e66dea4ebf5dffbdc0e5246fc462beb646c11861537ac48a83b9ed1a"
+    },
+    {
+      "page": 56,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "c3f851cd0eae45801f19322bf997c1d20b9d38705d1902869c982ee9895ceadb"
+    },
+    {
+      "page": 57,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "291a2196e36bdee484b09bbe1fad85e6151d644015ab593d764339ae435da468"
+    },
+    {
+      "page": 58,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "a43bd0a8acbad009d8f141c0f323a6a7037c570e7c7e9419fbb2df3ac4d3c924"
+    },
+    {
+      "page": 59,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "bdbda5593804c670ee72208d9d308d41bc7f046ddb6c83c38d61cd35938c9c63"
+    },
+    {
+      "page": 60,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "268d4fb65d7061d82fbd3133c4488d031868c1360d4f67603477e5be2bf21fbf"
+    },
+    {
+      "page": 61,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "d99b4bb76169d62809e6aedb2899d326edb58e3e937c6f6ac051f3b9b6e73724"
+    },
+    {
+      "page": 62,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "48ce62b3dce492a8fd2e4878753258f2d2d90515ad4bce3a200373d263f5c332"
+    },
+    {
+      "page": 63,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "4082dc73e30a62979004da5c1c45aa3b647b6072fb52673a8cbda0c450a0f20c"
+    },
+    {
+      "page": 64,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "3defe8692d16e6b51fbbdec2058d5db0044e7e2db60c6c77fa49670bad19001a"
+    },
+    {
+      "page": 65,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "7731b38922e26779c46050ebcb273756e02836c53734883e86fb638a67f53689"
+    },
+    {
+      "page": 66,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "c1df3ac065990c9806f6991e33360376bc4bd1f7e86630f3f901c59bd91d6f2c"
+    },
+    {
+      "page": 67,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "a003d64c994b28ee8be288cf33bfc46d24fed5cd318ed8ee21488603776d8e13"
+    },
+    {
+      "page": 68,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "b5d51fe219128a44ace5f00c99722ad56cb3c1c2aa3a8b0d1fa0560c127811d1"
+    },
+    {
+      "page": 69,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "45571a26aee53d384b11b1faccdd9d9833c64453ab28ed9ea826907a410d9e4e"
+    },
+    {
+      "page": 70,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "9c2c898d60ec43ed87630946e4f3611f64a23ab1c6e6e7367266d23ccb9b6c3d"
+    },
+    {
+      "page": 71,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "d9579d4017db5f412943014f37b60d9d19a33fd3e25afb9540ad5403eff0f640"
+    },
+    {
+      "page": 72,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "c2c8342478bc179f5e7ec5af406c0ee8caab6c960a890613115a27ad66a4b12b"
+    },
+    {
+      "page": 73,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "72713f93f97136c6fd8796ae66914ccc1c1e894fcef603e01376ce76e170ac4a"
+    },
+    {
+      "page": 74,
+      "text_equal": true,
+      "pixels_96dpi_equal": true,
+      "pixel_sha256": "3571801e4fb70be36fb3cbed7c352d021533465961bde75a6bc10ff2ec0540a1"
+    }
+  ],
+  "zero_overfull_or_unresolved": true,
+  "included_BibTeX_and_assets": true,
+  "archive_integrity": true,
+  "no_new_Lean_build_or_experiments": true
+}

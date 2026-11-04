@@ -1,0 +1,182 @@
+{
+  "date": "2026-10-22",
+  "edition": "Beamer_v37_20261022",
+  "status": "PASS_SOURCE_SCOPE_READBACK",
+  "method": "Read changed visible-frame source and synchronized spoken/technical notes, compare all18 frame sources with reviewedv36, and check the existing exact-number/scope registers against preserved proof-input fingerprints. The proof package remains authoritative.",
+  "inputs": [
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v37_20261022/main.tex",
+      "sha256": "c1b3ace0126365433e43c77525cee65aca59051bd07e48d43404f39be67ee430"
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v37_20261022/SPEAKER_NOTES.md",
+      "sha256": "4e6f6a7b03006a56e040d0a403f7573901426c33945d6a0bc109bec1cfab1642"
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v37_20261022/CHANGES_v37.md",
+      "sha256": "cd890f25fa06b4458c37c740ea7c94614dd84ffd7363c42c80a417df985f4f91"
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v37_20261022/ANNOTATION_RESPONSES.md",
+      "sha256": "3a1a649a5c54e9d3b8718c5ce072c3736b4fb0be7326be0c2dc107bf92f77967"
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v37_20261022/verification/CURRENT_LEAN_SCOPE.md",
+      "sha256": "9b06b66b62359c7d9bcf43897ba13456ca1bb0064bc4a3779a7c03ee88a20fe5"
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v37_20261022/verification/NUMERICAL_CHECK_v37.json",
+      "sha256": "df5825abf06f94d3a2fac77dcfcb69638a12cdf388fda5db38e4a4d9cfdfe026"
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v37_20261022/REVISION_VALIDATION.json",
+      "sha256": "2fa15febce25d165c9b02f3c8a2aa087747ef7e5d212c329a241e19de0f4419b"
+    }
+  ],
+  "previous_receipt": "validation/beamer_v36_consistency_check.json",
+  "changed_full_frames_including_notes": [
+    6,
+    8,
+    11
+  ],
+  "unchanged_full_frames_including_notes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "scope_register_identical_to_reviewed_v36": true,
+  "proof_inputs_fingerprint_checked": [
+    {
+      "path": "results/negative_u_lean_20261021_v1/README.txt",
+      "sha256": "ddf8c4b59aa495dc12c487fb18ceab55e8c779cc33fdeea756ea151071cc06ba",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/OUTCOME.md",
+      "sha256": "93d3a9f5370216ecc00fc665f2603c57b7472f4285b8db47d1877d31eddb05c6",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/VALIDATION.json",
+      "sha256": "36acc05397ddabea7436bf0e84991e07fb6758abf76c3fde60fd26065a8da496",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/required-signatures.json",
+      "sha256": "31d15e9693b315f97c7b77bcf2dfe611001a349381e2ae99e64a9f4cce662452",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/TARGET_FIDELITY.md",
+      "sha256": "6ebc9898b7d57b2fd9f9c4f8e781230b14407a075686af29d97e892bf351b333",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/coverage-fidelity.md",
+      "sha256": "f32fe73b1f3e50553463e8add5702c0b146a7ab6ba7402201a2ceec1fd7ffa73",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/example-fidelity.md",
+      "sha256": "964c7f933fe8d2c0719f911d25850127ec82b37f371ef012c6f8aeef9f7a152a",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/power-fidelity.md",
+      "sha256": "87578319b1a6089cf3f6de409d05a7cbb21aeaf5e41414f59f492353cb12d61c",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/ASSUMPTION_REGISTER.json",
+      "sha256": "fff0e66d4082d5fd7e738a3204b3f4b792f67d58c939fc9a6f0bc0ed65737512",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/DEPENDENCY_REGISTER.json",
+      "sha256": "da6a1b1e83fddcdfab3a2141ecee0b27dadecd43b0343d484603222127930e7d",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/OBSERVABLE_INPUT_AND_COST_LEDGER.md",
+      "sha256": "3aed5ad1f9708d77cd041cb369cd634ba45dcb67d63f3aee6de2dc42639df07d",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/EXACT_ARITHMETIC.json",
+      "sha256": "4b222b59c0e93072a88932350b2eaa2af6e02d378ebffa67cc2a8c2c64006fe3",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/LITERATURE_AND_POWER.md",
+      "sha256": "cc66f976e699c141705c0a673730654f1577b4851a3346d21035a4498cb8deb9",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/PUBLIC_SIGNATURES.txt",
+      "sha256": "e5cf2169a746aac1683873c1580ad1bc6258b57a786af4e62735d77fa8872b48",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/MODULES.json",
+      "sha256": "90d2411788fddfaa7b5e40451746c18b0820d7defdd27f1f68030c9e8823ae7f",
+      "matches_existing_report_input_receipt": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/BUILD_ARTIFACTS.json",
+      "sha256": "adef042bb38236d6fa24914f65827d65b20764da59eea3d2158e20b16c313742",
+      "matches_existing_report_input_receipt": true
+    }
+  ],
+  "matches": [
+    {
+      "scope": "Slide6 fixed allocation",
+      "finding": "17percent is only the recorded test-collection average minimum;24percent remains the earlier separately trained choice. Newly proposing17percent requires fresh validation and is distinct from per-matrix adaptation."
+    },
+    {
+      "scope": "Slide8 construction/checking ledger",
+      "finding": "q_new=q+x denotes added attempted sketch queries, not all construction cost. Notes retain accepted ranks, cached-product union accounting, c0=q+r0 and ideal cpre=q+x+ra under explicit reuse/no-retry assumptions; rejection still pays construction and checking."
+    },
+    {
+      "scope": "Slide11 exact-example negativity",
+      "finding": "In the declared3Dperfect-removal example H_a=0, the candidate upper term vanishes; positive ordinary baseline sample variance makes U_sep<0. Both constant transcripts have U_sep=0 and fail strict acceptance. No all-outcome negativity is claimed."
+    },
+    {
+      "scope": "Separate probability and policy statements",
+      "finding": "General fixed-model coverage floor95.3489percent, example coverage1, exact example detection1-2^-15 and actual selected-policy MSE ratio79/2293760 remain separate. Full140paid/original158ledger is retained in notes."
+    },
+    {
+      "scope": "Positive-residual example",
+      "finding": "The explicit5Dclass keeps0<t<=1/100, retained variance fraction<=1/10001, detectionlower and selected-MSEupper inequalities. Stronger exact-class equalities remain informal."
+    },
+    {
+      "scope": "Formal scope",
+      "finding": "The250declaration audit is cited as preserved existing evidence. New measurable random-history/procedure transport, repeated/adaptive checks and execution-level oracle/QR refinement remain open. Older known-prior history results are distinct."
+    },
+    {
+      "scope": "Historical empirical scope",
+      "finding": "The120000sample-variance-heuristic repetitions and27.3percent cost penalty did not run U_sep. Saved1/2/4/4check affordability versus at-least8proofallowance remains method/action/cohort-specific, not a lower bound on actual noncoverage."
+    }
+  ],
+  "communication_choices": [
+    "Slide11 replaces the numerical detection headline with the analytical zero-minus-positive mechanism; exact numbers and exceptional outcomes remain in notes/backups.",
+    "Main-slide omissions of exact fractions and formal declaration names are accessibility choices; report/proof mathematics is retained."
+  ],
+  "math_scope_conflicts": [],
+  "slides_edited": false,
+  "new_compile": false,
+  "new_lean_build": false,
+  "new_stochastic_experiment": false,
+  "new_oracle_queries": 0
+}

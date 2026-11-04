@@ -1,0 +1,151 @@
+\section{Numerical evidence: allocation, capture and checking}
+\label{main:numerical-evidence}
+The experiments answer three different questions: whether a fixed allocation
+helps on average, whether a particular sketch captures the important directions,
+and whether checking repays its cost. All comparisons below use existing
+studies; none measures empirical coverage of $U_{\rm sep}$\cite{project2026}.
+
+\subsection{Smaller fixed sketches helped, but no fraction is uniformly best}
+A 24\% sketch fraction was selected on 19 training groups. On 186 held-out
+matrices from 16 spectral/graph groups, tested at four budgets
+($744$ matrix--budget cases), it reduced mean Frobenius-normalized MSE by
+19.8\% relative to equal thirds. This is a ratio of aggregate means of
+MSE/$\|A\|_F^2$, with repeated matrices across budgets. It pays no
+per-instance checking cost and does not establish improvement over the
+published quarter-sketch Hutch++ variant.
+
+A separate fresh study used 96 matrices from 12 familiar generator families,
+$d=512,1024$, four budgets and 128 paired sketch paths per matrix
+(384 matrix--budget cases). It weighted family/dimension strata equally.
+The aggregate mean-risk ratios to equal thirds were $.7944$ for 17\%
+and $.8026$ for 24\%. However, the primary 17\%-to-24\% ratio was $.9898$,
+with approximate 95\% paired, stratified whole-matrix bootstrap interval
+$[.9636,1.0208]$. This comparison is inconclusive; it neither establishes
+equivalence nor selects a universally better fraction. Its familiar-family
+mixture differs from the earlier held-out cohort.
+
+\subsection{Accepted rank and a sharp spectral gap did not ensure capture}
+The near-low-rank bridge study used $d=500$, signal ranks $k=5,15,30$,
+budgets $80,160,240$ and 200 nested coordinate-sign sketch paths per setup.
+At tail level $10^{-6}$, its empirical mean-risk minima occurred at $q=k+1$,
+while the rank-only surrogate preferred $q=k$. Other settings favored zero,
+two or more extra columns: modest oversampling can protect against rare
+misses, but one extra column is not a universal optimum.
+
+Figure~\ref{main:fig-capture} shows a more direct failure. For a
+coordinate-aligned matrix with five dominant eigenvalues, an eight-column
+pilot accepted rank eight and showed a sharp Ritz gap, yet missed one
+signal direction. Its conditional risk was about $.0227$, versus
+$1.31\times10^{-7}$ on ordinary gated paths. This single path contributed
+over 99.99\% of total risk among the ten coordinate trials. The failure
+was already present in the basis, rather than explained by final-probe
+noise alone.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.94\linewidth]{figures/figure1_capture_failure.png}
+\caption{\textbf{Full accepted rank with incomplete capture.}
+A coordinate-aligned step matrix has $d=100$, $m=60$, five dominant
+eigenvalues and tail $.001$.
+(a) All ten paths: equal-thirds $(q,r,\ell)=(20,20,20)$ versus gated
+$(8,8,44)$. Points are conditional MSE over fresh final Rademacher vectors,
+not realized squared errors.
+(b) Pilot Ritz values for the failed path (trial 7) and the median-risk
+member of the other nine (trial 2). The failure captures four dominant
+directions despite accepted rank eight.
+(c) Opposite signal-sketch rows leave signal rank four.}
+\label{main:fig-capture}
+\end{figure}
+
+\subsection{Checking can protect rare paths while harming most paths}
+An earlier discrimination study compared $q=k+1$ with $q=k$ at $m=160$,
+using 200 paths per rank $k=5,15,30$ and 200 checking repetitions per path.
+It estimated each action's variance from 16 shared fresh checks, divided
+by that action's final count, and accepted when estimated candidate risk
+was at most half baseline risk after abstaining on ties. This was a
+heuristic, not a confidence certificate.
+
+With construction and checking charged, its equal-rank average of
+within-rank ratios of mean risks was $.0363$ relative to the original
+unstarted baseline. Yet 575 of 600 paths (95.83\%) had higher average
+policy risk. Figure~\ref{main:fig-cost} explains why a strong aggregate
+gain and widespread pathwise harm can coexist: protecting a few very
+high-risk paths dominates the mean, while checking removes final probes
+on the many paths that fall back.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.94\linewidth]{figures/figure3_certification_cost.png}
+\caption{\textbf{Aggregate gain and pathwise harm summarize different effects.}
+The same 600 paths use $s=16$, $m=160$, tail $10^{-6}$ and charged costs.
+(a) Equal-rank averages of within-rank mean-risk ratios; bars are conditional
+95\% rank-stratified path-bootstrap intervals. ``Ideal selection'' knows
+both actions' exact expected risks and chooses the lower paid risk; it
+knows no realized estimation error and cannot avoid starting the procedure.
+Paid fallback keeps the original basis after paying.
+(b) Empirical cumulative distribution of selected/original risk ratios.
+Each path's selected risk averages 200 checking repetitions; the ordinate
+is the percentage of paths with ratio at most the horizontal value.
+The denominator is the original unstarted baseline. Values below one help;
+95.83\% lie above one. The ECDF has no confidence band.}
+\label{main:fig-cost}
+\end{figure}
+
+\begin{samepage}
+The gain above is specific to that rare-failure cohort. In a matched
+24\% study with \mbox{$d=500,m=160$}, ranks $5,15,30$ and 200 paths per matrix,
+checking $q_0=38$ against $q_a=39$ never accepted in 120,000 decisions.
+Fallback retained only 66 final probes instead of 84, increasing
+conditional MSE by $84/66-1\approx27.3\%$. This penalty is separate from
+the 19.8\% held-out fixed-allocation gain.
+\end{samepage}
+
+\subsection{The saved development actions could not afford these checks}
+A later study evaluated actual independent final estimates on 57 matrices;
+its main cohort contained 48 step matrices ($d=256,m=96$), 64 sketch paths
+per matrix and 32 checking/final repetitions per path. It compared
+$q_0=23$ with $q_a=32$ using eight checks: the original baseline had
+50 final probes, while both paid branches had 24. The sample-variance
+heuristic compared these already-paid actions. Ratios of aggregate
+conditional-risk means to the original baseline were:
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule Method & Risk ratio\\\midrule
+Equal thirds & $.863890$\\
+Checking heuristic & $1.459522$\\
+Ideal paid choice & $1.151842$\\\bottomrule
+\end{tabular}
+\end{center}
+These analytically averaged risks differ from sampled squared errors.
+Because even ideal paid choice lost in aggregate, no selector between
+these same paid actions could beat the original baseline on this cohort.
+This does not exclude a gain on a subset or another population.
+
+\begin{samepage}
+Reusing all 48 matrices and 3,072 paths as development evidence, the
+maximum new checking counts permitting strict ideal aggregate improvement
+were $1,2,4,4$ at candidate widths $24,26,28,32$. These means weight matrices
+equally and paths equally within each matrix. The current product-norm
+proof needs at least eight checks for a 95\% calibration; its proved
+failure allowance has infimum $(2/3)^s$, already above $.05$ at $s=7$.
+This limits the proof's allowance, not actual noncoverage. Sixteen new
+checks therefore do not repay the recorded cost for these fixed actions.
+\end{samepage}
+
+\subsection{A quarter-budget cap depended on the spectral floor}
+Offline curves ask whether \emph{some} width at most $\lfloor m/4\rfloor$ is within 5\% of
+the unrestricted minimum, rather than whether $q=m/4$ is best. This held
+on 55 exploratory and 11 separately seeded rotated power-law configurations
+with floor $.005$ at four budgets. A 92-configuration stress study at
+seven budgets found failures at smaller positive floors. For example,
+at dimension $512$, power-law exponent $\alpha=1.2$, floor $\eta=.005$
+and budget $60$, cap 15 lost only 1.4\%, while an
+unshifted $\alpha=2.5,m=256$ case lost about 185.7\% at its best capped
+width 64 relative to width 103. These are finite designed-grid findings.
+
+There is also an exact rank-aware counterexample: for
+$u=(e_1+e_2)/\sqrt2$ and $A=uu^\top$, coordinate-sign sketches give
+population MSE $2^{-q}/(m-q)$ on $0\le q\le m-2$, minimized at $q=m-2$.
+Thus no universal small-fraction cap follows from this sketch law.
+The offline studies explain allocation behavior; they do not supply
+cost-free information for an online selector.

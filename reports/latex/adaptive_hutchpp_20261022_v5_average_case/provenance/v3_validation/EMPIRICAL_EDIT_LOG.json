@@ -1,0 +1,102 @@
+{
+  "date": "2026-10-22",
+  "edition": "v3 research report",
+  "status": "EDITS_COMPLETE_AWAITING_FINAL_COMPILE_RENDER",
+  "before": {
+    "checking_development.tex": {
+      "sha256": "a17f5e66279bcf4009f5c9443851443e134db6ae7e6a2ecef8ca21738613974a",
+      "words": 1247
+    },
+    "experiments.tex": {
+      "sha256": "f163b36e9e7682fca30415dbf6e3d859d10d01a05e8f009d9cd97327d413b25c",
+      "words": 3269
+    }
+  },
+  "source_basis": "Preserved v2 notation edition; no new experiments.",
+  "word_count_method": "Regex word/source tokens, including TeX and mathematical identifiers; consistent before/after comparison.",
+  "files": [
+    {
+      "file": "sections/checking_development.tex",
+      "before_sha256": "a17f5e66279bcf4009f5c9443851443e134db6ae7e6a2ecef8ca21738613974a",
+      "after_sha256": "d4337802ee36f0ef9b69b883c4383ec43aff372e21353f1205784af7f923c819",
+      "before_words_source_tokens": 1247,
+      "after_words_source_tokens": 969,
+      "reduction_percent": 22.3,
+      "labels_retained": [
+        "sec:checking-development",
+        "sec:checking24-control",
+        "tab:checking-repayment",
+        "sec:development-affordability",
+        "eq:development-frontier",
+        "tab:checking-affordability"
+      ],
+      "labels_removed": [],
+      "labels_redirected": [],
+      "numerical_table_rows_preserved": 10,
+      "figure_paths_preserved": []
+    },
+    {
+      "file": "sections/experiments.tex",
+      "before_sha256": "f163b36e9e7682fca30415dbf6e3d859d10d01a05e8f009d9cd97327d413b25c",
+      "after_sha256": "02eb5013af3614ed879a410e0e511911e472afa30bfcab8eaaa9593e8bccdc5e",
+      "before_words_source_tokens": 3269,
+      "after_words_source_tokens": 2156,
+      "reduction_percent": 34.0,
+      "labels_retained": [
+        "sec:experiments",
+        "exp:E1",
+        "tab:auto2",
+        "exp:E5",
+        "tab:auto4",
+        "fig:capture",
+        "exp:E2",
+        "tab:auto3",
+        "fig:signal",
+        "exp:E3",
+        "fig:cost",
+        "exp:E4",
+        "exp:E6",
+        "tab:auto5"
+      ],
+      "labels_removed": [],
+      "labels_redirected": [],
+      "numerical_table_rows_preserved": 13,
+      "figure_paths_preserved": [
+        "figures/figure1_capture_failure.png",
+        "figures/figure2_empirical_signal.png",
+        "figures/figure3_certification_cost.png"
+      ]
+    }
+  ],
+  "summary": [
+    "Renamed Experimental validation to Numerical evidence; no historical heuristic is called a coverage validation of U_sep.",
+    "Removed seed IDs, replay/test/audit/query-verification receipts and internal gate bookkeeping from narrative. Preserved matrix/query-budget/replication setup and fixed-model/development scope.",
+    "Retained every existing figure and numerical table body, all experiment E1\u2013E6 identifiers, section/table/figure labels and required legends/denominator/MoM/target explanations.",
+    "Removed three unused empirical-minimizer symbols in E1; express those observed minima in words. No new statistical notation introduced.",
+    "Rounded non-table headline decimal expansions; preserved all table numeric strings and specific claim meanings.",
+    "Removed peripheral gate-feature and unverified external-dataset historical discussion from E6; immutable prior editions and supporting records preserve it.",
+    "Confirmed main repayment q0=23,qa=32,s=8 from FROZEN_EXPERIMENT.json; explicitly stated original50 versus paid24 final counts."
+  ],
+  "proof_and_data_scope": "No mathematical proof, figure asset, experiment data, Lean file or stochastic experiment changed.",
+  "source_consulted": [
+    "evidence/checking_repayment_20261021_v1/FROZEN_EXPERIMENT.json",
+    "evidence/checking_repayment_20261021_v1/tables/cohort_comparison.csv",
+    "provenance/paired_rademacher_risk_difference_phase2a.md"
+  ],
+  "pending": [
+    "Root LaTeX compilation",
+    "Full-page visual review of the v3 edition",
+    "Root source/claim-to-record synchronization"
+  ],
+  "layout_adjustments": [
+    "Split the first experiment setup into dimension/rank, tail-level and budget sentences; separate inline tail entries allow natural line breaks. No font-size reduction."
+  ],
+  "decision_formula_precision_check": {
+    "source": "FROZEN_EXPERIMENT.json selector/cost and REPORT.md lines23,117,121",
+    "rule": "Strict raw candidate sample variance below half baseline sample variance; otherwise paid fallback.",
+    "risk_comparator": "Both paid actions use24final probes in main cohort, so the same factor-two comparison applies to their paid risks. The original baseline uses50 and is not this decision comparator.",
+    "scope": "Documentation/source-table check only; no implementation run, new data or new experiment."
+  },
+  "hash_scope": "Agent edit checkpoint. Final coordinated hashes are in SOURCE_MANIFEST.json.",
+  "final_validation_reference": "VALIDATION_RECORD.md"
+}

@@ -1,0 +1,122 @@
+{
+  "status": "PASS_WITH_SCOPE_LIMITS",
+  "date": "2026-10-23",
+  "source_checks": [
+    {
+      "source": "lean/RandNLA/NegativeUSample.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    },
+    {
+      "source": "lean/RandNLA/NegativeUAlgebra.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    },
+    {
+      "source": "lean/RandNLA/NegativeUNorm.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    },
+    {
+      "source": "lean/RandNLA/NegativeUProbability.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    },
+    {
+      "source": "lean/RandNLA/NegativeUCoverage.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    },
+    {
+      "source": "lean/RandNLA/NegativeUPolicy.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    },
+    {
+      "source": "lean/RandNLA/NegativeUInterface.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    },
+    {
+      "source": "lean/RandNLA/NegativeUExample.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    },
+    {
+      "source": "lean/RandNLA/NegativeUExampleLaw.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    },
+    {
+      "source": "lean/RandNLA/NegativeUExampleStatistics.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    },
+    {
+      "source": "lean/RandNLA/NegativeUExampleEndpoint.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    },
+    {
+      "source": "lean/RandNLA/NegativeUExampleBridge.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    },
+    {
+      "source": "lean/RandNLA/NegativeUPower.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    },
+    {
+      "source": "lean/RandNLA/NegativeUPowerEndpoint.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    },
+    {
+      "source": "lean/RandNLA/NegativeUConfidence.lean",
+      "source_matches": true,
+      "olean_present": true,
+      "olean_matches_saved_hash": true
+    }
+  ],
+  "pinned_manifest_matches": true,
+  "existing_skill_check_status": "PASS",
+  "existing_declarations": 250,
+  "new_lean_build": false,
+  "pilot_read_only_checks": {
+    "path_rows": 600,
+    "check_rows": 9600,
+    "unique_path_keys": 600,
+    "unique_check_seeds": 600,
+    "all_cost_counts_positive_and_consistent": true,
+    "strict_decisions_recomputed": true,
+    "endpoint_max_relative_reaggregation_difference": 2.812954641737347e-16,
+    "accepted_paths": 2,
+    "coverage_estimated": false
+  },
+  "calibration_exact": "7645151271685855039788622578547/8018076606094837188720703125000",
+  "calibration_float": 0.9534894273614812,
+  "attainability": "Explicit successful sign-column construction checked analytically; rational proof-instance arithmetic agrees; no new generic AS/refinement theorem",
+  "open": [
+    "U_sep general measurable-history and arbitrary-procedure transport",
+    "multiple/adaptive/repeated checking and valid reuse",
+    "numerical and executable cost refinement",
+    "broad moderate-improvement power and affordable benefit"
+  ],
+  "wording_refinement": "Full Ag and AQ caches are sufficient for the stated reconstruction route, not universally necessary endpoint inputs.",
+  "minor_record_inconsistency": "Pilot FIDELITY.md calls equal-rank aggregation primary; FROZEN_CONFIG.json specifies pooled ratio as primary. Values and separately labelled slide metrics are unchanged; this does not affect U coverage."
+}

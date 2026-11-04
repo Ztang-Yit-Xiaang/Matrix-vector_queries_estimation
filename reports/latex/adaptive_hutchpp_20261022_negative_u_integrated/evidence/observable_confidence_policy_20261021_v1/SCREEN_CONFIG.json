@@ -1,0 +1,39 @@
+{
+  "version": "observable_confidence_development_screen_v1",
+  "declared_before_alternative_replay_utc": "2026-10-21T23:19:14.249224+00:00",
+  "phase": "development replay of the entire previously inspected main roster, not an independent test",
+  "roster": "all48 original main matrices;64 saved range paths each;3072 total paths; no outcome-dependent exclusions or weights",
+  "matrix_weighting": "equal matrices, then equal64 paths within each matrix",
+  "dimension": 256,
+  "budget": 96,
+  "q0": 23,
+  "predefined_candidate_widths": [
+    24,
+    26,
+    28,
+    32
+  ],
+  "predefined_checking_counts": [
+    8,
+    12,
+    16,
+    24
+  ],
+  "uncalibrated_supplemental_saved_q32_checking_counts": [
+    2,
+    4
+  ],
+  "sketch_stream": "Use original signal_basis, signs and prefix_actions unchanged. Draw each original d\u00d732 sketch once with original saved sketch_seed, then take nested prefixes; never redraw d\u00d7qa.",
+  "risk": "Offline exact Rademacher residual variance only. Original v0/(m-q0-r0), paid fallback v0/(m-qa-ra-s), paid candidate va/(m-qa-ra-s), ideal=min(v0,va)/(m-qa-ra-s).",
+  "query_accounting": "All actual A applications during prefix replay use original core.MatVecOracle. Physical shared replay runs to q32, while each hypothetical paid action ledger charges its own qa+ra+s+L. s checks are budget reservations in this diagnostic, not physically simulated checks. Generator structure used only for offline risk diagnostics; no controller gets it.",
+  "inclusion": "All3072 paths required for every alternative; missing/infeasible/numerical failure blocks a complete comparison and is never a negative finding.",
+  "gate": "If no predefined alternative has whole-roster ideal paid mean below original unchecked mean, stop before any independent confidence-policy test; report finite-roster no-headroom. If a predefined alternative has headroom, report all alternatives and best predefined alternative for root to freeze independent study. No additional q/count/weight tuning.",
+  "source_sha256": {
+    "results/checking_repayment_20261021_v1/run_independent.py": "ac58df9425c8ff76284e1d8e7d16df154ec85a4d4cf2933d2a18dee82b4b3715",
+    "results/checking_repayment_20261021_v1/matrix_roster.csv": "ee92ebce6a5182e2e003df1f486478325e9db3d5127415ecf1e9a78e316bc3ea",
+    "results/checking_repayment_20261021_v1/seeds.csv": "5f9872ea0762ddad2e685a154829e8fdfc8b16974cbf4ee5515b409a3b734055",
+    "results/checking_repayment_20261021_v1/run/path_summary.csv": "a02f36ed1d596e8e21774dad2bd861bdfb4f2576c5f9804e6feea161b3a087ed",
+    "results/checking_repayment_20261021_v1/FROZEN_EXPERIMENT.json": "7511c588efa3d1f0b64a4f29c5215331414a66443f5bf0ab95f06dac047af207",
+    "deliverables/Delta_Upper_Bound_20261021/main.tex": "4b11f2955272b9892089e0435b00b28d75df8edd58510b737c3f3929317d3631"
+  }
+}

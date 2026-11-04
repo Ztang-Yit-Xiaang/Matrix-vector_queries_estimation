@@ -1,0 +1,174 @@
+\section{Formal verification status and remaining interfaces}\label{sec:formal-status}
+The negative-endpoint package~\cite{negativeu2026} records a passing pinned
+Lean~4.32.0 build and mathproof checker audit of 15 new modules and 250 named
+declarations. The imported declarations' transitive axiom audit reports only
+the standard axioms \texttt{propext}, \texttt{Classical.choice}, and
+\texttt{Quot.sound}; it reports no nonstandard axiom or proof hole. This is
+an existing audit, not a new build performed while editing this manuscript.
+The informal proofs in Section~\ref{sec:negative-u} explain the mathematics;
+their editorial review is separate from that machine-checking evidence.
+
+\textbf{Source fidelity.} The manuscript integration compared all 15 live Lean
+sources with the source hashes in \path{AUDIT_SOURCE_MAP.json} and
+\path{BUILD_ARTIFACTS.json}, their saved source copies, and all 15 recorded
+compiled-file hashes. Every comparison matched. The integration receipt is
+\path{validation/negative_u_fidelity.json}; the authoritative signatures,
+assumptions, dependencies, and original audit remain in
+\path{evidence/negative_u_lean_20261021_v1/} in the portable source.
+The unchanged complete proof archive is included at
+\path{evidence/Negative_U_Detailed_Result_Archive_20261022.zip}.
+A matching source fingerprint
+identifies the audited source; it does not enlarge the theorem's assumptions
+or turn an execution-level obligation into a checked result.
+
+The table gives exact public declaration names. The prefix
+\path{RandNLA.NegativeU.} is abbreviated as \texttt{NU.},
+\path{RandNLA.NegativeUExample.} as \texttt{NE.},
+\path{RandNLA.NegativeUPower.} as \texttt{NP.},
+\path{RandNLA.MatrixCertificate.} as \texttt{MC.}, and
+\path{RandNLA.HistoryCertificate.} as \texttt{HC.}; expand these prefixes to
+obtain the full names. The new endpoint's full public types are preserved in
+\path{required-signatures.json} and \path{PUBLIC_SIGNATURES.txt}; the older
+matrix/history packages have separate signature and assumption registers.
+
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.16\linewidth}
+>{\raggedright\arraybackslash}p{.27\linewidth}
+>{\raggedright\arraybackslash}p{.34\linewidth}
+>{\raggedright\arraybackslash}p{.178\linewidth}@{}}
+\caption{Checked claims, their assumptions, and unresolved extensions.}
+\label{tab:negative-u-formal-status}\\
+\toprule
+Claim & Inputs and probability model & Exact public declarations & Status / gap\\
+\midrule
+\endfirsthead
+\toprule
+Claim & Inputs and probability model & Exact public declarations & Status / gap\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Sample variance and norm moments & Finite iid scalar law; $s\ge2$ for sample
+variance. Any fixed real matrix for the coordinate-sign product moments. &
+\path{NU.sampleVariance_mean};
+\path{NU.sampleVariance_markov_lower};
+\path{NU.candidateProductSq_mean};
+\path{NU.candidateProductSq_second_le} & Checked. Moments and unbiasedness
+are derived, not supplied as hypotheses.\\
+\addlinespace
+Fixed-model coverage and joint false approval & Fixed finite matrices; candidate
+symmetry; positive real counts; independent coordinate-sign checks;
+$0<\vartheta<1$, $\delta_L>0$. The manuscript uses $\delta_L<1$ as well. &
+\path{NU.product_norm_batch_miss};
+\path{NU.endpointSep_coverage};
+\path{NU.endpointSep_joint_safety};
+\path{NU.endpointSep_coverage_sixteen} & Checked. No known norm prior or
+independence between shared-action events is assumed.\\
+\addlinespace
+Exact calibration & $s=16$, $\vartheta=1/5$, $\delta_L=1/40$; rational
+arithmetic. &
+\path{NU.calibration_failure_lt_five_percent};
+\path{NU.calibration_coverage_interval} & Checked. Exact lower bound is
+$1-1/40-(59/75)^{16}$; $95.35\%$ is rounded.\\
+\addlinespace
+Basis, risk, and paid-count bridge & Fixed symmetric $A$, fixed orthonormal
+nested $Q_0,Q_a$, declared integer construction/checking ledger and positive
+remaining counts. &
+\path{NU.original_basis_certificate};
+\path{NU.originalDelta_eq_actual_fresh_mse};
+\path{NU.residualProduct_from_cached} & Checked for the frozen model. Cache
+acquisition and executable call attribution remain an interface.\\
+\addlinespace
+Actual selected-final mean and MSE & Any finite checking law and event;
+fixed orthonormal actions; one positive paid count for both branches; independent
+coordinate-sign final array. &
+\path{NU.selectedTraceEstimator_mean};
+\path{NU.selectedTraceEstimator_mse} & Checked joint checking/final
+construction. General random-history transport is not included.\\
+\addlinespace
+Three-dimensional geometry and transcript statistics & Explicit $A,Q_0,Q_a$;
+16 actual checking sign vectors; counts 158/140. &
+\path{NE.residual_projectors_nested};
+\path{NE.sample_variance_count};
+\path{NE.endpoint_is_U_sep};
+\path{NE.U_sep_coverage_probability};
+\path{NE.U_sep_acceptance_probability} & Checked. Coverage $1$ and strict
+acceptance $1-2^{-15}$ are separate claims.\\
+\addlinespace
+Three-dimensional complete paid policy & The same strict $U_{\rm sep}<0$
+event and an actual independent final array; paid fallback count 140. &
+\path{NE.complete_selected_policy_mean};
+\path{NE.complete_selected_policy_mse};
+\path{NE.U_sep_complete_policy_mse_ratio} & Checked MSE $1/4587520$ and
+ratio $79/2293760$. No randomized construction/retry theorem.\\
+\addlinespace
+Five-dimensional positive-residual class & Explicit disjoint rank-one blocks;
+$0<t\le1/100$; the same checking parameters and paid counts. &
+\path{NP.acceptance_probability_lower};
+\path{NP.complete_selected_policy_mse_le};
+\path{NP.complete_selected_policy_mse_ratio_le};
+\path{NP.useful_positive_residual_class} & Checked lower power and upper MSE
+bounds. Exact power/MSE equalities and modest-improvement power are not claimed.\\
+\addlinespace
+All-pairs contrast bridge & Two independent whole observations; action
+coordinates within one observation may be dependent. Iid base batch for its mean. &
+\path{NU.pairedKernel_mean};
+\path{NU.paired_contrast_identity};
+\path{NU.sampleVariance_contrast_mean} & Checked algebra and expectation.
+Overlapping pairs are not independent; no tight direct contrast endpoint follows.\\
+\addlinespace
+Older fixed known-prior certificate & Fixed symmetric matrix, nested orthogonal
+residual projectors, valid prechecking norm prior, charged positive original/paid
+counts, $s=2n$ with $n>0$, and $0<\delta<1$. &
+\path{MC.original_known_norm_certificate};
+\path{MC.paid_known_norm_certificate} & Checked in the older matrix audit.
+Disjoint-pair endpoint only; no useful power or policy repayment conclusion.\\
+\addlinespace
+Older known-prior history and procedure implications & Measurable model, budget
+and $\delta$ fixed by history; valid norm prior at every history; fresh independent
+sign-pair stream. Procedure transfer explicitly assumes history/stream
+independence and the stream marginal law. &
+\path{HC.original_history_certificate};
+\path{HC.paid_history_certificate};
+\path{HC.original_procedure_certificate};
+\path{HC.paid_procedure_certificate} & Checked in the older history audit:
+global and history-conditional coverage/joint harm. Not a lift of $U_{\rm old}$
+or $U_{\rm sep}$.\\
+\addlinespace
+Scalar-range endpoint & Fixed quadratic sign model, $d\ge2$, $s\ge2$,
+positive comparison counts; observed marginal ranges and the explicit dimension
+factor. & Proposition~\ref{prop:delta-scalar-range}; no checked public
+declaration for this complete endpoint. & Informal manuscript proof. Neither
+general power nor complete-policy repayment is established by this bound.\\
+\addlinespace
+New history/procedure lift; repeated or tuned checking; numerical execution &
+Random prechecking histories and conditional kernels; adaptive/multiple tests;
+floating-point products, QR, and oracle-call execution. & No new public
+declaration establishes these interfaces. & Open. The older known-prior
+history certificate concerns a different endpoint.\\
+\end{longtable}
+}
+
+The older history conclusions condition on the complete prechecking history,
+not on acceptance. With history-dependent allowance $\delta$, their global
+coverage is at least $1-\E\delta$ and their global joint-harm probability is
+at most $\E\delta$; the conditional inequalities hold almost surely. Their
+joint-harm event is the older endpoint at most zero together with strictly
+positive comparison difference. These are separate original-baseline and
+already-paid comparisons. The older ledger charges construction and norm
+acquisition separately; their sum corresponds to $c_{\rm pre}$ here, without
+double counting. A same-checking-batch norm estimate is not a valid supplied
+prior for those interfaces. None of these statements closes the new endpoint's
+history or executable-procedure obligations.
+
+The checked power examples concern an explicit strong-removal class under a
+declared frozen construction ledger. They are not new experiments, independent
+validation of the saved development cohort, or a general theorem that checking
+repays its cost. The saved-data cost diagnostic and the literature applicability
+checks have their own evidence and remain distinct from the 250-declaration
+Lean audit. Likewise, the full mixed-covariance calculation, direct all-pairs
+envelope, observable $U_{\rm old}$ construction, and scalar-range endpoint
+presented in Section~\ref{sec:delta-bounds} are manuscript proofs, not additional
+checked declarations in this package. Checked component identities do not by
+themselves formalize those larger constructions.

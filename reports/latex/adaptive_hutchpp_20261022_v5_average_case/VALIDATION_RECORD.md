@@ -1,0 +1,14 @@
+# Validation record — v5 average-case addition, 22 October 2026
+
+The main report has 15 pages (one added allocation subsection); the technical supplement has 35 pages (two added proof pages). Existing 11-point body text, margins, scientific sections and figures are preserved.
+
+- Every page of both PDFs was directly inspected at 150 dpi in complementary review ranges. All formulas, the new compact numerical table, figures, references and page transitions are readable; no overlap or clipping was found.
+- Final compilation has no warnings, undefined references/citations, duplicate labels or overflow boxes. Glyph bounds show no off-page characters. The documents have 48 and 120 unique labels, respectively.
+- Independent mathematical review checks the rank-aware population objective, the full-rank/no-extra-cost specialization, both B-difference identities, their valid ranges, positive denominators, the interior global-minimum implication and the separate all-policy additive transfer. Mean shape is an assumption; the simultaneous population uncertainty bound remains unestablished.
+- Independent exact Fraction reanalysis checked the primary saved CSVs: all four recorded mean curves have diminishing gains; minimizing widths are 8/18/35/70; rounded-24% excesses are 8.5810%/2.1153%/0.2708%/4.8757%. The 1.03524 inequality holds for all 49 choices; minimum 17%, with 11%–24% within 5%. The source receipt documents the four-decimal rounding correction and equal matrix/case weighting.
+- All 575 files of the prior v4 source edition remain unchanged in their original directory. In v5, all 12 inherited supplementary TeX modules, all other main scientific modules, 40 historical figure/source assets and 174 inherited evidence files are unchanged. The setup file differs only by the new subsection input. Existing 17 legacy results, later results and the 36-interface CSV are preserved.
+- The 50 inherited claim IDs and scientific source/scope fields are retained; six scoped new rows give 56 total. Twelve original average-case artifacts are copied byte-identically, including both primary CSVs and actual Lean source. The source hash matches the existing PASS receipt for 21 declarations/seven principal theorems. No new Lean build or matrix-generator/CSV confidence formalization is claimed.
+
+validation/EDITORIAL_VALIDATION.json, average_case_source_check.json and VISUAL_REVIEW.md identify the final artifacts and checks. The delivery's FINAL_ARCHIVE_VALIDATION.json records the separate clean extracted-source build and every-page text/96-dpi pixel comparison, together with archive integrity and hashes.
+
+No stochastic experiment, bootstrap draw, oracle query, parameter search or Lean build was run. Historical numerical minima are descriptive, not validated selectors. The fresh three-policy comparison stays separate and inconclusive. All former internal verification narration remains outside the PDFs in companion evidence records.

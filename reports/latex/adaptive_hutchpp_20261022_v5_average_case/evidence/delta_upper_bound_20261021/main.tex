@@ -1,0 +1,316 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=.85in]{geometry}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\newtheorem{theorem}{Result}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\off}{off}
+\DeclareMathOperator{\UCB}{UCB}
+\DeclareMathOperator{\range}{range}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\F}{\mathcal F}
+\newcommand{\R}{\mathbb R}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.4em}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\title{Can We Upper-Bound the Risk Difference $\Delta$?\\
+\large Observable bounds, their assumptions, and a limit of paired contrasts}
+\author{Research continuation for Yit Xiaang Ztang}
+\date{October 21, 2026}
+\hypersetup{pdftitle={Upper bounds for the adaptive Hutch++ risk difference},pdfauthor={Research continuation for Yit Xiaang Ztang}}
+\begin{document}
+\maketitle
+\textbf{Verdict.} A finite upper confidence bound exists in the project's frozen-action Rademacher model, including without a supplied norm prior. The full checking products provide an observable norm certificate. A narrower impossibility does hold if one keeps only disjoint-pair contrasts and discards other scale information. Existence of a bound does not establish useful acceptance or net improvement after checking costs.
+
+\textbf{Status.} These are informal proofs, independently audited. They are not new Lean-checked declarations. The supplied report's results and the 17-result translation register remain unchanged.
+
+\section{The precise target and information model}
+Fix $A=A^\top\in\R^{d\times d}$ with $d\ge1$ and condition on pre-checking information $\F$ freezing two orthonormal-column bases $Q_a,Q_0$, positive final-probe counts $\ell_a,\ell_0$, and an integer checking count $s\ge2$. Put
+\[
+R_x=I-Q_xQ_x^\top,\qquad H_x=R_xAR_x,\qquad x\in\{a,0\}.
+\]
+The fresh checking vectors $\widetilde g_i$ have iid coordinate Rademacher signs and are independent across $i$ and of $\F$. The two actions share these vectors. Write
+\begin{align}
+X_{x,i}&=\widetilde g_i^\top H_x\widetilde g_i,&
+\mu_x&=\tr H_x,&
+\sigma_x^2&=\Var(X_{x,i}\mid\F)=2\|\off(H_x)\|_F^2,\\
+\Delta&=\frac{\sigma_a^2}{\ell_a}-\frac{\sigma_0^2}{\ell_0},&
+\widehat\Delta&=\frac{\widehat\sigma_{a,s}^{\,2}}{\ell_a}
+                -\frac{\widehat\sigma_{0,s}^{\,2}}{\ell_0}. \label{eq:target}
+\end{align}
+The hatted variances use the usual divisor $s-1$. Thus $\Delta$ is a signed difference of conditional final-estimator MSEs. It is not an absolute value, a relative cap loss, or a one-probe variance.
+
+Unless stated otherwise, every moment and probability below is conditional on $\F$. A bound means
+\[
+\PP\{\Delta\le \UCB_{\Delta,s}\mid\F\}\ge1-\delta_{\rm joint}.
+\]
+A deterministic bound that depends only on $d$ and the query counts is a different target. So is a confidence bound based only on the $D_j$ statistics. For an original-baseline comparison, use $\ell_a=\ell_{\rm paid}$ and $\ell_0=m-c_0$. For two already-paid choices, both counts may equal $\ell_{\rm paid}$. Charge the $s$ checks before fixing these counts.
+
+\section{What nesting alone cannot prove}
+\begin{proposition}\label{prop:nesting}
+Strictly nested residual projectors do not imply $\Delta\le0$ for coordinate Rademacher probes. There is no finite bound depending only on dimension and positive final counts, uniformly over unbounded PSD inputs.
+\end{proposition}
+\begin{proof}
+Take $d=2$, $A=tI_2$ with $t>0$, $Q_0$ empty, and $Q_a=(1,1)^\top/\sqrt2$. Then $R_aR_0=R_a$ and
+\[
+H_0=tI_2,\qquad
+H_a=\frac t2\begin{pmatrix}1&-1\\-1&1\end{pmatrix}.
+\]
+Consequently $\sigma_0^2=0$, $\sigma_a^2=t^2$, and $\Delta=t^2/\ell_a>0$. Sending $t$ to infinity defeats every scale-free constant depending only on $d,\ell_a,\ell_0$. This does not defeat an observable bound: the oracle products change with $t$.
+\end{proof}
+
+\section{A sharper upper bound when a norm envelope is supplied}
+The supplied report proves, for a centered Rademacher quadratic form,
+\[
+\mu_{4,x}:=\E[(X_{x,i}-\mu_x)^4]\le15\sigma_x^4.
+\]
+This is a degree-two observation bound, not a degree-four bound on $D_j$. Report Lemma 5.1 gives the exact sample-variance identity. Combining Proposition 5.2's paired variance decomposition with the mixed-moment calculation derived in the mathematical-chain companion gives
+\begin{align}
+\Var(\widehat\sigma_{x,s}^{\,2})
+ &=\frac{\mu_{4,x}-\sigma_x^4}{s}+\frac{2\sigma_x^4}{s(s-1)},\\
+\Cov(\widehat\sigma_{a,s}^{\,2},\widehat\sigma_{0,s}^{\,2})
+ &=\frac{\mu_{22}-\sigma_a^2\sigma_0^2}{s}
+   +\frac{2\gamma_{a0}^2}{s(s-1)}, \label{eq:cov}\\
+\mu_{22}&=\E[(X_a-\mu_a)^2(X_0-\mu_0)^2],\qquad
+\gamma_{a0}=\E[(X_a-\mu_a)(X_0-\mu_0)].\nonumber
+\end{align}
+The mixed identity follows by decomposing each sample variance into its centered linear component and degenerate pair component; only identical unordered pairs survive in their cross moment. In particular $\mu_{22}\ge0$, and no sign assumption on the covariance is needed.
+
+Define the dimensionless coefficient
+\[
+\beta_s=14+\frac2{s-1}.
+\]
+\begin{lemma}\label{lem:var}
+For every $s\ge2$, including odd $s$,
+\[
+\Var(\widehat\Delta)\le\frac1s\left[
+\beta_s\left(\frac{\sigma_a^4}{\ell_a^2}
+            +\frac{\sigma_0^4}{\ell_0^2}\right)
++\frac{2\sigma_a^2\sigma_0^2}{\ell_a\ell_0}
+\right]. \label{eq:var}
+\]
+\end{lemma}
+\begin{proof}
+The marginal identity bounds each variance by $\beta_s\sigma_x^4/s$. Equation \eqref{eq:cov} gives
+$\Cov(\widehat\sigma_{a,s}^{\,2},\widehat\sigma_{0,s}^{\,2})
+\ge-\sigma_a^2\sigma_0^2/s$.
+Substitute these into the variance of \eqref{eq:target}. All divisions use positive counts. Zero-variance actions satisfy the same inequalities directly.
+\end{proof}
+
+\begin{theorem}[Known-envelope bound]\label{thm:prior}
+Suppose $R_aR_0=R_a$ and $\|H_0\|_F\le M_0$ for a valid nonnegative pre-checking envelope. For $0<\delta_\Delta<1$, with probability at least $1-\delta_\Delta$,
+\begin{equation}\label{eq:known}
+\Delta\le\widehat\Delta+
+2M_0^2\sqrt{\frac{1-\delta_\Delta}{s\delta_\Delta}
+\left[
+\beta_s\left(\frac1{\ell_a^2}+\frac1{\ell_0^2}\right)
++\frac2{\ell_a\ell_0}
+\right]}.
+\end{equation}
+\end{theorem}
+\begin{proof}
+Nesting and symmetry give $H_a=R_aH_0R_a$, so $\|H_a\|_F\le\|H_0\|_F\le M_0$ and $\sigma_x^2\le2M_0^2$. Lemma \ref{lem:var} therefore bounds $\Var(\widehat\Delta)$ by
+\[
+\frac{4M_0^4}{s}
+\left[\beta_s(\ell_a^{-2}+\ell_0^{-2})+2/(\ell_a\ell_0)\right].
+\]
+The estimator is unbiased. Apply the one-sided Chebyshev--Cantelli inequality to $\Delta-\widehat\Delta$. For zero variance the conclusion is deterministic.
+\end{proof}
+This uses the all-pairs sample-variance statistic $\widehat\Delta$, whereas report Theorem 6.3 uses the disjoint-pair average $\overline D$. The estimators and radii must not be interchanged. For comparison, the report's valid radius is
+$8M_0^2(\ell_a^{-1}+\ell_0^{-1})\sqrt{(1-\delta_\Delta)/(s\delta_\Delta)}$ for even $s$.
+
+\section{Removing the supplied norm prior using the same checks}
+Here $M_{\rm true}:=\|H_0\|_F$ is the actual unknown norm, not an assumed input. Fix a fraction $0<\vartheta<1$ before checking and define
+\[
+\widehat M_s^{\,2}
+=\frac1\vartheta\max_{1\le i\le s}\|H_0\widetilde g_i\|_2^2,\qquad
+\varepsilon_{\rm norm}
+=\left[1-\frac{(1-\vartheta)^2}{3}\right]^s.
+\]
+The hat denotes a random certificate. We do not treat it as $\F$-measurable.
+
+\begin{lemma}[Observable norm certificate]\label{lem:norm}
+For every fixed $H_0$,
+\[
+\PP\{M_{\rm true}^2\le\widehat M_s^{\,2}\mid\F\}\ge1-\varepsilon_{\rm norm}.
+\]
+\end{lemma}
+\begin{proof}
+For one probe the nonnegative squared norm has moments
+\begin{align*}
+\E\|H_0\widetilde g\|_2^2&=M_{\rm true}^2,\\
+\E\|H_0\widetilde g\|_2^4
+ &=M_{\rm true}^4+2\|\off(H_0^\top H_0)\|_F^2
+ \le3M_{\rm true}^4.
+\end{align*}
+The last inequality uses that the Gram matrix is PSD and
+$\|H_0^\top H_0\|_F^2\le[\tr(H_0^\top H_0)]^2$.
+For a nonnegative random variable $V$ with positive mean, Cauchy--Schwarz gives
+\[
+(1-\vartheta)\E V
+\le\E[V\,1_{\{V\ge\vartheta\E V\}}]
+\le\sqrt{\E V^2}\sqrt{\PP(V\ge\vartheta\E V)}.
+\]
+This is the elementary Paley--Zygmund argument \cite{trevisan}. Apply it to the squared norm to obtain probability at least $(1-\vartheta)^2/3$ of a value at least $\vartheta M_{\rm true}^2$. Independent probes give the displayed failure bound. If $M_{\rm true}=0$, the certificate is exact.
+\end{proof}
+
+\begin{theorem}[Fully observable upper bound]\label{thm:observable}
+Under the frozen-action and nesting assumptions, define
+\begin{align}
+\UCB_{\Delta,s}
+=\min\Bigg\{&
+\frac{2\widehat M_s^{\,2}}{\ell_a},\nonumber\\
+&\widehat\Delta+
+2\widehat M_s^{\,2}\sqrt{\frac{1-\delta_\Delta}{s\delta_\Delta}
+\left[\beta_s\left(\frac1{\ell_a^2}+\frac1{\ell_0^2}\right)
++\frac2{\ell_a\ell_0}\right]}
+\Bigg\}. \label{eq:observable}
+\end{align}
+Then
+\[
+\boxed{\PP\{\Delta\le\UCB_{\Delta,s}\mid\F\}
+ \ge1-\delta_\Delta-\varepsilon_{\rm norm}.}
+\]
+\end{theorem}
+\begin{proof}
+Apply Theorem \ref{thm:prior} with the true, fixed norm $M_{\rm true}$ to obtain an event of failure at most $\delta_\Delta$. On its intersection with Lemma \ref{lem:norm}'s event, replace $M_{\rm true}^2$ by the larger $\widehat M_s^{\,2}$. Also
+$\Delta\le\sigma_a^2/\ell_a\le2M_{\rm true}^2/\ell_a
+\le2\widehat M_s^{\,2}/\ell_a$ there. A union bound controls the intersection's failure. The two events need not be independent. We never condition the Cantelli calculation on the observed certificate.
+\end{proof}
+
+\textbf{Sixteen-check example.} Choose $\vartheta=1/5$ and $\delta_\Delta=1/40$ before checking. At $s=16$,
+\[
+\widehat M_{16}^{\,2}=5\max_i\|H_0\widetilde g_i\|_2^2,\qquad
+\varepsilon_{\rm norm}=(59/75)^{16}=0.02151057264\ldots.
+\]
+The total failure allowance is $0.04651057264\ldots<0.05$. Thus a finite 95\% upper bound exists at sixteen checks without a known norm.
+
+\textbf{Query accounting.} The vector needed for this certificate is
+\[
+H_0\widetilde g_i
+=R_0\left[A\widetilde g_i-(AQ_0)(Q_0^\top\widetilde g_i)\right].
+\]
+It uses the same $A\widetilde g_i$ and cached $AQ_0$ as the common-probe check. Residual projection uses basis products; it needs no additional matrix--vector oracle calls and no dense residual matrix. Vector arithmetic and storage still have a cost. Historical saved scalar summaries may not retain these vectors, so this theorem does not retroactively certify the experiments.
+
+\textbf{A simpler existence proof.} For any fixed residual $H_a$,
+\[
+\PP\left\{\|H_a\|_F^2\le
+d\max_i\|H_a\widetilde g_i\|_2^2\right\}\ge1-2^{-s}.
+\]
+Choose its largest-norm column. Conditional on every other sign, the two possible images are $b+h$ and $b-h$; their average squared norm is $\|b\|_2^2+\|h\|_2^2$. At least one is at least $\|h\|_2^2\ge\|H_a\|_F^2/d$. Independence proves the claim. It yields a finite nonnegative upper bound
+$2d\max_i\|H_a\widetilde g_i\|_2^2/\ell_a$ with only five checks at 95\% confidence, even without nesting. Such a positive bound cannot itself certify $\Delta<0$.
+
+\section{If only scalar checking observations remain}
+Let $d\ge2$, $N_{\rm off}=\binom d2$, and
+$\range_{x,s}:=\max_iX_{x,i}-\min_iX_{x,i}$.
+There is a scalar-only bound, although its dimension factor can be severe:
+\begin{equation}\label{eq:range}
+\PP\left\{
+\Delta\le\frac{N_{\rm off}\range_{a,s}^2}{\ell_a}
+       -\frac{\range_{0,s}^2}{4N_{\rm off}\ell_0}
+\right\}\ge1-(3/4)^{s-1}.
+\end{equation}
+At $s=12$ this exceeds 95\%.
+
+If $\sigma_a^2=0$, the candidate upper bound is automatic. Otherwise, to prove it, write one observation as
+$X=\mu+\sum_{j<k}c_{jk}g_jg_k$, where $\sigma^2=\sum c_{jk}^2$.
+A largest coefficient has magnitude at least $\sigma/\sqrt{N_{\rm off}}$.
+For any fixed real center $t$, condition on all signs except those two.
+The average of $(X-t)g_jg_k$ over their four assignments is $c_{jk}$.
+At least one assignment therefore has $|X-t|\ge|c_{jk}|$.
+Condition on $t=X_1$ and use the remaining $s-1$ independent observations:
+the observed range is at least this coefficient except with probability
+$(3/4)^{s-1}$. Hence $\sigma_a^2\le N_{\rm off}\range_{a,s}^2$ on that event.
+For the baseline, deterministically
+\[
+\range_{0,s}\le2\sum_{j<k}|c_{jk}|
+\le2\sqrt{N_{\rm off}}\,\sigma_0,
+\]
+which proves \eqref{eq:range} without another failure allowance.
+At $d=1$ both Rademacher variances are zero. This proof uses the quadratic sign structure, not just a kurtosis assumption.
+
+\section{Why the disjoint-pair differences alone are insufficient}
+This section restricts the information available to the proposed bound. It excludes marginal observations, their ranges or means, cached $AQ_x$, and full oracle products. The bound may use only the disjoint contrasts, the sign vectors, and the fixed bases/counts. It is not an impossibility result for the previous sections.
+
+For even $s$, put
+\[
+W_{x,j}=\frac{(X_{x,2j-1}-X_{x,2j})^2}{2},\qquad
+D_j=\frac{W_{a,j}}{\ell_a}-\frac{W_{0,j}}{\ell_0}.
+\]
+\begin{proposition}[A contrast-only obstruction]\label{prop:contrast}
+For fixed $\ell_0/\ell_a\le9/2$, there are PSD matrices and strictly nested frozen projectors for which
+\[
+\Delta>0,\qquad
+\PP\{D_1=\cdots=D_{s/2}=0\}=(7/8)^{s/2},
+\]
+while $\Delta$ is unbounded in scale. Consequently, at $s=32$, no deterministic everywhere-finite 95\% upper bound based only on this restricted information can cover uniformly over that class.
+\end{proposition}
+\begin{proof}
+In $\R^3$ take the orthonormal vectors
+\[
+e=e_1,\quad w=(e_2+e_3)/\sqrt2,\quad z=(e_2-e_3)/\sqrt2,
+\]
+and set $u_+=(e+w)/\sqrt2$, $u_-=(e-w)/\sqrt2$.
+Use $Q_0$ empty and $Q_a=u_-$. For $t>0$, define
+\begin{align*}
+A_t=t\bigg[
+\left(3-\sqrt{2\ell_0/\ell_a}\right)ee^\top
++\left(1+\sqrt{2\ell_0/\ell_a}\right)ww^\top+zz^\top
+\bigg].
+\end{align*}
+All eigenvalues are nonnegative under the stated ratio restriction.
+Compression gives $H_a=2tu_+u_+^\top+tzz^\top$. The centered, count-normalized observations are
+\[
+\frac{X_a-\mu_a}{\sqrt{\ell_a}}=\sqrt{\Delta_t}\,f(g),\qquad
+\frac{X_0-\mu_0}{\sqrt{\ell_0}}=\sqrt{\Delta_t}\,v(g),
+\qquad \Delta_t=\frac{2t^2}{\ell_a},
+\]
+where $f(g)=g_1(g_2+g_3)$ and $v(g)=g_2g_3$.
+Since $\E f^2=2$ and $\E v^2=1$, $\Delta=\Delta_t$.
+
+Let $h=1+v\in\{0,2\}$ and $\xi=g_1g_2$, so $f=\xi h$.
+For two independent probes $g,g'$ the contrast simplifies exactly to
+\[
+D=\frac{\Delta_t}{2}\big[(f-f')^2-(v-v')^2\big]
+=\Delta_t hh'(1-\xi\xi').
+\]
+The pair $(v,\xi)$ is uniform on $\{\pm1\}^2$.
+Hence $D=8\Delta_t$ with probability $1/8$, and $D=0$ otherwise.
+Independence of disjoint pairs proves the zero-transcript probability.
+
+There are finitely many checking sign arrays. Any deterministic finite bound on their zero-contrast inputs has a finite maximum, since the bases and counts do not vary with $t$. Choose $t$ so that $\Delta_t$ exceeds that maximum.
+Coverage then fails on the entire zero-contrast event. At $s=32$ its probability is
+$(7/8)^{16}=0.1180670870\ldots>0.05$.
+\end{proof}
+This obstruction is stated for the general frozen nested-action model. It does not assert that this particular $Q_a$ is produced by a prescribed sign range-finder, or that a rule using its full pre-checking transcript fails. The full oracle products and cached products in this example reveal scale. Retaining them avoids the restricted-information obstruction.
+
+\section{Implications for the project and formalization}
+The report's vacuous Chebyshev/component bounds do not establish that every upper bound is impossible. The observable norm certificate and Theorem \ref{thm:observable} provide a constructive alternative. Even the scalar-only bound \eqref{eq:range} is finite at a small checking count.
+
+The resulting bounds can be conservative. No present result guarantees $\UCB_{\Delta,s}<0$ often enough, or a sufficiently large probability-weighted variance reduction, to repay construction and checking costs. A safe acceptance rule controls accept-and-harm jointly. It does not automatically control harm conditional on acceptance or improve the complete paid policy.
+
+Keep the candidate set, counts, $s$, $\vartheta$, and failure allocation fixed before checking. Multiple tested candidates require simultaneous coverage or explicit allocation of the total failure allowance. Adaptive stopping requires another argument. The present proofs use exact real arithmetic and do not certify floating-point implementation.
+
+For Lean, the new dependency chain is: residual-product moments; nonnegative small-ball inequality; independent repeated-check certificate; exact paired sample-variance covariance; Cantelli; and the same-data union-event replacement. These probability and matrix statements remain to be formalized. Existing scalar algebra lemmas do not supply them.
+
+\begin{thebibliography}{9}
+\bibitem{report}
+User-specified detailed report, title-dated October 15, 2026:
+\texttt{report\_v5/Final\_Detailed\_Report.pdf}.
+Inputs used: Theorem 2.3; Lemma 5.1; Proposition 5.2; Theorem 6.3; Lemma A.1.
+The covariance expansion is also derived in the October 21 mathematical-chain companion.
+\bibitem{trevisan}
+Luca Trevisan, \emph{CS294 Lecture 8: Spectral Algorithms Wrap-up},
+February 17, 2016, Lemma 7 and the displayed Paley--Zygmund proof.
+\href{https://lucatrevisan.wordpress.com/2016/02/17/cs294-lecture-8-spectral-algorithms-wrap-up/}{Author's lecture notes}.
+The elementary inequality is reproduced above; the risk bounds and scoped counterexamples are derived here. No novelty claim is made.
+\end{thebibliography}
+\end{document}

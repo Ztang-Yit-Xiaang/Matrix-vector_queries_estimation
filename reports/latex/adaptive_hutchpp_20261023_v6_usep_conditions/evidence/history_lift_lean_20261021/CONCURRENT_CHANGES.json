@@ -1,0 +1,26 @@
+[
+  {
+    "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v28_20261021/REVISION_VALIDATION.json",
+    "before_sha256": "8df6738188f01329851756603dd36e3043150b279a8b57d53c2947c8c846537b",
+    "after_sha256": "87f4d8d849b70c74f816f80b072034159b77ea9ccb237b9099b6271809462e7b",
+    "origin": "Concurrent Beamer v28 opening-motivation task, recorded in UROP_TRACKER.md; no proof-task agent wrote presentation files.",
+    "disposition": "Retained without modification or rollback.",
+    "scope": "Opening speaker notes / presentation validation / changelog; separate from this Lean task."
+  },
+  {
+    "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v28_20261021/SPEAKER_NOTES.md",
+    "before_sha256": "47dc94eedbde15e99f6c34931626d3af1048e3d85700883e20f9a8048116ee43",
+    "after_sha256": "709b50bcb5624090944e03a0fb039b7a18bc1ced17eb9f648469643fe1d73813",
+    "origin": "Concurrent Beamer v28 opening-motivation task, recorded in UROP_TRACKER.md; no proof-task agent wrote presentation files.",
+    "disposition": "Retained without modification or rollback.",
+    "scope": "Opening speaker notes / presentation validation / changelog; separate from this Lean task."
+  },
+  {
+    "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/output/SLIDE_CHANGELOG.md",
+    "before_sha256": "fee531b8a63ff9dd6b85cbd5716047bdbbe52c54c6b489985f5292bf839164a0",
+    "after_sha256": "164e20977bb421ba2c6ac313e322ee324c6ca87622d92b67fc7d8ac622c8e634",
+    "origin": "Concurrent Beamer v28 opening-motivation task, recorded in UROP_TRACKER.md; no proof-task agent wrote presentation files.",
+    "disposition": "Retained without modification or rollback.",
+    "scope": "Opening speaker notes / presentation validation / changelog; separate from this Lean task."
+  }
+]

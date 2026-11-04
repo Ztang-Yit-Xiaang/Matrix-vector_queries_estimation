@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-22",
+  "pdf_sha256": "b45ed64a999fed79609562d38570162afc6d3733da36c957d3f6f49e35107018",
+  "active_sources": {
+    "main.tex": "c94244734826d6aacd32b5ec848a9a1496bb87c37d9b61f7187f6d179ad41859",
+    "references.bib": "83bfb8d4282790cdd05f54d8b5ea7a3e0f58e1ec5913a28356aece8a969f992f",
+    "sections/allocation.tex": "830d004f462e2e7edebb72da85de9d6b906c758735d31d96d5a2dc1a40f91836",
+    "sections/capture.tex": "578966f05bcf85cd955c728c2015d36f945f4b71aff53e95d52f5ff0880008ed",
+    "sections/certification.tex": "d02e9f8b7145fd15195d467228c09cb6e7f61c7eaeff09bc082fba0db0a59002",
+    "sections/checking_development.tex": "a17f5e66279bcf4009f5c9443851443e134db6ae7e6a2ecef8ca21738613974a",
+    "sections/confidence.tex": "b659df0ac244b18aeec8a7362ceb6ea49e6e0a0f9fc21574c930a4420ba4d92b",
+    "sections/delta_bounds.tex": "ef84c81c403de41acbba5dcd480d8905abb2da07b6c6eb0fed7d6099a4adeeb2",
+    "sections/discussion.tex": "5a1d4cc2edd9df7475e2ef9304d50fddc039dcebabf68ca2bbe630303de4e6b1",
+    "sections/evidence_source_map.tex": "fd54c74a8668aba118ea04de8273ec4d3993c3e45e13053843446b69d6431c7e",
+    "sections/experiments.tex": "f163b36e9e7682fca30415dbf6e3d859d10d01a05e8f009d9cd97327d413b25c",
+    "sections/formal_status.tex": "20d40865c184e5f2df7eeee1da98779e22acee6ee567708a306f9af99cf16b32",
+    "sections/introduction.tex": "f16f62f9e9cce0b5d19f4fe62b997ee2031c5ec7d47c13fc608a2f21b46a51d3",
+    "sections/mathematical_chain.tex": "a008154406d4d85fe1fcd511affa28531a48712c0ed89a6062b7785e725ad1cd",
+    "sections/negative_u.tex": "e266e804012e04b2ad2194e862b8ce333add974ea2cae261b3e7a25bafcb2658",
+    "sections/notation_register.tex": "935d0964385324a1cf1836fc4047bcfbc2a08f6f92e71423a7f322508ea10386",
+    "sections/offline_allocation.tex": "f4852c7f0dfaf8d5ba5cd827a6e99f5bcc81c1f60d0a7801aaabaabd01f73468",
+    "sections/preliminaries.tex": "e77c95ba2bd9e5fe810dec56a4a509473d22af88e08be9ed030245ea304f66a8",
+    "sections/provenance.tex": "1c0d7b87b8a7f861ccc0a5bfce74f2813db92b7085c2a2e444cdaaf8a824b6ba",
+    "sections/readers_guide.tex": "50216c4e2afa7616b5c1c44907189488ec9aead4efe2561df7a722a397c3c78b",
+    "sections/related_work.tex": "3500511603b47b82a1e7c62a3a3f2923fb231fd44f993fae9a86cee330fd3951",
+    "sections/technical.tex": "a18fc34395f00396d19f83e20fcec8254ed18f76d847a7e94303a5c9b4b69a1b"
+  },
+  "metadata": {
+    "CHANGELOG.md": "419274bd292a55ae3f7793a587ff4af616ba684745e24da56707ad2bb56e5473",
+    "NOTATION_ERRATA_20261022.md": "74f8cb9123f3cc370e2e381a6fb30770db802370f1486c62c993eb2d24a461a6",
+    "STATEMENT_CROSSWALK.md": "c738528c6b0eb24cedfb21365e428258f945e2d86c23cf59f2f5366b18b22a62",
+    "NOTATION_REGISTER.md": "de4505cb7a5284f2ebc20fe75946d3046b1c4a36001a77f6421b07db5371933e",
+    "README.md": "b15ae8b7746133935ee0e3b0cebeb8eb59adca96aa8818c3a17e1b00e159c879",
+    "STATEMENT_LEAN_FIDELITY.md": "47641005e5ecfb06401550cd5f302cb34d2b9d1c6cefcc77387bb17cf03c5950",
+    "CLAIM_TO_SOURCE.md": "347de2fccfbeeeb0c738f70a6103aa21a52c2fdf752001f9686e1bc23795c691",
+    "INTEGRATION_NOTES.md": "09e8018dae26add800e97fe1e335c2c2da977d9e8527fd84cbdac3aa9863cff1",
+    "VALIDATION_RECORD.md": "57fa7c89089584ad070ffecfecf7b5634cdd2996493bf00e2b3d2bdb89e0ab65",
+    "SOURCE_MAP.md": "4a04e3168afc742ab8374f69af0532b44b2d67df14b1f8818708a69fec7fe9b2"
+  },
+  "legacy_result_identifiers_retained": 17
+}

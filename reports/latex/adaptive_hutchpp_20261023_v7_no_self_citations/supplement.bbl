@@ -1,0 +1,27 @@
+\begin{thebibliography}{1}
+
+\bibitem{maurer2009}
+Andreas Maurer and Massimiliano Pontil.
+\newblock Empirical {Bernstein} bounds and sample variance penalization.
+\newblock In {\em Proceedings of the 22nd Annual Conference on Learning Theory}, 2009.
+\newblock Theorems 4 and 11.
+
+\bibitem{nguyen2019}
+Hien~D. Nguyen.
+\newblock Concentration-based confidence intervals for {U}-statistics.
+\newblock arXiv:1903.01679v1, 2019.
+\newblock Theorem 1, equations (20)--(21).
+
+\bibitem{odonnell2007}
+Ryan O'Donnell.
+\newblock Analysis of boolean functions: Lecture 16, hypercontractivity.
+\newblock Carnegie Mellon University lecture notes.
+\newblock Corollary 1.3; accessed 17 September 2026.
+
+\bibitem{peel2010}
+Thomas Peel, Sandrine Anthoine, and Liva Ralaivola.
+\newblock Empirical {Bernstein} inequalities for {U}-statistics.
+\newblock In {\em Advances in Neural Information Processing Systems}, volume~23, 2010.
+\newblock Theorem 3, equations (10)--(13).
+
+\end{thebibliography}

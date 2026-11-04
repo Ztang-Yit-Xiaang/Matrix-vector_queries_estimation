@@ -1,0 +1,179 @@
+{
+  "date": "2026-10-22",
+  "reviewer": "apply_certification_notation",
+  "review_type": "Read-only visual inspection of every rendered JPEG at original150dpi resolution.",
+  "pdf_path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/main.pdf",
+  "pdf_sha256": "253d5561a5ef3b80e5a9090197561b46e6b76963ab27546aa5c3852e5d6ae47c",
+  "render_segment_metadata": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/RENDER_SEGMENT_41_57.json",
+  "dpi": 150,
+  "pages_viewed": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+  ],
+  "page_count_reviewed": 17,
+  "blocking_issues": [],
+  "issues": [
+    {
+      "page": 51,
+      "severity": "cosmetic",
+      "blocking": false,
+      "kind": "heading_hyphenation",
+      "description": "Heading13.5 splits 'catastrophes' across lines, leaving only 'phes' on its second line.",
+      "suggestion": "Optional whole-word heading wrap; no content is lost."
+    },
+    {
+      "page": 53,
+      "severity": "cosmetic",
+      "blocking": false,
+      "kind": "sparse_continuation_page",
+      "description": "Only four continuation lines from discussion precede the forced new-page opening of section15. The remainder is blank.",
+      "suggestion": "Optional pagination refinement if preserving the current major-section page break is not essential."
+    }
+  ],
+  "status": "PASS: no clipping/overlap/legibility defect; two nonblocking cosmetic pagination notes.",
+  "checked": [
+    "page margins and footer clearance",
+    "display equations and inline math",
+    "tables, header wrapping, rules and captions",
+    "figure panels, legends, labels and long captions",
+    "section/theorem/proof page breaks where present",
+    "readability at original image size"
+  ],
+  "pages": [
+    {
+      "page": 41,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_041.jpg",
+      "image_sha256": "e3093f1edaf25c363bf5337c1f80a1f26a11793e27cba3876b641377e2359d58",
+      "viewed": true,
+      "note": "Literature continuation, equations11.1–11.3 and bounded-kernel explanation are legible within margins."
+    },
+    {
+      "page": 42,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_042.jpg",
+      "image_sha256": "6bc25af1eb8b59b352597a88c2d84f85378dfe3185a6e9cd9d0f6ee04d2591a9",
+      "viewed": true,
+      "note": "Table4 coefficients/caption and section12/12.1 opening fit without collisions."
+    },
+    {
+      "page": 43,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_043.jpg",
+      "image_sha256": "97fd9f54900db02bbad2b60003cffca94e2faea077abdab7b05d5bd67e4bc865",
+      "viewed": true,
+      "note": "Development narrative, Table5/caption and section12.4 start fit; bottom paragraph continues normally."
+    },
+    {
+      "page": 44,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_044.jpg",
+      "image_sha256": "46ef201f48b249504f214509044c669057ad7ce314381422ae7efe63c3ef7871",
+      "viewed": true,
+      "note": "Affordability equation12.1 and Table6/caption are complete and readable."
+    },
+    {
+      "page": 45,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_045.jpg",
+      "image_sha256": "a32770c2755fedfeea2695b9d5636444704b94e97bd990101f0836be5d11f40d",
+      "viewed": true,
+      "note": "Table7/caption, equation13.1 and experimental text fit."
+    },
+    {
+      "page": 46,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_046.jpg",
+      "image_sha256": "33f1817b36cbdcbda3ac3077c2c008bdb02b919e81e9f3060ff3c13633d4ffb1",
+      "viewed": true,
+      "note": "Table8/caption, formulas and long experimental paragraphs fit."
+    },
+    {
+      "page": 47,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_047.jpg",
+      "image_sha256": "8e22f0f0a96cbd7a0ab92fd924887fc4c0ad4830bb401cf7f9120d70c0f9d648",
+      "viewed": true,
+      "note": "Figure3 panels/legends and its full long caption are sharp and complete; following subsection has text."
+    },
+    {
+      "page": 48,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_048.jpg",
+      "image_sha256": "3079c4977c5ec8d497ae9efc097828f72e808524c73bfcdff94a99749b4640f0",
+      "viewed": true,
+      "note": "Table9/caption and section13.4 start fit with legible intervals."
+    },
+    {
+      "page": 49,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_049.jpg",
+      "image_sha256": "01b41fee1fd512f5d98ad249f414b3fded8dbb45ab532847bd88bc309a2ef4c9",
+      "viewed": true,
+      "note": "Figure4 method labels, interval/threshold legend, point annotations and entire caption are complete."
+    },
+    {
+      "page": 50,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_050.jpg",
+      "image_sha256": "d3969d7ddc295e0b424e54d4441ec3732c63f9ba6a452fa22b6c197ed5e19b00",
+      "viewed": true,
+      "note": "Figure5 two-row legend, intervals, ECDF, reference line and long caption are complete; body resumes below."
+    },
+    {
+      "page": 51,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_051.jpg",
+      "image_sha256": "d5c76c8e5f0198acd848205b26021cf3477e77b8b1b3bab309c06b613f5e26af",
+      "viewed": true,
+      "note": "Table10/caption are complete; long13.5 heading has a cosmetic final-syllable continuation."
+    },
+    {
+      "page": 52,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_052.jpg",
+      "image_sha256": "55acf8724c5dc35b9520185d1706d441e524dee8eccb7ce0f16057cd71adeb03",
+      "viewed": true,
+      "note": "Discussion text is readable; final paragraph continues to53."
+    },
+    {
+      "page": 53,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_053.jpg",
+      "image_sha256": "61c5c8144d57141ac2d0707d434fb6aef1cd896df35ce04947c24f3803691bde",
+      "viewed": true,
+      "note": "Four discussion continuation lines only, followed by substantial whitespace before a forced section boundary."
+    },
+    {
+      "page": 54,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_054.jpg",
+      "image_sha256": "4b5fa35d5d10e416495563a2c4f73ad267c32adf62ce025cfd8cb30e3b88438d",
+      "viewed": true,
+      "note": "Section15 headings, equations15.1–15.4 and boxed risk definition fit."
+    },
+    {
+      "page": 55,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_055.jpg",
+      "image_sha256": "9d61aa564e9aa4ef11b867491eab78f9b4f323df27063e6d9c1e9934a1d33434",
+      "viewed": true,
+      "note": "Table11/caption and boxed counterexample15.5 fit without clipping."
+    },
+    {
+      "page": 56,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_056.jpg",
+      "image_sha256": "35420b7b93af1c9736aaaa371b2feb69f0f5918c58e8e8a565e60414859f24f5",
+      "viewed": true,
+      "note": "Section15.3/15.4 text and section16/16.1 opening fit; display16.1 is complete."
+    },
+    {
+      "page": 57,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_057.jpg",
+      "image_sha256": "a522e33ce9ed8390ff9413b60907a8558654f37d15ff3221c79990c5d724fbf8",
+      "viewed": true,
+      "note": "Table12/caption and section16.2/17/17.1 transitions fit; no orphaned heading or cropped text."
+    }
+  ],
+  "limitations": "Visual/layout review only; not a new mathematical proof audit, experiment or Lean build. The receipt applies to this exact PDF hash."
+}

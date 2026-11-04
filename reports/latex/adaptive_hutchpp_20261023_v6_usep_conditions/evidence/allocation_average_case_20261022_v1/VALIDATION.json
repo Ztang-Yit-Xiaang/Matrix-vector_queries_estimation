@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "date": "2026-10-22",
+  "lean_status": "LEAN-CHECKED (partial relative to arbitrary measurable matrix-generator process; faithful finite weighted scalar theorem)",
+  "checker_exit_code": 0,
+  "declarations_checked": 21,
+  "principal_theorems": 7,
+  "nonstandard_axioms": [],
+  "source_sha256": "8c14d9f5a45fd2f1f9f73df6e3a53413e85d6b0501a23518e1b8d188884557d5",
+  "source_inputs_unchanged": true,
+  "csv_arithmetic": "Exact Fraction arithmetic on recorded decimals, not a statistical certificate",
+  "new_stochastic_experiments": 0,
+  "new_oracle_queries": 0,
+  "limits": [
+    "Mean shape in target generator is not proved",
+    "Almost-sure full-rank construction is not proved",
+    "No simultaneous49-policy population error bounds",
+    "24% is not the recorded average minimum",
+    "No actual matrix-to-scalar procedure newly formalized"
+  ]
+}

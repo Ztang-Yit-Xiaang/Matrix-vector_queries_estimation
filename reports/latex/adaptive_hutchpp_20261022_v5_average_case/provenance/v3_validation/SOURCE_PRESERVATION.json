@@ -1,0 +1,360 @@
+{
+  "date": "2026-10-22",
+  "edition": "v3 research report",
+  "status": "PASS_SOURCE_STRUCTURE_AND_PRESERVATION",
+  "pdf_sha256": "23a410214b95c5d97d4cfb75dfae07c24557e4e366ebb38da40c8e6c702bb558",
+  "pages": 63,
+  "active_TeX_inputs": [
+    "main.tex",
+    "sections/readers_guide.tex",
+    "sections/introduction.tex",
+    "sections/preliminaries.tex",
+    "sections/notation_register.tex",
+    "sections/mathematical_chain.tex",
+    "sections/allocation.tex",
+    "sections/capture.tex",
+    "sections/certification.tex",
+    "sections/confidence.tex",
+    "sections/delta_bounds.tex",
+    "sections/negative_u.tex",
+    "sections/related_work.tex",
+    "sections/checking_development.tex",
+    "sections/experiments.tex",
+    "sections/discussion.tex",
+    "sections/offline_allocation.tex",
+    "sections/technical.tex"
+  ],
+  "former_section10_excluded": true,
+  "internal_source_catalog_and_provenance_excluded": true,
+  "no_internal_proof_test_keywords_in_PDF": true,
+  "legacy_result_identifiers": 17,
+  "additional_floor_identity_retained": true,
+  "unchanged_display_math": [
+    {
+      "section": "preliminaries",
+      "unchanged_display_blocks": 8
+    },
+    {
+      "section": "mathematical_chain",
+      "unchanged_display_blocks": 7
+    },
+    {
+      "section": "allocation",
+      "unchanged_display_blocks": 8
+    },
+    {
+      "section": "capture",
+      "unchanged_display_blocks": 6
+    },
+    {
+      "section": "certification",
+      "unchanged_display_blocks": 14
+    },
+    {
+      "section": "confidence",
+      "unchanged_display_blocks": 15
+    },
+    {
+      "section": "delta_bounds",
+      "unchanged_display_blocks": 27
+    },
+    {
+      "section": "negative_u",
+      "unchanged_display_blocks": 33
+    },
+    {
+      "section": "technical",
+      "unchanged_display_blocks": 3
+    },
+    {
+      "section": "related_work",
+      "unchanged_display_blocks": 3
+    },
+    {
+      "section": "offline_allocation",
+      "unchanged_display_blocks": 20
+    }
+  ],
+  "unchanged_numerical_table_rows": [
+    {
+      "section": "checking_development",
+      "unchanged_table_rows": 11
+    },
+    {
+      "section": "experiments",
+      "unchanged_table_rows": 21
+    },
+    {
+      "section": "offline_allocation",
+      "unchanged_table_rows": 35
+    }
+  ],
+  "unchanged_figure_inclusions": 11,
+  "historical_asset_hashes_match": 40,
+  "previous_v2_files_unchanged": 478,
+  "unchanged_portable_evidence_files": 175,
+  "claim_source_rows_retained": 49,
+  "formal_interface_CSV_unchanged": true,
+  "formal_scope_record_moved_to_companion": true,
+  "unresolved_references_or_citations": 0,
+  "overfull_boxes": 0,
+  "off_page_glyphs": 0,
+  "glyph_bounds": [
+    {
+      "page": 1,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 2,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 3,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 4,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 5,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 6,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 7,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 8,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 9,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 10,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 11,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 12,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 13,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 14,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 15,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 16,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 17,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 18,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 19,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 20,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 21,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 22,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 23,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 24,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 25,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 26,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 27,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 28,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 29,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 30,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 31,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 32,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 33,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 34,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 35,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 36,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 37,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 38,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 39,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 40,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 41,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 42,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 43,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 44,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 45,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 46,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 47,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 48,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 49,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 50,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 51,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 52,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 53,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 54,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 55,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 56,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 57,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 58,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 59,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 60,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 61,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 62,
+      "off_page_glyphs": 0
+    },
+    {
+      "page": 63,
+      "off_page_glyphs": 0
+    }
+  ],
+  "new_experiments": 0,
+  "new_oracle_queries": 0,
+  "new_Lean_builds": 0,
+  "limits": "Editorial preservation and layout diagnostics, not new mathematical formalization or coverage evidence."
+}

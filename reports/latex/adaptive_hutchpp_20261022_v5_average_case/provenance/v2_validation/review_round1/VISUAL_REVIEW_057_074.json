@@ -1,0 +1,272 @@
+{
+  "date": "2026-10-22",
+  "reviewer": "notation_records_audit",
+  "status": "VISUAL_PASS_NOTATION_CORRECTIONS_REQUESTED",
+  "pdf_sha256": "f233abb194c43e984f0aefcbb0fdb547c7c64f2eedb3da633d698422bb8ccab6",
+  "render_manifest": "validation/PAGE_RENDER_MANIFEST.json",
+  "render_manifest_page_count": 74,
+  "dpi": 150,
+  "page_range": [
+    57,
+    74
+  ],
+  "every_assigned_page_opened": true,
+  "method": "Opened every assigned150dpi JPEG individually using view_image at readable full-page size, then read source for specific notation and provenance findings. No thumbnail-only or extraction-only layout check.",
+  "pages": [
+    {
+      "page": 57,
+      "image": "validation/rendered_pages/page-057.jpg",
+      "image_sha256": "74ad0eb6b59ebc4d80966189a8f4897cceecaf724b91f84199db09e9bf4e01de",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "All definitions, Identity17.1 and derivation legible. D(Q),T0(Q),C0(Q) are separately defined energy components; Qref/Qtar begin the fixed-floor comparison. No clipping or physical overlap.",
+      "issue_ids": []
+    },
+    {
+      "page": 58,
+      "image": "validation/rendered_pages/page-058.jpg",
+      "image_sha256": "1c81e0b783d9be5b3f8f2ca38a037fc9c2bf13327e548a52e1e088874163aa78",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Every panel and legend in preserved Figure7 readable. Caption distinguishes energies, path MCSE and no risk denominator; historical T/C chart notation is explicitly crosswalked.",
+      "issue_ids": []
+    },
+    {
+      "page": 59,
+      "image": "validation/rendered_pages/page-059.jpg",
+      "image_sha256": "0f87c1e7b5aed3a6ab30a5c48864a0fd34b60d0069185e559fd5ed8acc8efaff",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Fixed-basis risk is explicitly distinguished from population risk; reference/target basis split and positive counts are clear. Table12 and equation17.5 legible.",
+      "issue_ids": []
+    },
+    {
+      "page": 60,
+      "image": "validation/rendered_pages/page-060.jpg",
+      "image_sha256": "4506f9fff979d2b5725f61144eeabaea266a942c32d7a17d13dd8503682188f4",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Figure8 and caption readable; fixed-floor counterfactuals distinguished from actual curves. Request explicit crosswalk of historical Q0/Q.005 legend labels to floor-reference bases, since report Q0 names confidence baseline.",
+      "issue_ids": [
+        "historical_floor_basis_legend"
+      ]
+    },
+    {
+      "page": 61,
+      "image": "validation/rendered_pages/page-061.jpg",
+      "image_sha256": "ba313a7f9d3e7ccbb42438ed2f09f9b056406d732fdf20dffc2f0f6593d0eb6d",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Population mean-energy full-rank special case and empirical hatted table energies are explicitly separated. Table13, boundary-study scope and start of Haar ideal model legible.",
+      "issue_ids": []
+    },
+    {
+      "page": 62,
+      "image": "validation/rendered_pages/page-062.jpg",
+      "image_sha256": "9f0101e6a4af6c084a7656ce88619ddb554b16f71e9f4f5ddb3f4f2ab90cf5cc",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Figure9 all panels readable. Ideal-Haar E_H, G and J_H are genuine ideal-model quantities, with explicit scope; finite path counts and dependence qualifications retained.",
+      "issue_ids": []
+    },
+    {
+      "page": 63,
+      "image": "validation/rendered_pages/page-063.jpg",
+      "image_sha256": "133d5f6ea95b74486db4753d05b9006756357d83d4a9ec4caa65b45c5b6371e4",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Figure10, Table14 and held-out classification discussion readable. Cases are explicitly dependent designed-grid cases, not independent population trials or certificate coverage.",
+      "issue_ids": []
+    },
+    {
+      "page": 64,
+      "image": "validation/rendered_pages/page-064.jpg",
+      "image_sha256": "eb097f8a915481ddd14bc0e6ca8fbf2374b73c2653b6e9b40731910df76fed8f",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Table15, Figure11 and caption readable. Empirical cap excess and diagnostic accuracy are kept separate from a confidence guarantee; actual qhat widths retain hats.",
+      "issue_ids": []
+    },
+    {
+      "page": 65,
+      "image": "validation/rendered_pages/page-065.jpg",
+      "image_sha256": "11cbbab715efad163458e4a38c63c86b411f90a5b0af73b09f8732171f5d38d2",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Empirical risk-ratio equation18.4 legible; actual-to-ideal distortion is not promoted to a population bound. Discussion retains fixed-model favorable-class versus general affordability distinction. Optional title shortening would avoid the theo-retical heading split.",
+      "issue_ids": []
+    },
+    {
+      "page": 66,
+      "image": "validation/rendered_pages/page-066.jpg",
+      "image_sha256": "53e878d5d49f12f17fb823f3cc995e2fb56d558113dba8c7f12c7f06d4525315",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Conditional transfer assumptions, positive curves, common scale and epsilon_dist are defined. Redundant new J_b(G) duplicates already-declared Excess_b for ideal curve; request use Excess_b(G) in definition and equation19.2. No physical overflow.",
+      "issue_ids": [
+        "duplicated_cap_loss_functional"
+      ]
+    },
+    {
+      "page": 67,
+      "image": "validation/rendered_pages/page-067.jpg",
+      "image_sha256": "b0f1704100013ae5334632fe49ad7983ce0702ebb30ee08c76de9cb827d7c0c4",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Limitations/positioning prose readable, with no new symbols or inconsistent estimand claims. Old studies remain distinct from later confidence result.",
+      "issue_ids": []
+    },
+    {
+      "page": 68,
+      "image": "validation/rendered_pages/page-068.jpg",
+      "image_sha256": "7376ad9f29e6149053a98793c602cec1df7e7e2c40efa7675e6e22ce822481cd",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Evidence-source list readable. Historical source M0 keeps dated scope; semantic preservation replaces byte-identity claim. Long paths wrap within margins.",
+      "issue_ids": []
+    },
+    {
+      "page": 69,
+      "image": "validation/rendered_pages/page-069.jpg",
+      "image_sha256": "8d3929dd5cc3d465e436c17268f7eb9e063ba4c48fda0a519b606e78f5fac43a",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Continuation source list and first rows of Table16 legible. Old all-pairs endpoint, historical T13, new endpoint and historical formal-status companion are explicitly distinguished.",
+      "issue_ids": []
+    },
+    {
+      "page": 70,
+      "image": "validation/rendered_pages/page-070.jpg",
+      "image_sha256": "8c3faee10e953468be6e08655fa9ada8ef5bb3572414216dc2ab1fc08c13f1e3",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Table16 continuation readable, with repeated headers and separate exact3D/positive-class assumptions, original/paid costs, empirical cohorts and future literature scope.",
+      "issue_ids": []
+    },
+    {
+      "page": 71,
+      "image": "validation/rendered_pages/page-071.jpg",
+      "image_sha256": "796a0f4bd3bc93d5521b9fb2b28deb09317e8ea946367a49efb3dd60d8d36c77",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "All bibliography entries readable and complete enough to identify the preserved sources; no unresolved tokens or broken glyphs. No mathematical-coverage claim is inferred from citations.",
+      "issue_ids": []
+    },
+    {
+      "page": 72,
+      "image": "validation/rendered_pages/page-072.jpg",
+      "image_sha256": "d3eb608c4fcafbef3e006438a800edb3254af5a9cca80b6f5a29f8de402fe7fc",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Both appendix statements/proofs fit and are legible. Generic chaos moments and separate scale-observation count n are locally defined; sigma powers, s=2n and actual kurtosis remain distinct. Degree-two bound is not transferred to degree-four D_j.",
+      "issue_ids": []
+    },
+    {
+      "page": 73,
+      "image": "validation/rendered_pages/page-073.jpg",
+      "image_sha256": "c2c58d66043397924e893b1d149307a5c9c24888bd8f275b51e4969e8fc3653a",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Appendix scope qualifications and provenance are legible. Request qualify historical wording k for dominant spectral rank throughout to in spectral models, since the exact example locally uses k for high-check count.",
+      "issue_ids": [
+        "spectral_rank_throughout_wording"
+      ]
+    },
+    {
+      "page": 74,
+      "image": "validation/rendered_pages/page-074.jpg",
+      "image_sha256": "1e233a42a25cf9de7ba92c83f2ffd9e5f22dff35f13dd70d402c1cad2f2ab434",
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "notes": "Integration/notation erratum prose readable. Existing Lean audit, no-new-build status, fixed-model/history separation, preserved evidence, and missed pages7\u20138 duplication are explicit.",
+      "issue_ids": []
+    }
+  ],
+  "issues": [
+    {
+      "id": "duplicated_cap_loss_functional",
+      "page": 66,
+      "severity": "notation_consistency",
+      "file": "sections/offline_allocation.tex",
+      "lines": [
+        438,
+        446,
+        449
+      ],
+      "detail": "Excess_b is defined for either curve, then J_b(G) duplicates its ideal-curve value.",
+      "requested_fix": "Use Excess_b(G) in the new definition and equation19.2; retain J_H only as the separately named historical spectral feature."
+    },
+    {
+      "id": "historical_floor_basis_legend",
+      "page": 60,
+      "severity": "minor_clarification",
+      "file": "sections/offline_allocation.tex",
+      "lines": [
+        41,
+        50,
+        269
+      ],
+      "detail": "Preserved FixedQ0/FixedQ.005 figure labels refer to floor-learned bases, whereas Q0 is the confidence baseline in the report.",
+      "requested_fix": "Extend historical-artwork correspondence with one sentence explaining floor-indexed bases and their Qref/Qtar roles."
+    },
+    {
+      "id": "spectral_rank_throughout_wording",
+      "page": 73,
+      "severity": "minor_clarification",
+      "file": "sections/provenance.tex",
+      "lines": [
+        9,
+        10
+      ],
+      "detail": "The statement that k denotes dominant rank throughout overstates its scope because the exact-removal example locally counts high checks with k.",
+      "requested_fix": "Qualify dominant-rank use as applying in spectral models."
+    },
+    {
+      "id": "metadata_D_scope",
+      "page": null,
+      "severity": "metadata_consistency",
+      "file": "NOTATION_REGISTER.md",
+      "detail": "Historical-count crosswalk says D is retained only for a contrast, but D(Q) is a genuine separately defined floor-energy component on page57.",
+      "requested_fix": "Narrow to removal of count aliases; explicitly distinguish D_j contrast from local D(Q) energy."
+    }
+  ],
+  "source_edited": false,
+  "proof_or_numeric_audit_claimed": false,
+  "note": "This receipt reviews the specific PDF hash above. Corrections need source review and any changed page renders must be reinspected; a prior PASS is not inherited."
+}

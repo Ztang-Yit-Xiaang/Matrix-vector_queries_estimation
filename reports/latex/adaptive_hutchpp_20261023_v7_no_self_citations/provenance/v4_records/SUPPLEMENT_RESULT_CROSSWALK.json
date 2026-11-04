@@ -1,0 +1,374 @@
+{
+  "edition": "v4 concise companion",
+  "status": "PASS: source preservation, compilation and all-page visual review",
+  "pdf_pages": 33,
+  "pdf_sha256": "b2492c8fb34aa9cbe86f6d8e41bd03662e471eb0297a9666957e069670e899ea",
+  "legacy_results": [
+    {
+      "label": "thm:T1",
+      "source": "sections/preliminaries.tex",
+      "supplement_source": "supplement_sections/preliminaries.tex",
+      "printed_result": "1.1",
+      "pdf_page": 3,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "502feced0496136428e25f6d12931122d725cffe1527419429c769e62464a8b2",
+      "proof_sha256_normalized": "6487329542074ec32ea65f42fb208c56e27959f5a45f058ffc22ce5c98b4523b"
+    },
+    {
+      "label": "thm:T2",
+      "source": "sections/preliminaries.tex",
+      "supplement_source": "supplement_sections/preliminaries.tex",
+      "printed_result": "1.2",
+      "pdf_page": 3,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "1838623496c4071c526cde7b05c76919e27b0eb41b30349d270f7b352f1fc009",
+      "proof_sha256_normalized": "18705ee35963cc87e9ae4464d87120f6b9894deb07d722da7d3379106fa95ddd"
+    },
+    {
+      "label": "thm:T3",
+      "source": "sections/preliminaries.tex",
+      "supplement_source": "supplement_sections/preliminaries.tex",
+      "printed_result": "1.3",
+      "pdf_page": 4,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "6d2a88c161bbfd97a7de5b00967fe2c713148c58d4080de7958c9f02f85e3003",
+      "proof_sha256_normalized": "638c55fcdb9bbf9bd76f5f2d989e2e2baa4f138613d17d7243a785a30480293e"
+    },
+    {
+      "label": "thm:T4",
+      "source": "sections/allocation.tex",
+      "supplement_source": "supplement_sections/allocation.tex",
+      "printed_result": "2.1",
+      "pdf_page": 5,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "11824bfb7474a82597a680ca6eb82a42e8b784cff0947bc0f838a5dd7c852c3d",
+      "proof_sha256_normalized": "8b0f61db1d94e8d8d34d7cbdb2d981ae8ed694f00db3077c11aa54eb3cbab5e9"
+    },
+    {
+      "label": "cor:ideal",
+      "source": "sections/allocation.tex",
+      "supplement_source": "supplement_sections/allocation.tex",
+      "printed_result": "2.2",
+      "pdf_page": 6,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "55df7eb9f6e62998ccb3f1071bd1050423bdbb91c302e1033a02d30556983211",
+      "proof_sha256_normalized": "5ee8b5f50d674927f3ccfc34cfbdf5efaec791ad96cda3d35cd965272c5890a3"
+    },
+    {
+      "label": "thm:T5",
+      "source": "sections/capture.tex",
+      "supplement_source": "supplement_sections/capture.tex",
+      "printed_result": "3.1",
+      "pdf_page": 6,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "cfdb8c47198b3de0c8fdc6ecedb26c25ed7f82b6bd8eef40235160ffffb513e4",
+      "proof_sha256_normalized": "1e13329b24b968d898f6519e365440f5b2501683f61e642dd025fe031eadf67b"
+    },
+    {
+      "label": "thm:T5b",
+      "source": "sections/capture.tex",
+      "supplement_source": "supplement_sections/capture.tex",
+      "printed_result": "3.2",
+      "pdf_page": 7,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "44c3e7590ad08df0ad8f3933bb286669311e968348492d7207996ab0efc2b7f9",
+      "proof_sha256_normalized": "5b4fd79aadfa902b93dbc7fb4fddeb6543a4528fb12f121b2ab017edcd333e95"
+    },
+    {
+      "label": "thm:T6",
+      "source": "sections/capture.tex",
+      "supplement_source": "supplement_sections/capture.tex",
+      "printed_result": "3.3",
+      "pdf_page": 7,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "bdabeab91bbd8936e97dd70b5f8ecd6f693edcd94f6e11a5e13d15407598586e",
+      "proof_sha256_normalized": "3ee3dda4a475171a484c64509a8f7717248aee8d7d97e1809610274a4fe89de4"
+    },
+    {
+      "label": "thm:T7",
+      "source": "sections/certification.tex",
+      "supplement_source": "supplement_sections/certification.tex",
+      "printed_result": "4.1",
+      "pdf_page": 8,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "532243e6b64a256921e9fa59ba454c8b990c841b0781137c221e21b77b6b6b7e",
+      "proof_sha256_normalized": "146a3d72002fde8ac74619757557a44be68782093db78b4d90eaaf5b87142f9e"
+    },
+    {
+      "label": "thm:T8",
+      "source": "sections/certification.tex",
+      "supplement_source": "supplement_sections/certification.tex",
+      "printed_result": "4.2",
+      "pdf_page": 9,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "c2147d0a42ba3e110197d81138f02fbe546f63d3341bca16b918cb1794ba94e3",
+      "proof_sha256_normalized": "69d9f3f9b4be56cbfc52f3d00ef083098deffd207519a0133249581b6f672581"
+    },
+    {
+      "label": "thm:T9",
+      "source": "sections/certification.tex",
+      "supplement_source": "supplement_sections/certification.tex",
+      "printed_result": "4.3",
+      "pdf_page": 10,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "0abe2b50a4521357f028aad5ec0cc22f6fe9fb6ad0bbebc873607129a816a3f2",
+      "proof_sha256_normalized": "a2257d2c379602d56034d9c89fc1534b9bfc613a9e127af091fb4bcf0fc074d8"
+    },
+    {
+      "label": "thm:T10",
+      "source": "sections/certification.tex",
+      "supplement_source": "supplement_sections/certification.tex",
+      "printed_result": "4.4",
+      "pdf_page": 11,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "8599c26f8ea1e865dee0b723dde6d9feccf500a4248a10c16c4db935dc20bb3b",
+      "proof_sha256_normalized": "f930dbac9bf4f80197be93e83ee13bb7ce4fc7e29f24a1f0ce11d93e7eee3270"
+    },
+    {
+      "label": "thm:T11",
+      "source": "sections/confidence.tex",
+      "supplement_source": "supplement_sections/confidence.tex",
+      "printed_result": "5.1",
+      "pdf_page": 12,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "a5bbb9c46cb08ec224e9794e54d248256d1eb45ebabcbee24a26681e4d14b40d",
+      "proof_sha256_normalized": "f57008fc3476191e5ccd7863f21ed2fead0596823f010a617e6585f594c1aa0e"
+    },
+    {
+      "label": "thm:T12",
+      "source": "sections/confidence.tex",
+      "supplement_source": "supplement_sections/confidence.tex",
+      "printed_result": "5.2",
+      "pdf_page": 13,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "dbca9d23c41f1ee7d3a3b37c464b077a176f55987ce2b296fd1efe20be568014",
+      "proof_sha256_normalized": "71a0d909633ddf4e3d71b7d5886a01b53e80200097645756663f485e555068ff"
+    },
+    {
+      "label": "thm:T13",
+      "source": "sections/confidence.tex",
+      "supplement_source": "supplement_sections/confidence.tex",
+      "printed_result": "5.3",
+      "pdf_page": 14,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "c6709bb754a2db1f0a392abf84df995036d000fd062911edfe45095b3dbe5510",
+      "proof_sha256_normalized": "4475766dd09e9528b05a9f1b7b499211d2aafb7011bef9d20e381c9b6adbe194"
+    },
+    {
+      "label": "thm:T14",
+      "source": "sections/technical.tex",
+      "supplement_source": "supplement_sections/technical.tex",
+      "printed_result": "A.1",
+      "pdf_page": 32,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "980c0d82564a4a8b0664a2dd266260bf1d5bd33047a86849489f3d8220211f38",
+      "proof_sha256_normalized": "b5d89ad6e23af65f44600dbc19ae73438de3df3b40147d80aebd99db1c30603f"
+    },
+    {
+      "label": "thm:T15",
+      "source": "sections/technical.tex",
+      "supplement_source": "supplement_sections/technical.tex",
+      "printed_result": "A.2",
+      "pdf_page": 32,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true,
+      "statement_sha256_normalized": "26de5a3753594966f19054d2d1382633317f1ac735a03891d8e19522c994441a",
+      "proof_sha256_normalized": "2c2471003f9598951218e5cc43fc418c862db36863d85c6a990dc071a71bc56e"
+    }
+  ],
+  "delta_and_negative_u_results": [
+    {
+      "label": "lem:delta-mixed-covariance",
+      "supplement_source": "supplement_sections/delta_bounds.tex",
+      "printed_result": "6.1",
+      "pdf_page": 15,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true
+    },
+    {
+      "label": "thm:delta-allpairs-envelope",
+      "supplement_source": "supplement_sections/delta_bounds.tex",
+      "printed_result": "6.2",
+      "pdf_page": 16,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true
+    },
+    {
+      "label": "lem:delta-norm-certificate",
+      "supplement_source": "supplement_sections/delta_bounds.tex",
+      "printed_result": "6.3",
+      "pdf_page": 16,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true
+    },
+    {
+      "label": "thm:delta-observable",
+      "supplement_source": "supplement_sections/delta_bounds.tex",
+      "printed_result": "6.4",
+      "pdf_page": 17,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true
+    },
+    {
+      "label": "ex:delta-conservative",
+      "supplement_source": "supplement_sections/delta_bounds.tex",
+      "printed_result": "6.5",
+      "pdf_page": 18,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true
+    },
+    {
+      "label": "prop:delta-scalar-range",
+      "supplement_source": "supplement_sections/delta_bounds.tex",
+      "printed_result": "6.6",
+      "pdf_page": 19,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true
+    },
+    {
+      "label": "thm:negative-u-coverage",
+      "supplement_source": "supplement_sections/negative_u.tex",
+      "printed_result": "8.1",
+      "pdf_page": 22,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true
+    },
+    {
+      "label": "ex:negative-u-perfect",
+      "supplement_source": "supplement_sections/negative_u.tex",
+      "printed_result": "8.2",
+      "pdf_page": 24,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true
+    },
+    {
+      "label": "thm:negative-u-paid-policy",
+      "supplement_source": "supplement_sections/negative_u.tex",
+      "printed_result": "8.3",
+      "pdf_page": 25,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true
+    },
+    {
+      "label": "thm:negative-u-positive",
+      "supplement_source": "supplement_sections/negative_u.tex",
+      "printed_result": "8.4",
+      "pdf_page": 26,
+      "statement_whitespace_normalized_equal": true,
+      "proof_whitespace_normalized_equal": true
+    }
+  ],
+  "floor_identity": {
+    "equation_label": "eq:decomposition",
+    "printed_equation": "9.7",
+    "pdf_page": 29,
+    "scope": "same identity and bounds; derivation recast as a complete proof, with all original hypotheses retained and 0<=eta<=1 stated explicitly"
+  },
+  "restricted_delta_note_results": [
+    {
+      "source_label": "prop:nesting",
+      "supplement_label": "prop:delta-nesting-obstruction",
+      "pdf_page": 20,
+      "scope": "existing proof, standard macros and checking-vector notation aligned"
+    },
+    {
+      "source_label": "prop:contrast",
+      "supplement_label": "prop:delta-contrast-only",
+      "pdf_page": 20,
+      "scope": "existing proof, checking vectors distinguished from final vectors; h=1+v substituted directly to avoid an auxiliary alias"
+    }
+  ],
+  "active_labels": 108,
+  "missing_cross_references": [],
+  "duplicates": [],
+  "proof_and_formula_preservation": "All 17 legacy and 10 active Delta/negative-U statements and proofs match after whitespace normalization. Other displayed formulas retained unless an omitted empirical/figure module; offline supporting formulas are semantically identical, with complete derivations and explicit domains.",
+  "copied_module_display_math": [
+    {
+      "module": "preliminaries",
+      "source_display_blocks": 8,
+      "supplement_display_blocks": 8,
+      "ordered_display_math_whitespace_normalized_equal": true
+    },
+    {
+      "module": "allocation",
+      "source_display_blocks": 8,
+      "supplement_display_blocks": 8,
+      "ordered_display_math_whitespace_normalized_equal": true
+    },
+    {
+      "module": "capture",
+      "source_display_blocks": 6,
+      "supplement_display_blocks": 6,
+      "ordered_display_math_whitespace_normalized_equal": true
+    },
+    {
+      "module": "certification",
+      "source_display_blocks": 14,
+      "supplement_display_blocks": 14,
+      "ordered_display_math_whitespace_normalized_equal": true
+    },
+    {
+      "module": "confidence",
+      "source_display_blocks": 15,
+      "supplement_display_blocks": 15,
+      "ordered_display_math_whitespace_normalized_equal": true
+    },
+    {
+      "module": "delta_bounds",
+      "source_display_blocks": 27,
+      "supplement_display_blocks": 27,
+      "ordered_display_math_whitespace_normalized_equal": true
+    },
+    {
+      "module": "negative_u",
+      "source_display_blocks": 33,
+      "supplement_display_blocks": 33,
+      "ordered_display_math_whitespace_normalized_equal": true
+    },
+    {
+      "module": "technical",
+      "source_display_blocks": 3,
+      "supplement_display_blocks": 3,
+      "ordered_display_math_whitespace_normalized_equal": true
+    }
+  ],
+  "unchanged_copied_module_display_blocks": 114,
+  "all_supplement_display_blocks_by_module": {
+    "confidence": 15,
+    "notation_register": 0,
+    "bounded_u_literature": 3,
+    "technical": 3,
+    "capture": 6,
+    "negative_u": 33,
+    "certification": 14,
+    "restricted_obstructions": 7,
+    "offline_allocation": 16,
+    "delta_bounds": 27,
+    "allocation": 8,
+    "preliminaries": 8
+  },
+  "all_supplement_display_blocks": 140,
+  "formal_result_environments": 30,
+  "complete_proof_environments": 30,
+  "final_layout_and_notation_changes": [
+    "Corollary cor:ideal statement is an unbreakable minipage within samepage, entirely on PDF page6; its proof remains outside and unchanged. The outer samepage alone did not prevent the amsthm/display break.",
+    "Power-spectrum exponent is alpha throughout the offline supplement module, matching the main report and distinguishing it from action index a.",
+    "Latest shared bibliography presentation is included."
+  ]
+}

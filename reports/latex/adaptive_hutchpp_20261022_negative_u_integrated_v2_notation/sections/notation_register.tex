@@ -1,0 +1,35 @@
+\subsection*{Notation used throughout}\label{sec:notation-register}
+\addcontentsline{toc}{subsection}{Notation used throughout}
+An action index $x$ is added only when comparing bases; $x=0$ denotes the
+baseline and $x=a$ the candidate. Without an action index, $Q,R,H$ refer to
+one generic basis and its residual matrices. A width index $q$ refers to a
+sketch allocation, so $Q_q,R_q,H_q$ may change as the attempted width changes.
+
+{\small\renewcommand{\arraystretch}{1.1}
+\begin{longtable}{@{}p{.25\linewidth}p{.69\linewidth}@{}}
+\caption{The single report-wide notation register.}\label{tab:auto1}\\
+\toprule Symbol & Meaning \\\midrule\endfirsthead
+\toprule Symbol & Meaning (continued) \\\midrule\endhead
+$m,q,r$ & Total query budget, attempted sketch width, accepted basis rank; $r\le q$.\\
+$s,\ell_x$ & Number of checking vectors and number of independent final vectors for action $x$.\\
+$Q_x,R_x,H_x$ & Action basis and residual matrices: $R_x=I-Q_xQ_x^\top$, $H_x=R_xAR_x$.\\
+$S,B,k$ & Sketch matrix; retained pilot width; dominant rank in a stated spectral model. These are distinct from accepted rank $r$.\\
+$c_0,c_{\rm pre}$ & Baseline construction cost; union of all committed construction and cache queries before checking.\\
+$\ell_0,\ell_a,\ell_{\rm paid}$ & Original-baseline count $m-c_0$; candidate count $m-c_{\rm pre}-s$; common paid count on acceptance or rejection when $\ell_a=\ell_{\rm paid}$. Counts are positive.\\
+$\widetilde g_i,g_j$ & Checking vector $i$ and independent final vector $j$. Coordinates of a vector are written with a second index, for example $\widetilde g_{i,u}$.\\
+$X_{x,i},\mu_x$ & Checking observation $\widetilde g_i^\top H_x\widetilde g_i$ and mean $\tr(H_x)$. Each checking vector is shared across actions.\\
+$\sigma_x^2,\mathcal R_x$ & Single-probe Rademacher variance $2\|\off(H_x)\|_F^2$ and fixed-action fresh-final MSE $\sigma_x^2/\ell_x$.\\
+$\Delta$ & Candidate minus original-baseline MSE: $\mathcal R_a-\mathcal R_0$. Any already-paid comparison is identified separately.\\
+$\widehat\sigma_{x,s}^{\,2},\overline X_x$ & Unbiased sample variance and mean of the $s$ checking observations for action $x$.\\
+$\widehat\Delta,\overline D$ & All-pairs sample-variance contrast; mean of independent disjoint-pair contrasts. These estimate the same target but are different statistics.\\
+$\mathcal F,\mathcal G$ & Information fixing actions before checking and information fixing the selected action before final estimation.\\
+\bottomrule
+\end{longtable}}
+Gaussian and Rademacher risks are distinguished where both probe laws are
+considered. The offline curve $\mathcal R_{A,m}(q)$ additionally averages
+over sketch randomness and is therefore different from fixed-action
+$\mathcal R_x$. Additional quantities, including confidence endpoints and
+range widths, are introduced only where first needed. Their meanings are
+not changed later. The dated notation crosswalk in the source package
+translates historical figures and formal signatures without creating new
+aliases in the report.

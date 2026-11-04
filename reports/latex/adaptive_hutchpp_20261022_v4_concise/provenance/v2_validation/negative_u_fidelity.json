@@ -1,0 +1,610 @@
+{
+  "date": "2026-10-22",
+  "edition": "notation-v2",
+  "status": "PASS_READ_ONLY_AUDITED_SOURCE_AND_INTERFACE_CORRESPONDENCE",
+  "existing_audit": "provenance/v1_validation/negative_u_fidelity.json",
+  "authoritative_result_package": "evidence/negative_u_lean_20261021_v1/",
+  "existing_checked_scope": {
+    "modules": 15,
+    "declarations": 250,
+    "standard_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_and_compiled_checks": [
+    {
+      "path": "lean/RandNLA/NegativeUSample.lean",
+      "expected": "229fff1c8288a9d6955227d231b02822052f09cf5f616c41fadf699f49493e12",
+      "actual": "229fff1c8288a9d6955227d231b02822052f09cf5f616c41fadf699f49493e12",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUSample.olean",
+      "expected": "e4772248e57fc1733f426eeb19e1c3b01bd5e536793e00845baba56a3088f3de",
+      "actual": "e4772248e57fc1733f426eeb19e1c3b01bd5e536793e00845baba56a3088f3de",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUAlgebra.lean",
+      "expected": "7e050de5f478940d9696f58c5f49d431e967723452df7eda7e05ee83ffd8e821",
+      "actual": "7e050de5f478940d9696f58c5f49d431e967723452df7eda7e05ee83ffd8e821",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUAlgebra.olean",
+      "expected": "26cd196950b17409d545aa499eb6d9e793924100f58104d3a28d4cef53e76bf9",
+      "actual": "26cd196950b17409d545aa499eb6d9e793924100f58104d3a28d4cef53e76bf9",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUNorm.lean",
+      "expected": "f4cad7fc1e59796924f55fe82cfb8503537083b4a0f5fa54e889fc3616f1c9d2",
+      "actual": "f4cad7fc1e59796924f55fe82cfb8503537083b4a0f5fa54e889fc3616f1c9d2",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUNorm.olean",
+      "expected": "35297fa45874bb053e15a37d50b5bc7a11ff2934e7901ba3c3cd0c9aab73fcbf",
+      "actual": "35297fa45874bb053e15a37d50b5bc7a11ff2934e7901ba3c3cd0c9aab73fcbf",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUProbability.lean",
+      "expected": "85ad00ca38ad73947473247d841ae71add2186550d19a46f36136c86149965ed",
+      "actual": "85ad00ca38ad73947473247d841ae71add2186550d19a46f36136c86149965ed",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUProbability.olean",
+      "expected": "ef00d26f4909aea724c2eb12cb36f9d220ae630bf280e5f2d0d846798be432a0",
+      "actual": "ef00d26f4909aea724c2eb12cb36f9d220ae630bf280e5f2d0d846798be432a0",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUCoverage.lean",
+      "expected": "6eec98a628e6dc835d0b1420440108347c3bc7ed9ebf3af6dd8525961eb92b48",
+      "actual": "6eec98a628e6dc835d0b1420440108347c3bc7ed9ebf3af6dd8525961eb92b48",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUCoverage.olean",
+      "expected": "b2972e9b7b68b604bbf2e6732c8a3b774181d9a385227fd74c4ba793ec7d35cb",
+      "actual": "b2972e9b7b68b604bbf2e6732c8a3b774181d9a385227fd74c4ba793ec7d35cb",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUPolicy.lean",
+      "expected": "b3a5c8bf54b4dcf3602991c7beddb90c9e85bc2ef33881dd6e824deb65e35667",
+      "actual": "b3a5c8bf54b4dcf3602991c7beddb90c9e85bc2ef33881dd6e824deb65e35667",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUPolicy.olean",
+      "expected": "d8b987469f842f6525ae07d49eba07be58318aa1bfdda2a665bb47eb5ee7b9b8",
+      "actual": "d8b987469f842f6525ae07d49eba07be58318aa1bfdda2a665bb47eb5ee7b9b8",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUInterface.lean",
+      "expected": "3df0413d1e65bdd602349782e03bd7d13634f4db4b894d3d96de965590c8d0bf",
+      "actual": "3df0413d1e65bdd602349782e03bd7d13634f4db4b894d3d96de965590c8d0bf",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUInterface.olean",
+      "expected": "ca97fa5335a27e393b675edbc1bc64d881e9c65b078d3422aa3db32d5330ea0d",
+      "actual": "ca97fa5335a27e393b675edbc1bc64d881e9c65b078d3422aa3db32d5330ea0d",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUExample.lean",
+      "expected": "d68900655f4d78ace2330649fb406b226e0e520be9056117fa28652ccbaecee4",
+      "actual": "d68900655f4d78ace2330649fb406b226e0e520be9056117fa28652ccbaecee4",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUExample.olean",
+      "expected": "110492ee9de7642e1ebfa2d43bc96ebd8a782984009b40ec638591187e3a2e2a",
+      "actual": "110492ee9de7642e1ebfa2d43bc96ebd8a782984009b40ec638591187e3a2e2a",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUExampleLaw.lean",
+      "expected": "64191996704c702874dc956143808771486a4ddd90127fb30d16b24275a97e80",
+      "actual": "64191996704c702874dc956143808771486a4ddd90127fb30d16b24275a97e80",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUExampleLaw.olean",
+      "expected": "853bbedba2e60e4e3ffbc647b57c730d00d913cc6b10792dc3e7d9af444aec23",
+      "actual": "853bbedba2e60e4e3ffbc647b57c730d00d913cc6b10792dc3e7d9af444aec23",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUExampleStatistics.lean",
+      "expected": "af28aae9f5d3bbc3288f1bda944dba6c0cd3e010c82c41d9f2ba3fbff2df8c30",
+      "actual": "af28aae9f5d3bbc3288f1bda944dba6c0cd3e010c82c41d9f2ba3fbff2df8c30",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUExampleStatistics.olean",
+      "expected": "3d9a3832d715d68f6ca3fa244f400dbf71ec2dfbb260572681e48e5b33315f62",
+      "actual": "3d9a3832d715d68f6ca3fa244f400dbf71ec2dfbb260572681e48e5b33315f62",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUExampleEndpoint.lean",
+      "expected": "774790781b5fd407eddffbd65ae2446a8b8d502407f8a3aabc1fc8ef3541898b",
+      "actual": "774790781b5fd407eddffbd65ae2446a8b8d502407f8a3aabc1fc8ef3541898b",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUExampleEndpoint.olean",
+      "expected": "df7f7cad24390a8d631e205130209415e4a5cc3a78537fd1b8f985d06d4cf061",
+      "actual": "df7f7cad24390a8d631e205130209415e4a5cc3a78537fd1b8f985d06d4cf061",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUExampleBridge.lean",
+      "expected": "63b2c379582b3cb3cd18fa04831b3589ea1020136aa01074fecafe8a0cfc86a3",
+      "actual": "63b2c379582b3cb3cd18fa04831b3589ea1020136aa01074fecafe8a0cfc86a3",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUExampleBridge.olean",
+      "expected": "59a52dcbb34055e3af88f22b57a9dde565be6425fd584de531a2ea6e51789257",
+      "actual": "59a52dcbb34055e3af88f22b57a9dde565be6425fd584de531a2ea6e51789257",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUPower.lean",
+      "expected": "340744ad834594c3501fc57b843dd175e9ef33d72283f6ea4dc535e57b02a2bb",
+      "actual": "340744ad834594c3501fc57b843dd175e9ef33d72283f6ea4dc535e57b02a2bb",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUPower.olean",
+      "expected": "a260fea6b4b70f4e6ac687b2d6bb80c9873bb7098b62ed8aee1458c37b483ef9",
+      "actual": "a260fea6b4b70f4e6ac687b2d6bb80c9873bb7098b62ed8aee1458c37b483ef9",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUPowerEndpoint.lean",
+      "expected": "b7c8da10d81ba7e08538bbdb45c45dfef0f9d0cd304ce39a0e22b0185544d8d9",
+      "actual": "b7c8da10d81ba7e08538bbdb45c45dfef0f9d0cd304ce39a0e22b0185544d8d9",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUPowerEndpoint.olean",
+      "expected": "cf0fc0c20ea72c6abac2e3121e230f7b69fb4363fa4404e4bdeaf8ca02937219",
+      "actual": "cf0fc0c20ea72c6abac2e3121e230f7b69fb4363fa4404e4bdeaf8ca02937219",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUConfidence.lean",
+      "expected": "aee1f1c083bad0e3ff565db978b47ebe1e642d335999014609ad284a1d29a2ee",
+      "actual": "aee1f1c083bad0e3ff565db978b47ebe1e642d335999014609ad284a1d29a2ee",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUConfidence.olean",
+      "expected": "8d6e2818170a19260d6df7c4c71b0e507c8d670ac553d71d6cd278cc95feccc8",
+      "actual": "8d6e2818170a19260d6df7c4c71b0e507c8d670ac553d71d6cd278cc95feccc8",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/ComparisonBudget.lean",
+      "expected": "0a063d4182905d7a3e52330dbece10988aa4a183aae9b307ba5f56c71bd1d0bc",
+      "actual": "0a063d4182905d7a3e52330dbece10988aa4a183aae9b307ba5f56c71bd1d0bc",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/ComparisonBudget.olean",
+      "expected": "0974d8608e756a6199eaa562a8965cdd1fb8795de1e6b4d56019982d7bf20e9d",
+      "actual": "0974d8608e756a6199eaa562a8965cdd1fb8795de1e6b4d56019982d7bf20e9d",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/ResidualGeometry.lean",
+      "expected": "397d9e195c54feb90895023aea1bf9a754e1149d4299af94fffd8d179e1e7610",
+      "actual": "397d9e195c54feb90895023aea1bf9a754e1149d4299af94fffd8d179e1e7610",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/ResidualGeometry.olean",
+      "expected": "68e1fa1ee9301faff245973ddab99462a17f793c8aa7debac897debcfe1b9af3",
+      "actual": "68e1fa1ee9301faff245973ddab99462a17f793c8aa7debac897debcfe1b9af3",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NormPrior.lean",
+      "expected": "cf2be722397f5cba87baa87fe1fbb1e4745d32e94bc68b07ea1373853937c258",
+      "actual": "cf2be722397f5cba87baa87fe1fbb1e4745d32e94bc68b07ea1373853937c258",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NormPrior.olean",
+      "expected": "b975bb36039d91740d8288b6bce6d08686672969e0f0fa105d848279e0e034c1",
+      "actual": "b975bb36039d91740d8288b6bce6d08686672969e0f0fa105d848279e0e034c1",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/RademacherModel.lean",
+      "expected": "ba6917b815ea001ca70419fc0139af0aa1c63fd6564d6d3dc3b6155a1536d3ae",
+      "actual": "ba6917b815ea001ca70419fc0139af0aa1c63fd6564d6d3dc3b6155a1536d3ae",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/RademacherModel.olean",
+      "expected": "4557f71c15fae5f8323ca0b2075d681555ef1b62183db62a19b1a8611c985462",
+      "actual": "4557f71c15fae5f8323ca0b2075d681555ef1b62183db62a19b1a8611c985462",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/PairStatistics.lean",
+      "expected": "668c07e6c853f513f2282f3dc1dbb84c3d8b73d97e5efb0cdf99ecd0ddc85aa0",
+      "actual": "668c07e6c853f513f2282f3dc1dbb84c3d8b73d97e5efb0cdf99ecd0ddc85aa0",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/PairStatistics.olean",
+      "expected": "8470debe7f018a31003933106c424a6ec83bf4aa991db5bab49788269a29edc4",
+      "actual": "8470debe7f018a31003933106c424a6ec83bf4aa991db5bab49788269a29edc4",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/FrozenEstimator.lean",
+      "expected": "fabe393cbe2e90ab59eb7b4b0287b9f43ad624b24123543fd2f05fe625b71eaf",
+      "actual": "fabe393cbe2e90ab59eb7b4b0287b9f43ad624b24123543fd2f05fe625b71eaf",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/FrozenEstimator.olean",
+      "expected": "f05d019381ae9876c4ed924ae9cf841e0d0f4c95b71e930f40b81f6b13f88846",
+      "actual": "f05d019381ae9876c4ed924ae9cf841e0d0f4c95b71e930f40b81f6b13f88846",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/RademacherFourth.lean",
+      "expected": "13d539cceee1a1ff667a27906156c04fa1b7db4fbef49fd4589772018c197d48",
+      "actual": "13d539cceee1a1ff667a27906156c04fa1b7db4fbef49fd4589772018c197d48",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/RademacherFourth.olean",
+      "expected": "5927acb48c8dd7ca1df334329034265b8c0d91a95f3ac8ede5f143e1d24278cd",
+      "actual": "5927acb48c8dd7ca1df334329034265b8c0d91a95f3ac8ede5f143e1d24278cd",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/FourthAlgebra.lean",
+      "expected": "99320216dafdab31614dda59686a3a52516bb2bd32381d9ce24643c9bdd311a3",
+      "actual": "99320216dafdab31614dda59686a3a52516bb2bd32381d9ce24643c9bdd311a3",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/FourthAlgebra.olean",
+      "expected": "5833416b80d7e91d1c602e9e32ddcf71b2100f5ee1f5339e2285ee42c831d587",
+      "actual": "5833416b80d7e91d1c602e9e32ddcf71b2100f5ee1f5339e2285ee42c831d587",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/WalshFourth.lean",
+      "expected": "934d1756da29a1c55bc8315665a5f5311e1ff491e32bfd2d0821af98f937fb3b",
+      "actual": "934d1756da29a1c55bc8315665a5f5311e1ff491e32bfd2d0821af98f937fb3b",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/WalshFourth.olean",
+      "expected": "5a5f7023f5c204db8fdea363327ebeb12d8b456d383770607bab9a99a65b95f2",
+      "actual": "5a5f7023f5c204db8fdea363327ebeb12d8b456d383770607bab9a99a65b95f2",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/SharpFourthReduction.lean",
+      "expected": "fc904c2e9d6a4aaa6607932d29b05dda576f50e04f82b6fa6705e04d7d7d0215",
+      "actual": "fc904c2e9d6a4aaa6607932d29b05dda576f50e04f82b6fa6705e04d7d7d0215",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/SharpFourthReduction.olean",
+      "expected": "368b7d11d4b437d601dacf29aac34361ced2bf65ace720c9433451ee2225d391",
+      "actual": "368b7d11d4b437d601dacf29aac34361ced2bf65ace720c9433451ee2225d391",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/RademacherSharpFourth.lean",
+      "expected": "271f440d99011fd057e45d01d0fc83b6d97e0436a8c464afdc85e529b91b4527",
+      "actual": "271f440d99011fd057e45d01d0fc83b6d97e0436a8c464afdc85e529b91b4527",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/RademacherSharpFourth.olean",
+      "expected": "5e84e6d1afe357b9e65ef5b907aa542af7279065ea36a8ce2338cad1815398fa",
+      "actual": "5e84e6d1afe357b9e65ef5b907aa542af7279065ea36a8ce2338cad1815398fa",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/QuadraticSquareDecomposition.lean",
+      "expected": "b0016610556b9e9c3052e6c99caf1027fcedace19ee079da97a4c17106938448",
+      "actual": "b0016610556b9e9c3052e6c99caf1027fcedace19ee079da97a4c17106938448",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/QuadraticSquareDecomposition.olean",
+      "expected": "2b05fc3b9df3253d03892779ef0de53f746b0ebc4a5141a7ccc2f8c78a691a48",
+      "actual": "2b05fc3b9df3253d03892779ef0de53f746b0ebc4a5141a7ccc2f8c78a691a48",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/QuarticCoefficient.lean",
+      "expected": "2603e4ce66485a283a6034fa51b0e92f9610a99e0635eae72c5740921329dc70",
+      "actual": "2603e4ce66485a283a6034fa51b0e92f9610a99e0635eae72c5740921329dc70",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/QuarticCoefficient.olean",
+      "expected": "6c24eba2d709f201e899452d74e67d67a9537078956294efa14d6b29082df148",
+      "actual": "6c24eba2d709f201e899452d74e67d67a9537078956294efa14d6b29082df148",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/RademacherFifteen.lean",
+      "expected": "98bd57fd6fb23822656d2505e5d38c02cf23510a5c4c83de015a05339c3e9865",
+      "actual": "98bd57fd6fb23822656d2505e5d38c02cf23510a5c4c83de015a05339c3e9865",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/RademacherFifteen.olean",
+      "expected": "9b2cd4d45c5547a14e88de2f499afeb37802b1af91077091d17c1df816937210",
+      "actual": "9b2cd4d45c5547a14e88de2f499afeb37802b1af91077091d17c1df816937210",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/MatrixCertificate.lean",
+      "expected": "0a49ae229dc391f2530e3205457bff88066a3b0d38944ce2240780428d110eee",
+      "actual": "0a49ae229dc391f2530e3205457bff88066a3b0d38944ce2240780428d110eee",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/MatrixCertificate.olean",
+      "expected": "42892d24d62ca2e581de6d0d28796ed717643425905ce758b688ad174e7d2251",
+      "actual": "42892d24d62ca2e581de6d0d28796ed717643425905ce758b688ad174e7d2251",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/BudgetCertificate.lean",
+      "expected": "ad33cce316ccc792fcfdadc39fea49247305cb14af71dc9cb45ade5ca5646ea8",
+      "actual": "ad33cce316ccc792fcfdadc39fea49247305cb14af71dc9cb45ade5ca5646ea8",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/BudgetCertificate.olean",
+      "expected": "0980ba28f335e16b554fe130762e602d8b9f768807ac55d0e80bc2a6e69a77c1",
+      "actual": "0980ba28f335e16b554fe130762e602d8b9f768807ac55d0e80bc2a6e69a77c1",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/BasisComparison.lean",
+      "expected": "8258f4b30be851d88dda0f1a5e808d889784e8edfb82c81ec76d7cde99e252b9",
+      "actual": "8258f4b30be851d88dda0f1a5e808d889784e8edfb82c81ec76d7cde99e252b9",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/BasisComparison.olean",
+      "expected": "c93a170cadd574f6d515022b03e6742738e71a1fda40d639f377d586b2132515",
+      "actual": "c93a170cadd574f6d515022b03e6742738e71a1fda40d639f377d586b2132515",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/MatrixClosure.lean",
+      "expected": "717f89c70c713ea33abfaf82979474fe6a0b8f1bb7539ee2cb2a8456a51aefb2",
+      "actual": "717f89c70c713ea33abfaf82979474fe6a0b8f1bb7539ee2cb2a8456a51aefb2",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/MatrixClosure.olean",
+      "expected": "d740ae26529ef6426023ebc17a065bbe46cf5e4f0380a2386f0fbd1026f9b85b",
+      "actual": "d740ae26529ef6426023ebc17a065bbe46cf5e4f0380a2386f0fbd1026f9b85b",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/KnownNormCertificate.lean",
+      "expected": "652db4add01f3208457413b91fc59d668a3b2e60f0fc9cea395d3eb6e6bd03d3",
+      "actual": "652db4add01f3208457413b91fc59d668a3b2e60f0fc9cea395d3eb6e6bd03d3",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/KnownNormCertificate.olean",
+      "expected": "c390a435ac4eebc9432bd34aa0ef02bcb7e82b6c82a77f070c486719b0514318",
+      "actual": "c390a435ac4eebc9432bd34aa0ef02bcb7e82b6c82a77f070c486719b0514318",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/MatrixConfidence.lean",
+      "expected": "5bce88cdb09f4244025d88e214c8bfcd5681c0baa3bb430421d6a32ea58101c1",
+      "actual": "5bce88cdb09f4244025d88e214c8bfcd5681c0baa3bb430421d6a32ea58101c1",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/MatrixConfidence.olean",
+      "expected": "0139a8be9806d578083bf2fe78d88964d00e954b947094d3b114ffb8c26385c8",
+      "actual": "0139a8be9806d578083bf2fe78d88964d00e954b947094d3b114ffb8c26385c8",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/FreshStream.lean",
+      "expected": "25583d51468812da6938bcaeb16d669e6b9ca0e6be7f2c9f5d97c4edb4f990f2",
+      "actual": "25583d51468812da6938bcaeb16d669e6b9ca0e6be7f2c9f5d97c4edb4f990f2",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/FreshStream.olean",
+      "expected": "5e00cec0b0aeae7772abc82c653a0641ed9979cad9afbdf76896f51e75bb24b6",
+      "actual": "5e00cec0b0aeae7772abc82c653a0641ed9979cad9afbdf76896f51e75bb24b6",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/HistoryKernel.lean",
+      "expected": "3fab1b2bcc9111c9453051c4b5c36de8a91bccbb47754e9c2653e574069b16c1",
+      "actual": "3fab1b2bcc9111c9453051c4b5c36de8a91bccbb47754e9c2653e574069b16c1",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/HistoryKernel.olean",
+      "expected": "42b7298e183fa7730968bbb87aa35716969310652629e7077857c5e78b6aa54a",
+      "actual": "42b7298e183fa7730968bbb87aa35716969310652629e7077857c5e78b6aa54a",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/HistoryMeasurability.lean",
+      "expected": "4d535a12b6e94c846a4c3634ade5aa42bdcab6c1b26ae5c0ced68fe13e72f042",
+      "actual": "4d535a12b6e94c846a4c3634ade5aa42bdcab6c1b26ae5c0ced68fe13e72f042",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/HistoryMeasurability.olean",
+      "expected": "36ec1ce52dec038aeeb7cb15443df35ffcd96da693350e6ebe57105e0de3503f",
+      "actual": "36ec1ce52dec038aeeb7cb15443df35ffcd96da693350e6ebe57105e0de3503f",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/HistoryTransfer.lean",
+      "expected": "e0061092369ad9af7a5c4fb8c2b6fc0a4ef12e05ce8a61dfbcfd584c79fcc461",
+      "actual": "e0061092369ad9af7a5c4fb8c2b6fc0a4ef12e05ce8a61dfbcfd584c79fcc461",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/HistoryTransfer.olean",
+      "expected": "9dacafb2bb64d4015b1878acf244f28e8a26fa4975d62dc19cbbc0330532860b",
+      "actual": "9dacafb2bb64d4015b1878acf244f28e8a26fa4975d62dc19cbbc0330532860b",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/HistoryCertificate.lean",
+      "expected": "c0c91865da39359af528afafea72effebdc92764941d67f41201a7e0ef17ab33",
+      "actual": "c0c91865da39359af528afafea72effebdc92764941d67f41201a7e0ef17ab33",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/HistoryCertificate.olean",
+      "expected": "c700818e3785509a258fd224c65896ee2c1d923ca937b8395ac5ea4477c2e04c",
+      "actual": "c700818e3785509a258fd224c65896ee2c1d923ca937b8395ac5ea4477c2e04c",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/HistoryProcedure.lean",
+      "expected": "f491cb732adb5f8a0d06db892bfe00bff130bdae9db2cbd31f1dd4caaf68efba",
+      "actual": "f491cb732adb5f8a0d06db892bfe00bff130bdae9db2cbd31f1dd4caaf68efba",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/HistoryProcedure.olean",
+      "expected": "5862e400c56c5f6ed6e519419ca2e40e004e2a403cb88a2a80ef4d534924431a",
+      "actual": "5862e400c56c5f6ed6e519419ca2e40e004e2a403cb88a2a80ef4d534924431a",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/HistoryConfidence.lean",
+      "expected": "1f45e9820a813759bb9c2ba0bf982e63642b87a2fc66b4d90443c6cfcd4d8852",
+      "actual": "1f45e9820a813759bb9c2ba0bf982e63642b87a2fc66b4d90443c6cfcd4d8852",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/HistoryConfidence.olean",
+      "expected": "abed5b1091dffbafc3ff7ff9eaadfbb80daa799a7926bba53040e2ea553d30e0",
+      "actual": "abed5b1091dffbafc3ff7ff9eaadfbb80daa799a7926bba53040e2ea553d30e0",
+      "matches": true
+    }
+  ],
+  "audit_records": [
+    {
+      "path": "results/negative_u_lean_20261021_v1/VALIDATION.json",
+      "expected": "36acc05397ddabea7436bf0e84991e07fb6758abf76c3fde60fd26065a8da496",
+      "actual": "36acc05397ddabea7436bf0e84991e07fb6758abf76c3fde60fd26065a8da496",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/required-signatures.json",
+      "expected": "31d15e9693b315f97c7b77bcf2dfe611001a349381e2ae99e64a9f4cce662452",
+      "actual": "31d15e9693b315f97c7b77bcf2dfe611001a349381e2ae99e64a9f4cce662452",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/DECLARATIONS.json",
+      "expected": "7c775f4834824612b85b110f10fbe17b59e5ce40068dc4d9800578243dae167f",
+      "actual": "7c775f4834824612b85b110f10fbe17b59e5ce40068dc4d9800578243dae167f",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/ASSUMPTION_REGISTER.json",
+      "expected": "fff0e66d4082d5fd7e738a3204b3f4b792f67d58c939fc9a6f0bc0ed65737512",
+      "actual": "fff0e66d4082d5fd7e738a3204b3f4b792f67d58c939fc9a6f0bc0ed65737512",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/DEPENDENCY_REGISTER.json",
+      "expected": "da6a1b1e83fddcdfab3a2141ecee0b27dadecd43b0343d484603222127930e7d",
+      "actual": "da6a1b1e83fddcdfab3a2141ecee0b27dadecd43b0343d484603222127930e7d",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/AUDIT_SOURCE_MAP.json",
+      "expected": "17b82208f3f45b74c5ae406d4bfdd3df8e09528046e4b0457021184f6d41dfa1",
+      "actual": "17b82208f3f45b74c5ae406d4bfdd3df8e09528046e4b0457021184f6d41dfa1",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/BUILD_ARTIFACTS.json",
+      "expected": "adef042bb38236d6fa24914f65827d65b20764da59eea3d2158e20b16c313742",
+      "actual": "adef042bb38236d6fa24914f65827d65b20764da59eea3d2158e20b16c313742",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/AllNewProofsSkillAudit.lean",
+      "expected": "3fde3c164ebafd8f24e5c990a990e252d9b991b9e6dcc9da98401f9ab64f75f5",
+      "actual": "3fde3c164ebafd8f24e5c990a990e252d9b991b9e6dcc9da98401f9ab64f75f5",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/PUBLIC_SIGNATURES.txt",
+      "expected": "e5cf2169a746aac1683873c1580ad1bc6258b57a786af4e62735d77fa8872b48",
+      "actual": "e5cf2169a746aac1683873c1580ad1bc6258b57a786af4e62735d77fa8872b48",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/TARGET_FIDELITY.md",
+      "expected": "6ebc9898b7d57b2fd9f9c4f8e781230b14407a075686af29d97e892bf351b333",
+      "actual": "6ebc9898b7d57b2fd9f9c4f8e781230b14407a075686af29d97e892bf351b333",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/coverage-fidelity.md",
+      "expected": "f32fe73b1f3e50553463e8add5702c0b146a7ab6ba7402201a2ceec1fd7ffa73",
+      "actual": "f32fe73b1f3e50553463e8add5702c0b146a7ab6ba7402201a2ceec1fd7ffa73",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/example-fidelity.md",
+      "expected": "964c7f933fe8d2c0719f911d25850127ec82b37f371ef012c6f8aeef9f7a152a",
+      "actual": "964c7f933fe8d2c0719f911d25850127ec82b37f371ef012c6f8aeef9f7a152a",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/power-fidelity.md",
+      "expected": "87578319b1a6089cf3f6de409d05a7cbb21aeaf5e41414f59f492353cb12d61c",
+      "actual": "87578319b1a6089cf3f6de409d05a7cbb21aeaf5e41414f59f492353cb12d61c",
+      "matches": true
+    }
+  ],
+  "public_types": "STATEMENT_LEAN_FIDELITY.csv",
+  "public_type_rows": 36,
+  "current_manuscript_hashes": {
+    "sections/negative_u.tex": "e266e804012e04b2ad2194e862b8ce333add974ea2cae261b3e7a25bafcb2658",
+    "sections/formal_status.tex": "20d40865c184e5f2df7eeee1da98779e22acee6ee567708a306f9af99cf16b32"
+  },
+  "no_new_Lean_build": true,
+  "scope": "Fixed-model finite matrix/sign statements and specified older interfaces. This fingerprint recheck does not enlarge assumptions, prove a new history lift or verify numerical execution. Historical editorial prose in the prior receipt is not a v2 validation claim."
+}

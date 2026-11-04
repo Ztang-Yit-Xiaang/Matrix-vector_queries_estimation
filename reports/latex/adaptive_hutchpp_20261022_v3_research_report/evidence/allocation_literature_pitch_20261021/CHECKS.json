@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-21",
+  "pdf_pages": 5,
+  "pdf_sha256": "b610a849b19a8d2fff9bbc955af779e03a85eebe59d235dcf579cea382422e5f",
+  "source_sha256": "e19a0eadba93f14bfc8a3595c3686945ca9ec0279cd5004bc374d52fcd555d7d",
+  "terminal_compile": "success; no overflow, underfull, undefined-reference, rerun or hyperref warnings",
+  "desktop_compile": "success on final source",
+  "visual_review": "all five pages inspected",
+  "page_text_bounds": "all words within all page boundaries",
+  "primary_papers_reviewed": 9,
+  "independent_method_reviews": 3,
+  "doi_registrations_verified": 9,
+  "doi_registration_failures": 0,
+  "crossref_metadata_records": 6,
+  "additional_arxiv_metadata_checks": 3,
+  "local_source_hashes_unchanged": 8,
+  "review_scope": "focused narrative, not exhaustive novelty certification",
+  "manuscript_edited": false,
+  "presentation_edited": false,
+  "lean_edited": false,
+  "new_experiment": false,
+  "new_queries": 0
+}

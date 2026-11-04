@@ -1,0 +1,137 @@
+{
+  "date": "2026-10-22",
+  "pdf_sha256": "b45ed64a999fed79609562d38570162afc6d3733da36c957d3f6f49e35107018",
+  "page_count": 74,
+  "dpi": 150,
+  "scope_status": "PASS_SCOPED_EDITORIAL_CHECK",
+  "pages": [
+    {
+      "page": 1,
+      "image_sha256": "b78c98875800adc2a4aee4dffaecdc1675edeb2f6998f5024d0fc18860cd833a",
+      "inspection": "direct 150dpi initial view; final image byte-identical",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Title, confirmed author and distinct coverage/detection/policy abstract readable."
+    },
+    {
+      "page": 2,
+      "image_sha256": "6f02bedde040fde9d422fddb67dedd07e2220be67e27851dd2ee94595f1826a1",
+      "inspection": "direct 150dpi initial view; final image byte-identical",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Reader guide and contents clear; v2 correction scoped explicitly."
+    },
+    {
+      "page": 3,
+      "image_sha256": "08c862b5da07ba968453ac9ed9dd499b2aa0dfffa2d84663b6f40d8faaba25ce",
+      "inspection": "direct final image view",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Contents and updated section/page references readable."
+    },
+    {
+      "page": 4,
+      "image_sha256": "52904497956c06331525f6f1aeeb8895d7fe874af1962052f78e2003fbf6ccb6",
+      "inspection": "direct final image view",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Continuation of contents, appendices and page references readable."
+    },
+    {
+      "page": 5,
+      "image_sha256": "0bdbbad70ddd55ff313bc3a98ba658ef9229748982ca1ea2d17332c0e1bf958d",
+      "inspection": "direct 150dpi initial view; final image byte-identical",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Principal Delta, counts and three research questions defined clearly."
+    },
+    {
+      "page": 6,
+      "image_sha256": "f8816d72033d106986818e93b496a0267cadb82bf95f3175325dcd617722a584",
+      "inspection": "direct 150dpi initial view; final image byte-identical",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Generic R,H defined once before the register; no collision or repeated table."
+    },
+    {
+      "page": 7,
+      "image_sha256": "493d6bc56745f3af939fe212a9f0c722e61fbd2afe60062dcd8384fdb2bacac1",
+      "inspection": "direct 150dpi initial view; final image byte-identical",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "One complete notation table, clear rows and action/count meanings; duplicate setup removed."
+    },
+    {
+      "page": 8,
+      "image_sha256": "17b8b0944513b5c6e598c6077469f6550c37874c11e68d8a9c589512ba7ba2fb",
+      "inspection": "direct 150dpi initial view; final image byte-identical",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Accounting result and algorithm proceed after register; no repeated notation table."
+    },
+    {
+      "page": 9,
+      "image_sha256": "eb196ad0c5bb6aacfd55139380e4c281b587c8e2632c3b5e74725071c8da2a7d",
+      "inspection": "direct final image view",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Workflow graphic and caption readable; preserved H_Q spelling mapped to H."
+    },
+    {
+      "page": 10,
+      "image_sha256": "6e8800a39689a8a641213fe696a26e50bc4f891aceed10bde96ac733aeb4fabd",
+      "inspection": "direct final image view",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Probe-law risks remain distinct; coordinate indices clarified and Gaussian coordinates defined."
+    },
+    {
+      "page": 11,
+      "image_sha256": "a416f5d61f270f5612cd7a586aee7bc0eae09e27a019a274929fd05676020e07",
+      "inspection": "direct 150dpi initial view; final image byte-identical",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Mathematical chain has explicit coordinate notation and readable variance/MSE/sample variance identities."
+    },
+    {
+      "page": 12,
+      "image_sha256": "f17b410eb5558e11ef2c37262ef1f762a618020903fc162b31457add70697637",
+      "inspection": "direct 150dpi initial view; final image byte-identical",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Risk contrast and full paid-policy identity distinguish original versus paid baselines."
+    },
+    {
+      "page": 13,
+      "image_sha256": "c38b3bcf7c95fcd744cdd50efc5b1b95ffdd73acc51a69a59988bca73361b5c8",
+      "inspection": "direct final image view",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Preserved schematic labels mapped to width-indexed residuals; all four objectives distinct."
+    },
+    {
+      "page": 14,
+      "image_sha256": "d33700b2060b46eef9904d1752f3a45d3d643954c39695f51a29a4d68f4ca3c4",
+      "inspection": "direct 150dpi initial view; final image byte-identical",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Successful/failed marginal identities and ideal result have positive-count and zero-energy qualifications."
+    },
+    {
+      "page": 15,
+      "image_sha256": "f613457c98537387dbbb9d0932661cc32c1d6a1438901da27671a992f0412636",
+      "inspection": "direct 150dpi initial view; final image byte-identical",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Spectral/capture assumptions and graph lemma explicit; no glyph collisions."
+    },
+    {
+      "page": 16,
+      "image_sha256": "fa07ae622f865bd1c8cfdf44ef79c83c6b2fe2ac7e853350f1420a6d3bf44e45",
+      "inspection": "direct 150dpi initial view; final image byte-identical",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Capture proposition, proof and information-model limit readable."
+    },
+    {
+      "page": 17,
+      "image_sha256": "016398cdbc36adc5a1da544185c6a5b61afd753ab8d0d7abfe2600fdc95e80e2",
+      "inspection": "direct 150dpi initial view; final image byte-identical",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Checking algorithm and direct two-component sample-variance result readable; no extra kernels."
+    },
+    {
+      "page": 18,
+      "image_sha256": "526b0d6ef5502ebdf899e2b1ece3986d7e495d9c597c7d28b6b7c91ec3e92cea",
+      "inspection": "direct 150dpi initial view; final image byte-identical",
+      "status": "PASS_SCOPED_EDITORIAL_CHECK",
+      "note": "Direct decomposition proof and risk contrast retain full action/count indices."
+    }
+  ],
+  "unresolved_findings": [],
+  "limitations": "Editorial/math exposition and layout review; not a new formal proof check or empirical validation."
+}

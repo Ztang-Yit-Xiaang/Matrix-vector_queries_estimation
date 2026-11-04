@@ -1,0 +1,64 @@
+{
+  "edition": 6,
+  "date": "2026-10-23",
+  "protected_files": 1271,
+  "protected_changes": [],
+  "preserved": {
+    "figures": {
+      "inherited_files": 15,
+      "changed": []
+    },
+    "figure_sources": {
+      "inherited_files": 25,
+      "changed": []
+    },
+    "evidence": {
+      "inherited_files": 187,
+      "changed": []
+    },
+    "sections": {
+      "inherited_files": 20,
+      "changed": []
+    },
+    "supplement_sections": {
+      "inherited_files": 15,
+      "changed": [
+        "supplement_sections/negative_u.tex"
+      ]
+    }
+  },
+  "negative_u_full_proofs_byte_identical": 4,
+  "exact_signature_csv_unchanged": true,
+  "references_unchanged": true,
+  "old_numerical_and_average_allocation_unchanged": true,
+  "claim_ids": 56,
+  "calibration": {
+    "exact": "7645151271685855039788622578547/8018076606094837188720703125000",
+    "decimal": "0.95348942736148123",
+    "below_literal_0.9535": true
+  },
+  "exact_acceptance": "32767/32768",
+  "three_dimensional_mse": "1/4587520",
+  "three_dimensional_ratio": "79/2293760",
+  "five_dimensional_upper_ratio": "211167/1433743360",
+  "old_known_envelope_radius": 0.08089407546539551,
+  "old_endpoint_lower_bound": 0.07414302061307483,
+  "pdfs": {
+    "main": {
+      "pages": 15,
+      "sha256": "5af8743fb7077b36f5b49f24023e5660ba820b59265f55edb2113e3318dc1769",
+      "labels": 48,
+      "off_page_glyphs": 0,
+      "log_issues": []
+    },
+    "supplement": {
+      "pages": 35,
+      "sha256": "a32ee542795fa57cf9621c6588acf8aad06dbe26b6f8c161320a686c41175e46",
+      "labels": 120,
+      "off_page_glyphs": 0,
+      "log_issues": []
+    }
+  },
+  "new_experiments": false,
+  "new_lean_build": false
+}

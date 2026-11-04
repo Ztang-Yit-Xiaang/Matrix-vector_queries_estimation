@@ -61,7 +61,7 @@ $$
 =1-\frac{(c_{\rm pre}-c_0)+s}{\ell_0}.
 $$
 
-For the full-rank transition $r_\star\to r_\star+1$, the added construction cost is two, so the right side is $1-(s+2)/(m-2r_\star)$. $\blacksquare$
+For the full-rank transition $k\to k+1$, the added construction cost is two, so the right side is $1-(s+2)/(m-2k)$. $\blacksquare$
 
 ## Corollary 17.2: Paid two-action oracle
 

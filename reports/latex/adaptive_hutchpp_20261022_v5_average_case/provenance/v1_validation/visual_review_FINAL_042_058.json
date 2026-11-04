@@ -1,0 +1,200 @@
+{
+  "review_date": "2026-10-22",
+  "reviewer": "apply_certification_notation",
+  "scope": "Read-only visual review of every final rendered page 42–58 after the final typography round. No manuscript edits.",
+  "pdf_path": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/main.pdf",
+  "pdf_sha256": "1764a3972880fcb52c6939563080b320f7ff6980e5200d5c32915a596d3b2a8b",
+  "pdf_hash_matches_render_metadata": true,
+  "render_metadata_path": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/FINAL_RENDER_SEGMENT_42_58.json",
+  "render_metadata_sha256": "b2ea6d53066338c50b05aef1afeb4a108aa2befa8eb45fcd2110bd0ee54537f3",
+  "dpi": 150,
+  "pages_viewed": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58
+  ],
+  "checks": [
+    "Clipping and page margins",
+    "Text overlap and figure/table collisions",
+    "Legends, panel labels, axes, and captions",
+    "Display equations and table completeness",
+    "Section and paragraph page breaks"
+  ],
+  "issues": [],
+  "result": "pass",
+  "all_render_hashes_match": true,
+  "prior_cosmetic_notes_resolved": [
+    "The shortened subsection 13.5 heading fits without the former catastrophe-word hyphenation.",
+    "The discussion fits on page 53 without the former near-empty continuation page."
+  ],
+  "pages": [
+    {
+      "page": 42,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "9cec048aa7b09a5e1dc6cf153fdce13ca1af15ae032e5cda0ed9ddf81c574d92",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Literature continuation, equation, and Table 4 fit within margins."
+    },
+    {
+      "page": 43,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "45e1e06a05bc4a4bd55700fde6b888598158422f085de3bfb061e21805c30899",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Checking development section and subsection headings are clear."
+    },
+    {
+      "page": 44,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "2c96211717e57807cf5b8680bbc4a26b2d3f6d5c07e55d246bf256a72106880f",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Table 5, narrative, and displayed equation are complete."
+    },
+    {
+      "page": 45,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "1a9875961fb99909e8f0c2c34a011b7aa23201c3becdf70c3b16162e0f26ffb0",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Table 6 and experimental introduction are clear."
+    },
+    {
+      "page": 46,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "d9fe49aa0429eed6d64fdfcbf802062d5beefd94c74fbb28adc378f2804fcb2a",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Tables 7 and 8 are complete and readable."
+    },
+    {
+      "page": 47,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "16259ce13de50aba4bc5a4870e47c15571ed30b7799bce39527554a212d27fb4",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Experimental narrative and subsection transitions fit cleanly."
+    },
+    {
+      "page": 48,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "6dcf61c8af608a976b566086d5dde12c3216c994a3334ef32cf3380d691ece4d",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Figure 3 panels, legends, labels, and full caption are visible."
+    },
+    {
+      "page": 49,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "e2f356d170795c95345b9680c6f18ab20fb6d9ca946a16d4ae8448b93a29e223",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Table 9 and shortened subsection 13.5 heading fit cleanly; prior title hyphenation is resolved."
+    },
+    {
+      "page": 50,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "3e1759f9e4f065110651f77aa82d1b6db10f9ac47b9ef46253afc382fc097e40",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Figure 4 method, interval, and threshold legends and full caption are visible."
+    },
+    {
+      "page": 51,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "4a501850e21500e160d889016df332aaa1019af68c78997985cdf5d44e6cab68",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Figure 5 explicit legends, cumulative-curve explanation, and complete caption are visible."
+    },
+    {
+      "page": 52,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "e4fecaf8eb881b8072a893771e287c21358e4b9097da96ffde307affe5707796",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Hessian Table 10 and exploratory-scope narrative fit cleanly."
+    },
+    {
+      "page": 53,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "b5340db81ed9e0067c3edb86181f8b24235a3ee0366bdce14bfe38dfe9e9be5c",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Discussion fits on one complete page; prior near-empty continuation page is eliminated."
+    },
+    {
+      "page": 54,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "4b5fa35d5d10e416495563a2c4f73ad267c32adf62ce025cfd8cb30e3b88438d",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Offline allocation equations and surrounding text are complete and readable."
+    },
+    {
+      "page": 55,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "9d61aa564e9aa4ef11b867491eab78f9b4f323df27063e6d9c1e9934a1d33434",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Table 11 and exact counterexample display fit cleanly."
+    },
+    {
+      "page": 56,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "35420b7b93af1c9736aaaa371b2feb69f0f5918c58e8e8a565e60414859f24f5",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Power-law and budget sections and spectral formula fit within margins."
+    },
+    {
+      "page": 57,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "a522e33ce9ed8390ff9413b60907a8558654f37d15ff3221c79990c5d724fbf8",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "Table 12, subsection transition, and opening of Section 17 fit cleanly."
+    },
+    {
+      "page": 58,
+      "viewed": true,
+      "view_method": "view_image; original resolution; 150 dpi JPEG",
+      "render_sha256": "6187ce8ceb76e3c49bc6d3d6d04f206b089670a8798232f53a354fa4da4b937e",
+      "render_hash_matches": true,
+      "issues": [],
+      "notes": "All seven heatmap panels, color legend, explanatory notes, and full Figure 6 caption are visible."
+    }
+  ],
+  "limitations": "Visual and layout review only; mathematical proof/source fidelity is covered by separate receipts."
+}

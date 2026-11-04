@@ -1,0 +1,277 @@
+\section{Numerical evidence}\label{sec:experiments}
+These studies examine allocation, capture and checking on specified
+matrices. They do not provide empirical coverage validation of the new
+confidence bound. Detailed protocols accompany the source material
+\cite{project2026}.
+
+\subsection{Why one extra sketch column helped}\label{exp:E1}
+The rank-deficient bridge study used $d=500$ and signal ranks $k=5,15,30$.
+Tail levels were $0$, $10^{-14}$, $10^{-10}$ and $10^{-6}$; budgets were
+$80$, $160$ and $240$. Each setup used 200 nested coordinate-Rademacher
+sketch paths. Rank-aware
+QR used relative tolerance $10^{-12}$. At $\eta=10^{-6}$, every tested
+sketch had full accepted rank. Across the nine rank--budget cases, the
+rank-only surrogate preferred $q=k$, while both empirical mean final-risk
+curves---Gaussian and Rademacher---were minimized at $q=k+1$ under the
+study's tie convention.
+
+The table compares the two widths at $m=160$ and $\eta=10^{-6}$.
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.1408\linewidth}>{\raggedright\arraybackslash}p{0.1848\linewidth}>{\raggedright\arraybackslash}p{0.1848\linewidth}>{\raggedright\arraybackslash}p{0.1848\linewidth}>{\raggedright\arraybackslash}p{0.1848\linewidth}@{}}
+\caption{Mean conditional risks at the knee (budget 160)}\label{tab:auto2}\\
+\toprule
+$k$ & Gaussian risk at $k$ & Gaussian risk at $k+1$ & Rademacher risk at $k$ & Rademacher risk at $k+1$ \\
+\midrule
+\endfirsthead
+\toprule
+$k$ & Gaussian risk at $k$ & Gaussian risk at $k+1$ & Rademacher risk at $k$ & Rademacher risk at $k+1$ \\
+\midrule
+\endhead
+5 & $6.5616\times10^{-11}$ & $6.6759\times10^{-12}$ & $5.8695\times10^{-11}$ & $7.9857\times10^{-14}$ \\
+15 & $1.2123\times10^{-8}$ & $7.5641\times10^{-12}$ & $1.2059\times10^{-8}$ & $2.4140\times10^{-13}$ \\
+30 & $1.5521\times10^{-11}$ & $9.5731\times10^{-12}$ & $6.5597\times10^{-12}$ & $5.9134\times10^{-13}$ \\
+\bottomrule
+\end{longtable}
+}
+
+The extra direction costs two final probes. For $k=5,15,30$, the required
+residual-energy reductions are only $1.33\%,1.54\%,2\%$, respectively.
+The denominator penalizes the extra column; the large mean-risk gains
+come from improved capture.
+
+Near-square signal sketches can be poorly conditioned, allowing rare
+capture failures to dominate a mean. Median behavior often preferred
+$q=k$, and Gaussian bootstrap intervals for the mean difference at
+$m=160$ included zero. Other tested settings preferred zero, two or more
+extra columns. The evidence supports modest oversampling as protection
+against rare failures, rather than a universal optimum at $k+1$.
+
+\subsection{A sharp pilot knee missed a dominant direction}\label{exp:E5}
+An orientation study used $d=100$, $m=60$, six spectra, 30 Haar
+orientations plus a coordinate orientation, and ten paths per orientation.
+An eight-column Rademacher pilot chose the allocation using its largest
+adjacent logarithmic Ritz gap, with threshold 1.5. Only positive Ritz
+values above $10^{-12}$ times the largest were considered, and at least
+four were required. Pilot products were reused; final probes were fresh
+Rademacher vectors.
+
+For the rank-five step spectrum with $\eta=.001$, the rule always selected
+$(q,r,\ell)=(8,8,44)$; equal-thirds Hutch++ used $(20,20,20)$.
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.1408\linewidth}>{\raggedright\arraybackslash}p{0.1848\linewidth}>{\raggedright\arraybackslash}p{0.1848\linewidth}>{\raggedright\arraybackslash}p{0.1848\linewidth}>{\raggedright\arraybackslash}p{0.1848\linewidth}@{}}
+\caption{Rank-five step experiment}\label{tab:auto4}\\
+\toprule
+Orientation group & Paths & Gated MSE & Standard MSE & Gated / Standard \\
+\midrule
+\endfirsthead
+\toprule
+Orientation group & Paths & Gated MSE & Standard MSE & Gated / Standard \\
+\midrule
+\endhead
+Haar orientations & 300 & $2.839433\times10^{-7}$ & $1.672813\times10^{-6}$ & 0.169740 \\
+Coordinate aligned & 10 & $3.303942\times10^{-3}$ & $7.209998\times10^{-7}$ & 4582.446 \\
+\bottomrule
+\end{longtable}
+}
+
+The rotated gain coexisted with a severe coordinate-aligned failure.
+In the failing signal sketch, rows three and four were opposite and the
+signal rank was four. The missed direction $w=(e_3+e_4)/\sqrt2$ satisfied
+$S^\top w=0$ and $Aw=w$, as in Proposition~\ref{thm:T6}.
+The largest signal-subspace angle was $90$ degrees. Tail directions still
+raised the accepted basis rank to eight, so full numerical rank did not
+imply capture of all five signal directions.
+
+The pilot showed four Ritz values near one and four near .001, with a
+logarithmic gap about 6.91. Replacing the missed unit eigenvalue by the
+tail value gives the same observed $AS$ and $AQ$. Thus a sharp pilot gap
+cannot reveal every omitted direction.
+
+The failing path's conditional Rademacher risk was about .0227274,
+versus $1.31\times10^{-7}$ on ordinary gated coordinate paths. Its
+realized squared error was .03304, about 1.45 times its own risk. This
+one path contributed over 99.99\% of both total conditional risk and
+observed squared error among the ten coordinate trials. The poor basis,
+rather than final-probe noise alone, explains the aggregate failure.
+It occurred with positive oversampling $q-k=3$, distinct from poor
+conditioning at $q=k$. Coordinate-Rademacher sketches and residual risk
+are both sensitive to orientation.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/figure1_capture_failure.png}
+\caption[Full rank with incomplete capture]{\textbf{Full rank with incomplete capture.}
+A coordinate-aligned step matrix has five dominant eigenvalues,
+$d=100$, $m=60$ and $\eta=.001$.
+(a) Conditional MSE for equal-thirds Hutch++ (blue circles) and the gated
+method (orange diamonds) on all ten trials. Each value averages fresh
+final-probe randomness at a fixed basis; it is not a realized squared
+error. Their allocations are $(20,20,20)$ and $(8,8,44)$, respectively.
+(b) Descending Ritz values of the gated pilot's $Q^\top AQ$ for trial 7,
+the highest-risk gated path, and trial 2, the median-risk member of the
+other nine. The failure has four values near one instead of five, although
+both bases have accepted rank eight and a sharp gap to the tail.
+(c) The failing $5\times8$ signal sketch has opposite third/fourth rows
+and rank four. Full accepted rank and a sharp gap therefore need not
+imply complete signal capture.}
+\label{fig:capture}
+\end{figure}
+
+\subsection{Checking probes distinguish some useful candidates}\label{exp:E2}
+The risk-discrimination study used ranks $5,15,30$, tails $10^{-6},10^{-10}$,
+and 200 fixed sketch paths per rank/tail, with 200 checking repetitions
+per path. Figure~\ref{fig:signal}
+compares candidate $q=k+1$ with baseline $q=k$ at $m=160$,
+$\eta=10^{-6}$ and $s=16$, using the same checks for both actions.
+Checking costs are external in this comparison; the next subsection
+charges them to the budget.
+
+Each method estimates single-probe variance separately for each action
+and divides by that action's final-probe count. Sample variance uses all
+16 observations with denominator 15. MoM 1 takes the median of eight
+disjoint pair estimates; MoM 2 takes the median of four two-pair means.
+A pair estimate is half the squared difference of two observations
+\emph{from the same action}, not one candidate and one baseline
+observation. Sample variance is unbiased; these MoM estimates generally
+are not.
+
+After abstaining on equal estimated risks, the heuristic accepted when
+estimated candidate risk was at most half baseline risk. The reverse
+factor-two comparison rejected; other cases abstained. This rule had
+no attached confidence guarantee.
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.4224\linewidth}>{\raggedright\arraybackslash}p{0.1936\linewidth}>{\raggedright\arraybackslash}p{0.2640\linewidth}@{}}
+\caption{Primary sample-variance operating rates (16 certification probes)}\label{tab:auto3}\\
+\toprule
+Sample-variance primary metric & Point estimate & Conditional 95\% bootstrap interval \\
+\midrule
+\endfirsthead
+\toprule
+Sample-variance primary metric & Point estimate & Conditional 95\% bootstrap interval \\
+\midrule
+\endhead
+False-safe rate among truly worse paths & 0.0134\% & [0.0028\%, 0.0305\%] \\
+False-rejection rate among truly better paths & 0.5157\% & [0.2991\%, 0.7722\%] \\
+Improvement detection on high-risk paths & 79.6667\% & [69.0662\%, 89.2833\%] \\
+Acceptance among all truly better paths & 52.0991\% & [40.3055\%, 63.5069\%] \\
+\bottomrule
+\end{longtable}
+}
+
+Rates average checking repetitions within path, eligible paths within
+rank, then ranks equally. Wrong selections are measured among truly
+worse candidates; false rejections among truly better candidates.
+High-risk paths are the within-rank top 5\% of baseline conditional risk,
+restricted to truly better candidates. Detection means selecting that
+better candidate, not recognizing an individual inaccurate trace estimate.
+Intervals resample whole eligible paths within rank and are conditional
+on this cohort.
+
+MoM 1 and MoM 2 had wrong-selection estimates of 4.70\% and 1.55\%,
+respectively, versus .0134\% for sample variance. At $\eta=10^{-10}$,
+the sample-variance estimate was .0008\% (interval $[0,.0025]\%$).
+These operating rates describe the heuristic, not confidence coverage.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/figure2_empirical_signal.png}
+\caption[Empirical direct-risk discrimination]{\textbf{Empirical direct-risk discrimination.}
+All rows compare $q=k+1$ with $q=k$, sharing 16 checks across actions
+($m=160$, $\eta=10^{-6}$). Colors/markers identify the variance estimators,
+each applied to both actions. Sample variance uses all 16 observations
+and denominator 15. MoM takes the median of eight one-pair estimates or
+four two-pair means; each pair uses two observations from the same
+action. Estimates are divided by each action's final count; checking
+costs are external here.
+(a) Wrong selection rate among truly worse candidates.
+(b) Improvement detection among truly better candidates in the within-rank
+top 5\% of baseline risk. Higher detection means selecting the better
+action, not detecting a realized estimation error.
+Points average 200 repetitions per path, eligible paths, then ranks
+equally (200 paths per rank). Bars are 95\% percentile intervals from
+10,000 rank-stratified path-bootstrap replicates. Values are decision
+rates, not variance estimates. The .5\% ceiling is the desired maximum
+wrong-selection rate; the 75\% target is the desired minimum detection
+rate. These descriptive goals are separate from the factor-two acceptance
+rule and are not confidence guarantees. Sample variance meets both goals
+by point estimate; MoM 1 misses both and MoM 2 meets only detection.}
+\label{fig:signal}
+\end{figure}
+
+\subsection{Paying for checking changed the conclusion}\label{exp:E3}
+With construction and 16 checking queries charged, the equal-rank average
+of within-rank ratios of mean conditional risks was .036329
+(interval $[.014628,.639830]$). Ideal paid selection gave .035411;
+paid fallback gave 1.172197. The reference is the original unstarted
+$q=k$ baseline. Ideal selection knows the two actions' expected risks,
+pays the same costs, and cannot choose to avoid starting the procedure.
+
+Yet 575 of 600 paths (95.83\%) had higher average policy risk than their
+original baseline. The pooled median pathwise ratio was 1.160714.
+A strong aggregate gain therefore coexisted with widespread pathwise
+harm: a ratio of mean risks and a distribution of pathwise ratios answer
+different questions.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/figure3_certification_cost.png}
+\caption[Certification cost and rare-path protection]{\textbf{Certification cost and rare-path protection.}
+The same 600 paths use sample variance with $s=16$, $m=160$ and
+$\eta=10^{-6}$, relative to the original unstarted adjacent baseline.
+(a) Equal-rank averages of within-rank mean-risk ratios, with 95\%
+percentile intervals from 10,000 shared rank-stratified path-bootstrap
+replicates. ``Ideal selection (true risks)'' chooses the lower-risk action
+using exact conditional risks while paying all construction/checking
+costs. Paid fallback returns to the baseline basis after paying.
+(b) Empirical cumulative distribution of
+$\rho_i=\overline{\mathcal R}_{\mathrm{paid},i}/\mathcal R_{0,i}$.
+The numerator averages selected conditional risk over 200 checking
+repetitions for path $i$; the denominator is its original baseline risk.
+At $x$, the ordinate is the percentage of the 600 paths with $\rho_i\le x$.
+Ratios below one improve average policy risk; above one worsen it.
+Thus 95.83\% refers to higher average policy risk after costs, not
+individual inaccurate estimates. Panel (b) has no confidence band;
+the panels summarize risk differently.}
+\label{fig:cost}
+\end{figure}
+
+\subsection{Pairing helped less on high-risk paths}\label{exp:E4}
+The common-probe contrast had empirical paired/independent variance ratio
+.151 (interval $[.137,.167]$), about 84.9\% lower variance. The independent
+benchmark is the plug-in sum of marginal variances. The study's top-5\%
+high-risk paths had mean ratio .900, versus .112 on ordinary paths. Pairing therefore gave
+less cancellation on the paths most important to aggregate risk
+\cite{project2026}.
+
+\subsection{A synthetic Hessian example}\label{exp:E6}
+A matrix-free Hessian experiment used a 4,254-parameter convolutional
+network on synthetic binary-labelled images. The eight-column pilot used
+log-gap threshold 1.2, oversampling two and no contrast filter. The
+reference trace was approximately 31.5813, computed using 4,254 reference
+Hessian--vector products outside the estimator budgets. The Hessian need
+not be PSD: the symmetric-operator trace/risk identities apply, while
+PSD spectral interpretations need additional assumptions.
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.4224\linewidth}>{\raggedright\arraybackslash}p{0.1936\linewidth}>{\raggedright\arraybackslash}p{0.2640\linewidth}@{}}
+\caption{Exploratory synthetic-data Hessian results}\label{tab:auto5}\\
+\toprule
+Query budget & Standard Hutch++ MSE & Gated MSE \\
+\midrule
+\endfirsthead
+\toprule
+Query budget & Standard Hutch++ MSE & Gated MSE \\
+\midrule
+\endhead
+30 & 5.858498 & 5.334005 \\
+60 & 1.417330 & 0.841176 \\
+90 & 1.006494 & 0.570674 \\
+120 & 0.457086 & 0.370210 \\
+\bottomrule
+\end{longtable}
+}
+
+There were 30 trials per method and budget. These point estimates show
+feasibility and gains on this synthetic model; they do not establish
+broader machine-learning performance, a confidence guarantee or a
+wall-clock advantage. The basis also changes, so the gains cannot be
+attributed solely to more final probes.

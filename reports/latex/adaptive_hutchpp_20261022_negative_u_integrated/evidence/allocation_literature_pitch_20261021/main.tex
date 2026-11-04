@@ -1,0 +1,188 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=.83in]{geometry}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\off}{off}
+\newcommand{\RR}{\mathcal R}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.35em}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\title{Hutch++ Allocation Literature and Pitch Audit\\
+\large What is established, what we can claim, and which comparisons are missing}
+\author{Research review for Yit Xiaang Ztang}
+\date{October 21, 2026}
+\hypersetup{pdftitle={Hutch++ allocation literature and pitch audit}}
+\begin{document}
+\maketitle
+\textbf{Assessment.} Position the project around the cost of making a reliable allocation decision for a realized Rademacher estimator. Allocation optimization, adaptive rank selection, residual-norm diagnostics, and a roughly quarter-budget sketch all have direct prior art. The current project supplies a decision-analysis framework and scoped theoretical/empirical results; comparative superiority and useful certified allocation remain to be established.
+
+\textbf{Scope.} This is a focused narrative review, not an exhaustive novelty certification. We read the allocation, estimation, stopping, and cost arguments in nine primary papers, with full-text section locators below. Core sources were retrieved through arXiv, SIAM/author versions, NeurIPS/OpenReview, Wiley, and PMLR, followed by citation chaining. A 2026 stable-window stopping lead was inaccessible in full text and is excluded from the conclusions. Metadata and publication/preprint status were checked against primary records.
+
+Local material checked: the requested October 15 report's introduction, discussion and bibliography; Beamer v25 and current v26 sources; the mathematical-chain companion; and the separate October 21 $\Delta$ proof note. This review changes none of those sources and runs no experiment.
+
+\section{Normalize the question before comparing papers}
+Our notation remains: $q$ attempted sketch columns, $r$ accepted basis rank, $\ell$ fresh final probes, and $m$ total operator calls. For the direct-$A$, fresh-residual Hutch++ design,
+\[
+q+r+\ell=m,\qquad
+R_Q=I-QQ^\top,\qquad H_Q=R_QAR_Q,\qquad
+\RR_R(Q,\ell)=\frac{2\|\off(H_Q)\|_F^2}{\ell}.
+\]
+For a paid candidate set, $\ell_{\rm paid}=m-c_{\rm pre}-s$, where $s$ counts checking probes and $c_{\rm pre}$ counts the actual union of committed construction calls. The original unstarted baseline has $\ell_0=m-c_0$. A larger accepted rank does not automatically reduce Rademacher off-diagonal energy.
+
+Do not relabel another paper's target/comparison rank as our $r$, or its positive concentration parameter as our $\ell$. Nystr\"om and exchangeable estimators use different information architectures. Their physical calls should be counted directly, rather than forced into independent sketch/basis/final phases.
+
+\section{The papers that most directly change our positioning}
+\subsection{The original Hutch++ already includes a quarter-sketch variant}
+Meyer et al.\ \cite{meyer}, Section 5, Algorithm 3 and Theorem 10, PDF pp.\ 9--10, specify
+\[
+q=\frac{m+2}{4},\qquad r=q,\qquad
+\ell=\frac{m-2}{2}.
+\]
+The sketch is Gaussian; Algorithm 3 specifies Rademacher final probes. These constants tune a variance bound for PSD inputs. Algorithm 1 uses the familiar equal-thirds split. Integer implementations need a declared rounding rule.
+
+\textbf{Our inference.} A 24\% sign-sketch rule beating equal-thirds sign-sketch Hutch++ does not establish improvement over the paper's optimized-split variant. The sketch-law difference still matters, so the two methods are not identical. Compare both allocation and sketch distribution before interpreting a percentage gain as a new estimator advance.
+
+\subsection{Adaptive Hutch++ already optimizes the split and estimates its scale}
+Persson et al.\ \cite{persson}, Section 2.1, equations (8),(11)--(14), target absolute tolerance using
+\[
+m(u)=2u+c_{\varepsilon,\delta}\|H_{Q_u}\|_F^2.
+\]
+Their basis size $u$ maps to our $q=r$ under full rank. Rank search is heuristic. Algorithm 2/Lemma 2.3 costs $2u+s_{\rm norm}+\ell$, with separate norm and final batches, and gives success $1-2\delta$ under its sample-size condition. Algorithm 3 reuses norm products without that guarantee. For PSD inputs, Gaussian Nystr\"om++ (Algorithm 5) needs $m/2$ sketch and $m/2$ residual calls, without an $AQ$ bill. Section 3.2, equation (25), notes that adaptive diagnostics require extra queries and weaken the one-pass advantage.
+
+\textbf{Our inference.} Fixed tolerance versus fixed budget is insufficient as the sole distinction. For $m>2u$, $\varepsilon>0$, and fixed positive concentration slack, the surrogate gives, ignoring rounding and certification overhead,
+\[
+2u+c_\delta\varepsilon^{-2}\|H_{Q_u}\|_F^2\le m
+\quad\Longleftrightarrow\quad
+\varepsilon^2\ge
+\frac{c_\delta\|H_{Q_u}\|_F^2}{m-2u}.
+\]
+These are two views of a cost--accuracy frontier. Our more specific target is a confidence statement about a named, paid risk comparison.
+
+\subsection{Optimal Sketching explicitly balances comparison rank and residual samples}
+Jiang et al.\ \cite{jiang}, Section 3, Theorems 3.2--3.5, pp.\ 7--9, analyze a bound proportional to
+\[
+\sqrt{\frac{\log(1/\delta)}{k_{\rm cmp}\ell}}\,\tr A
+\]
+and explicitly balance $k_{\rm cmp}$ and $\ell$.
+The rank is an analysis/comparison parameter. Their improved NA-Hutch++ uses two Gaussian sketches and residual probes; experimental call fractions are $1/4,1/2,1/4$ (Section 5). There is no separately charged $AQ$ phase.
+This is high-probability worst-case PSD analysis, not an observable optimum for each realized coordinate-sign sketch. It is direct prior art for allocation balancing.
+
+\subsection{XTrace changes the architecture instead of choosing one split}
+Epperly, Tropp and Webber \cite{xtrace}, Sections 1.2.1--1.2.2, equations (1.4)--(1.9), use leave-one-out approximations. XTrace uses $m/2$ test vectors and $m$ total calls through $A\Omega$ and $AQ$; XNysTrace uses $m$ calls in the PSD setting. Held-out conditioning establishes unbiasedness, while basic estimates remain correlated. Section 3.1/Proposition 3.1 shows why its posterior squared-error estimate can underestimate MSE in expectation under positive correlation. Section 3.2 uses a practical doubling/stopping diagnostic; Theorem 1.1 gives fixed-budget Gaussian variance bounds.
+
+\textbf{Our inference.} A single frozen-$Q$ certificate with fresh final probes does not automatically cover these correlated leave-one-out estimates. XTrace and PSD XNysTrace are still necessary equal-call competitors for an empirical performance claim.
+
+\subsection{A recent fixed-budget pilot allocation is also close}
+Cortinovis and Toni \cite{cortinovis}, published July 2026, Sections 2 and 4, equations (14),(34),(37), study regularized log-determinants with Nystr\"om preconditioning. Rename their maximum rank budget $L_{\rm rank}$ and Lanczos depth $h$. A mixed strategy has
+\[
+m_{\rm op}=L_{\rm rank}+h
+=\alpha L_{\rm rank}+hN_{\rm SLQ},\qquad
+N_{\rm SLQ}=\frac{(1-\alpha)L_{\rm rank}+h}{h}.
+\]
+Their pilot compares two lower-rank residual-norm estimates, reuses sketch products, and heuristically chooses more preconditioner rank or more residual probes; they recommend pilot fraction $3/4$ of $L_{\rm rank}$.
+Each residual probe costs $h$ underlying products. This specialized cost/error model is not our direct-$A$ ledger, but a pitch based only on pilot-guided fixed-budget allocation overlaps with it.
+
+\section{Adjacent work that limits broader claims}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.24\linewidth}>{\raggedright\arraybackslash}p{.68\linewidth}@{}}
+\toprule Primary source and locator & Relevant boundary\\\midrule\endhead
+Epperly--Tropp (2024) \cite{jackknife}, Section 3.2, Theorem 3.2, eq.\ (3.5), p.\ A518; Section 3.3 &
+Posterior leave-one-out error and jackknife variance diagnostics can reuse existing products and guide rank. The jackknife theorem gives an expectation upper bound, not a realized high-probability bound on our $\Delta$. Posterior variance-guided parameter selection is established context.\\
+Hallman (2025 preprint) \cite{hallman}, Sections 1.1--1.3 and 4 &
+XTrace-Full uses more of the existing sampled space; sample-column rotations supply another reuse/variance-reduction direction without extra matvecs. Rotation $\Omega\mapsto\Omega U$ acts on sample columns and differs from our ambient-coordinate orientation effect. Use arXiv submission metadata, not a regenerated HTML body date, for chronology.\\
+Chen--Hallman (2023) \cite{krylov}, Section 4.1, Algorithm 4.1 &
+Krylov-aware allocation models work as $(j_{\rm Krylov}+n)b+nN_{\rm res}$, for block size $b$, quadrature depth $n$ and residual count $N_{\rm res}$. It uses an A-Hutch++-style heuristic cost surrogate. Underlying-$A$ calls and approximate $f(A)$ calls are different cost units. Relevant to matrix-function extensions.\\
+Liu et al.\ (2025) \cite{liu}, arXiv Sections 4.1--4.2, 5.2; supplement 1.5 &
+The generative-model work largely retains equal-thirds Hutch++ while controlling basis-refresh frequency across Jacobians. It motivates reporting QR/storage/wall-clock costs alongside operator calls; it is not a direct static $q,r,\ell$ selector in the sections read.\\\bottomrule
+\end{longtable}
+
+\section{Audit of our current pitch}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.33\linewidth}>{\raggedright\arraybackslash}p{.59\linewidth}@{}}
+\toprule Wording or claim & Assessment and concrete revision\\\midrule\endhead
+Adaptation or optimizing the split is the contribution &
+Overlaps with established work. The v26 background already says adaptation itself is not novel; retain that qualification and make the closer methods visible.\\
+A roughly quarter-budget sketch is new &
+Unsupported. Cite the original Algorithm 3 and distinguish its Gaussian sketch from the project's coordinate-sign implementation. The saved 24\% result remains a finite comparison against the stated thirds baseline.\\
+Fixed budget distinguishes the project &
+Useful problem specification, insufficient novelty alone. State the realized, probe-specific decision and explicitly named comparator.\\
+All validation information has a new query cost &
+Too broad. Existing norm/leave-one-out diagnostics can reuse products. Charge actual additional calls and report other arithmetic; do not charge the same product twice.\\
+The ledger describes all trace estimators &
+Restrict it to the direct-$A$ fresh-residual Hutch++ design. Nystr\"om and exchangeable reuse need their own physical-call accounting.\\
+The $\Delta$ theorem gives an improved algorithm &
+The present continuation proves an observable bound under frozen nested Rademacher assumptions. It does not prove useful acceptance, adaptive stopping validity, or paid-policy improvement, and its full matrix model is not yet Lean formalized.\\
+The report already covers the closest literature &
+The supplied report's related-work subsection and bibliography omit the direct adaptive/XTrace references; the talk cites Persson, but does not discuss the original quarter variant or XTrace. Add a dedicated comparison paragraph and fair baselines before a paper submission.\\\bottomrule
+\end{longtable}
+
+\subsection{A defensible pitch}
+\begin{quote}
+We study when changing a Hutch++ allocation is worth the information needed to choose it. For coordinate-Rademacher residual estimation, we distinguish attempted sketch width from accepted rank and compare the realized conditional MSE of fixed candidate actions under a common total query budget. We derive risk-comparison and confidence results under explicit assumptions and account for construction, checking, rejection, and paid fallback. Experiments identify both opportunities for smaller sketches and cases where checking costs erase the gain. The remaining algorithmic goal is an observable decision rule whose useful variance reduction repays its full information cost.
+\end{quote}
+This is a scoped positioning statement, not a claim of first discovery of each identity or of superiority to the reviewed estimators.
+
+\subsection{Suggested related-work insertion}
+\begin{quote}
+Prior trace estimators already address allocation and information reuse through variance-tuned Hutch++, adaptive Hutch++, non-adaptive sketching, Nystr\"om methods, and exchangeable estimators \cite{meyer,persson,jiang,xtrace}. Recent pilot-based allocation and posterior diagnostics further motivate careful accounting \cite{cortinovis,jackknife}. We build on that setting and examine a paid decision between frozen Hutch++ actions for a realized coordinate-Rademacher residual. Our analysis separates the risk comparison from the validity and cost of its certificate, and separates safe acceptance from complete-policy benefit against the original unstarted baseline. The ledger and freshness assumptions define the estimator family studied; extending the results to exchangeable or matrix-function estimators requires another dependence and cost analysis.
+\end{quote}
+These paragraphs are prepared for review; they have not been inserted into the source manuscript.
+
+\section{The comparisons needed to test the pitch}
+\begin{enumerate}
+\item \textbf{Separate fraction from sketch law.} Compare thirds and approximately quarter allocation under both Gaussian and coordinate-sign sketches, plus the frozen training-selected 24\% rule. For the quarter reference, predeclare integer rounding from $(m+2)/4$, record actual $r$, and assign the remaining positive count to $\ell=m-q-r$. Do not automatically transfer the exact unrounded theorem to that implementation.
+\item \textbf{Include the architectural alternatives.} Add Hutchinson and XTrace. On PSD inputs also include Nystr\"om++ and XNysTrace, at equal total operator calls. Treat Hallman's variants as a further sensitivity comparison if implementing them. Report runtime and memory separately from query counts.
+\item \textbf{Handle tolerance-driven algorithms honestly.} Report original A-Hutch++ error-versus-realized-cost curves. A hard-budget wrapper is a separately specified method; its stopping and guarantee status need to be stated. Do not select an input tolerance retrospectively using the outcome or true trace.
+\item \textbf{Charge the complete procedure.} Include retained pilots, candidate construction, rejected attempts, all additional checks and fresh final probes. Reused products are charged once. The reference must say original unstarted baseline or already-paid fallback.
+\item \textbf{Keep targets and populations distinct.} Report MSE, conditional risk, acceptance-and-harm coverage and complete paid-policy benefit separately. A fixed-fraction sweep, best capped oracle, heuristic checking gate and rigorous certificate are different procedures. Repeated budgets/sketches do not create independent matrix populations.
+\item \textbf{Extend only in a matched oracle model.} Krylov-aware and log-determinant pilot methods become direct competitors when studying their matrix-function setting. Include quadrature error and the number of underlying products per residual probe.
+\end{enumerate}
+These are recommendations for the next preregistered comparison, not experiments conducted in this review.
+
+\section{What the new \texorpdfstring{$\Delta$}{Delta} note changes}
+The separate October 21 continuation supplies a norm certificate from existing Rademacher checking products and a same-batch union-event argument for a fixed candidate risk bound. It strengthens the mathematical program beyond the older known-prior-only presentation. Norm estimation and sample reuse themselves are established ideas. The defensible prospective theorem combines the specific risk-difference target, dependence conditions, and explicit paid comparator; a priority or practical-improvement claim needs further checks.
+
+The strongest remaining question is concrete: on a specified matrix class and matched budget, can a computable decision achieve sufficient useful acceptance or expected risk reduction to repay its information cost? The latest saved checking studies and the new proof note do not yet establish this for a general online allocator.
+
+\begin{thebibliography}{9}\small\raggedright
+\bibitem{meyer} R.\ A.\ Meyer, C.\ Musco, C.\ Musco, D.\ P.\ Woodruff.
+\emph{Hutch++: Optimal Stochastic Trace Estimation}. SOSA (2021), 142--155.
+\href{https://doi.org/10.1137/1.9781611976496.16}{DOI: 10.1137/1.9781611976496.16};
+\href{https://arxiv.org/pdf/2010.09649v5}{arXiv v5, Sections 1.2 and 5}.
+\bibitem{persson} D.\ Persson, A.\ Cortinovis, D.\ Kressner.
+\emph{Improved Variants of the Hutch++ Algorithm for Trace Estimation}.
+SIAM J.\ Matrix Anal.\ Appl.\ 43(3) (2022), 1162--1185.
+\href{https://doi.org/10.1137/21M1447623}{DOI: 10.1137/21M1447623};
+\href{https://arxiv.org/html/2109.10659v3}{full text, Sections 2--3}.
+\bibitem{jiang} S.\ Jiang, H.\ Pham, D.\ P.\ Woodruff, Q.\ Zhang.
+\emph{Optimal Sketching for Trace Estimation}. NeurIPS (2021).
+\href{https://arxiv.org/pdf/2111.00664}{arXiv:2111.00664, Sections 3 and 5}.
+\bibitem{xtrace} E.\ N.\ Epperly, J.\ A.\ Tropp, R.\ J.\ Webber.
+\emph{XTrace: Making the Most of Every Sample in Stochastic Trace Estimation}.
+SIAM J.\ Matrix Anal.\ Appl.\ 45(1) (2024), 1--23.
+\href{https://doi.org/10.1137/23M1548323}{DOI: 10.1137/23M1548323};
+\href{https://arxiv.org/pdf/2301.07825v2}{full text with supplement}.
+\bibitem{cortinovis} A.\ Cortinovis, D.\ Toni.
+\emph{Detecting When One Probe Vector is Enough for Preconditioned Log-Determinant Approximation}.
+Numer.\ Linear Algebra Appl.\ 33(4) (2026), e70106.
+\href{https://onlinelibrary.wiley.com/doi/full/10.1002/nla.70106}{DOI: 10.1002/nla.70106, published full text}.
+\bibitem{jackknife} E.\ N.\ Epperly, J.\ A.\ Tropp.
+\emph{Efficient Error and Variance Estimation for Randomized Matrix Computations}.
+SIAM J.\ Sci.\ Comput.\ 46(1) (2024), A508--A528.
+\href{https://tropp.caltech.edu/papers/ET24-Efficient-Error-SISC.pdf}{DOI: 10.1137/23M1558537, author PDF}.
+\bibitem{hallman} E.\ Hallman. \emph{Two Variations on the XTrace Algorithm}.
+Preprint, submitted December 2, 2025.
+\href{https://arxiv.org/pdf/2512.02316v1}{arXiv:2512.02316v1}.
+\bibitem{krylov} T.\ Chen, E.\ Hallman. \emph{Krylov-Aware Stochastic Trace Estimation}.
+SIAM J.\ Matrix Anal.\ Appl.\ 44(3) (2023), 1218--1244.
+\href{https://doi.org/10.1137/22M1494257}{DOI: 10.1137/22M1494257};
+\href{https://arxiv.org/pdf/2205.01736}{full text, Section 4.1}.
+\bibitem{liu} X.\ Liu, H.\ Du, W.\ Deng, R.\ Zhang.
+\emph{Optimal Stochastic Trace Estimation in Generative Modeling}.
+PMLR 258 (AISTATS 2025), 4600--4608.
+\href{https://proceedings.mlr.press/v258/liu25k.html}{Official proceedings metadata};
+\href{https://arxiv.org/html/2502.18808v1}{arXiv full text read}.
+\end{thebibliography}
+\end{document}

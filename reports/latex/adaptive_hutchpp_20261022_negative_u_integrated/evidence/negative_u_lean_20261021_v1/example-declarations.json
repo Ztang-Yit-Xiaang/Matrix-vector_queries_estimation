@@ -1,0 +1,292 @@
+[
+  {
+    "module": "NegativeUExampleLaw",
+    "name": "RandNLA.NegativeUExample.sixteenLaw",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExampleLaw",
+    "name": "RandNLA.NegativeUExample.all_probability",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleLaw",
+    "name": "RandNLA.NegativeUExample.none_probability",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleLaw",
+    "name": "RandNLA.NegativeUExample.fair_mixed_probability",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleStatistics",
+    "name": "RandNLA.NegativeUExample.highCount",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExampleStatistics",
+    "name": "RandNLA.NegativeUExample.binaryObservation",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExampleStatistics",
+    "name": "RandNLA.NegativeUExample.binaryMean",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExampleStatistics",
+    "name": "RandNLA.NegativeUExample.binarySampleVariance",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExampleStatistics",
+    "name": "RandNLA.NegativeUExample.binary_sum",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleStatistics",
+    "name": "RandNLA.NegativeUExample.binary_sq_sum",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleStatistics",
+    "name": "RandNLA.NegativeUExample.binary_sample_variance_formula",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleStatistics",
+    "name": "RandNLA.NegativeUExample.highCount_le",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleStatistics",
+    "name": "RandNLA.NegativeUExample.binary_sample_variance_nonnegative",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleStatistics",
+    "name": "RandNLA.NegativeUExample.binary_sample_variance_le",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleStatistics",
+    "name": "RandNLA.NegativeUExample.binary_sample_variance_pos_iff",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.u",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.A",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.Q0",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.Qa",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.H0",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.Ha",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.A_symmetric",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.u_outer",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.A_decomposition",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.Q0_orthonormal",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.Qa_orthonormal",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.residual_projectors_nested",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.baseline_residual",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.candidate_residual",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.baseline_variance",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.candidate_quadratic",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.candidate_variance",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.baseline_quadratic",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.baseline_high_probability",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExample",
+    "name": "RandNLA.NegativeUExample.exact_delta",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.Transcript",
+    "kind": "abbrev"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.checkingLaw",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.highPredicate",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.observationMean",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.baselineSampleVariance",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.endpoint",
+    "kind": "def"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.sample_variance_binary",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.sample_variance_count",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.endpoint_negative_iff",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.every_transcript_covered",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.coverage_probability",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.acceptance_probability",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.original_baseline_mse",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.complete_selected_policy_mean",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.complete_selected_policy_mse",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleEndpoint",
+    "name": "RandNLA.NegativeUExample.complete_selected_policy_mse_ratio",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleBridge",
+    "name": "RandNLA.NegativeUExample.candidate_product_zero",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleBridge",
+    "name": "RandNLA.NegativeUExample.candidate_norm_estimate_zero",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleBridge",
+    "name": "RandNLA.NegativeUExample.endpoint_is_U_sep",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleBridge",
+    "name": "RandNLA.NegativeUExample.U_sep_covered_everywhere",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleBridge",
+    "name": "RandNLA.NegativeUExample.U_sep_coverage_probability",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleBridge",
+    "name": "RandNLA.NegativeUExample.U_sep_acceptance_probability",
+    "kind": "theorem"
+  },
+  {
+    "module": "NegativeUExampleBridge",
+    "name": "RandNLA.NegativeUExample.U_sep_complete_policy_mse_ratio",
+    "kind": "theorem"
+  }
+]

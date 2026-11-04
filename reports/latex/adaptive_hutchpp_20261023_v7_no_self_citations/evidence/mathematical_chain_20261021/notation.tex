@@ -1,0 +1,41 @@
+\section*{Notation and conditioning conventions}
+\addcontentsline{toc}{section}{Notation and conditioning conventions}
+The core notation follows the supplied report. A symbol keeps the same role throughout this companion. Action subscripts are $x\in\{a,0\}$, with $a$ the candidate and $0$ the baseline. Extra qualifiers identify the few objects introduced only in the continuation.
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.32\linewidth}>{\raggedright\arraybackslash}p{.61\linewidth}@{}}
+\toprule Symbol & Fixed meaning\\\midrule\endhead
+$d,m$ & Matrix dimension and total matrix--vector query budget.\\
+$B,q,r,k$ & Retained pilot width, attempted sketch width, accepted basis rank, and dominant spectral rank. $B,r\le q$; $r$ need not equal $k$.\\
+$S,Q$ & Range-sketch matrix and accepted orthonormal basis. $Q^\top Q=I_r$.\\
+$P_Q,R_Q$ & Captured and residual projectors: $P_Q=QQ^\top$, $R_Q=I-P_Q$. Plain $R$ is not used for scalar risk.\\
+$H_Q(A)$ & Residual matrix $R_QAR_Q$. Write $H_Q$ only while $A$ is fixed. For an action, $R_x=R_{Q_x}$ and $H_x=H_{Q_x}(A)$.\\
+$\ell,\ell_x,\ell_{\rm paid}$ & Final-probe counts. $\ell=m-q-r$; $\ell_x$ is action $x$'s fixed comparison count; $\ell_{\rm paid}=m-c_{\rm pre}-s$. When the reference is the original baseline, $\ell_0=m-c_0$.\\
+$c_0,c_{\rm pre},\tau$ & Original baseline cost, committed candidate-set construction cost, and extra paid cost $\tau=c_{\rm pre}+s-c_0$.\\
+$s,n_{\rm pair},n_{\rm scale}$ & Checking probes; disjoint pair count $n_{\rm pair}=s/2$ when $s$ is even; observations in a separate scale-estimation problem. No general equality between $n_{\rm scale}$ and $s/2$ is assumed.\\
+$g_j,\widetilde g_i$ & Final-estimation probes and checking probes, respectively. The distinct arrays record the freshness requirement.\\
+$\F,\G,\mathcal E$ & Pre-checking information, post-selection/pre-final information, and a simultaneous confidence event.\\
+$\nu\in\{\mathrm G,\mathrm R\}$ & Final-probe law label. $\nu$ is not a scalar observation.\\
+$E_\nu(A;Q)$ & Residual energy: $E_G(A;Q)=\|H_Q(A)\|_F^2$; $E_R(A;Q)=\|\off(H_Q(A))\|_F^2$. Suppress $A$ only when fixed.\\
+$\RR_\nu(A;Q,\ell)$ & Conditional final-estimator MSE, $2E_\nu(A;Q)/\ell$. For fixed $A$, write $\RR_\nu(Q,\ell)$.\\
+$\overline{\RR}_{A,m}(q)$ & Population MSE for a fixed width, averaging conditional risk over range sketches.\\
+$\widehat{\RR}_{A,m}(q)$ & Sample-mean estimate of that population curve. A hat marks an estimate, not a population value.\\
+$X_{x,i},Y_{x,i}$ & Checking quadratic form and its centered value: $X_{x,i}=\widetilde g_i^\top H_x\widetilde g_i$, $Y_{x,i}=X_{x,i}-\mu_x$.\\
+$\mu_x,\sigma_x^2,\mu_{4,x},K_x$ & Checking mean, variance, fourth central moment, and actual kurtosis $K_x=\mu_{4,x}/\sigma_x^4$ when $\sigma_x^2>0$.\\
+$\widehat\sigma_{x,s}^{\,2}$ & Unbiased sample variance from $s$ checking observations of action $x$. Its fourth-power scale is $\sigma_x^4=(\sigma_x^2)^2$.\\
+$\gamma_{a0},\mu_{22}$ & Mixed moments $\E[Y_aY_0\mid\F]$ and $\E[Y_a^2Y_0^2\mid\F]$. Neither is a construction cost.\\
+$D_j,\overline D$ & Signed risk contrast from the $j$th disjoint probe pair and its average. $D$ is not used for a probe count or a matrix.\\
+$\Delta,\widehat\Delta$ & Signed MSE difference and its all-pairs estimate. The disjoint-pair estimate $\overline D$ has the same target but is a different statistic.\\
+$\operatorname{LCB}_x,\operatorname{UCB}_x$ & Lower and upper confidence bounds for action $x$'s risk.\\
+$Z_Q,F_{\rm graph},\mathcal M(q)$ & Signal-leakage matrix $R_QU_1$, square-sketch graph factor, and ideal marginal numerator. $Z_Q$ is not a centered scalar observation; $\mathcal M(q)$ is not the norm bound $M_0$.\\
+$C,M_0$ & Zero-diagonal symmetric coefficient matrix for quadratic-chaos moments; valid pre-checking bound on $\|H_0\|_F$.\\
+$\alpha_{\rm pow},\eta,A_{\rm base}$ & Power-spectrum exponent, spectral floor, and fixed base matrix in $A_\eta=(1-\eta)A_{\rm base}+\eta I$. $B$ remains the pilot width.\\
+$\varepsilon_{\rm Ch},\varepsilon_{\rm cap},\varepsilon_{\rm scale}$ & Chebyshev confidence radius, near-optimality tolerance, and scale-estimation radius. These are different quantities.\\
+$\delta_{\rm joint},\delta,\delta_{\rm scale}$ & Failure allowances in the simultaneous event, norm-prior bound, and separate scale problem, respectively; each lies in $(0,1)$.\\
+$\Gamma_b,J_b,\chi,\zeta$ & Actual relative cap loss, ideal relative cap loss, positive transfer scale, and relative curve-distortion allowance. $\Delta$ remains a signed MSE difference.\\\bottomrule
+\end{longtable}
+
+\textbf{Conditioning.} In the inference and complete-policy sections, all moments and probabilities are conditional on $\F$ unless conditioning on $\G$ is displayed or an unconditional statement is explicitly made. In the offline section, $\E_S$ averages range-sketch randomness for fixed $A$. A checking count, a final count, a one-probe variance, and an estimator MSE are never interchangeable.
+
+\textbf{Norms and bounds.} $\|\cdot\|_F$ is the matrix Frobenius norm. $\|\cdot\|_2$ is the matrix spectral norm or the vector Euclidean norm, according to the typed argument. Actual kurtosis $K_x$ is distinguished from a proved numerical envelope such as 15. For the separate scale problem use $K_{\rm scale}$. When variance is zero, use the deterministic branch rather than a kurtosis ratio.
+
+\textbf{Scope of denominators.} In a candidate-first comparison with the original unstarted baseline, $\ell_a=\ell_{\rm paid}$ and $\ell_0=m-c_0$. If comparing two already-paid choices, both may instead use $\ell_{\rm paid}$; their risk targets must be defined accordingly. The general $\ell_x$ notation does not silently identify these comparisons.

@@ -1,0 +1,109 @@
+{
+  "date": "2026-10-21",
+  "target": "Delta = sigma_a^2/ell_a - sigma_0^2/ell_0",
+  "proof_level": "informal derivation independently audited; not Lean formalized",
+  "primary_report": {
+    "path": "deliverables/UROP_Final_Deliverables_20260924/report_v5/Final_Detailed_Report.pdf",
+    "pages": 30,
+    "sha256": "8ecddff8ab64654a4c38ada02100ca6e7dfa8a0aa2ebe996857d08a57d878d0f"
+  },
+  "source_hashes": [
+    {
+      "path": "deliverables/UROP_Final_Deliverables_20260924/report_v5/Final_Detailed_Report.pdf",
+      "sha256": "8ecddff8ab64654a4c38ada02100ca6e7dfa8a0aa2ebe996857d08a57d878d0f"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/allocation.tex",
+      "sha256": "4301fa609373bc12e4fc6203115c5a87ce1226bd3e863ecc12cff2ebbfe7cee1"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/capture.tex",
+      "sha256": "7eb12ec9b808556564dfcfbbcea56bb9dd4ef83f5594b1b67c068fcfa6ddd051"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/certification.tex",
+      "sha256": "6737e3b2204d134d3f6f2560edc195cd1ed9b4d911e876f7b85ea75d7cf38caa"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/confidence.tex",
+      "sha256": "aadbfd0352d075c17366c8897aedabed3e00714cbf375bfa95d5258374a7ee79"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/discussion.tex",
+      "sha256": "8deb16d6d1caa420c4ed68d0c44523d84ac119bd23d5400a7a712d75f43e3489"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/experiments.tex",
+      "sha256": "e1aea884e98787d2d979120051a713da152cf9f1e71b75845552a074f4f9db8e"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/introduction.tex",
+      "sha256": "540bdbcd5ab3c70dffba67371e8b6e3c11d148ca0dae79bc774e6769fe394a99"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/preliminaries.tex",
+      "sha256": "9a039b38e8e52afbf4c50d3d7d5364921c3332eca8f812686ed1775e4dbe2578"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/provenance.tex",
+      "sha256": "156bc3058aa69bf647f3a04e7f06d7c380ebabdd3e8702135a5f9a1a0ba88f4f"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/technical.tex",
+      "sha256": "e7fc20fcdcd5935614db0b826e530cb528f4f25d37f9c20f51ec60ea885affd4"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/SOURCE_MAP.md",
+      "sha256": "0942e14998f8675865d1978da290c2765cb8a22743c9d32f41b0a79c9e646c33"
+    }
+  ],
+  "report_and_evidence_inputs_verified": 25,
+  "new_results": [
+    {
+      "id": "DUB1",
+      "claim": "Nesting alone does not imply Delta<=0; no dimension/count-only finite bound without scale",
+      "status": "explicit PSD counterexample"
+    },
+    {
+      "id": "DUB2",
+      "claim": "Sharper all-pairs variance and known-envelope Cantelli upper bound",
+      "status": "informal proof",
+      "inputs": [
+        "report T7",
+        "report T14",
+        "companion mixed covariance"
+      ]
+    },
+    {
+      "id": "DUB3",
+      "claim": "Same-batch residual-norm certificate and fully observable Delta upper bound",
+      "status": "informal proof",
+      "inputs": [
+        "Gram Rademacher second moment",
+        "nonnegative small-ball inequality",
+        "independent checks",
+        "DUB2",
+        "union event"
+      ]
+    },
+    {
+      "id": "DUB4",
+      "claim": "Scalar-only range upper bound, with dimension factor and confidence 1-(3/4)^(s-1)",
+      "status": "informal proof"
+    },
+    {
+      "id": "DUB5",
+      "claim": "No deterministic everywhere-finite 95% UCB based only on disjoint D_j and signs at s32 for general frozen nested PSD class",
+      "status": "explicit scale-family obstruction",
+      "limitation": "Excludes marginal observations, caches and oracle products; does not claim prescribed sign range-finder reachability"
+    }
+  ],
+  "new_lean_declarations": 0,
+  "simulations": 0,
+  "matrix_vector_oracle_queries": 0,
+  "bootstrap": 0,
+  "conditional_on_prechecking_information": true,
+  "useful_acceptance_proved": false,
+  "net_paid_policy_improvement_proved": false,
+  "external_primary_source": "https://lucatrevisan.wordpress.com/2016/02/17/cs294-lecture-8-spectral-algorithms-wrap-up/"
+}

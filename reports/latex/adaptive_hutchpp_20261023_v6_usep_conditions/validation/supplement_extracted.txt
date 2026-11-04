@@ -1,0 +1,3015 @@
+PAGE 1
+Adaptive Hutch++:
+Technical Supplement
+Yit Xiaang Ztang
+Faculty advisor: Prof. Swati Padmanabhan
+October 23, 2026
+This supplement gives the complete mathematical arguments supporting the concise research
+report. It is self-contained: query costs, probe laws, comparison risks and confidence parameters
+are defined below. Coverage, useful approval and complete paid-policy MSE retain their separate
+scopes.
+Contents
+1 Query accounting and the estimator 2
+2 Rank-aware allocation analysis 4
+3 Subspace capture beyond numerical rank 6
+4 Realized-risk estimation and conditional safety 8
+5 Confidence bounds and their budget limits 11
+6 Observable risk-difference bounds and a conservatism example 15
+7 Two restricted obstructions 20
+8 An observable endpoint that can certify improvement 21
+9 Supporting allocation identities 28
+10 Bounded U-statistic alternatives 31
+11 Average-case allocation 32
+A Supporting moment and scale calculations 34
+1
+
+PAGE 2
+1 Query accounting and the estimator
+Let A ∈ R
+d×d be fixed and symmetric, and let Q ∈ R
+d×r have orthonormal columns. The accepted
+rank is r; an empty basis is permitted. With I the identity, define
+R = I − QQ⊤, H = RAR. (1.1)
+The projector is applied implicitly in computations; no dense residual matrix is required. The
+notation off(H) removes the diagonal, ∥ · ∥F is the Frobenius norm and ∥ · ∥2 is the Euclidean
+vector norm or spectral matrix norm. Positive semidefiniteness is an additional assumption for the
+spectral models, not for the trace and variance identities.
+Notation used throughout
+An action index x is added only when comparing bases; x = 0 denotes the baseline and x = a the
+candidate. Without an action index, Q, R, H refer to one generic basis and its residual matrices.
+A width index q refers to a sketch allocation, so Qq, Rq, Hq may change as the attempted width
+changes.
+Table 1: Notation.
+Symbol Meaning
+m, q, r Total query budget, attempted sketch width, accepted basis rank; r ≤ q.
+s, ℓx Number of checking vectors and number of independent final vectors for
+action x.
+Qx, Rx, Hx Action basis and residual matrices: Rx = I − QxQ⊤
+x
+, Hx = RxARx.
+S, B, k Sketch matrix; retained pilot width; dominant rank in a stated spectral
+model. These are distinct from accepted rank r.
+c0, cpre Baseline construction cost; number of calls in the committed union of con￾struction and cache queries before checking.
+ℓ0, ℓa, ℓpaid Original-baseline count m−c0; candidate count m−cpre −s; common paid
+count on acceptance or rejection when ℓa = ℓpaid. Counts are positive.
+gei
+, gj Checking vector i and independent final vector j. Coordinates of a vector
+are written with a second index, for example gei,u.
+Xx,i, µx Checking observation ge
+⊤
+i Hxgei and mean tr(Hx). Each checking vector is
+shared across actions.
+σ
+2
+x
+, Rx Single-probe Rademacher variance 2∥ off(Hx)∥
+2
+F
+and fixed-action fresh-final
+MSE σ
+2
+x/ℓx.
+∆ Candidate minus original-baseline MSE: Ra − R0. Any already-paid com￾parison is identified separately.
+σb
+2
+x,s, Xx Unbiased sample variance and mean of the s checking observations for
+action x.
+∆b , D All-pairs sample-variance contrast; mean of independent disjoint-pair con￾trasts. These estimate the same target but are different statistics.
+F, G Information fixing actions before checking and information fixing the se￾lected action before final estimation.
+Gaussian and Rademacher risks are distinguished where both probe laws are considered. The
+offline curve RA,m(q) additionally averages over sketch randomness and is therefore different from
+2
+
+PAGE 3
+fixed-action Rx. Additional quantities, including confidence endpoints and range widths, are intro￾duced only where first needed. Their meanings are not changed later.
+Conditioning on F or G freezes the stated actions and counts. The required fresh batches have
+their specified conditional iid law. A stopped pilot is allowed when these freshness assumptions
+hold. Section 8 treats the endpoint in a fixed model. Extending it to arbitrary random prechecking
+histories requires an additional argument.
+Proposition 1.1 (Exact construction accounting). Pilot products are retained inside the final q￾column range sketch. An accepted r-column basis is used, and AQ is queried once and cached. No
+additional oracle calls are omitted from the ledger.
+The basic architecture has
+q + r + ℓ = m, ℓ = m − q − r > 0. (1.2)
+The special case ℓ = m − 2q holds only when r = q. A rejected sketch direction costs one query
+even when it gains no rank.
+Proof. A reusable pilot of width B followed by q −B new columns costs B + (q −B) = q, not B +q.
+Computing AQ costs r additional products, and final residual estimation costs ℓ. Adding these
+disjoint costs gives the identity. There is no cancellation of an attempted query merely because QR
+rejects its direction.
+Retaining a pilot of width B restricts the final sketch to q ≥ B. For nested candidates sharing
+all required products, cpre = maxx(qx + rx); otherwise, cpre is the actual committed query count.
+Theorem 1.2 (Conditional unbiasedness, including sequential decisions). Q and the positive in￾teger ℓ are G-measurable. Each final probe satisfies E[gjg
+⊤
+j
+| G] = I. The requisite expectations
+exist.
+For
+tb= tr(Q
+⊤AQ) + 1
+ℓ
+X
+ℓ
+j=1
+g
+⊤
+j Hgj , (1.3)
+we have
+E[tb| G] = tr(A), Etb= tr(A). (1.4)
+Proof. Conditional isotropy gives E[g
+⊤
+j Hgj | G] = tr(H). Because R2 = R, cyclicity of trace yields
+tr(H) = tr(AR) = tr(A) − tr(Q
+⊤AQ). (1.5)
+Thus the two pieces of the estimator add in conditional expectation to tr(A). Taking another
+expectation proves the unconditional assertion.
+Interpretation. The decision may use a stopped pilot or a certification batch. It must be
+completed before drawing the final probes. Reusing the selection probes as final probes invalidates
+this proof unless an additional argument restores conditional isotropy. Independence between final
+3
+
+PAGE 4
+probes is needed for the variance formula below, but not for the expectation calculation itself. No
+optional-stopping theorem is invoked.
+Theorem 1.3 (Exact conditional Gaussian and Rademacher risk). Assume the conditions of The￾orem 1.2, with conditionally independent final probes. They are either standard Gaussian or inde￾pendent coordinate Rademacher signs. Define
+EG(Q) = ∥H∥
+2
+F
+, ER(Q) = X
+i̸=j
+(H)
+2
+ij . (1.6)
+The conditional mean-squared errors are exactly
+RG(Q, ℓ) = 2EG(Q)
+ℓ
+, RR(Q, ℓ) = 2ER(Q)
+ℓ
+. (1.7)
+Their expectations over basis and decision randomness equal unconditional MSE. The notation
+RX(Q, ℓ), with X ∈ {G, R}, makes both inputs explicit: changing the basis or the final-probe count
+can change the risk.
+Proof. For a Rademacher vector,
+g
+⊤Hg − tr(H) = 2 X
+u<v
+(H)uv(g)u(g)v. (1.8)
+For distinct unordered pairs, the corresponding products have zero cross-expectation: some
+independent sign occurs an odd number of times. Each individual product has second moment one.
+Hence the single-probe variance is 4
+P
+u<v(H)
+2
+uv = 2ER(Q). For Gaussian probes, orthogonally
+diagonalize H, with eigenvalues λi and standard Gaussian coordinates zi
+. Rotational invariance
+reduces the centered quadratic form to P
+i λi(z
+2
+i − 1), whose independent terms have variances
+2λ
+2
+i
+. Its variance is therefore 2EG(Q). Averaging ℓ independent terms divides either variance by
+ℓ. Theorem 1.2 makes conditional bias zero. The law of total expectation applied to squared error
+then gives unconditional MSE.
+Interpretation and boundary cases. Gaussian/Rademacher here describes the final
+probes, not the range sketch. For the same Q and ℓ, ER ≤ EG; different allocations or different
+bases cannot be compared by that inequality alone. A diagonal H has zero Rademacher variance
+even if it has positive Gaussian variance. A diagonal A need not leave a diagonal H after
+randomized projection.
+2 Rank-aware allocation analysis
+For PSD A, order its eigenvalues as λ1 ≥ · · · ≥ λd ≥ 0 and write T(j) = P
+i>j λ
+2
+i
+. Use a common
+allocation grid with 0 ≤ rq ≤ q ≤ d and m − 2q > 0, and put ℓq = m − q − rq > 0. For final-probe
+law X ∈ {G, R}, write RX(q) = RX(Qq, ℓq) using the risk family in Theorem 1.3. Compare the
+four objectives
+Rfull(q) = 2T(q)
+m − 2q
+, Rrank(q) = 2T(rq)
+ℓq
+, (2.1)
+4
+
+PAGE 5
+RG(q) = 2EG(Qq)
+ℓq
+, RR(q) = 2ER(Qq)
+ℓq
+. (2.2)
+The first imagines one perfectly targeted direction per sketch query. The second corrects ac￾cepted rank but still assumes ideal targeting. The last two use the actual basis and are exact condi￾tional risks for their respective final-probe laws. For each width, Rq = I −QqQ⊤
+q and Hq = RqARq.
+Proposition 2.1 (Realized successful and failed marginal identities). Fix the final-probe law: use
+(E, R) = (EG, RG) for Gaussian probes or (ER, RR) for Rademacher probes. Put ℓ = m−q −r. A
+successful extension adds one attempted sketch and one accepted direction, yielding (q+ 1, r+ 1, Q′
+),
+and requires ℓ > 2. Its risk change is
+R(Q
+′
+, ℓ − 2) − R(Q, ℓ) = 2E(Q′
+)
+ℓ − 2
+−
+2E(Q)
+ℓ
+. (2.3)
+If E(Q) > 0, the extension is beneficial exactly when
+E(Q) − E(Q′
+)
+E(Q)
+>
+2
+ℓ
+. (2.4)
+For a failed-rank extension with unchanged basis projector and ℓ > 1,
+R(Q
+′
+, ℓ − 1) − R(Q, ℓ) = 2E(Q)
+ℓ(ℓ − 1) ≥ 0. (2.5)
+If E(Q) = 0, no nonnegative risk can strictly improve it. A failed-rank extension remains at
+zero in this case.
+Proof. By Theorem 1.3, a successful extension changes the risk from 2E(Q)/ℓ to 2E(Q′
+)/(ℓ − 2).
+With ℓ > 2 and E(Q) > 0, strict improvement is equivalent to ℓE(Q′
+) < (ℓ − 2)E(Q), which gives
+the displayed relative-drop condition. For failure, the unchanged projector keeps E(Q′
+) = E(Q)
+while the final count decreases by one; subtraction gives the stated expression. The zero-energy
+case follows from nonnegativity of both energies.
+Interpretation. A successful direction costs two final samples: one sketch query and one AQ
+query. Its fractional energy reduction must exceed 2/ℓ. A rejected direction costs one sample
+without changing the residual. The zero-energy cases must not be hidden by adding a numerical
+floor.
+A useful caution. Nested subspaces need not make Rademacher residual energy decrease.
+Let A = I2, initially Q empty. Then ER(Q) = 0. Adding u = (1, 1)⊤/
+√
+2 gives Q′ = u and residual
+H′ = I −uu⊤ with two off-diagonal entries −1/2, so ER(Q′
+) = 1/2. Projection reduced total energy
+but created off-diagonal energy. Thus Proposition 2.1 does not assume an energy decrease; it tests
+whether one occurred and was large enough.
+5
+
+PAGE 6
+Corollary 2.2 (Ideal spectral marginal and step knee). Consider the ideal Gaussian/Frobenius risk
+model, in which accepted directions are leading eigenvectors. A successful extension captures λr+1
+and leaves ℓ−2 > 0 final probes, where ℓ = m−q−r. Then EG(Q) = T(r) and EG(Q′
+) = T(r)−λ
+2
+r+1.
+The ideal successful extension is beneficial if and only if
+ℓλ2
+r+1 > 2T(r). (2.6)
+In the full-rank ideal model the marginal numerator is nonincreasing on the feasible adjacent grid.
+For the step spectrum λ1 = · · · = λk = 1 and λk+1 = · · · = λd = η, with 0 < η < 1, the condition
+2k + 2(d − k)η
+2 < m < 2d makes the feasible knee k the unique minimizer.
+Proof. Substitution into the risk difference in Proposition 2.1 gives the stated inequality, including
+the zero-tail case. Only when r = q does it reduce to (m − 2q)λ
+2
+q+1 > 2T(q). Define M(q) =
+(m − 2q)λ
+2
+q+1 − 2T(q). Direct subtraction gives
+M(q + 1) − M(q) = (m − 2q − 2)(λ
+2
+q+2 − λ
+2
+q+1) ≤ 0 (2.7)
+on the feasible adjacent full-rank grid. Hence this ideal objective has a single-crossing marginal
+sign, with ties possible.
+For the step spectrum λ1:k = 1, λk+1:d = η, with 0 < η < 1, the pre-knee marginal numerator
+is m − 2k − 2(d − k)η
+2
+, and the post-knee numerator is η
+2
+(m − 2d). If
+2k + 2(d − k)η
+2 < m < 2d (2.8)
+and the relevant allocations are feasible, risk decreases up to k and increases after it. The
+unique ideal full-rank minimizer is k. At η = 0, the post-knee risk can instead be identically zero;
+uniqueness must not be asserted.
+The corollary concerns the ideal tail model, not the capture quality of a randomized basis. It
+also does not identify the Rademacher residual energy with T(r). For example, A = diag(2, 1) and
+Q = e1 give T(1) = 1 but ER(Q) = 0.
+3 Subspace capture beyond numerical rank
+Lemma 3.1 (Structured residual energy). Let A = ηI + (1−η)U1U
+⊤
+1
+, where U1 has k orthonormal
+columns and 0 ≤ η < 1. For an orthonormal basis Q of rank r, define the leakage matrix Z = RU1.
+Then
+H = ηR + (1 − η)ZZ⊤, (3.1)
+EG(Q) = η
+2
+(d − r) + 2η(1 − η)∥Z∥
+2
+F + (1 − η)
+2
+∥Z
+⊤Z∥
+2
+F
+. (3.2)
+Proof. Insert the structured A into RAR. In the squared Frobenius norm, ∥R∥
+2
+F = d − r, RZ = Z,
+and ∥ZZ⊤∥
+2
+F = ∥Z
+⊤Z∥
+2
+F
+. Expanding yields the formula. Each term is nonnegative.
+6
+
+PAGE 7
+Why this matters. The formula exhibits leakage directly and avoids subtracting several
+order-one numbers to recover a tiny residual energy. Small positive residual energies must not be
+replaced by exact zero. At η = 0, zero Gaussian residual energy requires complete signal capture.
+Lemma 3.2 (Square-sketch graph and principal angles). Let A = ηI + (1−η)U1U
+⊤
+1
+, where U1 has
+k orthonormal columns and 0 ≤ η < 1. Complete it to an orthogonal basis [U1, U2].
+Let S1 = U
+⊤
+1 S, S2 = U
+⊤
+2 S. If q = k and S1 is invertible, set F = ηS2S
+−1
+1
+. For Q spanning AS,
+∥RU1∥2 =
+∥F∥2
+q
+1 + ∥F∥
+2
+2
+. (3.3)
+Proof. In the eigenbasis, AS is represented by [S
+⊤
+1
+, ηS⊤
+2
+]
+⊤. Multiplication on the right by S
+−1
+1 does
+not change its range, which is therefore the graph of F, spanned by [I, F ⊤]
+⊤. An orthonormal basis
+is
+"
+I
+F
+#
+(I + F
+⊤F)
+−1/2
+. (3.4)
+Its overlap with the signal coordinate space has singular values (1 + σi(F)
+2
+)
+−1/2
+. These are the
+cosines of the principal angles, so the largest sine is exactly the displayed expression.
+Full rank of S1 does not imply a small inverse. Poor conditioning can amplify a nonzero tail
+and create leakage, which Lemma 3.1 converts to residual energy. The product S2S
+−1
+1
+, not S
+−1
+1
+alone, determines the graph error.
+For q > k and full row rank S1, the range contains the graph with factor ηS2S
+†
+1
+. It may
+contain additional useful directions, so the square-case equality becomes a capture bound, not
+generally an equality for the whole range. On a nested path, appending a signal column v changes
+the Gram matrix to S1S
+⊤
+1 + vv⊤. The minimum eigenvalue cannot decrease; thus the full-row￾rank pseudoinverse norm cannot increase. Neither strict improvement nor good conditioning is
+guaranteed. Coordinate-Rademacher S also does not make the rotated block U
+⊤
+1 S iid Gaussian or
+iid Rademacher.
+Proposition 3.3 (A missing signal direction can be invisible to the pilot). A is symmetric, w is
+a unit vector with Aw = w, and S
+⊤w = 0. Let Q span AS. For the PSD step model, w is one of
+its unit-eigenvalue directions and 0 ≤ η < 1.
+In exact arithmetic,
+Q
+⊤w = 0, Rw = w, Hw = w. (3.5)
+Moreover, A′ = A−(1−η)ww⊤ replaces this eigenvalue by η and has the same observed products:
+A
+′S = AS, A′Q = AQ. (3.6)
+Proof. Symmetry gives (AS)
+⊤w = S
+⊤Aw = S
+⊤w = 0. Thus w is orthogonal to the sampled range
+and to Q. The first three identities follow by projecting Aw = w. In the two product differences,
+ww⊤S = 0 and ww⊤Q = 0, proving transcript equality. In the step model, modifying one eigenvalue
+in its own orthogonal eigendirection leaves the other eigenvalues unchanged and preserves PSD.
+7
+
+PAGE 8
+A deterministic pilot decision based only on those products cannot distinguish the two matrices
+on this transcript. This is a local identifiability limitation: the alternative can depend on the
+realized sketch. It does not exclude probabilistic guarantees or additional fresh queries.
+4 Realized-risk estimation and conditional safety
+Use the checking observations, sample variances and risk difference in the canonical register.
+Throughout this section, condition on F, which fixes both actions, the checking count s ≥ 2
+and the positive final counts. The common checking vectors gei have the stipulated conditionally
+iid coordinate-Rademacher law. All probabilities and moments in this section use that conditional
+model. The later information G includes the decision; final vectors gj are drawn separately and
+independently after that decision.
+Algorithm 1 computes both actions’ observations from the same paid products Agei
+. Their
+cached basis products AQx must already exist and be charged to construction. Sharing a check
+across actions saves queries, but does not make the resulting action estimates independent.
+Algorithm 1 Common-probe risk diagnostic for preconstructed actions
+Input: cached Qx, AQx for every action x, fixed positive ℓx, and integer s ≥ 2.
+Output: sample-variance risk estimates; not a confidence certificate.
+1. Draw s fresh coordinate-Rademacher probes gei
+, independent of the fixed actions.
+2. Query Agei once per probe; share each result across all actions.
+3. For each x, i, compute hx,i = gei − QxQ⊤
+x
+gei and Xx,i = h
+⊤
+x,i[Agei − AQx(Q⊤
+x
+gei)].
+4. Return σb
+2
+x,s/ℓx for each action.
+Cost: exactly s new oracle queries; cached products were paid during construction. Certification
+probes are not reused as final residual probes.
+Lemma 4.1 (Exact sample-variance moments and Hoeffding decomposition). For a fixed ac￾tion x, the observations Xx,1, . . . , Xx,s are iid under the conditional checking law, with mean
+µx, variance σ
+2
+x and finite fourth central moment µ4,x = E[(Xx,i − µx)
+4
+| F]. For s ≥ 2, write
+Xx = s
+−1 Ps
+i=1 Xx,i. Then
+σb
+2
+x,s =
+1
+s − 1
+Xs
+i=1
+(Xx,i − Xx)
+2
+=
+1
+s(s − 1)
+X
+i<j
+(Xx,i − Xx,j )
+2
+.
+(4.1)
+Its centered form has two explicit components:
+σb
+2
+x,s − σ
+2
+x =
+1
+s
+Xs
+i=1
+
+(Xx,i − µx)
+2 − σ
+2
+x
+
+−
+2
+s(s − 1)
+X
+i<j
+(Xx,i − µx)(Xx,j − µx).
+(4.2)
+8
+
+PAGE 9
+The first sum measures fluctuations in individual squared deviations. The second is the pair inter￾action; averaging over either partner gives zero. Their means and covariance are zero, so
+Eσb
+2
+x,s = σ
+2
+x
+, Var(σb
+2
+x,s) = µ4,x − σ
+4
+x
+s
++
+2σ
+4
+x
+s(s − 1). (4.3)
+For σ
+2
+x > 0, its actual kurtosis is Kx = µ4,x/σ4
+x
+, giving the equivalent identity
+Var(σb
+2
+x,s) = σ
+4
+x
+s
+
+Kx − 1 +
+2
+s − 1
+
+. (4.4)
+Here Kx is the observation’s actual kurtosis, not a chosen numerical envelope. The same identity
+holds for any iid scalar observations with a finite fourth moment; the action index only identifies
+the present law.
+Proof. The deterministic identity P
+i<j (Xx,i−Xx,j )
+2 = s
+P
+i
+(Xx,i−Xx)
+2 gives the all-pairs formula.
+To obtain the decomposition directly, center each observation at µx, expand its square, and use
+s
+2
+(Xx − µx)
+2 =
+X
+i
+(Xx,i − µx)
+2 + 2X
+i<j
+(Xx,i − µx)(Xx,j − µx). (4.5)
+Substitution in the defining sample variance gives the two displayed components.
+Each component has mean zero. A cross term between them, or between two distinct pair
+products, contains an independent centered observation to its first power and therefore vanishes.
+The first component has variance (µ4,x−σ
+4
+x
+)/s. There are s(s−1)/2 pair products in the second, each
+of variance σ
+4
+x
+; multiplying by its squared coefficient gives 2σ
+4
+x/[s(s − 1)]. Adding the uncorrelated
+component variances proves the identity. Substituting µ4,x = Kxσ
+4
+x gives its kurtosis form.
+Interpretation. The first component generally remains, although special distributions make
+it vanish. A theorem for completely degenerate U-statistics cannot bound the full sample variance
+without controlling this component. When σ
+2
+x = 0, the observation is constant almost surely and
+the sample variance is exactly zero; no kurtosis ratio is needed. The identity does not make Kx
+observable. Section 5 states a known upper bound whenever a numerical radius requires one. An
+empirical kurtosis estimate alone cannot supply that guarantee.
+Proposition 4.2 (Direct common-probe risk differences). Candidate and baseline are frozen before
+the common iid certification probes, and their denominators are fixed and positive.
+The statistic
+∆ = b
+σb
+2
+a,s
+ℓa
+−
+σb
+2
+0,s
+ℓ0
+(4.6)
+is unbiased for ∆ = σ
+2
+a/ℓa − σ
+2
+0
+/ℓ0. Its common-probe, order-two representation uses every
+unordered pair:
+∆ = b
+1
+s(s − 1)
+X
+i<j "
+(Xa,i − Xa,j )
+2
+ℓa
+−
+(X0,i − X0,j )
+2
+ℓ0
+#
+. (4.7)
+Its variance satisfies
+Var(∆) = b
+Var(σb
+2
+a,s)
+ℓ
+2
+a
++
+Var(σb
+2
+0,s)
+ℓ
+2
+0
+−
+2 Cov(σb
+2
+a,s, σb
+2
+0,s)
+ℓaℓ0
+.
+(4.8)
+9
+
+PAGE 10
+Proof. Apply Lemma 4.1 separately to each action and use linearity of expectation; independence
+between actions is unnecessary. Subtract their U-statistic kernels to obtain the paired representa￾tion. Expansion of the centered square gives the variance identity.
+Interpretation. Pairing reduces variance relative to independent observations with the same
+marginals exactly when the covariance is positive. It is not guaranteed merely by sharing probes.
+The all-pairs statistic ∆b here and the disjoint-pair statistic D in Section 5 have the same target
+but are different estimators.
+Proposition 4.3 (Simultaneous bounds imply safe acceptance). On an event E of probability at
+least 1 − δjoint, every action in a fixed finite pre-certification candidate set satisfies Lx ≤ Rx ≤ Ux.
+The baseline belongs to the set. Selection is measurable.
+Any accepted action satisfying Ua ≤ L0 has Ra ≤ R0 on E. If no candidate passes and the
+baseline is still feasible with the same risk used in the bounds, choosing it preserves this comparison.
+Proof. On the single simultaneous event, the selected action obeys
+Ra ≤ Ua ≤ L0 ≤ R0. (4.9)
+If the action is the unchanged feasible baseline, the inequality holds with equality.
+Why simultaneity matters. The action is chosen using the estimates. Separate pointwise
+coverage statements without a joint event do not justify substituting a selected index. A union
+bound over candidates or preregistered stages supplies a valid joint event if the allocated failure
+probabilities sum to δjoint. That also handles a random selected stage; it does not require an
+optional-stopping assertion.
+Directed variance form. Suppose the available simultaneous event states
+σ
+2
+a ≤
+σb
+2
+a,s
+1 − εa,−
+, σ2
+0 ≥
+σb
+2
+0,s
+1 + ε0,+
+, (4.10)
+Here 0 ≤ εa,− < 1 and 0 ≤ ε0,+ < ∞. A sufficient condition for safe acceptance on this event is
+σb
+2
+a,s ≤
+1 − εa,−
+1 + ε0,+
+ℓa
+ℓ0
+σb
+2
+0,s. (4.11)
+This follows by dividing the two valid bounds by their positive denominators and chaining
+inequalities. Only the candidate-underestimation radius must be below one algebraically. A very
+large baseline-overestimation radius is weak but not undefined.
+For a candidate-first policy compared with the original unstarted baseline, the counts in this
+condition are ℓa = ℓpaid = m − cpre − s and ℓ0 = m − c0. Thus certification costs enter the
+candidate’s denominator. Returning to the baseline basis after paying these costs instead uses
+ℓpaid, as Proposition 4.4 explains.
+The confidence statement bounds Pr(accept and harmful) by δjoint. It does not automatically
+bound Pr(harmful | accept) by the same number. Conditioning on a possibly rare acceptance event
+changes the probability statement. Nor does accepted-action safety prove whole-policy safety when
+abstention has a cost.
+10
+
+PAGE 11
+Proposition 4.4 (Paid fallback is not the original baseline). Original baseline construction costs
+c0, whereas candidate-first construction costs cpre and certification costs s. Both residual budgets
+are positive:
+ℓ0 = m − c0, ℓpaid = m − cpre − s. (4.12)
+Returning to exactly the baseline basis after paying extra costs changes its risk from σ
+2
+0
+/ℓ0 to
+σ
+2
+0
+/ℓpaid. For σ
+2
+0 > 0, the ratio is
+σ
+2
+0
+/ℓpaid
+R0
+=
+ℓ0
+ℓpaid
+. (4.13)
+A candidate with positive baseline variance improves net risk exactly when
+σ
+2
+a
+σ
+2
+0
+<
+ℓpaid
+ℓ0
+. (4.14)
+Proof. Theorem 1.3 applies after all sunk decisions and costs are fixed. The returned basis has the
+same numerator, but fewer final probes whenever cpre + s > c0. Taking the ratio proves the first
+identity; cross-multiplying positive denominators proves the second.
+If baseline risk is zero, ratios are undefined and no candidate strictly improves it; compare risks
+directly. Even selecting the smaller numerator cannot refund construction or certification. Useful
+risk information therefore need not yield a beneficial complete policy.
+Section 6 develops the all-pairs statistic ∆b further, keeping it distinct from D. Section 8 then
+proves coverage for a different observable endpoint and establishes detection and complete paid￾policy MSE separately. Its selected-policy theorem uses fresh final randomness and charges the same
+paid final count after both acceptance and rejection; it does not infer complete-policy improvement
+from Proposition 4.3 alone.
+5 Confidence bounds and their budget limits
+The risk estimates in Section 4 are useful only if their uncertainty is small enough to justify a decision
+after paying for the checks. Continue with the common checking model of Section 4. Actions, the
+integer checking count s ≥ 2, and the positive final counts are fixed by F. The comparator is
+the original unstarted baseline: the paid candidate has ℓa = ℓpaid, whereas the baseline retains ℓ0.
+Checking and cached construction products are charged as in the query ledger; final estimation
+uses a separate fresh batch. All probabilities and moments below are conditional on F.
+5.1 Exact variability and simultaneous variance bounds
+For a fixed action x, use its actual kurtosis Kx from Lemma 4.1 when σ
+2
+x > 0. Lemma 4.1 gives
+the exact identity
+Var(σb
+2
+x,s) = σ
+4
+x
+s
+
+Kx − 1 +
+2
+s − 1
+
+. (5.1)
+11
+
+PAGE 12
+The two actions need not have the same actual kurtosis. The degree-two moment calculation in
+Lemma A.1 proves Kx ≤ 15 for each positive-variance residual quadratic form. Zero variance is
+deterministic and needs no kurtosis ratio.
+For any t > 0, Chebyshev gives
+Pr 
+
+
+
+
+σb
+2
+x,s
+σ
+2
+x
+− 1
+
+
+
+
+
+≥ t
+!
+≤
+Kx − 1 + 2/(s − 1)
+st2
+. (5.2)
+The unknown scale cancels in this relative calculation. Evaluating a numerical radius still requires
+known or rigorously controlled information about Kx; an empirical kurtosis estimate alone is not
+a guaranteed bound.
+Proposition 5.1 (The conservative simultaneous variance bound is budget-vacuous). Let 0 <
+δjoint < 1 be the total failure probability for the two fixed actions. Allocate δjoint/2 to each and set
+ε =
+s
+2[14 + 2/(s − 1)]
+sδjoint
+. (5.3)
+With probability at least 1 − δjoint, both actions satisfy
+σ
+2
+x ≥
+σb
+2
+x,s
+1 + ε
+, σ2
+x ≤
+σb
+2
+x,s
+1 − ε
+when ε < 1, x ∈ {a, 0}. (5.4)
+At δjoint = 0.05, the specified radius exceeds one for every 2 ≤ s ≤ 32, so this inversion supplies no
+finite candidate variance upper bound on that grid. The baseline lower bound remains valid.
+Proof. Substitute the proved inequality Kx ≤ 15 into the exact relative variance and apply Cheby￾shev with failure probability δjoint/2. A union bound supplies simultaneous coverage without inde￾pendence between the actions. Both 14/s and 2/[s(s − 1)] decrease for s ≥ 2. The smallest radius
+on the grid therefore occurs at s = 32, where
+ε =
+s
+2(14 + 2/31)
+1.6
+≈ 4.192928 > 1. (5.5)
+The zero-variance actions satisfy the claimed inequalities deterministically.
+This is a limitation of the specified conservative radius, not of the exact kurtosis of every residual.
+For comparison, at s = 32 and one-action failure probability 0.05, the exact-Kx relative radius is
+below one precisely when Kx < 1 + 32(0.05) − 2/31 ≈ 2.53548. Splitting the same total probability
+between two actions changes that threshold to approximately 1.73548. These calculations do not
+make either actual kurtosis observable.
+5.2 A one-sided inequality and a direct component calculation
+One-sided variance inequality. For any unbiased scalar estimator bθ of θ with finite variance,
+Cantelli’s inequality gives, for t > 0,
+Pr(θ − bθ ≥ t) ≤
+Var(bθ)
+Var(bθ) + t
+2
+. (5.6)
+12
+
+PAGE 13
+Consequently, for 0 < δ < 1,
+Pr
+
+θ ≤ bθ +
+s
+1 − δ
+δ
+Var(bθ)
+
+ ≥ 1 − δ. (5.7)
+A proved variance upper bound can replace the variance in this radius. Zero variance gives de￾terministic equality. We use the first form for the component calculation and the second for the
+paired certificate.
+Proposition 5.2 (The conservative one-sided component bound remains too loose). For one
+positive-variance action, define
+Vi =
+(Xx,i − µx)
+2
+σ
+2
+x
+, V =
+1
+s
+Xs
+i=1
+Vi
+. (5.8)
+For t > 0,
+Pr(V ≤ 1 − t) ≤
+Kx − 1
+Kx − 1 + st2
+≤
+14
+14 + st2
+. (5.9)
+When 0 < t < 1 and 2 ≤ s ≤ 32, the last computed upper bound exceeds 7/23 ≈ 0.304348, so it
+cannot meet a failure target of 0.05. This is a statement about that bound, not a lower bound on
+the actual failure probability.
+Proof. The normalized squared deviation has mean one and variance Kx − 1. Independence gives
+Var(V ) = (Kx − 1)/s. Apply (5.6) with θ = 1 and bθ = V , then use the proved bound Kx ≤ 15.
+For the stated grid,
+14
+14 + st2
+>
+14
+14 + s
+≥
+7
+23
+> 0.05. (5.10)
+If Kx = 1, then Vi = 1 almost surely. The exact lower-tail probability and the exact-Kx fraction
+are zero; their denominator st2
+is positive.
+This calculation directly controls the first component in Lemma 4.1 without a cutoff, bias
+estimate, or tail-envelope function. It does not control the complete sample variance. The exact
+relation is
+σb
+2
+x,s
+σ
+2
+x
+=
+s
+s − 1
+"
+V −
+(Xx − µx)
+2
+σ
+2
+x
+#
+. (5.11)
+The subtracted sample-mean correction still requires control. The normalization by µx and σx is
+for analysis, not an observable decision rule. If σ
+2
+x = 0, the sample variance is zero deterministically
+and no normalization is needed.
+5.3 Paired differences under a valid norm prior
+Take an even number s ≥ 2 of checking queries and form s/2 disjoint pairs of fresh common probes.
+Write
+Dj =
+(Xa,2j−1 − Xa,2j )
+2
+2ℓa
+−
+(X0,2j−1 − X0,2j )
+2
+2ℓ0
+, D =
+2
+s
+X
+s/2
+j=1
+Dj . (5.12)
+The pairs are conditionally iid with EDj = ∆; the two action contributions within a pair may
+be dependent. This disjoint-pair average differs from the all-pairs sample-variance difference ∆b in
+Proposition 4.2, although both estimate the same target.
+13
+
+PAGE 14
+The centered difference Dj − ∆ has degree at most four in the signs. The degree-two bound
+Kx ≤ 15 for each action cannot be applied to its kurtosis. Hypercontractivity supplies the distinct
+degree-four fourth-moment factor 6561 [4]. Scale estimation and its query requirements are treated
+separately in Proposition A.2. The following certificate instead uses the marginal moments of the
+actions.
+Theorem 5.3 (A valid norm prior supplies a finite paired radius). In addition to the fixed-action
+assumptions above, suppose that 0 ≤ M0 < ∞ is fixed before certification and satisfies ∥H0∥F ≤ M0.
+The candidate extends the baseline subspace, so RaR0 = Ra. Use the even checking batch and
+disjoint-pair average just defined. For 0 < δ < 1,
+Pr
+
+∆ ≤ D + 8M2
+0
+
+1
+ℓa
++
+1
+ℓ0
+
+s
+1 − δ
+sδ
+
+ ≥ 1 − δ. (5.13)
+Proof. Nesting gives Ha = RaH0Ra, hence ∥Ha∥F ≤ M0 and σ
+2
+x ≤ 2M2
+0
+for both actions. For one
+action, the two-check sample variance is σb
+2
+x,2 = (Xx,1 − Xx,2)
+2/2. Lemma 4.1 at sample size two
+and Lemma A.1 give
+Var(σb
+2
+x,2
+) = Kx + 1
+2
+σ
+4
+x ≤ 8σ
+4
+x when σ
+2
+x > 0. (5.14)
+If an action has zero variance, then σb
+2
+x,2 = 0 almost surely and the variance bound holds directly.
+The triangle inequality for centered L
+2 norms allows arbitrary dependence between the two actions
+and gives
+Var(Dj ) ≤ 8
+ 
+σ
+2
+a
+ℓa
++
+σ
+2
+0
+ℓ0
+!2
+≤ 32M4
+0
+
+1
+ℓa
++
+1
+ℓ0
+2
+. (5.15)
+Averaging the s/2 independent pairs divides this variance by s/2. Substituting the result into (5.7)
+gives the displayed radius. If M0 = 0, both residuals vanish and the radius-zero conclusion is
+deterministic.
+Accepting only when this endpoint is nonpositive controls the joint event of acceptance and
+a harmful candidate. It does not give the same guarantee conditional on acceptance or refund
+committed queries. A probabilistic norm prior needs its own failure allowance, with acquisition
+queries charged.
+Appendix A supplies the fourth-moment calculation and the exact scale-estimation boundary.
+Neither converts a degree-two moment bound into a degree-four one.
+Theorem 5.3 is a supplied-prior theorem for disjoint pairs; it is not the observable all-pairs
+endpoint introduced in Section 6, nor the candidate-sensitive Usep in Section 8. The conservative
+calculations in Propositions 5.1–5.2 rule out their specified computed bounds at the stated budgets.
+They do not invalidate those bounds or prove universal nonacceptance.
+The conditional-F statements in this section require the stated checking model. The candidate￾sensitive endpoint in Section 8 is proved for a fixed finite model; its extension to arbitrary random
+prechecking histories remains open. A conditional result for a different endpoint does not establish
+that extension.
+14
+
+PAGE 15
+6 Observable risk-difference bounds and a conservatism example
+6.1 The fixed comparison and its observations
+Use the matrix, bases and residuals from the notation register, with fixed orthonormal actions,
+positive final counts ℓa, ℓ0, and s ≥ 2 fresh iid checking vectors shared across the two actions. The
+checking observations and risk difference are defined in the notation register and Proposition 4.2.
+The sample variances have divisor s−1, as in Lemma 4.1. Theorem 1.3 identifies each action risk as
+Rx = σ
+2
+x/ℓx. Thus ∆ is a signed difference of expected squared errors under fresh final estimation;
+it is neither a realized squared error nor its estimate ∆b .
+The probability statements below are for each fixed frozen model. Conditional versions require
+the assumed iid checking law given F. An extension to arbitrary adaptively generated prechecking
+histories does not follow from these fixed-model calculations. In the original-baseline comparison,
+ℓ0 = m − c0 > 0, ℓa = ℓpaid = m − cpre − s > 0. (6.1)
+The committed cost cpre includes the union of all construction and cache queries. Rejection does
+not restore them. The final vectors gj are a separate fresh independent batch.
+6.2 Mixed moments yield a sharper all-pairs envelope
+The two sample variances are dependent because they use common probes. Their covariance need
+not be nonnegative. The exact mixed calculation connects the decomposition in Lemma 4.1 to the
+variance identity in Proposition 4.2.
+Lemma 6.1 (Mixed sample-variance covariance). For iid paired observations with finite fourth
+moments, put
+γa0 = E[(Xa − µa)(X0 − µ0)], µ22 = E[(Xa − µa)
+2
+(X0 − µ0)
+2
+]. (6.2)
+For s ≥ 2,
+Cov(σb
+2
+a,s, σb
+2
+0,s) = µ22 − σ
+2
+aσ
+2
+0
+s
++
+2γ
+2
+a0
+s(s − 1). (6.3)
+Proof. Use the explicit two-component decomposition of Lemma 4.1 for each action. The covariance
+of the individual squared-deviation averages is (µ22 − σ
+2
+aσ
+2
+0
+)/s. Every cross term between such an
+average and a pair component contains an independent centered observation to its first power, and
+hence vanishes. In the pair–pair cross moment only identical unordered pairs survive. There are
+s(s−1)/2 such pairs, each contributing γ
+2
+a0
+. Multiplication by the two coefficients 2/[s(s−1)] gives
+the second term. Finite fourth moments imply integrability of the mixed products by Cauchy–
+Schwarz. No between-action independence or covariance sign is used.
+Let βs = 14+ 2/(s−1). Lemma A.1 bounds the actual fourth moment of each centered residual
+quadratic form by 15σ
+4
+x
+. Together with µ22 ≥ 0, the mixed identity gives
+Var(∆) b ≤
+1
+s
+"
+βs
+ 
+σ
+4
+a
+ℓ
+2
+a
++
+σ
+4
+0
+ℓ
+2
+0
+!
++
+2σ
+2
+aσ
+2
+0
+ℓaℓ0
+#
+. (6.4)
+Indeed, Lemma 4.1 bounds the two marginal sample-variance variances by βsσ
+4
+x/s, and (6.3) bounds
+their covariance below by −σ
+2
+aσ
+2
+0
+/s. Substitute into Proposition 4.2. This uses all s observations
+and also permits odd s. A zero-variance action satisfies the same identities directly.
+15
+
+PAGE 16
+Theorem 6.2 (All-pairs bound with a supplied norm envelope). Suppose RaR0 = Ra and ∥H0∥F ≤
+M0 for a finite nonnegative envelope fixed before checking. For 0 < δ∆ < 1, with probability at least
+1 − δ∆,
+∆ ≤ ∆ + 2 b M2
+0
+s
+1 − δ∆
+sδ∆
+
+βs
+
+1
+ℓ
+2
+a
++
+1
+ℓ
+2
+0
+
++
+2
+ℓaℓ0
+
+. (6.5)
+Proof. Transposing the nesting identity gives R0Ra = Ra, so Ha = RaH0Ra and ∥Ha∥F ≤ ∥H0∥F ≤
+M0. The single-probe variance obeys σ
+2
+x ≤ 2∥Hx∥
+2
+F ≤ 2M2
+0
+. Consequently (6.4) gives
+Var(∆) b ≤
+4M4
+0
+s
+
+βs
+
+1
+ℓ
+2
+a
++
+1
+ℓ
+2
+0
+
++
+2
+ℓaℓ0
+
+. (6.6)
+Proposition 4.2 supplies unbiasedness. Apply the one-sided variance radius (5.7) to ∆ − ∆b and
+substitute this variance bound. If the variance is zero, the conclusion is deterministic.
+This theorem uses the all-pairs estimator ∆b . Theorem 5.3 uses the disjoint-pair average D and,
+for even s, the different valid radius
+8M2
+0
+
+1
+ℓa
++
+1
+ℓ0
+ s
+1 − δ∆
+sδ∆
+. (6.7)
+For the same envelope and positive counts, the all-pairs radius is no larger: βs ≤ 16, so the bracket
+in (6.5) is at most 16(1/ℓa + 1/ℓ0)
+2
+. This comparison does not identify the two estimators or
+guarantee useful acceptance.
+6.3 A norm certificate from the same checking products
+Fix 0 < ϑ < 1 before checking and define the baseline certificate
+Mc2
+0,s =
+1
+ϑ
+max
+1≤i≤s
+∥H0gei∥
+2
+2
+, εnorm =
+"
+1 −
+(1 − ϑ)
+2
+3
+#s
+. (6.8)
+This is a random upper-norm certificate, not pre-checking information.
+Lemma 6.3 (Observable baseline-norm certificate). For any fixed residual H0,
+Pr{∥H0∥
+2
+F ≤ Mc2
+0,s} ≥ 1 − εnorm. (6.9)
+Proof. For one sign probe, expand the quadratic form in the Gram matrix H⊤
+0 H0. Sign-pair
+orthogonality gives
+E∥H0ge∥
+2
+2 = ∥H0∥
+2
+F
+,
+E∥H0ge∥
+4
+2 = ∥H0∥
+4
+F + 2X
+j̸=k
+[(H⊤
+0 H0)jk]
+2 ≤ 3∥H0∥
+4
+F
+.
+(6.10)
+For the last inequality, the Gram matrix is positive semidefinite and the sum of its squared eigen￾values is at most the square of their sum. For a nonnegative random variable V of positive mean,
+(1 − ϑ)EV ≤ E[V 1{V ≥ϑEV }
+] ≤
+√
+EV 2
+q
+Pr(V ≥ ϑEV ). (6.11)
+The first step removes a contribution at most ϑEV from the complementary event; the second is
+Cauchy–Schwarz. Apply this Paley–Zygmund argument to V = ∥H0ge∥
+2
+2
+and use (6.10). A probe
+reaches ϑ∥H0∥
+2
+F with probability at least (1 − ϑ)
+2/3. Independence of the s probes bounds the
+probability that all miss this level by εnorm. If H0 = 0, the certificate is exact and division by its
+zero mean is unnecessary.
+16
+
+PAGE 17
+Theorem 6.4 (Observable all-pairs endpoint). Under the fixed-action and nesting assumptions,
+define
+Uold = min (
+2Mc2
+0,s
+ℓa
+, ∆ + 2 b Mc2
+0,s
+×
+s
+1 − δ∆
+sδ∆
+
+βs
+
+1
+ℓ
+2
+a
++
+1
+ℓ
+2
+0
+
++
+2
+ℓaℓ0
+)
+.
+(6.12)
+For 0 < δ∆ < 1,
+Pr{∆ ≤ Uold} ≥ 1 − δ∆ − εnorm. (6.13)
+Proof. First apply Theorem 6.2 with the actual fixed norm M0 = ∥H0∥F . This constructs an
+event whose failure is at most δ∆ before making any substitution of a random certificate. On its
+intersection with the event in Lemma 6.3, increase M2
+0
+to Mc2
+0,s in the nonnegative radius. On the
+same intersection,
+∆ ≤
+σ
+2
+a
+ℓa
+≤
+2∥H0∥
+2
+F
+ℓa
+≤
+2Mc2
+0,s
+ℓa
+. (6.14)
+Both entries in the minimum are upper bounds on that single intersection. A union bound gives
+(6.13). The two favorable events need not be independent. In particular, the Cantelli calculation
+is not conditioned on the observed value of Mc2
+0,s.
+For s = 16, ϑ = 1/5 and δ∆ = 1/40,
+1 − δ∆ − εnorm = 1 −
+1
+40
+−
+
+59
+7516
+≈ 0.953489427361. (6.15)
+Thus the coverage is at least 95.3489%. This nominal numerical allowance is shared by a later
+differently constructed endpoint; it does not identify the endpoints or their power.
+If F fixes the actions, counts and tuning, and the conditional checking law given F is explicitly
+stipulated to be the iid coordinate-sign product law used above, the same conditional argument
+gives, at this calibration,
+Pr{∆ ≤ Uold | F} ≥ 1 −
+1
+40
+−
+
+59
+7516
+almost surely. (6.16)
+This statement assumes that conditional model. Extending Usep to arbitrary random prechecking
+histories remains a separate question.
+Observability and charged inputs. The residual vector is reconstructed as
+H0gei = R0
+h
+Agei − (AQ0)(Q
+⊤
+0
+gei)
+i
+. (6.17)
+The full product Agei
+is the same shared query used in Algorithm 1. Full cached AQ0 products
+must already have been retained and paid. Projection and norm calculation require arithmetic
+and storage, but no additional matrix–vector oracle calls or dense residual matrix. A scalar-only
+transcript may not retain these products; reacquiring them would incur additional queries.
+17
+
+PAGE 18
+6.4 A genuine improvement missed by the common norm envelope
+The supplied-envelope and observable calibrations must be distinguished. The following closed-form
+example [6] makes both comparisons on every checking transcript.
+Proposition 6.5 (A perfect-removal case missed by the common envelope). Let d = 3, u =
+(e1 + e2)/
+√
+2, and
+A = uu⊤ + e3e
+⊤
+3 =
+
+
+1/2 1/2 0
+1/2 1/2 0
+0 0 1
+
+ , Q0 = e3, Qa = [e3, u]. (6.18)
+Use m = 160, c0 = 2, cpre = 4, s = 16, so ℓ0 = 158 and ℓa = ℓpaid = 140. Then H0 = uu⊤, Ha = 0,
+σ
+2
+0 = 1, σ
+2
+a = 0, and ∆ = −1/158. Nevertheless the supplied-envelope endpoint in Theorem 6.2,
+with M2
+0 = 1 and δ∆ = 0.05, is positive for every checking transcript. For the separate observable
+calibration ϑ = 1/5, δ∆ = 1/40,
+Uold ∈ {0, 1/7}. (6.19)
+It therefore never certifies strict improvement through Uold < 0.
+Proof. The vectors e3, u are orthonormal, so the subspaces are nested. Projecting removes e3 under
+the baseline and both summands under the candidate. For a sign vector,
+X0 = (u
+⊤ge)
+2 = 1 + (ge)1(ge)2 ∈ {0, 2}, Xa = 0. (6.20)
+The two baseline values have equal probability, giving the stated variances and risk difference. If
+kobs of the s = 16 baseline observations equal 2, then
+σb
+2
+0,16 =
+4kobs(16 − kobs)
+16 · 15
+≤
+16
+15
+, ∆b ≥ −
+16
+15 · 158
+. (6.21)
+Here kobs is an observation count, distinct from the synthetic dominant rank k. The norm is exactly
+∥H0∥
+2
+F = 1. With the supplied-envelope calibration, the radius is
+2
+s
+0.95
+16(0.05) 14 + 2
+15  1
+1402
++
+1
+1582
+
++
+2
+140 · 158
+≈ 0.08089408. (6.22)
+Subtracting the largest possible estimated gain shows that every such endpoint is at least
+0.07414302 > 0; the true improvement is only 1/158 ≈ 0.00632911.
+For the observable calibration, each squared product norm ∥H0gei∥
+2
+2
+is 0 or 2. Thus Mc2
+0,16 = 0
+when all probes miss u, and is 10 otherwise. In the first case both entries of (6.12) are zero. In the
+second case the cap is 20/140 = 1/7, while the raw radius is approximately 1.15897006539. Even
+after subtracting 16/(15 · 158) the raw endpoint exceeds 1/7. The minimum is therefore exactly
+1/7, proving (6.19). The all-miss event has probability 2
+−16
+.
+This fixed construction does not establish how often a randomized range finder produces these
+actions or what retries cost. If rejection returns to the baseline basis with 140 final probes, its risk
+is 79/70 times the original unchecked baseline risk.
+18
+
+PAGE 19
+6.5 A scalar-range alternative and its dimension penalty
+Full product vectors are not required for every possible bound. For d ≥ 2, let Noff = d(d − 1)/2
+and define the observed widths
+Wcx,s = max
+1≤i≤s
+Xx,i − min
+1≤i≤s
+Xx,i, x ∈ {a, 0}. (6.23)
+A hat emphasizes that these are sample ranges, not certified population widths for a bounded-kernel
+concentration theorem.
+Proposition 6.6 (A scalar-only range endpoint). In the fixed finite sign-quadratic-form model,
+s ≥ 2 and positive comparison counts,
+Pr (
+∆ ≤
+NoffWc2
+a,s
+ℓa
+−
+Wc2
+0,s
+4Noffℓ0
+)
+≥ 1 −
+
+3
+4
+s−1
+. (6.24)
+Proof. For action x ∈ {a, 0} write Xx = µx +
+P
+j<k cx,jk(ge)j (ge)k, where cx,jk = 2(Hx)jk and (ge)j
+denotes coordinate j of this one probe. Then σ
+2
+x =
+P
+j<k c
+2
+x,jk by sign orthogonality. If σ
+2
+a = 0,
+the candidate’s upper variance bound is deterministic. Otherwise a largest candidate coefficient
+has magnitude at least σa/
+√
+Noff. For any fixed real center t, condition on all signs except the two
+indexing that coefficient. Averaging (Xa − t)(ge)j (ge)k over the four assignments of these signs gives
+ca,jk. At least one assignment must therefore satisfy |Xa − t| ≥ |ca,jk|.
+Condition on the first candidate observation and take t = Xa,1. Each of the remaining s − 1
+independent probes has probability at least 1/4 of a deviation this large. The observed candidate
+range is at least |ca,jk| except with probability (3/4)s−1
+. Hence on that event σ
+2
+a ≤ NoffWc2
+a,s. For
+the baseline, every transcript deterministically satisfies
+Wc0,s ≤ 2
+X
+j<k
+|c0,jk| ≤ 2
+p
+Noff σ0. (6.25)
+Thus σ
+2
+0 ≥ Wc2
+0,s/(4Noff) with no second failure allowance. Subtract the two bounds after dividing
+by their positive final counts. The two actions’ shared probes do not invalidate the deterministic
+baseline step. At d = 1 both sign-probe variances are zero; that branch is deterministic and uses
+no division by Noff.
+The displayed nominal confidence exceeds 95% already at s = 12; at s = 16 it is approximately
+0.986636538990. In Proposition 6.5, the candidate width is always zero. When both baseline values
+occur, Wc0,16 = 2, so the scalar-range endpoint is
+−
+1
+Noff 158
+< 0. (6.26)
+This happens with probability 1 − 2
+1−16 = 1 − 2
+−15. For d = 3 the endpoint is −1/474 ≈
+−0.002109704641; embedding the same example in d = 500 gives approximately −5.0734380×10−8
+.
+Thus the limitation of the common norm envelope does not exclude useful scalar-only endpoints.
+The dimension cost remains severe for partial improvements. If the observed baseline width is
+positive, strict negativity is equivalent to
+Wca,s
+Wc0,s
+<
+1
+2Noff s
+ℓa
+ℓ0
+. (6.27)
+19
+
+PAGE 20
+At d = 500 with the example’s counts, the right side is about 3.77281 × 10−6
+. Observing zero
+candidate range does not generally prove zero population variance; the general safety statement
+remains (6.24), which uses the specific quadratic sign structure. This guarantee does not establish
+useful power for ordinary moderate improvements or complete-policy benefit. Taking the minimum
+of this endpoint and a separately calibrated endpoint would require a joint coverage argument and
+combined failure accounting.
+7 Two restricted obstructions
+The following existing Delta-note results concern specified information models. Neither is an im￾possibility theorem for the observable endpoints above. [6]
+Proposition 7.1 (Nesting does not control coordinate-sign variance). Strictly nested residual pro￾jectors do not imply ∆ ≤ 0 for coordinate Rademacher probes. There is no finite bound depending
+only on dimension and positive final counts, uniformly over unbounded PSD inputs.
+Proof. Take d = 2, A = tI2 with t > 0, Q0 empty, and Qa = (1, 1)⊤/
+√
+2. Then RaR0 = Ra and
+H0 = tI2, Ha =
+t
+2
+ 
+1 −1
+−1 1 !
+.
+Consequently σ
+2
+0 = 0, σ
+2
+a = t
+2
+, and ∆ = t
+2/ℓa > 0. Sending t to infinity defeats every scale-free
+constant depending only on d, ℓa, ℓ0. The oracle products change with t, so this does not defeat a
+bound using those observable products.
+7.1 When only disjoint contrasts and checking signs are retained
+Here the bound may use only D1, . . . , Ds/2
+, the checking sign vectors, and the fixed bases and counts.
+Marginal scalar observations, their means and ranges, cached AQx, and full oracle products are
+excluded. The Dj are the disjoint contrasts already defined in Section 5; s is even.
+Proposition 7.2 (A contrast-only obstruction). For fixed ℓ0/ℓa ≤ 9/2, there are PSD matrices
+and strictly nested frozen projectors for which
+∆ > 0, Pr{D1 = · · · = Ds/2 = 0} = (7/8)s/2
+,
+while ∆ is unbounded in scale. Consequently, at s = 32, no deterministic everywhere-finite 95%
+upper bound based only on this restricted information covers uniformly over that class.
+Proof. In R
+3
+take the orthonormal vectors
+e = e1, w = (e2 + e3)/
+√
+2, z = (e2 − e3)/
+√
+2,
+and put u+ = (e + w)/
+√
+2, u− = (e − w)/
+√
+2. Use Q0 empty and Qa = u−. For t > 0, define
+At = t
+3 −
+q
+2ℓ0/ℓa
+
+ee⊤ +
+
+1 + q
+2ℓ0/ℓa
+
+ww⊤ + zz⊤
+
+.
+All eigenvalues are nonnegative by the ratio restriction. Compression gives Ha = 2tu+u
+⊤
++ + tzz⊤.
+Set ∆t = 2t
+2/ℓa and, for one checking vector, define
+f(ge) = ge1(ge2 + ge3), v(ge) = ge2ge3.
+20
+
+PAGE 21
+Subscripts here are coordinates of this single vector. Direct expansion of Xx(ge) = ge
+⊤Hxge shows
+Xa − µa √
+ℓa
+=
+p
+∆t f(ge),
+X0 − µ0
+√
+ℓ0
+=
+p
+∆t v(ge).
+The functions are centered, with Ef
+2 = 2 and Ev
+2 = 1, so ∆ = ∆t
+.
+Let ξ = ge1ge2; then f = ξ(1 + v) and (v, ξ) is uniform on {±1}
+2
+. For a second independent
+probe, use primes for its f, v, ξ values. The single-pair contrast simplifies to
+D =
+∆t
+2
+
+(f − f
+′
+)
+2 − (v − v
+′
+)
+2
+
+= ∆t(1 + v)(1 + v
+′
+)(1 − ξξ′
+).
+Thus D = 8∆t with probability 1/8, and D = 0 otherwise. Independence across the s/2 disjoint
+pairs proves the zero-contrast probability in the statement.
+There are finitely many checking sign arrays. An everywhere-finite deterministic bound on their
+zero-contrast inputs has a finite maximum; the bases and counts do not vary with t. Choose t so
+that ∆t exceeds that maximum. Coverage fails on the entire zero-contrast event, whose probability
+at s = 32 is (7/8)16 = 0.1180670870 . . . > 0.05.
+The claim concerns general frozen nested actions, without asserting that these bases arise from
+a specified sign range finder. Full oracle products and caches reveal scale in this example. Retaining
+them avoids this restricted-information obstruction.
+8 An observable endpoint that can certify improvement
+8.1 Fixed actions, observable inputs, and paid counts
+Assumptions fixed before checking. The matrix-level application uses a finite real symmetric
+matrix A ∈ R
+d×d and two fixed orthonormal bases Q0, Qa. Use the residual projectors Rx, residual
+matrices Hx and single-probe variances σ
+2
+x
+from the notation register. Before drawing any checks,
+fix these actions, the integer budget m, every actual charged cost, both final counts, the integer
+checking count s ≥ 2, and the tuning parameters 0 < ϑ < 1 and δL > 0. None is selected or
+changed using the checking outcomes.
+Probability is over iid checking vectors gei
+, each with mutually independent, fair, unnormalized
+{−1, +1} coordinates. The two actions may share each vector, as they do below. An independent
+final batch is added only for the MSE statements. These are fixed finite models [7]; the conditional￾F convention of Sections 4–5 does not supply a general random-history extension here.
+The matrix assumptions for raw coverage are only fixed finite real matrices H0, Ha, with Ha
+symmetric. With the checking law, tuning conditions above and positive final counts, it requires
+no PSD assumption, nesting or supplied norm prior; baseline symmetry follows from the present
+application but is not used for raw coverage. The examples additionally have nested actions, for
+which RaR0 = Ra.
+Let c0 be the actual construction cost of the original unchecked baseline and cpre ≥ c0 the total
+committed cost before the s checking products. Count every incurred construction attempt, retry,
+cached basis product and other acquisition once. The paid ledger is
+ℓoriginal = ℓ0 = m − c0 > 0, ℓpaid = ℓa = m − cpre − s > 0. (8.1)
+21
+
+PAGE 22
+Both acceptance and rejection retain only ℓpaid final probes; neither branch refunds spent products.
+The target compares the candidate’s paid fresh-final MSE with the original unchecked baseline’s
+fresh-final MSE:
+∆ = Ra − R0 =
+σ
+2
+a
+ℓa
+−
+σ
+2
+0
+ℓ0
+. (8.2)
+It is neither a difference of realized squared errors nor the complete selected-policy MSE. The
+rejected action Q0 with ℓpaid probes is an already-paid fallback, distinct from the original baseline.
+For the shared checking vectors, use the observations Xx,i and ordinary sample variance σb
+2
+0,s,
+with denominator s − 1, from the notation register. The candidate-norm certificate and endpoint
+are
+Mc2
+a,s =
+1
+ϑ
+max
+1≤i≤s
+∥Hagei∥
+2
+2
+,
+Usep =
+2Mc2
+a,s
+ℓa
+−
+δLσb
+2
+0,s
+ℓ0
+.
+(8.3)
+No true variance, true norm, or unknown improvement gap is an input to Usep.
+Full paid Agei products and AQx caches are sufficient for the following reconstruction route:
+Hxgei = Rx
+h
+Agei − (AQx)(Q
+⊤
+x
+gei)
+i
+. (8.4)
+Indeed, expand Rxgei = gei − QxQ⊤
+x
+gei
+inside RxARxgei
+. Thus one new Agei serves both actions,
+and taking the norm needs no further oracle call once the full vectors and the caches AQx exist.
+Norms, scalar observations, arithmetic and storage are still needed. Full caches are not universally
+necessary endpoint inputs: another valid acquisition route may provide those quantities, with its
+own fully charged ledger. Stored scalar quadratic forms alone do not provide this reconstruction.
+The counts describe a fixed construction outcome, not an average over randomized range-finding
+outcomes or retries.
+8.2 Coverage from finite-sign moments
+Theorem 8.1 (Fixed-model coverage and joint false approval). Under the fixed-action and checking
+assumptions above,
+Pr{∆ ≤ Usep} ≥ 1 − δL −
+ 
+1 −
+(1 − ϑ)
+2
+3
+!s
+, (8.5)
+Pr{Usep < 0 and ∆ ≥ 0} ≤ δL +
+ 
+1 −
+(1 − ϑ)
+2
+3
+!s
+. (8.6)
+Calling this a 95% guarantee additionally requires the total failure allowance δL+[1−(1−ϑ)
+2/3]s ≤
+0.05. In particular, s = 16, ϑ = 1/5, and δL = 1/40 give
+Pr{∆ ≤ Usep} ≥ 1 −
+1
+40
+−
+
+59
+7516
+= 0.9534894273 . . . . (8.7)
+Thus the proved coverage is at least 95.3489%; 95.35% is only a rounded description of the displayed
+bound.
+Proof. All random variables have finite support, so the sums and expectations below exist without
+additional moment assumptions.
+22
+
+PAGE 23
+Baseline lower confidence bound. Write Zi = X0,i − µ0, using µ0 = tr(H0). Independence and
+centering give E(
+P
+i Zi)
+2 = sσ2
+0
+. The identity
+σb
+2
+0,s =
+P
+i Z
+2
+i − sZ
+2
+s − 1
+, Z =
+1
+s
+X
+i
+Zi
+, (8.8)
+therefore yields σb
+2
+0,s ≥ 0 and Eσb
+2
+0,s = σ
+2
+0
+. If σ
+2
+0 > 0, the elementary Markov inequality gives
+Pr{δLσb
+2
+0,s > σ2
+0} ≤
+δLEσb
+2
+0,s
+σ
+2
+0
+= δL. (8.9)
+For completeness, Markov follows from EY ≥ bPr{Y > b} for nonnegative Y and b > 0. If σ
+2
+0 = 0,
+nonnegativity and Eσb
+2
+0,s = 0 instead imply σb
+2
+0,s = 0 almost surely, and the event in (8.9) has
+probability zero. No division by a zero variance is used.
+Candidate product moments. For any fixed real matrix H, set Y = ∥Hge∥
+2
+2
+and G = H⊤H.
+Since Egeugev equals one when u = v and zero otherwise,
+EY = tr G = ∥H∥
+2
+F
+,
+EY
+2 = (tr G)
+2 + 2 X
+u̸=v
+G
+2
+uv ≤ 3∥H∥
+4
+F
+.
+(8.10)
+To verify the second identity directly, write Y = tr G + 2 P
+u<v Guvgeugev. Distinct unordered pair
+products have zero cross-expectation because some independent sign has an odd exponent. Their
+squares have expectation one. Finally, Cauchy–Schwarz applied to the columns of H gives G2
+uv ≤
+GuuGvv, and hence P
+u,v G2
+uv ≤ (tr G)
+2
+. This proves the bound, with no supplied norm or fourth￾moment premise.
+A product-norm lower-tail event. Suppose ∥H∥
+2
+F > 0 and let B = {Y ≥ ϑ∥H∥
+2
+F
+}. The
+contribution from B
+c
+is at most ϑ∥H∥
+2
+F
+, so
+(1 − ϑ)∥H∥
+2
+F ≤ E[Y 1B] ≤
+q
+EY 2 Pr(B). (8.11)
+Squaring and using (8.10) proves Pr(B) ≥ (1 − ϑ)
+2/3. This is the finite-space Paley–Zygmund
+argument needed here. If ∥H∥
+2
+F = 0, then H = 0 and every product vanishes, so the strict norm￾miss event is empty. Apply the positive-norm result to Ha on each independent checking vector:
+Pr{Mc2
+a,s < ∥Ha∥
+2
+F } ≤ 
+1 −
+(1 − ϑ)
+2
+3
+!s
+. (8.12)
+Indeed, a miss requires every observed squared product to be smaller than ϑ∥Ha∥
+2
+F
+; independence
+is across checking vectors, not between the actions sharing one vector.
+Combine the two events. Symmetry of Ha and the coordinate-sign calculation give σ
+2
+a =
+2
+P
+u̸=v
+(Ha)
+2
+uv ≤ 2∥Ha∥
+2
+F
+. On the event Mc2
+a,s ≥ ∥Ha∥
+2
+F
+and δLσb
+2
+0,s ≤ σ
+2
+0
+, positive denominators
+imply
+∆ ≤
+2∥Ha∥
+2
+F
+ℓa
+−
+δLσb
+2
+0,s
+ℓ0
+≤ Usep. (8.13)
+A union bound using (8.9) and (8.12) proves coverage. It requires no independence between these
+two events. If Usep < 0 while ∆ ≥ 0, then Usep < ∆, so false approval is a subset of coverage failure.
+The final calibration follows from 1 − (1 − 1/5)2/3 = 59/75 and exact rational arithmetic.
+23
+
+PAGE 24
+The theorem bounds the joint event of approval and nonimprovement. It does not give the same
+error probability conditional on approval, and it says nothing by itself about how often a beneficial
+candidate will be approved. For σb
+2
+0,s > 0, the calibrated observable approval condition is
+Usep < 0 ⇐⇒
+Mc2
+a,s
+σb
+2
+0,s
+<
+δLℓa
+2ℓ0
+,
+δLℓa
+2ℓ0
+=
+7
+632
+when (ℓa, ℓ0) = (140, 158).
+(8.14)
+If σb
+2
+0,s = 0, strict approval is impossible because the candidate term is nonnegative. The threshold
+explains why useful power requires a sufficiently small candidate residual; coverage alone does not
+establish it.
+8.3 Exact removal: coverage and detection are different probabilities
+Proposition 8.2 (An explicit three-dimensional example). Use the three-dimensional matrix,
+nested bases and paid counts of Proposition 6.5. Here evaluate Usep with ϑ = 1/5 and δL = 1/40;
+this is separate from the earlier known-envelope calibration δ∆ = .05. For the actual coordinate-sign
+checking law,
+∆ = −
+1
+158
+, Pr{∆ ≤ Usep} = 1, Pr{Usep < 0} = 1 − 2
+−15
+. (8.15)
+Proof. The vectors e3, u are orthonormal and Au = u, Ae3 = e3. Direct multiplication gives
+R0 =
+
+
+1 0 0
+0 1 0
+0 0 0
+
+ , Ra =
+
+
+1/2 −1/2 0
+−1/2 1/2 0
+0 0 0
+
+ ,
+RaR0 = Ra, H0 = uu⊤, Ha = 0.
+(8.16)
+The captured trace is one for Q0 and two for Qa, while tr A = 2. For each checking vector,
+X0,i =
+(gei,1 + gei,2)
+2
+2
+= 1 + gei,1gei,2 ∈ {0, 2}, Xa,i = 0. (8.17)
+The two baseline values are equiprobable, independently across i; hence σ
+2
+0 = 1 and σ
+2
+a = 0, proving
+the stated ∆.
+Let kobs be the number of baseline observations equal to two. Their mean is 2kobs/16, and
+expansion of the ordinary sample variance gives
+σb
+2
+0,s =
+4kobs(16 − kobs)
+16 · 15
+, 0 ≤ σb
+2
+0,s ≤
+16
+15
+. (8.18)
+For example, substitute kobs copies of two and 16 − kobs copies of zero into the defining sum for
+σb
+2
+0,s. All candidate products vanish, so Usep = −σb
+2
+0,s/(40 · 158). Therefore every transcript satisfies
+Usep ≥ −
+1
+5925
+> −
+1
+158
+= ∆. (8.19)
+This proves coverage one without an asymptotic or Monte Carlo argument. Strict negativity holds
+precisely when 0 < kobs < 16. Only the all-zero and all-two batches fail this condition; their total
+probability is 2(1/2)16 = 2−15. Thus detection is 32767/32768 ≈ 99.997%, distinct from the exact
+coverage probability one.
+24
+
+PAGE 25
+This uses the same simple geometry as Proposition 6.5. The conclusion concerns the new
+candidate-sensitive endpoint, not a claim that the earlier conservative endpoint or every norm￾based endpoint behaves the same way. It conditions on the declared construction outcome; an
+attainable four-product construction is not a generic range-finder success guarantee or permission
+to retry without charging the additional calls. Here Ha = 0; zero Rademacher variance alone would
+not imply this matrix identity.
+8.4 The actual selected estimator and repayment of checking costs
+Complete-policy benefit is a separate calculation, not a consequence of coverage or detection alone.
+Let ω denote the whole checking transcript and accept on C = {ω : Usep(ω) < 0}. Set p = Pr(C),
+choose Qsel = Qa on C and Q0 otherwise, and write Rsel = I − QselQ⊤
+sel and Hsel = RselARsel.
+Draw new coordinate-sign vectors g1, . . . , gℓpaid independently of each other and of ω. Write g =
+(g1, . . . , gℓpaid ) for this independent final-vector tuple. The returned estimator is
+tb
+sel(ω, g) = tr(Q
+⊤
+selAQsel) + 1
+ℓpaid
+ℓ
+X
+paid
+j=1
+g
+⊤
+j Hselgj . (8.20)
+Theorem 8.3 (Complete paid-policy MSE and its repayment identity). For fixed orthonormal
+actions, fixed positive natural ℓpaid, and any checking event C on a fixed finite checking probability
+space, the independent-final construction above satisfies
+Etb
+sel = tr A,
+MSEpolicy := E(tb
+sel − tr A)
+2 =
+pσ2
+a + (1 − p)σ
+2
+0
+ℓpaid
+.
+(8.21)
+In comparison with the original unchecked baseline,
+MSEpolicy −
+σ
+2
+0
+ℓ0
+= σ
+2
+0
+ 
+1
+ℓpaid
+−
+1
+ℓ0
+!
+−
+p(σ
+2
+0 − σ
+2
+a
+)
+ℓpaid
+. (8.22)
+For the specific strict-approval policy of Proposition 8.2,
+MSEpolicy =
+1
+4587520
+, R0 =
+1
+158
+,
+MSEpolicy
+R0
+=
+79
+2293760
+< 1.
+(8.23)
+Proof. Fix a checking transcript. The selected basis is then one of the two fixed orthonormal bases.
+Coordinate isotropy gives Eg[g
+⊤
+j Hxgj ] = tr Hx. Since Rx is an orthogonal projector,
+tr(Q
+⊤
+x AQx) + tr Hx = tr(AQxQ
+⊤
+x
+) + tr(ARx) = tr A. (8.24)
+The sign-pair expansion used in Theorem 1.3 gives the single-probe variance σ
+2
+x
+, and independence
+of the final vectors divides it by ℓpaid. Consequently the inner expectation over the final array
+equals tr A for either branch, and the inner squared-error expectation is σ
+2
+a/ℓpaid on C and σ
+2
+0
+/ℓpaid
+on C
+c
+. Summing those inner expectations over the finite checking law proves both assertions in
+(8.21). This derives the selected estimator’s mean and MSE on the checking/final product law; it
+does not assume them as conditional-risk premises.
+25
+
+PAGE 26
+Subtract σ
+2
+0
+/ℓ0 from that mixture and collect the baseline term to obtain (8.22). In the three￾dimensional example, p = 1 − 2
+−15
+, σ
+2
+a = 0, σ
+2
+0 = 1, and both paid branches use 140 final probes.
+Hence
+MSEpolicy =
+2
+−15
+140
+=
+1
+4587520
+,
+MSEpolicy
+1/158
+=
+158
+140 · 32768
+=
+79
+2293760
+. (8.25)
+The first term on the right of (8.22) is the penalty for fewer final probes. The second is the gain
+from how often selection removes variance. This makes explicit why joint false-approval control
+alone cannot prove a beneficial whole policy. The ratio in (8.23) is about 0.003444% of the original
+MSE, not an individual realized-error guarantee. The declared four-product construction is frozen;
+no distribution of range-construction success or cost of retries has been integrated into this result.
+8.5 A restrictive class with positive residual variance
+Exact removal is not necessary, but the proved positive-residual class still requires very strong
+variance reduction.
+Theorem 8.4 (Useful detection and complete-policy improvement in five dimensions). In R
+5
+, let
+u =
+e1 + e2
+√
+2
+, v =
+e3 + e4
+√
+2
+, w = e5,
+A = uu⊤ + tvv⊤ + ww⊤, Q0 = w, Qa = [w, u],
+(8.26)
+where 0 < t ≤ 1/100. Use the same declared costs, checking parameters, and independent-final
+policy as in the three-dimensional example. Then
+σ
+2
+0 = 1 + t
+2
+, σ2
+a = t
+2 > 0, ∆ = t
+2
+140
+−
+1 + t
+2
+158
+< 0, (8.27)
+Pr{Usep < 0} ≥ 1 − 2
+−15
+, (8.28)
+Etb
+sel = tr A, MSEpolicy ≤
+t
+2 + 2−15
+140
+, (8.29)
+MSEpolicy
+R0
+≤
+211167
+1433743360
+< 1. (8.30)
+The retained single-probe variance fraction satisfies σ
+2
+a/σ2
+0 ≤ 1/10001.
+Proof. The vectors u, v, w are mutually orthonormal. Thus Q0, Qa are orthonormal and nested,
+and projecting the three orthogonal rank-one terms gives
+H0 = uu⊤ + tvv⊤, Ha = tvv⊤. (8.31)
+For one checking vector, set ε = (ge)1(ge)2 and ζ = (ge)3(ge)4. Here (ge)j denotes coordinate j of
+this one vector. These are independent fair signs, and different checking vectors give independent
+copies. Direct substitution gives
+X0 = 1 + ε + t(1 + ζ), Xa = t(1 + ζ),
+∥Hage∥
+2 = t
+2
+(1 + ζ) ∈ {0, 2t
+2
+}.
+(8.32)
+26
+
+PAGE 27
+Centering these scalar observations proves the two variances in (8.27). Their risk difference is
+(18t
+2 − 140)/(140 · 158) < 0 because t
+2 ≤ 1/10000. The product bound in (8.32) and ϑ = 1/5 give
+Mc2
+a,s ≤ 10t
+2 on every transcript.
+Consider a transcript with both values of ε present, and let kobs ∈ {1, . . . , 15} count its positive
+ε signs. There are kobs(16 − kobs) ≥ 15 unordered pairs whose ε signs differ. Each such pair has
+|X0,i−X0,j | ≥ 2(1−t), regardless of its ζ signs. The deterministic ordinary-sample-variance identity
+therefore yields
+σb
+2
+0,s =
+1
+16 · 15
+X
+i<j
+(X0,i − X0,j )
+2 ≥
+4kobs(16 − kobs)(1 − t)
+2
+16 · 15
+≥
+(1 − t)
+2
+4
+. (8.33)
+Consequently this event implies
+Usep ≤
+20t
+2
+140
+−
+(1 − t)
+2
+4 · 40 · 158
+=
+t
+2
+7
+−
+(1 − t)
+2
+25280
+< 0. (8.34)
+For the last inequality, 25280t
+2 ≤ 25280/10000 whereas 7(1 − t)
+2 ≥ 7(99/100)2 = 68607/10000 >
+25280/10000. The mixed-ε event has probability 1 − 2(1/2)16 = 1 − 2
+−15. Its inclusion in strict
+approval proves the lower bound (8.28); no exact acceptance equality is asserted for this class.
+Theorem 8.3 applies to the actual checking event and independent final array. With its actual
+acceptance probability p,
+MSEpolicy =
+pt2 + (1 − p)(1 + t
+2
+)
+140
+=
+t
+2 + 1 − p
+140
+≤
+t
+2 + 2−15
+140
+. (8.35)
+The original unchecked baseline has positive MSE (1 + t
+2
+)/158. Dividing the last bound by this
+value gives
+MSEpolicy
+R0
+≤
+79
+70
+t
+2 + 2−15
+1 + t
+2
+≤
+79
+70
+1/10000 + 1/32768
+1 + 1/10000
+=
+211167
+1433743360
+.
+(8.36)
+Here (x+2−15)/(1+x) increases for x ≥ 0: cross-multiplication for x ≤ y leaves (y−x)(1−2
+−15) ≥ 0.
+The same monotonicity gives t
+2/(1 + t
+2
+) ≤ 1/10001, completing the proof.
+The uniform ratio upper bound is approximately 0.000147284, or 0.0147284% of original MSE.
+The theorem proves lower acceptance and upper MSE bounds, not exact equalities in this five￾dimensional class. The parameter t describes the declared power class; it is not provided to the
+runtime endpoint. Within the specified geometry, 0 < t ≤ .01 gives the strong sufficient regime
+with retained variance fraction σ
+2
+a/σ2
+0 ≤ 1/10001. This fraction is neither a universal detection
+threshold nor a runtime input; a small variance fraction without that geometry is not the theorem.
+Reliable detection of moderate improvements remains unproved. Moreover, a nonzero diagonal
+residual can have zero Rademacher variance while retaining a positive product norm, so a variance
+reduction alone need not make this norm endpoint useful.
+8.6 What this resolves, and what remains open
+The results establish that this observable fixed-model endpoint has valid coverage and can lead to a
+beneficial complete selected estimator with every declared checking and fallback cost charged. They
+do not establish a general affordable adaptive Hutch++ policy. Transport to arbitrary measurable
+27
+
+PAGE 28
+random histories or existing procedures remains open. Repeated checks, post-check tuning, adaptive
+candidate choice and stopping require additional joint error control. The older known-prior history
+theorem and the separate Gaussian-construction allocation bound do not strengthen this fixed￾model Usep result. Floating-point products, QR rank decisions and realized implementation costs
+also lie outside this exact-arithmetic, fixed-construction model.
+The new endpoint is also distinct from the direct all-pairs sample-variance contrast ∆b and the
+disjoint-pair mean D. Sixteen base checking vectors yield 120 dependent unordered pairs, or eight
+independent disjoint pairs; they do not yield 120 independent observations. The proof here uses
+a candidate product-norm bound and a baseline sample-variance lower bound, not an unproved
+concentration inequality for the degree-four contrast.
+Finally, the favorable frozen examples do not repair the saved development actions. For this
+norm argument, 0 < ϑ < 1 implies
+ 
+1 −
+(1 − ϑ)
+2
+3
+!s
+>
+
+2
+3
+s
+,
+
+2
+3
+7
+=
+128
+2187
+> 0.05. (8.37)
+Thus at least eight new checks are necessary merely for this proved allowance to support 95%
+coverage with positive baseline allowance. This is a limitation of the bound, not a lower bound
+on actual noncoverage. Useful acceptance of moderate improvements and practical repayment of
+checking costs remain open beyond the stated classes.
+9 Supporting allocation identities
+9.1 The population curve and an exact sketch-miss counterexample
+Fix a symmetric A ∈ R
+d×d and total query budget m. A coordinate-Rademacher range sketch Sq
+constructs an orthonormal basis Qq with accepted rank rq ≤ q. As before,
+Rq = I − QqQ
+⊤
+q
+, Hq = RqARq, ER(Qq) = ∥ off(Hq)∥
+2
+F
+, ℓq = m − q − rq > 0. (9.1)
+Averaging the conditional MSE over the range sketch gives
+RA,m(q) = ESq
+"
+2ER(Qq)
+m − q − rq
+#
+. (9.2)
+The accepted rank can be random, so its denominator remains inside the expectation. A finite
+feasible width set Q(A, m) must leave positive final counts for every allowed sketch outcome. For
+the positive spectra considered below, full rank is possible, so 2q < m; full rank is not assumed on
+every discrete-sketch path. For a nonempty capped subset {q ∈ Q(A, m) : q ≤ b}, define
+R∗
+A,m = min
+q∈Q(A,m)
+RA,m(q), Rb
+A,m = min
+q∈Q(A,m)
+q≤b
+RA,m(q). (9.3)
+When R∗
+A,m > 0 and ε > 0, set
+qε(A, m) = min{q ∈ Q(A, m) : RA,m(q) ≤ (1 + ε)R∗
+A,m},
+Excessb(A, m) =
+Rb
+A,m
+R∗
+A,m
+− 1.
+(9.4)
+28
+
+PAGE 29
+The smallest minimizer is denoted q
+∗
+(A, m). Relative excess is undefined at a zero minimum; an
+absolute comparison is then required.
+For integer m ≥ 3, let u = (e1 + e2)/
+√
+2 and A = uu⊤. Each coordinate-sign sketch column
+misses u with probability 1/2, independently. On an all-miss batch, rq = 0, Hq = A, 2ER(Qq) = 1
+and the conditional MSE is 1/(m−q). Otherwise the range is exactly span(u) and the residual risk
+is zero. Consequently, for the rank-aware feasible grid,
+RA,m(q) = 2
+−q
+m − q
+, q∗ = m − 2 (0 ≤ q ≤ m − 2). (9.5)
+For 0 ≤ q < m − 2, the adjacent risk ratio is (m − q)/[2(m − q − 1)] < 1, proving the minimizer.
+For m ≥ 3, the preceding width has risk 4/3 times the minimum, so q1% = q5% = q10% = m − 2.
+Thus no universal small-fraction cap holds for this coordinate-Rademacher sketch law and ledger.
+A Gaussian sketch captures this rank-one range almost surely with one column; the counterexample
+is specific to the stated law. [1]
+9.2 A fixed-projector floor decomposition
+Write Aη = ηI + (1 − η)B0, with 0 ⪯ B0 ⪯ I and 0 ≤ η ≤ 1. Fix an orthonormal rank-r basis Q
+and its residual projector R = I − QQ⊤. Let τi = (QQ⊤)ii and define
+D(Q) = ∥ off(R)∥
+2
+F
+, T0(Q) = ∥ off(RB0R)∥
+2
+F
+,
+C0(Q) = ⟨off(R), off(RB0R)⟩F .
+(9.6)
+Here D(Q) is a deterministic energy, distinct from the paired contrast Dj in Section 5.
+Identity 9.1 (Residual energy for a fixed projector). For this fixed R and B0,
+ER(Q; Aη) = η
+2D(Q) + (1 − η)
+2T0(Q) + 2η(1 − η)C0(Q). (9.7)
+Moreover,
+D(Q) = X
+i
+τi(1 − τi) = r −
+X
+i
+τ
+2
+i ≤ r(1 − r/d),
+C0(Q) = X
+i
+τi(RB0R)ii, 0 ≤ C0(Q) ≤ D(Q),
+C0(Q)
+2 ≤ D(Q)T0(Q).
+(9.8)
+Proof. Since RAηR = ηR + (1 − η)RB0R, expand the squared Frobenius norm of its off-diagonal
+part to obtain (9.7). The projector has ∥R∥
+2
+F = d − r and Rii = 1 − τi
+; subtracting its squared
+diagonal entries gives D = r −
+P
+i
+τ
+2
+i
+. Cauchy–Schwarz and P
+i
+τi = r give D ≤ r(1 − r/d). Since
+R(RB0R) = RB0R,
+C0 = tr(RB0R) −
+X
+i
+Rii(RB0R)ii =
+X
+i
+τi(RB0R)ii.
+The hypotheses give 0 ⪯ RB0R ⪯ R, so 0 ≤ (RB0R)ii ≤ 1 − τi and hence 0 ≤ C0 ≤ D. The last
+bound in (9.8) is Frobenius Cauchy–Schwarz.
+For an indefinite B0, the cross term need not be nonnegative; positivity of the total Aη does not
+replace the hypothesis on B0. The fixed-Q response is a convex quadratic in η because D+T0−2C0 =
+∥ off(R − RB0R)∥
+2
+F ≥ 0, but need not be monotone. The actual basis Qη,q = orth(AηSq) also
+changes with η, which this fixed-projector identity does not describe.
+29
+
+PAGE 30
+9.3 Energy reduction and final-probe capacity
+For two widths on a common sketch path, write E1, E2 for their realized Rademacher energies and
+ℓ1, ℓ2 > 0 for their final counts. Direct addition and subtraction gives
+2E2
+ℓ2
+−
+2E1
+ℓ1
+=
+2(E2 − E1)
+ℓ2
++ 2E1
+
+1
+ℓ2
+−
+1
+ℓ1
+
+. (9.9)
+Taking expectations preserves this identity with arbitrary random ranks and dependent energies.
+If rqj = qj deterministically and the mean energies E(q) = EER(Qq) are positive, then
+RA,m(q2) < RA,m(q1) ⇐⇒
+E(q2)
+E(q1)
+<
+m − 2q2
+m − 2q1
+. (9.10)
+This follows by cross-multiplying the positive, deterministic denominators. It is not a comparison
+of expected ratios on random-rank paths.
+9.4 The ideal-Haar energy calculation
+Let U be Haar orthogonal and suppose an ideal projector removes its first q eigenvectors. If
+λ1, . . . , λd are fixed eigenvalues, the ideal residual is U diag(0, . . . , 0, λq+1, . . . , λd)U
+⊤. Its Haar￾averaged off-diagonal energy is
+EH(q) =
+d
+P
+i>q λ
+2
+i −
+P
+i>q λi
+2
+d + 2
+. (9.11)
+To verify this, a row u of U is uniform on the unit sphere. Sign and permutation invariance
+eliminate odd moments and equate like moments. For d ≥ 2, rotation of (ui + uj )/
+√
+2 gives
+Eu
+4
+i = 3Eu
+2
+i u
+2
+j
+; expanding 1 = E(
+P
+i u
+2
+i
+)
+2
+therefore gives Eu
+4
+i = 3/[d(d + 2)] and Eu
+2
+i u
+2
+j =
+1/[d(d + 2)] for i ̸= j. Summing the expected squared diagonal entries of the ideal residual yields
+[2 P
+i>q λ
+2
+i + (P
+i>q λi)
+2
+]/(d + 2). Subtract this from its invariant squared Frobenius norm P
+i>q λ
+2
+i
+to obtain (9.11). At d = 1 both sides are zero directly.
+For the power spectrum λi = η+(1−η)i
+−α, where α > 0 and 0 ≤ η ≤ 1, define b1(q) = P
+i>q i
+−α
+and b2(q) = P
+i>q i
+−2α. Expanding (9.11) gives
+EH(q) = η
+2
+q(d − q) + (1 − η)
+2{db2(q) − b1(q)
+2} + 2η(1 − η)qb1(q)
+d + 2
+. (9.12)
+On the corresponding full-rank feasible grid with positive counts, define
+Gλ,m(q) = 2EH(q)
+m − 2q
+,
+JH(λ, m) =
+minq≤⌊m/4⌋ Gλ,m(q)
+minq Gλ,m(q)
+− 1,
+(9.13)
+where capped widths also belong to the grid and the unrestricted minimum is positive. These
+are exact ideal-Haar calculations, not the expected risk of a sketch-generated basis, not exact for a
+fixed non-Haar orientation, and not a universal lower bound. Obtaining their spectral inputs online
+would carry its own information cost.
+30
+
+PAGE 31
+9.5 A conditional transfer inequality
+Let R(q) = RA,m(q) > 0 and G(q) > 0 be two curves on one common finite feasible grid Q, with a
+nonempty capped subset. For either curve f, set Excessb(f) = minq∈Q,q≤b f(q)/ minq∈Q f(q) − 1.
+Suppose a common scale c > 0 and a fixed distortion tolerance 0 ≤ εdist < 1 satisfy
+c(1 − εdist)G(q) ≤ R(q) ≤ c(1 + εdist)G(q) for every q ∈ Q. (9.14)
+Then
+1 + Excessb(R) ≤
+1 + εdist
+1 − εdist
+
+1 + Excessb(G)
+
+. (9.15)
+Indeed, minimize the upper bound over capped widths and the lower bound over all widths. Divid￾ing these positive bounds cancels c and gives the inequality. Taking b = ⌊m/4⌋ gives the quarter-cap
+comparison. The tolerance measures deterministic curve distortion, not confidence failure. Its hy￾pothesis must be proved; a small ideal-Haar excess alone does not supply it.
+10 Bounded U-statistic alternatives
+For fixed actions and positive final counts, let zi = (Xa,i, X0,i) retain the shared checking observa￾tions and define
+h(zi
+, zj ) = (Xa,i − Xa,j )
+2
+2ℓa
+−
+(X0,i − X0,j )
+2
+2ℓ0
+. (10.1)
+The ordinary sample variances σb
+2
+x,s, x ∈ {0, a}, were defined in Section 4. The elementary identity
+P
+i<j (xi − xj )
+2 = s
+P
+i
+(xi − x¯)
+2 gives
+2
+s(s − 1)
+X
+i<j
+h(zi
+, zj ) = ∆b , Eh(z1, z2) = ∆. (10.2)
+This is an order-two U-statistic in the iid base observations. At s = 16 there are 120 dependent pair
+terms, or eight independent disjoint contrasts. The kernel is generally degree four in the underlying
+Rademacher signs. The degree-two fourth-moment bound of Lemma A.1 cannot simply be assigned
+to this squared-difference kernel.
+Suppose the population scalar observations have certified range widths Wa, W0, fixed before
+checking. These are scalar widths, distinct from the residual projectors Rx. Then the kernel
+belongs to
+[Lh, Uh] = "
+−
+W2
+0
+2ℓ0
+,
+W2
+a
+2ℓa
+#
+, Wh = Uh − Lh. (10.3)
+For Wh > 0, (h − Lh)/Wh lies in [0, 1]; when Wh = 0 the contrast is deterministic. Observed
+extrema do not certify a population range. In particular, conditioning on a favorable same-batch
+random norm bound does not by itself turn it into the fixed range required by an imported theorem.
+A valid simultaneous argument, independent range information, or another justified construction
+is needed.
+Maurer–Pontil’s Theorems 4 and 11 give empirical Bernstein bounds for bounded independent
+scalar observations, using their specified unbiased sample variance [2]. They can be considered
+for the eight disjoint contrasts after a justified range normalization. Peel–Anthoine– Ralaivola’s
+Theorem 3 addresses bounded symmetric U-statistic kernels and uses a higher-order empirical
+variance construction and its symmetrization [5]. Nguyen’s Theorem 1, inequalities (20)–(21),
+31
+
+PAGE 32
+gives one-sided alternatives; for an order-two kernel at s = 16, the relevant effective counts are
+⌊16/2⌋ = 8 and ⌊16/4⌋ = 4, with the symmetrized variance kernel when needed [3]. None permits
+treating the 120 overlapping values as independent observations. Confidence allocation must also
+match the one-sided, two-sided or simultaneous claim being made.
+The printed additive terms already expose a small-sample limitation of these direct substitu￾tions. With s = 16 and failure allowance .05, the coefficient multiplying the certified range Wh is
+as follows; each formula also adds a nonnegative empirical-scale term.
+Table 2: Additive range coefficients for three direct literature substitutions. These are deterministic
+evaluations, not empirical coverage or an impossibility result for the methods in general.
+Source Coefficient Value
+Maurer–Pontil, eight disjoint contrasts 7 log(40)/21 1.229626
+Peel et al., equation (12), order two 5 log(80)/8 2.738767
+Nguyen, equation (20), order two (log 40)3/4
+√
+8 81/4 +
+log 40
+6
+1.174382
+Indeed, ∆b ≥ Lh and every displayed coefficient c exceeds one. Thus an unmodified endpoint
+∆ +b Whc+ a nonnegative scale term is at least Lh + Wh = Uh ≥ 0 for the declared range. This
+diagnoses these formulas at this count; it does not rule out tighter geometry-sensitive, paired or
+empirical Bernstein constructions. Their complete hypotheses and variance normalizations must
+be instantiated before use.
+These substitutions motivate future tightening; they do not prove Usep, whose complete argu￾ment appears in Section 8. Useful moderate-improvement power under the complete paid ledger
+remains open.
+11 Average-case allocation
+The allocation objective can be an average over a declared matrix population, rather than a guar￾antee for every matrix. Let A be a nonzero real symmetric matrix drawn from that population, and
+let ω denote construction randomness. For attempted width q, the constructed orthonormal basis
+Qq = Qq(A, ω) has accepted rank rq ≤ q. As before, Rq = I − QqQ⊤
+q and Hq = RqARq. Define the
+normalized single-probe variance and population objective by
+v(A, ω, q) = 2∥ off(Hq)∥
+2
+F
+∥A∥
+2
+F
+,
+Jm(q) = EA,ω "
+v(A, ω, q)
+m − q − rq
+#
+.
+(11.1)
+Here m is the query budget. Assume measurable quantities, positive integer final counts m −
+q − rq almost surely, and finite expectations at every declared width. Construction uses exactly
+the charged q + rq queries; additional construction or checking costs must be included before
+applying this objective. Final estimation uses fresh independent coordinate-Rademacher vectors,
+independent of construction conditional on A. The trace identity and variance calculation in
+Theorems 1.2–1.3 give normalized conditional MSE v(A, ω, q)/(m − q − rq), whose population
+average is Jm(q). Normalization occurs separately for each matrix. When rank is random, its
+denominator stays inside the expectation.
+32
+
+PAGE 33
+If rq = q almost surely at every width in the finite grid {0, . . . , N} and 2N < m, set
+V (q) = EA,ωv(A, ω, q), Jm(q) = V (q)
+m − 2q
+. (11.2)
+This is the full-rank, no-extra-cost specialization. Full observed ranks in a saved cohort do not
+establish the almost-sure rank assumption for its generator.
+Theorem 11.1 (A global minimum from mean variance drops). Under the specialization (11.2),
+let
+d(q) = V (q) − V (q + 1), 0 ≤ q ≤ N − 1. (11.3)
+Suppose these mean drops are nonincreasing: d(q + 1) ≤ d(q) for 0 ≤ q ≤ N − 2. If an integer k
+satisfies 0 < k < N and
+d(k) ≤
+2V (k)
+m − 2k
+≤ d(k − 1), (11.4)
+then Jm(k) ≤ Jm(q) for every integer 0 ≤ q ≤ N. No shape condition is imposed on an individual
+matrix or construction path.
+Proof. For 0 ≤ q ≤ N − 1, define B(q) = (m − 2q)d(q) − 2V (q). Direct subtraction gives
+Jm(q + 1) − Jm(q) = −
+B(q)
+(m − 2q)(m − 2q − 2). (11.5)
+Both denominator factors are positive because q + 1 ≤ N and 2N < m. For 0 ≤ q ≤ N −2, another
+subtraction gives
+B(q + 1) − B(q) = (m − 2q − 2)[d(q + 1) − d(q)] ≤ 0. (11.6)
+Thus B is nonincreasing. The left inequality in (11.4) gives B(k) ≤ 0. For the other side, V (k−1) =
+V (k) + d(k − 1) yields
+B(k − 1) = (m − 2k)d(k − 1) − 2V (k) ≥ 0. (11.7)
+Hence B(q) ≥ 0 for q < k and B(q) ≤ 0 for q ≥ k within its stated range. Equation (11.5) shows
+that Jm decreases weakly up to k and increases weakly afterward. Summing the respective finite
+sequences of adjacent differences proves the comparison with every width.
+The hypothesis concerns only V , so individual curves may have irregular gains or different min￾imizers. It does not assert that the required mean shape holds for a particular matrix population,
+or select a universal sketch fraction.
+Proposition 11.2 (Uniform error transfers an observed near-minimum). For this statement, α
+and k index declared feasible allocation policies, not the candidate action a or the width in the
+preceding theorem. Let their nonempty finite set be A, with correctly formed population risks J(α)
+and observed or reference values bJ(α). These risks may retain random ranks and all additional
+charged costs. Suppose, on one simultaneous event, for some ε ≥ 0,
+|J(α) − bJ(α)| ≤ ε for every α ∈ A. (11.8)
+If k ∈ A and the observed additive tolerance ηalloc ≥ 0 satisfies bJ(k) ≤ bJ(α)+ηalloc for every α ∈ A,
+then on that event
+J(k) ≤ J(α) + ηalloc + 2ε for every α ∈ A. (11.9)
+33
+
+PAGE 34
+Proof. The simultaneous error bound applies to both k and each competing policy. For every
+α ∈ A,
+J(k) ≤ bJ(k) + ε ≤ bJ(α) + ηalloc + ε ≤ J(α) + ηalloc + 2ε.
+No division by a risk or assumption on individual or mean curve shape is used.
+The tolerance ηalloc is additive allocation regret, distinct from the spectral floor η used earlier.
+A statistical population guarantee requires the simultaneous event in (11.8) to be established sepa￾rately over the entire declared policy set. Pointwise intervals are insufficient. Neither the historical
+finite-path averages nor the separate three-policy fresh study establishes that all-policy uncertainty
+bound; no numerical population regret guarantee follows from the transfer alone.
+A Supporting moment and scale calculations
+Lemma A.1 (A corrected degree-two fourth moment). C is real symmetric, nonzero, zero diagonal;
+Z = g
+⊤Cg for coordinate Rademacher g. Put σ
+2 = 2∥C∥
+2
+F
+and κ = ∥C∥2/∥C∥F .
+The fourth-moment identity and its consequence are
+EZ
+4 = 3σ
+4 + 48 tr(C
+4
+) − 96X
+i
+[(C
+2
+)ii]
+2 + 32X
+i,j
+C
+4
+ij , (A.1)
+EZ
+4 ≤ (3 + 12κ
+2
+)σ
+4 ≤ 15σ
+4
+. (A.2)
+Proof. Write Z = 2 P
+i<j Cijgigj . In its fourth-power expansion only edge multisets with even
+degree at every vertex survive. They consist of one edge repeated four times, two distinct edges
+each repeated twice, or four distinct edges forming a four-cycle. Their multiplicities in the edge
+expansion are respectively 1, 6, and 24. Collecting these terms into matrix traces gives the displayed
+identity; the coefficients 48, −96, and 32 include the repeated-edge adjustments.
+For more explicit bookkeeping, let a =
+P
+i<j C
+4
+ij , let b sum C
+2
+e C
+2
+f
+over unordered distinct edge
+pairs, let badj restrict to pairs sharing a vertex, and let c sum products over undirected four-cycles.
+The edge expansion is 16a + 96b + 384c. Meanwhile σ
+4 = 16a + 32b, tr(C
+4
+) = 2a + 4badj + 8c, P
+i
+[(C
+2
+)ii]
+2 = 2a + 2badj, and P
+ij C
+4
+ij = 2a. Substitution verifies every coefficient.
+Now P
+ij C
+4
+ij ≤
+P
+i
+(
+P
+j C
+2
+ij )
+2 =
+P
+i
+[(C
+2
+)ii]
+2
+, so the combined correction after the trace term is
+nonpositive. Also tr(C
+4
+) ≤ ∥C∥
+2
+2
+∥C∥
+2
+F
+. Divide by σ
+4 = 4∥C∥
+4
+F
+to obtain 3 + 12κ
+2
+, and use κ ≤ 1.
+The same identity gives a lower bound 3 − 24κ
+2 on the normalized fourth moment, since
+P
+i
+[(C
+2
+)ii]
+2 ≤ ∥C∥
+2
+2
+∥C∥
+2
+F
+. Thus small κ squeezes this quadratic-chaos kurtosis toward three. It
+does not make three a universal lower bound, and it says nothing directly about the kurtosis of the
+signed degree-four Dj − ∆.
+Proposition A.2 (The exact scale-estimation boundary). Consider a generic scalar observation
+with variance σ
+2 > 0 and finite fourth central moment µ4. Its actual kurtosis is K = µ4/σ4 ≥ 1.
+Estimate its variance with n ≥ 2 iid observations and use the exact-K Lemma 4.1–Chebyshev
+relative radius at failure probability 0 < δscale < 1.
+That radius is below one exactly when
+δscalen(n − 1) > (K − 1)(n − 1) + 2. (A.3)
+34
+
+PAGE 35
+At K = 3 and δscale = 0.05, the first feasible integer is n = 42. Here n counts scalar observations.
+If each observation uses two checking probes, then s = 2n, so n = 42 requires s = 84, not 82.
+Proof. Lemma 4.1 gives relative sample-variance variance exactly [(K − 1) + 2/(n − 1)]/n. Cheby￾shev’s relative radius squared divides this by δscale. Requiring it below one and multiplying by the
+positive n(n − 1)δscale gives the inequality. At n = 41, both sides equal 82; strict feasibility fails.
+At 42, the left side is 86.1 and the right side 84. The expression decreases with n, proving first
+feasibility at 42.
+For an implementable conservative radius, a known numerical upper bound for K can be sub￾stituted into the same formula; its threshold then describes that chosen bound rather than the
+exact kurtosis of every observation. Neither form proves that a norm prior is necessary for every
+certificate or licenses assuming K = 3 for an arbitrary signed-pair observation. It diagnoses one
+explicit scale-estimation route.
+References
+[1] Adaptive Hutch++ UROP project. Adaptive Hutch++ numerical experiments and allocation
+studies. Unpublished local research records, 2026. Experimental designs, numerical tables and
+source mappings accompany the report.
+[2] Andreas Maurer and Massimiliano Pontil. Empirical Bernstein bounds and sample variance pe￾nalization. In Proceedings of the 22nd Annual Conference on Learning Theory, 2009. Theorems
+4 and 11.
+[3] Hien D. Nguyen. Concentration-based confidence intervals for U-statistics. arXiv:1903.01679v1,
+2019. Theorem 1, equations (20)–(21).
+[4] Ryan O’Donnell. Analysis of boolean functions: Lecture 16, hypercontractivity. Carnegie Mellon
+University lecture notes. Corollary 1.3; accessed 17 September 2026.
+[5] Thomas Peel, Sandrine Anthoine, and Liva Ralaivola. Empirical Bernstein inequalities for U￾statistics. In Advances in Neural Information Processing Systems, volume 23, 2010. Theorem
+3, equations (10)–(13).
+[6] Yit Xiaang Ztang. Can we upper-bound the risk difference ∆? observable bounds, their as￾sumptions, and a limit of paired contrasts. Unpublished mathematical note, 21 October, 2026.
+All-pairs and scalar-range bounds, with their assumptions and practical limitations.
+[7] Yit Xiaang Ztang. Prior-free negative upper endpoints: Fixed-model coverage, detection, and
+complete paid-policy MSE. Unpublished technical note, 22 October, 2026. Fixed-action matrix
+models, coverage proofs, and complete-policy MSE calculations.
+35

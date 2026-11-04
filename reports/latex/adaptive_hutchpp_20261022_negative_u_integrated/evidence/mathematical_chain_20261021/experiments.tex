@@ -1,0 +1,110 @@
+\section{How the experiments attach to the chain}
+\label{sec:evidence}
+\subsection{Evidence already in the requested report}
+The six reported studies test different links; they do not collectively prove a uniformly better allocator. Saved-data inspection introduced no new simulations, queries, bootstrap samples, or threshold tuning.
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.12\linewidth}>{\raggedright\arraybackslash}p{.36\linewidth}>{\raggedright\arraybackslash}p{.43\linewidth}@{}}
+\toprule Study & Saved finding & Mathematical interpretation\\\midrule\endhead
+E1: report 7.1 & At $\eta=10^{-6}$, all 138,600 recorded allocation rows have $r_q=q$; in nine rank--budget cases, the sample-mean realized-risk minima are $k+1$, while the ideal rank model prefers $k$. & C4--C6: capture improvements can outweigh two lost probes. Rare paths move the mean; other summaries and sensitivity runs do not establish a universal one-column optimum.\\
+E5: report 7.2 & One $q=r=8$ coordinate-sign pilot misses a signal direction exactly. Its conditional risk is $0.02272744518$ and dominates the ten coordinate paths' risk sum. & C7: accepted rank and a sharp Ritz knee cannot certify capture. The exact nullspace witness proves the local transcript statement.\\
+E2: report 7.3 & With $s=16$, sample-variance heuristic false-safe rate is $0.0134\%$ among truly worse paths; high-risk truly-better detection is $79.6667\%$. & C8--C9: fresh probes contain useful information. These eligible-path operating rates do not establish a confidence event or conditional-on-acceptance safety.\\
+E3: report 7.4 & Paid mean-risk summary $0.036329$; 575/600 paths harmed; pooled median ratio $1.160714$. & Section \ref{sec:policy}: rare-risk protection can dominate a weighted mean while many ordinary paths lose capacity. The original baseline is $q=k$.\\
+E4: report 7.5 & Empirical paired/independent variance ratio $0.151032$ overall; catastrophic-path mean ratio $0.899565$. & C9: cancellation is distribution dependent and weak on some risk-dominant paths. A useful paired theorem must cover those paths.\\
+E6: report 7.6 & Exploratory symmetric CNN Hessian, dimension 4,254; at $m=60$, standard/gated observed MSE $1.417330/0.841176$. & C2--C3 apply to a symmetric indefinite operator. PSD knee interpretations and general ML gains do not follow.\\\bottomrule
+\end{longtable}
+Report locations are PDF pp.\ 19--26. The decision rates use repetitions within eligible path clusters and equal-rank aggregation. Bootstrap intervals describe the frozen population. Neither repeated paths nor repeated budgets are independent matrix-population samples.
+
+\subsection{C14: define the later offline allocation target precisely}
+Fix $A,m$ and a finite feasible width set $\mathcal Q$ containing zero. For a planned $q\in\mathcal Q$, write $Q_q(S)$, $r_q(S)$, and $\ell_q(S)=m-q-r_q(S)>0$ for its path-dependent basis, rank, and final count. Integrate out the final probes, then average over range sketches:
+\begin{align}\label{eq:population}
+\overline{\RR}_{A,m}(q)
+ &=\E_S\!\left[\RR_R(A;Q_q(S),\ell_q(S))\right]\\
+ &=\E_S\!\left[\frac{2E_R(A;Q_q(S))}{m-q-r_q(S)}\right].\nonumber
+\end{align}
+The denominator remains inside the expectation when rank varies. The fixed width domain must be feasible for every allowed outcome. For the tested positive full-rank spectra a full-rank sketch remains possible, so a fixed domain uses $2q<m$. This differs from planning with a known rank bound.
+
+Minimize after averaging. The fixed-width target $\min_{q\in\mathcal Q}\overline{\RR}_{A,m}(q)$ differs from the pathwise-oracle target
+\[
+\E_S\!\left[\min_{q\in\mathcal Q}\RR_R(A;Q_q(S),\ell_q(S))\right].
+\]
+Denote the sample-mean curve by $\widehat{\RR}_{A,m}(q)$; it estimates $\overline{\RR}_{A,m}(q)$. Selecting and evaluating its minimizer on the same paths can be optimistic. Exact final-probe integration removes only final-probe Monte Carlo noise, not sketch or checking variability.
+
+For a cap $b\ge0$, define
+\[
+\overline{\RR}^{\,*}_{A,m}=\min_{q\in\mathcal Q}\overline{\RR}_{A,m}(q),\qquad
+\overline{\RR}^{\,b}_{A,m}=\min_{\substack{q\in\mathcal Q\\q\le b}}\overline{\RR}_{A,m}(q).
+\]
+For positive $\overline{\RR}^{\,*}_{A,m}$ and tolerance $\varepsilon_{\rm cap}>0$, put
+\begin{align*}
+\Gamma_b&=\frac{\overline{\RR}^{\,b}_{A,m}}{\overline{\RR}^{\,*}_{A,m}}-1,\\
+q_{\varepsilon_{\rm cap}}&=\min\{q\in\mathcal Q:
+ \overline{\RR}_{A,m}(q)\le(1+\varepsilon_{\rm cap})\overline{\RR}^{\,*}_{A,m}\}.
+\end{align*}
+Then $q_{\varepsilon_{\rm cap}}\le b$ is equivalent to $\Gamma_b\le\varepsilon_{\rm cap}$; it is weaker than requiring the exact population minimizer $q^*\le b$, and does not prescribe choosing $q=b$. Take the smallest minimizer in a tie. Use hats, $\widehat q^*$ and $\widehat q_{\varepsilon_{\rm cap}}$, for quantities selected from the empirical curve. If $\overline{\RR}^{\,*}_{A,m}=0$, use an absolute statement instead of a relative ratio.
+\source{October 19 fixed-width investigations [E7--E9], including the integrated continuation's offline-allocation section. Definitions and finite-minimum comparison are a connecting layer after C3.}
+
+\subsection{A universal small-fraction cap is false in the stated sign model}
+Take $m\ge3$ and $d\ge\max(2,m-2)$, embedding $u=(e_1+e_2)/\sqrt2$ in $\R^d$. For $A=uu^\top$, one sign-sketch column misses $u$ with probability $1/2$. If all $q$ columns miss, $r_q=0$ and $\Var(g^\top Ag)=1$, since $g^\top Ag=1+g_1g_2$. Otherwise the rank-one range is captured and residual risk is zero. With a positive-final-count domain $0\le q\le m-2$ (also satisfying $q\le d$),
+\begin{equation}\label{eq:rankone}
+\overline{\RR}_{A,m}(q)=\frac{2^{-q}}{m-q}.
+\end{equation}
+For $q\le m-3$, consecutive risks have ratio $(m-q)/[2(m-q-1)]<1$. Thus $q^*=m-2$, and the preceding width has risk $4/3$ of the optimum when $m\ge3$. The 5\%-near-optimal width is also $m-2$. This is an analytic population counterexample in [E7], not a conclusion from missing failures in finite simulations. It rules out a universal small-fraction cap for this sketch law, rank-aware model, and positive-final-count estimator architecture. A Gaussian sketch captures this particular range with one column almost surely.
+
+\subsection{Later positive findings remain conditional evidence}
+The trained fixed 24\% rule was evaluated on 186 held-out fixed matrices, 16 held-out groups, and 744 matrix--budget cases. Its ratio of mean Frobenius-normalized MSEs is $0.8020725346$, a 19.7927\% aggregate saving, with 539 case wins and 205 losses [E7]. It loses on the signed-step family and slightly in the budget-256 aggregate. The statistic is not a mean percentage improvement over individual cases.
+
+The power-spectrum floor stress used $\lambda_i=\eta+(1-\eta)i^{-\alpha_{\rm pow}}$. For each of floors $0.005$ and $0.02$, 18 designed configurations at seven budgets had estimated quarter-cap loss within 5\% [E8]. Lower-floor cases fail, including an independently checked $\alpha_{\rm pow}=1.8,\eta=0.002,m=60$ boundary case with estimated loss 6.179\% [E9]. At $\eta=0$ the power spectrum is still full rank; it is not an exact low-rank zero-tail model.
+
+The ideal-Haar diagnostic has two recorded false-safe cases: a small ideal cap gap did not guarantee an actual gap below 5\% [E9]. These facts motivate a capture-sensitive conditional theorem rather than a universal quarter rule.
+
+\subsection{C15: separate a floor's direct effect from its basis effect}
+Write $A_\eta=(1-\eta)A_{\rm base}+\eta I$. For a fixed orthonormal-column basis $Q$, keep $R_Q$ fixed and use the already defined $H_Q(A_{\rm base})=R_QA_{\rm base}R_Q$. Then
+\begin{align}\label{eq:floor}
+E_R(A_\eta;Q)={}&(1-\eta)^2\|\off(H_Q(A_{\rm base}))\|_F^2\nonumber\\
+ &+2\eta(1-\eta)\langle\off(H_Q(A_{\rm base})),\off(R_Q)\rangle_F
+ +\eta^2\|\off(R_Q)\|_F^2.
+\end{align}
+This follows from $H_Q(A_\eta)=(1-\eta)H_Q(A_{\rm base})+\eta R_Q$. For PSD $A_{\rm base}$, the cross term is nonnegative because $R_QH_Q(A_{\rm base})=H_Q(A_{\rm base})$ gives
+\[
+\langle\off(H_Q(A_{\rm base})),\off(R_Q)\rangle_F
+ =\sum_i(H_Q(A_{\rm base}))_{ii}(1-(R_Q)_{ii})\ge0.
+\]
+Even so, the whole polynomial need not increase with $\eta$, since its first term also changes.
+
+Actual range construction uses $Q_\eta=\operatorname{orth}(A_\eta S)$, which also changes with $\eta$. For two full basis states $(Q_1,r_1)$ and $(Q_2,r_2)$ at fixed planned $q$, put $\ell_j=m-q-r_j>0$ for $j=1,2$. The exact reference-dependent decomposition uses the same risk function throughout:
+\begin{align*}
+\RR_R(A_2;Q_2,\ell_2)-\RR_R(A_1;Q_1,\ell_1)
+={}&[\RR_R(A_2;Q_1,\ell_1)-\RR_R(A_1;Q_1,\ell_1)]\\
+ &+[\RR_R(A_2;Q_2,\ell_2)-\RR_R(A_2;Q_1,\ell_1)].
+\end{align*}
+The first contrast holds the basis/count fixed; the second recomputes them. The effects are not universal shares of variance or a sign theorem for all matrices. [E9] observes both contributions. Increasing absolute risk can still shrink a \emph{relative capped-oracle gap}, because the numerator and denominator in that ratio both change.
+
+\subsection{A precise sufficient condition for a future cap theorem}
+In this subsection the common width domain $\mathcal Q$ satisfies $0\le q\le d$ and $2q<m$. For ideal leading-eigenvector deflation averaged over Haar orientation, a different model has curve
+\[
+\RR_{\rm Haar}^{\rm ideal}(q)=\frac{2}{m-2q}
+ \frac{d\sum_{i>q}\lambda_i^2-(\sum_{i>q}\lambda_i)^2}{d+2}.
+\]
+Here the eigenvalues and budget are fixed. For $d\ge2$, let $\theta$ be uniform on the unit sphere. Rotational invariance gives $\E\theta_1^4=3\E[\theta_1^2\theta_2^2]$, and $1=\E(\sum_i\theta_i^2)^2=d\E\theta_1^4+d(d-1)\E[\theta_1^2\theta_2^2]$ gives $\E[\theta_1^2\theta_2^2]=1/[d(d+2)]$. Thus the expected squared diagonal sum of the residual is $[2\sum_{i>q}\lambda_i^2+(\sum_{i>q}\lambda_i)^2]/(d+2)$. At $d=1$ the off-diagonal energy and displayed numerator are both zero directly. This proves the ideal calculation, not its agreement with the actual randomized range.
+
+Suppose positive curves on the same finite feasible domain \emph{were proved} to satisfy
+\[
+\chi(1-\zeta)\RR_{\rm Haar}^{\rm ideal}(q)
+ \le\overline{\RR}_{A,m}(q)
+ \le\chi(1+\zeta)\RR_{\rm Haar}^{\rm ideal}(q),\qquad \chi>0,\quad0\le\zeta<1.
+\]
+Comparison of the capped and unrestricted minima gives
+\begin{equation}\label{eq:transfer}
+1+\Gamma_b\le\frac{1+\zeta}{1-\zeta}(1+J_b),\qquad
+J_b=\frac{\min_{\substack{q\in\mathcal Q\\q\le b}}\RR_{\rm Haar}^{\rm ideal}(q)}{\min_{q\in\mathcal Q}\RR_{\rm Haar}^{\rm ideal}(q)}-1.
+\end{equation}
+If $J_b\le j_{\rm cap}\le\varepsilon_{\rm cap}$, it suffices to show
+$\zeta\le(\varepsilon_{\rm cap}-j_{\rm cap})/(2+\varepsilon_{\rm cap}+j_{\rm cap})$.
+Even $j_{\rm cap}=0$ requires $\zeta\le0.05/2.05\approx0.02439$ to transfer a 5\% conclusion this way. The experimental false-safe cases show that the missing small distortion bound cannot be assumed. A proof may instead need localized one-sided control near the two relevant minima. Establishing such capture/diagonal/denominator control is an explicit future theorem target [E9].
+
+\subsection{October 20 supplies a clean paid-policy check}
+The matched study [E10] uses three fixed $d=500$ step matrices, 600 sketch paths, and 120,000 checking repetitions. At $m=160$, plain 24\% uses $q=r=38$ and $\ell_0=84$. Constructing $q=39$ and spending $s=16$ checks gives $\ell_{\rm paid}=66$. No extension is accepted: 119,991 decisions abstain and 9 reject. Every saved path therefore has multiplier
+\[
+\frac{84}{66}=1.272727\ldots.
+\]
+The candidate variance is slightly higher on every saved path, so even an ideal selector between these already-paid choices returns the baseline. This is the $p=0$ case of Proposition \ref{prop:policy}; it illustrates a deterministic cost consequence within the observed paths. It neither tests the norm-prior theorem nor uses the older $q=k$ baseline behind the report's $0.036329$ aggregate. Three matrices with many paths remain three fixed matrices.

@@ -1,0 +1,1167 @@
+Exact fully explicit Lean signatures, extracted from the successful axiom audit.
+
+@RandNLA.HistoryCertificate.ModelHistoryMeasurable.{u_1,
+    u_2} : {H : Type u_1} →
+  {ι : Type u_2} →
+    [MeasurableSpace.{u_1} H] →
+      [inst : Fintype.{u_2} ι] → (H → @RandNLA.MatrixCertificate.FrozenModel.{u_2} ι inst) → Prop
+
+@RandNLA.HistoryCertificate.ModelHistoryMeasurable.mk.{u_1,
+    u_2} : ∀ {H : Type u_1} {ι : Type u_2} [inst : MeasurableSpace.{u_1} H] [inst_1 : Fintype.{u_2} ι]
+  {m : H → @RandNLA.MatrixCertificate.FrozenModel.{u_2} ι inst_1},
+  (∀ (i j : ι),
+      @Measurable.{u_1, 0} H Real inst Real.measurableSpace fun h =>
+        @RandNLA.MatrixCertificate.FrozenModel.A.{u_2} ι inst_1 (m h) i j) →
+    (∀ (i j : ι),
+        @Measurable.{u_1, 0} H Real inst Real.measurableSpace fun h =>
+          @RandNLA.MatrixCertificate.FrozenModel.R0.{u_2} ι inst_1 (m h) i j) →
+      (∀ (i j : ι),
+          @Measurable.{u_1, 0} H Real inst Real.measurableSpace fun h =>
+            @RandNLA.MatrixCertificate.FrozenModel.Ra.{u_2} ι inst_1 (m h) i j) →
+        (@Measurable.{u_1, 0} H Real inst Real.measurableSpace fun h =>
+            @RandNLA.MatrixCertificate.FrozenModel.M.{u_2} ι inst_1 (m h)) →
+          @RandNLA.HistoryCertificate.ModelHistoryMeasurable.{u_1, u_2} H ι inst inst_1 m
+
+@RandNLA.HistoryCertificate.OriginalHistoryMeasurable.{u_1} : {H : Type u_1} →
+  [MeasurableSpace.{u_1} H] → (H → RandNLA.OriginalComparison) → Prop
+
+@RandNLA.HistoryCertificate.OriginalHistoryMeasurable.mk.{u_1} : ∀ {H : Type u_1} [inst : MeasurableSpace.{u_1} H]
+  {b : H → RandNLA.OriginalComparison},
+  (@Measurable.{u_1, 0} H Nat inst Nat.instMeasurableSpace fun h => (b h).budget) →
+    (@Measurable.{u_1, 0} H Nat inst Nat.instMeasurableSpace fun h => (b h).baselineConstruction) →
+      (@Measurable.{u_1, 0} H Nat inst Nat.instMeasurableSpace fun h => (b h).committedConstruction) →
+        (@Measurable.{u_1, 0} H Nat inst Nat.instMeasurableSpace fun h => (b h).normInformation) →
+          (@Measurable.{u_1, 0} H Nat inst Nat.instMeasurableSpace fun h => (b h).pairs) →
+            @RandNLA.HistoryCertificate.OriginalHistoryMeasurable.{u_1} H inst b
+
+@RandNLA.HistoryCertificate.PaidHistoryMeasurable.{u_1} : {H : Type u_1} →
+  [MeasurableSpace.{u_1} H] → (H → RandNLA.PaidComparison) → Prop
+
+@RandNLA.HistoryCertificate.PaidHistoryMeasurable.mk.{u_1} : ∀ {H : Type u_1} [inst : MeasurableSpace.{u_1} H]
+  {b : H → RandNLA.PaidComparison},
+  (@Measurable.{u_1, 0} H Nat inst Nat.instMeasurableSpace fun h => (b h).budget) →
+    (@Measurable.{u_1, 0} H Nat inst Nat.instMeasurableSpace fun h => (b h).committedConstruction) →
+      (@Measurable.{u_1, 0} H Nat inst Nat.instMeasurableSpace fun h => (b h).normInformation) →
+        (@Measurable.{u_1, 0} H Nat inst Nat.instMeasurableSpace fun h => (b h).pairs) →
+          @RandNLA.HistoryCertificate.PaidHistoryMeasurable.{u_1} H inst b
+
+RandNLA.HistoryCertificate.streamLaw.{u_1} : (ι : Type u_1) →
+  [Fintype.{u_1} ι] →
+    @MeasureTheory.Measure.{u_1} (RandNLA.HistoryCertificate.PairStream.{u_1} ι)
+      (@MeasurableSpace.pi.{0, u_1} Nat
+        (fun a => Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+        fun a =>
+        @Prod.instMeasurableSpace.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι)
+          (RandNLA.RademacherModel.SignCube.{u_1} ι)
+          (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+          (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+
+@RandNLA.HistoryCertificate.prefix_map.{u_1} : ∀ {ι : Type u_1} [inst : Fintype.{u_1} ι] (n : Nat),
+  @Eq.{u_1 + 1}
+    (@MeasureTheory.Measure.{u_1}
+      (Fin n → Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+      (@MeasurableSpace.pi.{0, u_1} (Fin n)
+        (fun a => Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+        fun a =>
+        @Prod.instMeasurableSpace.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι)
+          (RandNLA.RademacherModel.SignCube.{u_1} ι)
+          (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+          (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+    (@MeasureTheory.Measure.map.{u_1, u_1} (RandNLA.HistoryCertificate.PairStream.{u_1} ι)
+      (Fin n → Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+      (@MeasurableSpace.pi.{0, u_1} Nat
+        (fun a => Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+        fun a =>
+        @Prod.instMeasurableSpace.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι)
+          (RandNLA.RademacherModel.SignCube.{u_1} ι)
+          (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+          (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+      (@MeasurableSpace.pi.{0, u_1} (Fin n)
+        (fun a => Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+        fun a =>
+        @Prod.instMeasurableSpace.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι)
+          (RandNLA.RademacherModel.SignCube.{u_1} ι)
+          (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+          (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+      (@RandNLA.HistoryCertificate.prefix.{u_1} ι n) (@RandNLA.HistoryCertificate.streamLaw.{u_1} ι inst))
+    (@RandNLA.MatrixCertificate.checkingLaw.{u_1} ι inst n)
+
+@RandNLA.HistoryCertificate.fresh_stream_condDistrib.{u_1,
+    u_2} : ∀ {H : Type u_1} {Ω : Type u_2} [inst : MeasurableSpace.{u_1} H] [inst_1 : MeasurableSpace.{u_2} Ω]
+  {ν : @MeasureTheory.Measure.{u_1} H inst} {μ : @MeasureTheory.Measure.{u_2} Ω inst_1}
+  [inst_2 : @MeasureTheory.IsProbabilityMeasure.{u_1} H inst ν]
+  [inst_3 : @MeasureTheory.IsProbabilityMeasure.{u_2} Ω inst_1 μ] [inst_4 : @StandardBorelSpace.{u_2} Ω inst_1]
+  [inst_5 : Nonempty.{u_2 + 1} Ω],
+  @Filter.EventuallyEq.{u_1, u_2} H (@MeasureTheory.Measure.{u_2} Ω inst_1)
+    (@MeasureTheory.ae.{u_1, u_1} H (@MeasureTheory.Measure.{u_1} H inst)
+      (@MeasureTheory.Measure.instFunLike.{u_1} H inst) ⋯ ν)
+    (@DFunLike.coe.{max (u_1 + 1) (u_2 + 1), u_1 + 1, u_2 + 1} (@ProbabilityTheory.Kernel.{u_1, u_2} H Ω inst inst_1) H
+      (fun x => @MeasureTheory.Measure.{u_2} Ω inst_1)
+      (@ProbabilityTheory.Kernel.instFunLike.{u_1, u_2} H Ω inst inst_1)
+      (@ProbabilityTheory.condDistrib.{max u_1 u_2, u_1, u_2} (Prod.{u_1, u_2} H Ω) H Ω inst_1 inst_4 inst_5
+        (@Prod.instMeasurableSpace.{u_1, u_2} H Ω inst inst_1) inst (@Prod.snd.{u_1, u_2} H Ω)
+        (@Prod.fst.{u_1, u_2} H Ω) (@MeasureTheory.Measure.prod.{u_1, u_2} H Ω inst inst_1 ν μ) ⋯))
+    (@DFunLike.coe.{max (u_1 + 1) (u_2 + 1), u_1 + 1, u_2 + 1} (@ProbabilityTheory.Kernel.{u_1, u_2} H Ω inst inst_1) H
+      (fun x => @MeasureTheory.Measure.{u_2} Ω inst_1)
+      (@ProbabilityTheory.Kernel.instFunLike.{u_1, u_2} H Ω inst inst_1)
+      (@ProbabilityTheory.Kernel.const.{u_1, u_2} H Ω inst inst_1 μ))
+
+@RandNLA.HistoryCertificate.conditional_event_probability.{u_1,
+    u_2} : ∀ {H : Type u_1} {Ω : Type u_2} [inst : MeasurableSpace.{u_1} H] [inst_1 : MeasurableSpace.{u_2} Ω]
+  {ν : @MeasureTheory.Measure.{u_1} H inst} {μ : @MeasureTheory.Measure.{u_2} Ω inst_1}
+  [@MeasureTheory.IsProbabilityMeasure.{u_1} H inst ν] [@MeasureTheory.IsProbabilityMeasure.{u_2} Ω inst_1 μ]
+  [@StandardBorelSpace.{u_2} Ω inst_1] [Nonempty.{u_2 + 1} Ω] {G : Set.{max u_2 u_1} (Prod.{u_1, u_2} H Ω)},
+  @MeasurableSet.{max u_1 u_2} (Prod.{u_1, u_2} H Ω) (@Prod.instMeasurableSpace.{u_1, u_2} H Ω inst inst_1) G →
+    @Filter.EventuallyEq.{max u_1 u_2, 0} (Prod.{u_1, u_2} H Ω) Real
+      (@MeasureTheory.ae.{max u_1 u_2, max u_1 u_2} (Prod.{u_1, u_2} H Ω)
+        (@MeasureTheory.Measure.{max u_2 u_1} (Prod.{u_1, u_2} H Ω)
+          (@Prod.instMeasurableSpace.{u_1, u_2} H Ω inst inst_1))
+        (@MeasureTheory.Measure.instFunLike.{max u_1 u_2} (Prod.{u_1, u_2} H Ω)
+          (@Prod.instMeasurableSpace.{u_1, u_2} H Ω inst inst_1))
+        ⋯ (@MeasureTheory.Measure.prod.{u_1, u_2} H Ω inst inst_1 ν μ))
+      (@MeasureTheory.condExp.{max u_1 u_2, 0} (Prod.{u_1, u_2} H Ω) Real
+        (@RandNLA.HistoryCertificate.historySigma.{u_1, u_2} H Ω inst)
+        (@Prod.instMeasurableSpace.{u_1, u_2} H Ω inst inst_1) Real.normedAddCommGroup
+        (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+          (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+        (@MeasureTheory.Measure.prod.{u_1, u_2} H Ω inst inst_1 ν μ)
+        (@Set.indicator.{max u_1 u_2, 0} (Prod.{u_1, u_2} H Ω) Real Real.instZero G fun x =>
+          @OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+      fun p =>
+      @MeasureTheory.Measure.real.{u_2} Ω inst_1 μ
+        (@RandNLA.HistoryCertificate.eventSection.{u_1, u_2} H Ω G (@Prod.fst.{u_1, u_2} H Ω p))
+
+@RandNLA.HistoryCertificate.fresh_condDistrib.{u_1, u_2,
+    u_3} : ∀ {α : Type u_1} {H : Type u_2} {Ω : Type u_3} [inst : MeasurableSpace.{u_1} α]
+  [inst_1 : MeasurableSpace.{u_2} H] [inst_2 : MeasurableSpace.{u_3} Ω] {P : @MeasureTheory.Measure.{u_1} α inst}
+  {μ : @MeasureTheory.Measure.{u_3} Ω inst_2} [inst_3 : @MeasureTheory.IsProbabilityMeasure.{u_1} α inst P]
+  [@MeasureTheory.IsProbabilityMeasure.{u_3} Ω inst_2 μ] {X : α → H} {Y : α → Ω}
+  [inst_5 : @StandardBorelSpace.{u_3} Ω inst_2] [inst_6 : Nonempty.{u_3 + 1} Ω],
+  @Measurable.{u_1, u_2} α H inst inst_1 X →
+    @Measurable.{u_1, u_3} α Ω inst inst_2 Y →
+      @ProbabilityTheory.IndepFun.{u_1, u_2, u_3} α H Ω inst inst_1 inst_2 X Y P →
+        @Eq.{u_3 + 1} (@MeasureTheory.Measure.{u_3} Ω inst_2)
+            (@MeasureTheory.Measure.map.{u_1, u_3} α Ω inst inst_2 Y P) μ →
+          @Filter.EventuallyEq.{u_2, u_3} H (@MeasureTheory.Measure.{u_3} Ω inst_2)
+            (@MeasureTheory.ae.{u_2, u_2} H (@MeasureTheory.Measure.{u_2} H inst_1)
+              (@MeasureTheory.Measure.instFunLike.{u_2} H inst_1) ⋯
+              (@MeasureTheory.Measure.map.{u_1, u_2} α H inst inst_1 X P))
+            (@DFunLike.coe.{max (u_2 + 1) (u_3 + 1), u_2 + 1, u_3 + 1}
+              (@ProbabilityTheory.Kernel.{u_2, u_3} H Ω inst_1 inst_2) H
+              (fun x => @MeasureTheory.Measure.{u_3} Ω inst_2)
+              (@ProbabilityTheory.Kernel.instFunLike.{u_2, u_3} H Ω inst_1 inst_2)
+              (@ProbabilityTheory.condDistrib.{u_1, u_2, u_3} α H Ω inst_2 inst_5 inst_6 inst inst_1 Y X P ⋯))
+            (@DFunLike.coe.{max (u_2 + 1) (u_3 + 1), u_2 + 1, u_3 + 1}
+              (@ProbabilityTheory.Kernel.{u_2, u_3} H Ω inst_1 inst_2) H
+              (fun x => @MeasureTheory.Measure.{u_3} Ω inst_2)
+              (@ProbabilityTheory.Kernel.instFunLike.{u_2, u_3} H Ω inst_1 inst_2)
+              (@ProbabilityTheory.Kernel.const.{u_2, u_3} H Ω inst_1 inst_2 μ))
+
+@RandNLA.HistoryCertificate.original_history_certificate.{u_1,
+    u_2} : ∀ {H : Type u_1} {ι : Type u_2} [inst : MeasurableSpace.{u_1} H] [inst_1 : Fintype.{u_2} ι]
+  [DecidableEq.{u_2 + 1} ι] {ν : @MeasureTheory.Measure.{u_1} H inst}
+  [@MeasureTheory.IsProbabilityMeasure.{u_1} H inst ν] (m : H → @RandNLA.MatrixCertificate.FrozenModel.{u_2} ι inst_1)
+  (b : H → RandNLA.OriginalComparison) (δ : H → Real),
+  @RandNLA.HistoryCertificate.ModelHistoryMeasurable.{u_1, u_2} H ι inst inst_1 m →
+    @RandNLA.HistoryCertificate.OriginalHistoryMeasurable.{u_1} H inst b →
+      @Measurable.{u_1, 0} H Real inst Real.measurableSpace δ →
+        (∀ (h : H),
+            @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+              (δ h)) →
+          (∀ (h : H),
+              @LT.lt.{0} Real Real.instLT (δ h)
+                (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))) →
+            And
+              (And
+                (@LE.le.{0} Real Real.instLE
+                  (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                    (@MeasureTheory.integral.{u_1, 0} H Real Real.normedAddCommGroup
+                      (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                        (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                      inst ν fun h => δ h))
+                  (@MeasureTheory.Measure.real.{max u_1 u_2}
+                    (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                    (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                      (@MeasurableSpace.pi.{0, u_2} Nat
+                        (fun a =>
+                          Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                        fun a =>
+                        @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                    (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                      (@MeasurableSpace.pi.{0, u_2} Nat
+                        (fun a =>
+                          Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                        fun a =>
+                        @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                      ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                    (@RandNLA.HistoryCertificate.originalHistoryCoverage.{u_1, u_2} H ι inst_1 m b δ)))
+                (@LE.le.{0} Real Real.instLE
+                  (@MeasureTheory.Measure.real.{max u_1 u_2}
+                    (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                    (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                      (@MeasurableSpace.pi.{0, u_2} Nat
+                        (fun a =>
+                          Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                        fun a =>
+                        @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                    (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                      (@MeasurableSpace.pi.{0, u_2} Nat
+                        (fun a =>
+                          Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                        fun a =>
+                        @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                      ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                    (@RandNLA.HistoryCertificate.originalHistoryJointHarm.{u_1, u_2} H ι inst_1 m b δ))
+                  (@MeasureTheory.integral.{u_1, 0} H Real Real.normedAddCommGroup
+                    (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                      (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                      (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                    inst ν fun h => δ h)))
+              (@Filter.Eventually.{max u_1 u_2} (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                (fun p =>
+                  And
+                    (@LE.le.{0} Real Real.instLE
+                      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                        (δ (@Prod.fst.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) p)))
+                      (@MeasureTheory.condExp.{max u_2 u_1, 0}
+                        (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real
+                        (@RandNLA.HistoryCertificate.historySigma.{u_1, u_2} H
+                          (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst)
+                        (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                          (@MeasurableSpace.pi.{0, u_2} Nat
+                            (fun a =>
+                              Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                                (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                            fun a =>
+                            @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                        Real.normedAddCommGroup
+                        (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                          (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                        (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                          (@MeasurableSpace.pi.{0, u_2} Nat
+                            (fun a =>
+                              Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                                (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                            fun a =>
+                            @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                          ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                        (@Set.indicator.{max u_1 u_2, 0}
+                          (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real Real.instZero
+                          (@RandNLA.HistoryCertificate.originalHistoryCoverage.{u_1, u_2} H ι inst_1 m b δ) fun x =>
+                          @OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                        p))
+                    (@LE.le.{0} Real Real.instLE
+                      (@MeasureTheory.condExp.{max u_2 u_1, 0}
+                        (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real
+                        (@RandNLA.HistoryCertificate.historySigma.{u_1, u_2} H
+                          (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst)
+                        (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                          (@MeasurableSpace.pi.{0, u_2} Nat
+                            (fun a =>
+                              Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                                (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                            fun a =>
+                            @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                        Real.normedAddCommGroup
+                        (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                          (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                        (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                          (@MeasurableSpace.pi.{0, u_2} Nat
+                            (fun a =>
+                              Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                                (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                            fun a =>
+                            @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                          ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                        (@Set.indicator.{max u_1 u_2, 0}
+                          (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real Real.instZero
+                          (@RandNLA.HistoryCertificate.originalHistoryJointHarm.{u_1, u_2} H ι inst_1 m b δ) fun x =>
+                          @OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                        p)
+                      (δ (@Prod.fst.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) p))))
+                (@MeasureTheory.ae.{max u_1 u_2, max u_1 u_2}
+                  (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                  (@MeasureTheory.Measure.{max u_2 u_1}
+                    (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                    (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                      (@MeasurableSpace.pi.{0, u_2} Nat
+                        (fun a =>
+                          Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                        fun a =>
+                        @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))))
+                  (@MeasureTheory.Measure.instFunLike.{max u_1 u_2}
+                    (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                    (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                      (@MeasurableSpace.pi.{0, u_2} Nat
+                        (fun a =>
+                          Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                        fun a =>
+                        @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))))
+                  ⋯
+                  (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                    (@MeasurableSpace.pi.{0, u_2} Nat
+                      (fun a =>
+                        Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                      fun a =>
+                      @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                    ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))))
+
+@RandNLA.HistoryCertificate.paid_history_certificate.{u_1,
+    u_2} : ∀ {H : Type u_1} {ι : Type u_2} [inst : MeasurableSpace.{u_1} H] [inst_1 : Fintype.{u_2} ι]
+  [DecidableEq.{u_2 + 1} ι] {ν : @MeasureTheory.Measure.{u_1} H inst}
+  [@MeasureTheory.IsProbabilityMeasure.{u_1} H inst ν] (m : H → @RandNLA.MatrixCertificate.FrozenModel.{u_2} ι inst_1)
+  (b : H → RandNLA.PaidComparison) (δ : H → Real),
+  @RandNLA.HistoryCertificate.ModelHistoryMeasurable.{u_1, u_2} H ι inst inst_1 m →
+    @RandNLA.HistoryCertificate.PaidHistoryMeasurable.{u_1} H inst b →
+      @Measurable.{u_1, 0} H Real inst Real.measurableSpace δ →
+        (∀ (h : H),
+            @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+              (δ h)) →
+          (∀ (h : H),
+              @LT.lt.{0} Real Real.instLT (δ h)
+                (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))) →
+            And
+              (And
+                (@LE.le.{0} Real Real.instLE
+                  (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                    (@MeasureTheory.integral.{u_1, 0} H Real Real.normedAddCommGroup
+                      (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                        (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                      inst ν fun h => δ h))
+                  (@MeasureTheory.Measure.real.{max u_1 u_2}
+                    (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                    (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                      (@MeasurableSpace.pi.{0, u_2} Nat
+                        (fun a =>
+                          Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                        fun a =>
+                        @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                    (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                      (@MeasurableSpace.pi.{0, u_2} Nat
+                        (fun a =>
+                          Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                        fun a =>
+                        @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                      ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                    (@RandNLA.HistoryCertificate.paidHistoryCoverage.{u_1, u_2} H ι inst_1 m b δ)))
+                (@LE.le.{0} Real Real.instLE
+                  (@MeasureTheory.Measure.real.{max u_1 u_2}
+                    (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                    (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                      (@MeasurableSpace.pi.{0, u_2} Nat
+                        (fun a =>
+                          Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                        fun a =>
+                        @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                    (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                      (@MeasurableSpace.pi.{0, u_2} Nat
+                        (fun a =>
+                          Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                        fun a =>
+                        @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                      ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                    (@RandNLA.HistoryCertificate.paidHistoryJointHarm.{u_1, u_2} H ι inst_1 m b δ))
+                  (@MeasureTheory.integral.{u_1, 0} H Real Real.normedAddCommGroup
+                    (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                      (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                      (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                    inst ν fun h => δ h)))
+              (@Filter.Eventually.{max u_1 u_2} (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                (fun p =>
+                  And
+                    (@LE.le.{0} Real Real.instLE
+                      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                        (δ (@Prod.fst.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) p)))
+                      (@MeasureTheory.condExp.{max u_2 u_1, 0}
+                        (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real
+                        (@RandNLA.HistoryCertificate.historySigma.{u_1, u_2} H
+                          (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst)
+                        (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                          (@MeasurableSpace.pi.{0, u_2} Nat
+                            (fun a =>
+                              Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                                (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                            fun a =>
+                            @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                        Real.normedAddCommGroup
+                        (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                          (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                        (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                          (@MeasurableSpace.pi.{0, u_2} Nat
+                            (fun a =>
+                              Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                                (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                            fun a =>
+                            @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                          ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                        (@Set.indicator.{max u_1 u_2, 0}
+                          (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real Real.instZero
+                          (@RandNLA.HistoryCertificate.paidHistoryCoverage.{u_1, u_2} H ι inst_1 m b δ) fun x =>
+                          @OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                        p))
+                    (@LE.le.{0} Real Real.instLE
+                      (@MeasureTheory.condExp.{max u_2 u_1, 0}
+                        (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real
+                        (@RandNLA.HistoryCertificate.historySigma.{u_1, u_2} H
+                          (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst)
+                        (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                          (@MeasurableSpace.pi.{0, u_2} Nat
+                            (fun a =>
+                              Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                                (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                            fun a =>
+                            @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                        Real.normedAddCommGroup
+                        (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                          (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                        (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                          (@MeasurableSpace.pi.{0, u_2} Nat
+                            (fun a =>
+                              Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                                (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                            fun a =>
+                            @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                              (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                          ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                        (@Set.indicator.{max u_1 u_2, 0}
+                          (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real Real.instZero
+                          (@RandNLA.HistoryCertificate.paidHistoryJointHarm.{u_1, u_2} H ι inst_1 m b δ) fun x =>
+                          @OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                        p)
+                      (δ (@Prod.fst.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) p))))
+                (@MeasureTheory.ae.{max u_1 u_2, max u_1 u_2}
+                  (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                  (@MeasureTheory.Measure.{max u_2 u_1}
+                    (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                    (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                      (@MeasurableSpace.pi.{0, u_2} Nat
+                        (fun a =>
+                          Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                        fun a =>
+                        @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))))
+                  (@MeasureTheory.Measure.instFunLike.{max u_1 u_2}
+                    (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                    (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                      (@MeasurableSpace.pi.{0, u_2} Nat
+                        (fun a =>
+                          Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                        fun a =>
+                        @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                          (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))))
+                  ⋯
+                  (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                    (@MeasurableSpace.pi.{0, u_2} Nat
+                      (fun a =>
+                        Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                      fun a =>
+                      @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                    ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))))
+
+@RandNLA.HistoryCertificate.original_history_fixed_confidence.{u_1,
+    u_2} : ∀ {H : Type u_1} {ι : Type u_2} [inst : MeasurableSpace.{u_1} H] [inst_1 : Fintype.{u_2} ι]
+  [DecidableEq.{u_2 + 1} ι] {ν : @MeasureTheory.Measure.{u_1} H inst}
+  [@MeasureTheory.IsProbabilityMeasure.{u_1} H inst ν] (m : H → @RandNLA.MatrixCertificate.FrozenModel.{u_2} ι inst_1)
+  (b : H → RandNLA.OriginalComparison) (δ : Real),
+  @RandNLA.HistoryCertificate.ModelHistoryMeasurable.{u_1, u_2} H ι inst inst_1 m →
+    @RandNLA.HistoryCertificate.OriginalHistoryMeasurable.{u_1} H inst b →
+      @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) δ →
+        @LT.lt.{0} Real Real.instLT δ (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) →
+          And
+            (And
+              (@LE.le.{0} Real Real.instLE
+                (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) δ)
+                (@MeasureTheory.Measure.real.{max u_1 u_2}
+                  (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                  (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                    (@MeasurableSpace.pi.{0, u_2} Nat
+                      (fun a =>
+                        Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                      fun a =>
+                      @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                  (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                    (@MeasurableSpace.pi.{0, u_2} Nat
+                      (fun a =>
+                        Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                      fun a =>
+                      @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                    ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                  (@RandNLA.HistoryCertificate.originalHistoryCoverage.{u_1, u_2} H ι inst_1 m b fun x => δ)))
+              (@LE.le.{0} Real Real.instLE
+                (@MeasureTheory.Measure.real.{max u_1 u_2}
+                  (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                  (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                    (@MeasurableSpace.pi.{0, u_2} Nat
+                      (fun a =>
+                        Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                      fun a =>
+                      @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                  (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                    (@MeasurableSpace.pi.{0, u_2} Nat
+                      (fun a =>
+                        Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                      fun a =>
+                      @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                    ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                  (@RandNLA.HistoryCertificate.originalHistoryJointHarm.{u_1, u_2} H ι inst_1 m b fun x => δ))
+                δ))
+            (@Filter.Eventually.{max u_1 u_2} (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+              (fun p =>
+                And
+                  (@LE.le.{0} Real Real.instLE
+                    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) δ)
+                    (@MeasureTheory.condExp.{max u_2 u_1, 0}
+                      (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real
+                      (@RandNLA.HistoryCertificate.historySigma.{u_1, u_2} H
+                        (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst)
+                      (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                        (@MeasurableSpace.pi.{0, u_2} Nat
+                          (fun a =>
+                            Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                          fun a =>
+                          @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                      Real.normedAddCommGroup
+                      (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                        (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                      (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                        (@MeasurableSpace.pi.{0, u_2} Nat
+                          (fun a =>
+                            Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                          fun a =>
+                          @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                        ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                      (@Set.indicator.{max u_1 u_2, 0}
+                        (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real Real.instZero
+                        (@RandNLA.HistoryCertificate.originalHistoryCoverage.{u_1, u_2} H ι inst_1 m b fun x => δ)
+                        fun x => @OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                      p))
+                  (@LE.le.{0} Real Real.instLE
+                    (@MeasureTheory.condExp.{max u_2 u_1, 0}
+                      (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real
+                      (@RandNLA.HistoryCertificate.historySigma.{u_1, u_2} H
+                        (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst)
+                      (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                        (@MeasurableSpace.pi.{0, u_2} Nat
+                          (fun a =>
+                            Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                          fun a =>
+                          @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                      Real.normedAddCommGroup
+                      (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                        (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                      (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                        (@MeasurableSpace.pi.{0, u_2} Nat
+                          (fun a =>
+                            Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                          fun a =>
+                          @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                        ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                      (@Set.indicator.{max u_1 u_2, 0}
+                        (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real Real.instZero
+                        (@RandNLA.HistoryCertificate.originalHistoryJointHarm.{u_1, u_2} H ι inst_1 m b fun x => δ)
+                        fun x => @OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                      p)
+                    δ))
+              (@MeasureTheory.ae.{max u_1 u_2, max u_1 u_2}
+                (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                (@MeasureTheory.Measure.{max u_2 u_1}
+                  (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                  (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                    (@MeasurableSpace.pi.{0, u_2} Nat
+                      (fun a =>
+                        Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                      fun a =>
+                      @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))))
+                (@MeasureTheory.Measure.instFunLike.{max u_1 u_2}
+                  (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                  (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                    (@MeasurableSpace.pi.{0, u_2} Nat
+                      (fun a =>
+                        Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                      fun a =>
+                      @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))))
+                ⋯
+                (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                  (@MeasurableSpace.pi.{0, u_2} Nat
+                    (fun a =>
+                      Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                    fun a =>
+                    @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                      (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                      (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                      (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                  ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))))
+
+@RandNLA.HistoryCertificate.paid_history_fixed_confidence.{u_1,
+    u_2} : ∀ {H : Type u_1} {ι : Type u_2} [inst : MeasurableSpace.{u_1} H] [inst_1 : Fintype.{u_2} ι]
+  [DecidableEq.{u_2 + 1} ι] {ν : @MeasureTheory.Measure.{u_1} H inst}
+  [@MeasureTheory.IsProbabilityMeasure.{u_1} H inst ν] (m : H → @RandNLA.MatrixCertificate.FrozenModel.{u_2} ι inst_1)
+  (b : H → RandNLA.PaidComparison) (δ : Real),
+  @RandNLA.HistoryCertificate.ModelHistoryMeasurable.{u_1, u_2} H ι inst inst_1 m →
+    @RandNLA.HistoryCertificate.PaidHistoryMeasurable.{u_1} H inst b →
+      @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) δ →
+        @LT.lt.{0} Real Real.instLT δ (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) →
+          And
+            (And
+              (@LE.le.{0} Real Real.instLE
+                (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) δ)
+                (@MeasureTheory.Measure.real.{max u_1 u_2}
+                  (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                  (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                    (@MeasurableSpace.pi.{0, u_2} Nat
+                      (fun a =>
+                        Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                      fun a =>
+                      @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                  (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                    (@MeasurableSpace.pi.{0, u_2} Nat
+                      (fun a =>
+                        Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                      fun a =>
+                      @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                    ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                  (@RandNLA.HistoryCertificate.paidHistoryCoverage.{u_1, u_2} H ι inst_1 m b fun x => δ)))
+              (@LE.le.{0} Real Real.instLE
+                (@MeasureTheory.Measure.real.{max u_1 u_2}
+                  (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                  (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                    (@MeasurableSpace.pi.{0, u_2} Nat
+                      (fun a =>
+                        Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                      fun a =>
+                      @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                  (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                    (@MeasurableSpace.pi.{0, u_2} Nat
+                      (fun a =>
+                        Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                      fun a =>
+                      @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                    ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                  (@RandNLA.HistoryCertificate.paidHistoryJointHarm.{u_1, u_2} H ι inst_1 m b fun x => δ))
+                δ))
+            (@Filter.Eventually.{max u_1 u_2} (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+              (fun p =>
+                And
+                  (@LE.le.{0} Real Real.instLE
+                    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) δ)
+                    (@MeasureTheory.condExp.{max u_2 u_1, 0}
+                      (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real
+                      (@RandNLA.HistoryCertificate.historySigma.{u_1, u_2} H
+                        (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst)
+                      (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                        (@MeasurableSpace.pi.{0, u_2} Nat
+                          (fun a =>
+                            Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                          fun a =>
+                          @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                      Real.normedAddCommGroup
+                      (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                        (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                      (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                        (@MeasurableSpace.pi.{0, u_2} Nat
+                          (fun a =>
+                            Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                          fun a =>
+                          @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                        ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                      (@Set.indicator.{max u_1 u_2, 0}
+                        (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real Real.instZero
+                        (@RandNLA.HistoryCertificate.paidHistoryCoverage.{u_1, u_2} H ι inst_1 m b fun x => δ) fun x =>
+                        @OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                      p))
+                  (@LE.le.{0} Real Real.instLE
+                    (@MeasureTheory.condExp.{max u_2 u_1, 0}
+                      (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real
+                      (@RandNLA.HistoryCertificate.historySigma.{u_1, u_2} H
+                        (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst)
+                      (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                        (@MeasurableSpace.pi.{0, u_2} Nat
+                          (fun a =>
+                            Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                          fun a =>
+                          @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+                      Real.normedAddCommGroup
+                      (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                        (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                      (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                        (@MeasurableSpace.pi.{0, u_2} Nat
+                          (fun a =>
+                            Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                              (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                          fun a =>
+                          @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                            (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                        ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))
+                      (@Set.indicator.{max u_1 u_2, 0}
+                        (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι)) Real Real.instZero
+                        (@RandNLA.HistoryCertificate.paidHistoryJointHarm.{u_1, u_2} H ι inst_1 m b fun x => δ) fun x =>
+                        @OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                      p)
+                    δ))
+              (@MeasureTheory.ae.{max u_1 u_2, max u_1 u_2}
+                (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                (@MeasureTheory.Measure.{max u_2 u_1}
+                  (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                  (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                    (@MeasurableSpace.pi.{0, u_2} Nat
+                      (fun a =>
+                        Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                      fun a =>
+                      @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))))
+                (@MeasureTheory.Measure.instFunLike.{max u_1 u_2}
+                  (Prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι))
+                  (@Prod.instMeasurableSpace.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                    (@MeasurableSpace.pi.{0, u_2} Nat
+                      (fun a =>
+                        Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                          (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                      fun a =>
+                      @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                        (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))))
+                ⋯
+                (@MeasureTheory.Measure.prod.{u_1, u_2} H (RandNLA.HistoryCertificate.PairStream.{u_2} ι) inst
+                  (@MeasurableSpace.pi.{0, u_2} Nat
+                    (fun a =>
+                      Prod.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                        (RandNLA.RademacherModel.SignCube.{u_2} ι))
+                    fun a =>
+                    @Prod.instMeasurableSpace.{u_2, u_2} (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                      (RandNLA.RademacherModel.SignCube.{u_2} ι)
+                      (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                      (@MeasurableSpace.pi.{u_2, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+                  ν (@RandNLA.HistoryCertificate.streamLaw.{u_2} ι inst_1))))
+
+@RandNLA.HistoryCertificate.original_procedure_certificate.{u_1, u_2,
+    u_3} : ∀ {α : Type u_1} {H : Type u_2} {ι : Type u_3} [inst : MeasurableSpace.{u_1} α]
+  [inst_1 : MeasurableSpace.{u_2} H] [inst_2 : Fintype.{u_3} ι] [DecidableEq.{u_3 + 1} ι]
+  {P : @MeasureTheory.Measure.{u_1} α inst} [@MeasureTheory.IsProbabilityMeasure.{u_1} α inst P] (X : α → H)
+  (Y : α → RandNLA.HistoryCertificate.PairStream.{u_3} ι),
+  @Measurable.{u_1, u_2} α H inst inst_1 X →
+    @Measurable.{u_1, u_3} α (RandNLA.HistoryCertificate.PairStream.{u_3} ι) inst
+        (@MeasurableSpace.pi.{0, u_3} Nat
+          (fun a =>
+            Prod.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι) (RandNLA.RademacherModel.SignCube.{u_3} ι))
+          fun a =>
+          @Prod.instMeasurableSpace.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι)
+            (RandNLA.RademacherModel.SignCube.{u_3} ι)
+            (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+            (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+        Y →
+      @ProbabilityTheory.IndepFun.{u_1, u_2, u_3} α H (RandNLA.HistoryCertificate.PairStream.{u_3} ι) inst inst_1
+          (@MeasurableSpace.pi.{0, u_3} Nat
+            (fun a =>
+              Prod.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι) (RandNLA.RademacherModel.SignCube.{u_3} ι))
+            fun a =>
+            @Prod.instMeasurableSpace.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι)
+              (RandNLA.RademacherModel.SignCube.{u_3} ι)
+              (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+              (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+          X Y P →
+        @Eq.{u_3 + 1}
+            (@MeasureTheory.Measure.{u_3} (RandNLA.HistoryCertificate.PairStream.{u_3} ι)
+              (@MeasurableSpace.pi.{0, u_3} Nat
+                (fun a =>
+                  Prod.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι) (RandNLA.RademacherModel.SignCube.{u_3} ι))
+                fun a =>
+                @Prod.instMeasurableSpace.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι)
+                  (RandNLA.RademacherModel.SignCube.{u_3} ι)
+                  (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                  (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+            (@MeasureTheory.Measure.map.{u_1, u_3} α (RandNLA.HistoryCertificate.PairStream.{u_3} ι) inst
+              (@MeasurableSpace.pi.{0, u_3} Nat
+                (fun a =>
+                  Prod.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι) (RandNLA.RademacherModel.SignCube.{u_3} ι))
+                fun a =>
+                @Prod.instMeasurableSpace.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι)
+                  (RandNLA.RademacherModel.SignCube.{u_3} ι)
+                  (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                  (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+              Y P)
+            (@RandNLA.HistoryCertificate.streamLaw.{u_3} ι inst_2) →
+          ∀ (m : H → @RandNLA.MatrixCertificate.FrozenModel.{u_3} ι inst_2) (b : H → RandNLA.OriginalComparison)
+            (δ : H → Real),
+            @RandNLA.HistoryCertificate.ModelHistoryMeasurable.{u_2, u_3} H ι inst_1 inst_2 m →
+              @RandNLA.HistoryCertificate.OriginalHistoryMeasurable.{u_2} H inst_1 b →
+                @Measurable.{u_2, 0} H Real inst_1 Real.measurableSpace δ →
+                  (∀ (h : H),
+                      @LT.lt.{0} Real Real.instLT
+                        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (δ h)) →
+                    (∀ (h : H),
+                        @LT.lt.{0} Real Real.instLT (δ h)
+                          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))) →
+                      And
+                        (And
+                          (@LE.le.{0} Real Real.instLE
+                            (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                              (@MeasureTheory.integral.{u_2, 0} H Real Real.normedAddCommGroup
+                                (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                                  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                                  (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                                inst_1 (@MeasureTheory.Measure.map.{u_1, u_2} α H inst inst_1 X P) fun h => δ h))
+                            (@MeasureTheory.Measure.real.{u_1} α inst P
+                              (@Set.preimage.{u_1, max u_3 u_2} α
+                                (Prod.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι))
+                                (fun a =>
+                                  @Prod.mk.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι) (X a) (Y a))
+                                (@RandNLA.HistoryCertificate.originalHistoryCoverage.{u_2, u_3} H ι inst_2 m b δ))))
+                          (@LE.le.{0} Real Real.instLE
+                            (@MeasureTheory.Measure.real.{u_1} α inst P
+                              (@Set.preimage.{u_1, max u_3 u_2} α
+                                (Prod.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι))
+                                (fun a =>
+                                  @Prod.mk.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι) (X a) (Y a))
+                                (@RandNLA.HistoryCertificate.originalHistoryJointHarm.{u_2, u_3} H ι inst_2 m b δ)))
+                            (@MeasureTheory.integral.{u_2, 0} H Real Real.normedAddCommGroup
+                              (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                                (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                                (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                              inst_1 (@MeasureTheory.Measure.map.{u_1, u_2} α H inst inst_1 X P) fun h => δ h)))
+                        (@Filter.Eventually.{u_1} α
+                          (fun a =>
+                            And
+                              (@LE.le.{0} Real Real.instLE
+                                (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                                  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) (δ (X a)))
+                                (@MeasureTheory.condExp.{u_1, 0} α Real
+                                  (@MeasurableSpace.comap.{u_1, u_2} α H X
+                                    (@inferInstance.{u_2 + 1} (MeasurableSpace.{u_2} H) inst_1))
+                                  inst Real.normedAddCommGroup
+                                  (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                                    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                                    (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                                  P
+                                  (fun z =>
+                                    @Set.indicator.{max u_2 u_3, 0}
+                                      (Prod.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι)) Real
+                                      Real.instZero
+                                      (@RandNLA.HistoryCertificate.originalHistoryCoverage.{u_2, u_3} H ι inst_2 m b δ)
+                                      (fun x => @OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                                      (@Prod.mk.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι) (X z)
+                                        (Y z)))
+                                  a))
+                              (@LE.le.{0} Real Real.instLE
+                                (@MeasureTheory.condExp.{u_1, 0} α Real
+                                  (@MeasurableSpace.comap.{u_1, u_2} α H X
+                                    (@inferInstance.{u_2 + 1} (MeasurableSpace.{u_2} H) inst_1))
+                                  inst Real.normedAddCommGroup
+                                  (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                                    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                                    (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                                  P
+                                  (fun z =>
+                                    @Set.indicator.{max u_2 u_3, 0}
+                                      (Prod.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι)) Real
+                                      Real.instZero
+                                      (@RandNLA.HistoryCertificate.originalHistoryJointHarm.{u_2, u_3} H ι inst_2 m b δ)
+                                      (fun x => @OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                                      (@Prod.mk.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι) (X z)
+                                        (Y z)))
+                                  a)
+                                (δ (X a))))
+                          (@MeasureTheory.ae.{u_1, u_1} α (@MeasureTheory.Measure.{u_1} α inst)
+                            (@MeasureTheory.Measure.instFunLike.{u_1} α inst) ⋯ P))
+
+@RandNLA.HistoryCertificate.paid_procedure_certificate.{u_1, u_2,
+    u_3} : ∀ {α : Type u_1} {H : Type u_2} {ι : Type u_3} [inst : MeasurableSpace.{u_1} α]
+  [inst_1 : MeasurableSpace.{u_2} H] [inst_2 : Fintype.{u_3} ι] [DecidableEq.{u_3 + 1} ι]
+  {P : @MeasureTheory.Measure.{u_1} α inst} [@MeasureTheory.IsProbabilityMeasure.{u_1} α inst P] (X : α → H)
+  (Y : α → RandNLA.HistoryCertificate.PairStream.{u_3} ι),
+  @Measurable.{u_1, u_2} α H inst inst_1 X →
+    @Measurable.{u_1, u_3} α (RandNLA.HistoryCertificate.PairStream.{u_3} ι) inst
+        (@MeasurableSpace.pi.{0, u_3} Nat
+          (fun a =>
+            Prod.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι) (RandNLA.RademacherModel.SignCube.{u_3} ι))
+          fun a =>
+          @Prod.instMeasurableSpace.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι)
+            (RandNLA.RademacherModel.SignCube.{u_3} ι)
+            (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+            (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+        Y →
+      @ProbabilityTheory.IndepFun.{u_1, u_2, u_3} α H (RandNLA.HistoryCertificate.PairStream.{u_3} ι) inst inst_1
+          (@MeasurableSpace.pi.{0, u_3} Nat
+            (fun a =>
+              Prod.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι) (RandNLA.RademacherModel.SignCube.{u_3} ι))
+            fun a =>
+            @Prod.instMeasurableSpace.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι)
+              (RandNLA.RademacherModel.SignCube.{u_3} ι)
+              (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+              (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+          X Y P →
+        @Eq.{u_3 + 1}
+            (@MeasureTheory.Measure.{u_3} (RandNLA.HistoryCertificate.PairStream.{u_3} ι)
+              (@MeasurableSpace.pi.{0, u_3} Nat
+                (fun a =>
+                  Prod.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι) (RandNLA.RademacherModel.SignCube.{u_3} ι))
+                fun a =>
+                @Prod.instMeasurableSpace.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι)
+                  (RandNLA.RademacherModel.SignCube.{u_3} ι)
+                  (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                  (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)))
+            (@MeasureTheory.Measure.map.{u_1, u_3} α (RandNLA.HistoryCertificate.PairStream.{u_3} ι) inst
+              (@MeasurableSpace.pi.{0, u_3} Nat
+                (fun a =>
+                  Prod.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι) (RandNLA.RademacherModel.SignCube.{u_3} ι))
+                fun a =>
+                @Prod.instMeasurableSpace.{u_3, u_3} (RandNLA.RademacherModel.SignCube.{u_3} ι)
+                  (RandNLA.RademacherModel.SignCube.{u_3} ι)
+                  (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                  (@MeasurableSpace.pi.{u_3, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+              Y P)
+            (@RandNLA.HistoryCertificate.streamLaw.{u_3} ι inst_2) →
+          ∀ (m : H → @RandNLA.MatrixCertificate.FrozenModel.{u_3} ι inst_2) (b : H → RandNLA.PaidComparison)
+            (δ : H → Real),
+            @RandNLA.HistoryCertificate.ModelHistoryMeasurable.{u_2, u_3} H ι inst_1 inst_2 m →
+              @RandNLA.HistoryCertificate.PaidHistoryMeasurable.{u_2} H inst_1 b →
+                @Measurable.{u_2, 0} H Real inst_1 Real.measurableSpace δ →
+                  (∀ (h : H),
+                      @LT.lt.{0} Real Real.instLT
+                        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (δ h)) →
+                    (∀ (h : H),
+                        @LT.lt.{0} Real Real.instLT (δ h)
+                          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))) →
+                      And
+                        (And
+                          (@LE.le.{0} Real Real.instLE
+                            (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                              (@MeasureTheory.integral.{u_2, 0} H Real Real.normedAddCommGroup
+                                (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                                  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                                  (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                                inst_1 (@MeasureTheory.Measure.map.{u_1, u_2} α H inst inst_1 X P) fun h => δ h))
+                            (@MeasureTheory.Measure.real.{u_1} α inst P
+                              (@Set.preimage.{u_1, max u_3 u_2} α
+                                (Prod.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι))
+                                (fun a =>
+                                  @Prod.mk.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι) (X a) (Y a))
+                                (@RandNLA.HistoryCertificate.paidHistoryCoverage.{u_2, u_3} H ι inst_2 m b δ))))
+                          (@LE.le.{0} Real Real.instLE
+                            (@MeasureTheory.Measure.real.{u_1} α inst P
+                              (@Set.preimage.{u_1, max u_3 u_2} α
+                                (Prod.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι))
+                                (fun a =>
+                                  @Prod.mk.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι) (X a) (Y a))
+                                (@RandNLA.HistoryCertificate.paidHistoryJointHarm.{u_2, u_3} H ι inst_2 m b δ)))
+                            (@MeasureTheory.integral.{u_2, 0} H Real Real.normedAddCommGroup
+                              (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                                (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                                (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                              inst_1 (@MeasureTheory.Measure.map.{u_1, u_2} α H inst inst_1 X P) fun h => δ h)))
+                        (@Filter.Eventually.{u_1} α
+                          (fun a =>
+                            And
+                              (@LE.le.{0} Real Real.instLE
+                                (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                                  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) (δ (X a)))
+                                (@MeasureTheory.condExp.{u_1, 0} α Real
+                                  (@MeasurableSpace.comap.{u_1, u_2} α H X
+                                    (@inferInstance.{u_2 + 1} (MeasurableSpace.{u_2} H) inst_1))
+                                  inst Real.normedAddCommGroup
+                                  (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                                    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                                    (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                                  P
+                                  (fun z =>
+                                    @Set.indicator.{max u_2 u_3, 0}
+                                      (Prod.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι)) Real
+                                      Real.instZero
+                                      (@RandNLA.HistoryCertificate.paidHistoryCoverage.{u_2, u_3} H ι inst_2 m b δ)
+                                      (fun x => @OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                                      (@Prod.mk.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι) (X z)
+                                        (Y z)))
+                                  a))
+                              (@LE.le.{0} Real Real.instLE
+                                (@MeasureTheory.condExp.{u_1, 0} α Real
+                                  (@MeasurableSpace.comap.{u_1, u_2} α H X
+                                    (@inferInstance.{u_2 + 1} (MeasurableSpace.{u_2} H) inst_1))
+                                  inst Real.normedAddCommGroup
+                                  (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+                                    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+                                    (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+                                  P
+                                  (fun z =>
+                                    @Set.indicator.{max u_2 u_3, 0}
+                                      (Prod.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι)) Real
+                                      Real.instZero
+                                      (@RandNLA.HistoryCertificate.paidHistoryJointHarm.{u_2, u_3} H ι inst_2 m b δ)
+                                      (fun x => @OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                                      (@Prod.mk.{u_2, u_3} H (RandNLA.HistoryCertificate.PairStream.{u_3} ι) (X z)
+                                        (Y z)))
+                                  a)
+                                (δ (X a))))
+                          (@MeasureTheory.ae.{u_1, u_1} α (@MeasureTheory.Measure.{u_1} α inst)
+                            (@MeasureTheory.Measure.instFunLike.{u_1} α inst) ⋯ P))

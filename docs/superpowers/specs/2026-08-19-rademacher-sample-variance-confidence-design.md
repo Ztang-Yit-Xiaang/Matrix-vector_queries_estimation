@@ -2,6 +2,8 @@
 
 **Status:** frozen design for implementation on 2026-08-19.
 
+> Interpretation correction, October 14, 2026: the frozen design below is retained as history. Its statements that a radius above one prevents a multiplicative variance lower bound reverse the direction; the obstruction is the finite candidate variance upper bound through division by $1-\varepsilon$. The baseline lower bound $S_0^2/(1+\varepsilon)$ remains valid. Use actual $K=\mu_4/\sigma^4$ in the exact sample-variance identity and invoke known moment inequalities only for the specified numerical certificate. See [the corrected proof note](../../proof_rademacher_sample_variance_confidence.md).
+
 ## 1. Purpose and research boundary
 
 Phase 1C develops a scale-free finite-sample certificate for ordinary sample variance, the only Phase 1A estimator that passed its preregistered empirical gates, for one fixed and preconstructed candidate--baseline pair.

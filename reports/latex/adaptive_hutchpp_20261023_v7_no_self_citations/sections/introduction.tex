@@ -1,0 +1,71 @@
+\section{Introduction}\label{sec:introduction}
+We estimate the trace of a matrix available through matrix--vector products.
+Hutch++ uses some queries to construct and evaluate a low-rank subspace, then
+uses fresh vectors to estimate the remaining trace. Under a fixed query
+budget, a larger subspace leaves fewer final observations. Its benefit depends
+on how much residual variance it removes.
+
+The original Hutch++ method and its improved query complexity are due to
+Meyer et al.~\cite{meyer2021}; adaptive allocation also has prior
+art~\cite{persson2022}. This project studies the allocation trade-off and a
+further cost: checking whether a proposed change improves accuracy consumes
+queries from the same budget. Even when a check rejects the change, those
+queries cannot be recovered.
+
+\subsection{The comparison and its three questions}
+For the baseline action $0$ and candidate action $a$, let $\sigma_x^2$ denote
+the variance of one coordinate-Rademacher residual observation and $\ell_x$
+the number of independent final observations. Their conditional final MSEs
+are $\mathcal R_x=\sigma_x^2/\ell_x$. We compare
+\[
+\Delta=\mathcal R_a-\mathcal R_0
+=\frac{\sigma_a^2}{\ell_a}-\frac{\sigma_0^2}{\ell_0}.
+\]
+The original unchecked baseline has $\ell_0=m-c_0>0$, where $m$ is the total
+budget and $c_0$ its construction cost. After committed construction cost
+$c_{\rm pre}$ and $s$ checking queries, the candidate has
+$\ell_a=m-c_{\rm pre}-s>0$. Rejection returns to the baseline basis with
+this same reduced paid count. These risks average over independent final
+estimation; $\Delta$ is not an individual run's squared error.
+
+Three questions must be answered separately:
+\begin{enumerate}
+\item \textbf{Coverage.} With what probability does an observable bound
+$U$ satisfy $\Delta\le U$?
+\item \textbf{Detection.} How often does a beneficial candidate yield $U<0$?
+\item \textbf{Complete-policy MSE.} Do the accepted improvements repay
+construction and checking costs, including on rejected trials?
+\end{enumerate}
+Coverage alone does not establish frequent acceptance or a lower policy MSE.
+
+\subsection{Mathematical results and numerical evidence}
+Section~\ref{sec:mathematical-chain} gives the full argument from query
+accounting to complete paid-policy MSE. The allocation and capture results
+show why accepted rank and a spectral tail do not by themselves determine
+Rademacher residual risk.
+
+Section~\ref{sec:delta-bounds} derives all-pairs risk-difference bounds and
+an observable norm certificate. A worked example shows that its main
+norm-based formula can miss even perfect residual removal. A scalar-range
+alternative succeeds there but has a severe dimension penalty; the example
+is not an impossibility result for all bounds.
+
+Section~\ref{sec:negative-u} gives a candidate-sensitive bound with
+fixed-model coverage of at least $95.3489\%$ under a 16-check calibration.
+In a separate perfect-removal example, strict acceptance has probability
+$1-2^{-15}$ and the complete policy's MSE is $79/2293760$ of the original
+baseline's MSE. A restrictive positive-residual class also has proved
+acceptance and paid-MSE bounds. These results require strong residual
+removal. Moderate-improvement detection, general random-history extensions
+and practical affordability remain open.
+
+The numerical evidence concerns fixed allocations, rare capture failures
+and heuristic checking. It includes both gains and failures, with each
+comparison's budget, population and risk summary stated explicitly. These
+experiments did not evaluate the new bound. The offline continuation
+(Sections~\ref{sec:offline}--\ref{sec:integrated-discussion}) finds that a
+quarter-budget cap works on a restricted power-law grid but can fail at
+smaller spectral floors. It identifies useful allocations when risk curves
+are available, without providing a free online selection rule. Related
+allocation methods and possible tighter bounds are discussed in
+Section~\ref{sec:related-work}.

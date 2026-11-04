@@ -1,0 +1,157 @@
+{
+  "edition": "v5 average-case report companion",
+  "date": "2026-10-22",
+  "scope": "Preserved existing source and receipts; no analysis script executed and no Lean build run for this report revision.",
+  "package_source_files": 9,
+  "actual_lean_source_files": 1,
+  "primary_csv_files": 2,
+  "copied_artifact_count": 12,
+  "existing_lean_receipt": {
+    "status": "PASS",
+    "checker_exit_code": 0,
+    "declarations_checked": 21,
+    "principal_theorems": 7,
+    "source_sha256": "8c14d9f5a45fd2f1f9f73df6e3a53413e85d6b0501a23518e1b8d188884557d5",
+    "actual_source_matches_saved_snapshot": true,
+    "nonstandard_axioms": [],
+    "rechecked_in_report_revision": false
+  },
+  "files": [
+    {
+      "original_source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/allocation_average_case_20261022_v1/FIDELITY.md",
+      "original_workspace_relative_path": "results/allocation_average_case_20261022_v1/FIDELITY.md",
+      "copied_path": "evidence/allocation_average_case_20261022_v1/FIDELITY.md",
+      "bytes": 2563,
+      "sha256": "0a53f95a078c5613fa3e2b635b0d617dda673b1a3a6c06b2d0f2c9ed2e948385",
+      "byte_identical": true
+    },
+    {
+      "original_source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/allocation_average_case_20261022_v1/LEAN_CHECK.json",
+      "original_workspace_relative_path": "results/allocation_average_case_20261022_v1/LEAN_CHECK.json",
+      "copied_path": "evidence/allocation_average_case_20261022_v1/LEAN_CHECK.json",
+      "bytes": 10745,
+      "sha256": "0f7e7dcdc2db47b6b89652e9cac31f8f0e7eb9c442058bb04355d9ffaa7cdeac",
+      "byte_identical": true
+    },
+    {
+      "original_source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/allocation_average_case_20261022_v1/LEAN_CHECK.stderr",
+      "original_workspace_relative_path": "results/allocation_average_case_20261022_v1/LEAN_CHECK.stderr",
+      "copied_path": "evidence/allocation_average_case_20261022_v1/LEAN_CHECK.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "original_source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/allocation_average_case_20261022_v1/OUTCOME.md",
+      "original_workspace_relative_path": "results/allocation_average_case_20261022_v1/OUTCOME.md",
+      "copied_path": "evidence/allocation_average_case_20261022_v1/OUTCOME.md",
+      "bytes": 9374,
+      "sha256": "f8a874353ecf3ce04feac00fcd5b8bb563db18609a330c4960d5896c1e55b2d4",
+      "byte_identical": true
+    },
+    {
+      "original_source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/allocation_average_case_20261022_v1/README.md",
+      "original_workspace_relative_path": "results/allocation_average_case_20261022_v1/README.md",
+      "copied_path": "evidence/allocation_average_case_20261022_v1/README.md",
+      "bytes": 1132,
+      "sha256": "0e4676192582223572e38e5db02a5ea63d4c8ad1a7f245b6fa113b5cedcd07c7",
+      "byte_identical": true
+    },
+    {
+      "original_source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/allocation_average_case_20261022_v1/SAVED_AVERAGE_AUDIT.json",
+      "original_workspace_relative_path": "results/allocation_average_case_20261022_v1/SAVED_AVERAGE_AUDIT.json",
+      "copied_path": "evidence/allocation_average_case_20261022_v1/SAVED_AVERAGE_AUDIT.json",
+      "bytes": 3986,
+      "sha256": "dcfa3896424ba906a85f6c77964d85924dfd57e25d798090b80265cb2152edef",
+      "byte_identical": true
+    },
+    {
+      "original_source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/allocation_average_case_20261022_v1/SOURCE_SNAPSHOT.lean",
+      "original_workspace_relative_path": "results/allocation_average_case_20261022_v1/SOURCE_SNAPSHOT.lean",
+      "copied_path": "evidence/allocation_average_case_20261022_v1/SOURCE_SNAPSHOT.lean",
+      "bytes": 5506,
+      "sha256": "8c14d9f5a45fd2f1f9f73df6e3a53413e85d6b0501a23518e1b8d188884557d5",
+      "byte_identical": true
+    },
+    {
+      "original_source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/allocation_average_case_20261022_v1/VALIDATION.json",
+      "original_workspace_relative_path": "results/allocation_average_case_20261022_v1/VALIDATION.json",
+      "copied_path": "evidence/allocation_average_case_20261022_v1/VALIDATION.json",
+      "bytes": 875,
+      "sha256": "f0603d30abc71b7d41ed098cf714f616d75845dfabf8c1e1aca9687a147bbf6b",
+      "byte_identical": true
+    },
+    {
+      "original_source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/allocation_average_case_20261022_v1/analyze_saved.py",
+      "original_workspace_relative_path": "results/allocation_average_case_20261022_v1/analyze_saved.py",
+      "copied_path": "evidence/allocation_average_case_20261022_v1/analyze_saved.py",
+      "bytes": 3323,
+      "sha256": "c043ea7bc0d668ad7b24e786d0f9d39347bdd33840cc5c43641cf6f01a150191",
+      "byte_identical": true
+    },
+    {
+      "original_source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/lean/RandNLA/AllocationAverage.lean",
+      "original_workspace_relative_path": "lean/RandNLA/AllocationAverage.lean",
+      "copied_path": "evidence/allocation_average_case_20261022_v1/AllocationAverage.lean",
+      "bytes": 5506,
+      "sha256": "8c14d9f5a45fd2f1f9f73df6e3a53413e85d6b0501a23518e1b8d188884557d5",
+      "byte_identical": true
+    },
+    {
+      "original_source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/q_finding/results_20261019_v1/main/risk_curves_by_q.csv",
+      "original_workspace_relative_path": "q_finding/results_20261019_v1/main/risk_curves_by_q.csv",
+      "copied_path": "evidence/allocation_average_case_20261022_v1/saved_sources/risk_curves_by_q.csv",
+      "bytes": 41533856,
+      "sha256": "6b1c89ebc9f93e222084142c69a557e2dc6c5e14cb0d224cd5d2d80ba2de9bc2",
+      "byte_identical": true
+    },
+    {
+      "original_source": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/allocation_fraction_sweep_20261021_v1/fraction_sweep_summary.csv",
+      "original_workspace_relative_path": "results/allocation_fraction_sweep_20261021_v1/fraction_sweep_summary.csv",
+      "copied_path": "evidence/allocation_average_case_20261022_v1/saved_sources/fraction_sweep_summary.csv",
+      "bytes": 7474,
+      "sha256": "efcbbcdf47c078506c413102fa7c0de1fc62eb17cba58b72a4e78585acacab0d",
+      "byte_identical": true
+    }
+  ],
+  "primary_csv_scope": "Exact saved decimal source values; no statistical confidence guarantee or exact matrix-risk claim. CSV arithmetic is recorded in the unchanged source receipt.",
+  "original_source_count_note": "The source package contains nine files; together with the actual Lean source this makes ten source artifacts. Two primary CSVs are copied separately.",
+  "report_crosswalk": {
+    "main": [
+      "main:average-case",
+      "main:population-objective",
+      "main:mean-specialization",
+      "main:mean-marginal",
+      "main:recorded-average",
+      "main:uniform-population"
+    ],
+    "supplement": [
+      "sec:average-allocation",
+      "thm:average-mean-minimum",
+      "prop:average-uniform-transfer",
+      "eq:average-objective",
+      "eq:average-full-rank",
+      "eq:average-drops",
+      "eq:average-adjacent-test",
+      "eq:average-risk-step",
+      "eq:average-margin-step",
+      "eq:average-left-margin",
+      "eq:average-uniform-error",
+      "eq:average-transfer"
+    ]
+  },
+  "rounding_correction": {
+    "budget": 60,
+    "raw_recorded_ratio": 1.085810081351134,
+    "percentage_excess_raw": "8.5810081351...%",
+    "four_decimal_percent": "8.5810%",
+    "original_outcome_printed_percent": "8.5811%",
+    "original_evidence_overwritten": false,
+    "scope": "rounding only; no source result changed"
+  },
+  "companion": {
+    "path": "AVERAGE_CASE_EVIDENCE.md",
+    "sha256": "f047c79ea39182edc2d021009509ee13f6be8b0fac9b5585dc002ed630f83e2f",
+    "source_words": 1242
+  }
+}

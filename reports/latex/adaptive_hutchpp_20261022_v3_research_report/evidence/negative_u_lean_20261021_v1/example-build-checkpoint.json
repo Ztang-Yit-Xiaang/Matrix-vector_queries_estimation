@@ -1,0 +1,30 @@
+{
+  "source_modules": {
+    "lean/RandNLA/NegativeUExampleLaw.lean": {
+      "sha256": "64191996704c702874dc956143808771486a4ddd90127fb30d16b24275a97e80",
+      "olean_exists": true
+    },
+    "lean/RandNLA/NegativeUExampleStatistics.lean": {
+      "sha256": "af28aae9f5d3bbc3288f1bda944dba6c0cd3e010c82c41d9f2ba3fbff2df8c30",
+      "olean_exists": true
+    },
+    "lean/RandNLA/NegativeUExample.lean": {
+      "sha256": "d68900655f4d78ace2330649fb406b226e0e520be9056117fa28652ccbaecee4",
+      "olean_exists": true
+    },
+    "lean/RandNLA/NegativeUExampleEndpoint.lean": {
+      "sha256": "774790781b5fd407eddffbd65ae2446a8b8d502407f8a3aabc1fc8ef3541898b",
+      "olean_exists": true
+    },
+    "lean/RandNLA/NegativeUExampleBridge.lean": {
+      "sha256": "63b2c379582b3cb3cd18fa04831b3589ea1020136aa01074fecafe8a0cfc86a3",
+      "olean_exists": true
+    }
+  },
+  "all_five_compile_exit": null,
+  "endpoint_build_log": "example-endpoint-build.log",
+  "bridge_build_log": "example-bridge-build.log",
+  "skill_checker": "Root is running a combined all-new-modules audit; consult its actual final log.",
+  "new_experiments": false,
+  "status": "Five modules previously compiled. New separately named nesting theorem added to NegativeUExample.lean at root request; recompile and combined skill checker pending."
+}

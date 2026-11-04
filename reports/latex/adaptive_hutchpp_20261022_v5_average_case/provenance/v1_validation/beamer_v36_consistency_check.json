@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-22",
+  "edition": "Beamer_v36_20261022",
+  "status": "PASS_SOURCE_SCOPE_READBACK",
+  "method": "Read visible-frame source, synchronized speaker/technical notes and existing exact-number/scope registers; proof package remains authoritative",
+  "inputs": [
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v36_20261022/main.tex",
+      "sha256": "dd8c3c018e3a21ecf6ad3ddad3afd78d3e5d4fec85e6c792372ac0cd9af37cea"
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v36_20261022/SPEAKER_NOTES.md",
+      "sha256": "5d16d0e8181534c9b7673d310df21891ba070b91428dfa49430b2a3f8c5c3067"
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v36_20261022/CHANGES_v36.md",
+      "sha256": "993ecaf4d4d769917918eb924b59d09db0597f6aad24b4f832967ae92ea32577"
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v36_20261022/verification/CURRENT_LEAN_SCOPE.md",
+      "sha256": "9b06b66b62359c7d9bcf43897ba13456ca1bb0064bc4a3779a7c03ee88a20fe5"
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v36_20261022/verification/NUMERICAL_CHECK_v36.json",
+      "sha256": "df5825abf06f94d3a2fac77dcfcb69638a12cdf388fda5db38e4a4d9cfdfe026"
+    }
+  ],
+  "matches": [
+    "General fixed-model coverage floor95.3489%, separately example coverage1 and detection1-2^-15",
+    "Actual3D selected-policy ratio79/2293760 and paid140/original158 kept in notes",
+    "Restrictive5D0<t<=1/100 retains detectionlower/MSEupper directions, explicit retained variance fraction1/10001",
+    "General random-history/procedure lift for newendpoint remainsopen; oldknownprior history theorem distinct",
+    "Historical120000checking repetitions and27.3%penalty are not newendpoint empirical validation",
+    "At most1/2/4/4saved newchecks versus proofallowance requiringatleast8 remains method/cohort-specific",
+    "17%descriptive test minimum versus24%earlier trainingselection remains explicit"
+  ],
+  "communication_choices": [
+    "Main slides omit exact selected-policy fractions and Lean labels for accessibility",
+    "These omissions change presentation emphasis, not the mathematical statements retained in the report and proof register"
+  ],
+  "slides_edited": false,
+  "new_compile": false,
+  "new_lean_build": false,
+  "new_stochastic_experiment": false,
+  "new_oracle_queries": 0
+}

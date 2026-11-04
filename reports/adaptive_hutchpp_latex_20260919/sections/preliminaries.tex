@@ -1,5 +1,5 @@
 % Editorially assembled from the preserved September 17 report.
-\section{Preliminaries and the estimator}\label{sec:preliminaries}
+\section{Query accounting and the estimator}\label{sec:preliminaries}
 Let $A\in\mathbb R^{d\times d}$ be fixed and real symmetric. Positive semidefiniteness is needed for the ordered positive-eigenvalue models, but not for the trace and variance identities. Let $Q\in\mathbb R^{d\times r}$ have orthonormal columns. Empty $Q$ is permitted. Define
 
 
@@ -26,10 +26,11 @@ $m$ & Total estimator query budget \\
 $S$ & Range-sketch matrix; uppercase $S$ is reserved for this object \\
 $q$ & Attempted sketch columns / products forming $AS$ \\
 $r=r_q$ & Accepted basis rank; $r\le q$, not automatically $q$ \\
-$k=r_\star$ & Dominant rank in a synthetic step model, not accepted rank \\
+$k$ & Dominant rank in a synthetic step model, not accepted rank \\
 $B$ & Stopped reusable pilot width; $B\le q$ \\
 $\ell$ & Fresh final residual-probe count \\
 $s$ & Fresh certification-probe count, separate from $\ell$ \\
+$\mathcal R_X(Q,\ell)$ & Conditional risk for basis $Q$, final count $\ell$, and final-probe law $X\in\{G,R\}$ \\
 $c_{\rm pre}$ & Actual committed candidate-construction cost \\
 $\mathcal F$ & Information fixing candidate actions before certification \\
 $\mathcal G$ & Information fixing the selected action before final estimation, including certification if used \\
@@ -81,7 +82,7 @@ Retaining a pilot of width $B$ restricts the final sketch to $q\ge B$. For neste
 \item Freeze the action and set $\ell=m-q-r$.
 \item Draw $\ell$ fresh independent isotropic probes $g_j$.
 \item Form $h_j=g_j-Q(Q^\top g_j)$, query $Ah_j$, and return
-$\tr(Q^\top AQ)+\ell^{-1}\sum_j h_j^\top Ah_j$.
+$\tr(Q^\top AQ)+\frac1\ell\sum_j h_j^\top Ah_j$.
 \end{enumerate}
 \end{algorithm}
 \begin{theorem}[Conditional unbiasedness, including sequential decisions]\label{thm:T2}
@@ -124,7 +125,7 @@ Thus the two pieces of the estimator add in conditional expectation to $\operato
 \textbf{Interpretation.} The decision may use a stopped pilot or a certification batch. It must be completed before drawing the final probes. Reusing the selection probes as final probes invalidates this proof unless an additional argument restores conditional isotropy. Independence between final probes is needed for the variance formula below, but not for the expectation calculation itself. No optional-stopping theorem is invoked.
 
 \begin{theorem}[Exact conditional Gaussian and Rademacher risk]\label{thm:T3}
-Those of Theorem~\ref{thm:T2}, with conditionally independent final probes. They are either standard Gaussian or independent coordinate Rademacher signs. Define
+Assume the conditions of Theorem~\ref{thm:T2}, with conditionally independent final probes. They are either standard Gaussian or independent coordinate Rademacher signs. Define
 
 
 \begin{equation}
@@ -136,12 +137,14 @@ The conditional mean-squared errors are exactly
 
 
 \begin{equation}
-\boxed{\mathcal R_G(Q)=\frac{2E_G(Q)}\ell,
-\qquad \mathcal R_R(Q)=\frac{2E_R(Q)}\ell.}
+\boxed{\mathcal R_G(Q,\ell)=\frac{2E_G(Q)}\ell,
+\qquad \mathcal R_R(Q,\ell)=\frac{2E_R(Q)}\ell.}
 \end{equation}
 
 
 Their expectations over basis and decision randomness equal unconditional MSE.
+The notation $\mathcal R_X(Q,\ell)$, with $X\in\{G,R\}$, makes both inputs
+explicit: changing the basis or the final-probe count can change the risk.
 
 
 \end{theorem}
@@ -161,5 +164,4 @@ For distinct unordered pairs, the corresponding products have zero cross-expecta
 
 
 \textbf{Interpretation and boundary cases.} Gaussian/Rademacher here describes the \textbf{final probes}, not the range sketch. For the same $Q$ and $\ell$, $E_R\le E_G$; different allocations or different bases cannot be compared by that inequality alone. A diagonal $H_Q$ has zero Rademacher variance even if it has positive Gaussian variance. A diagonal $A$ need not leave a diagonal $H_Q$ after randomized projection. These facts will matter in Section~\ref{sec:experiments}.
-
 

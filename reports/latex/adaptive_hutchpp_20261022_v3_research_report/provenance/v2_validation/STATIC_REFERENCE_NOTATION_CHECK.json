@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "single_register_inputs": 1,
+  "single_register_caption_count": 1,
+  "legacy_17_labels_preserved": true,
+  "missing_v1_labels": [],
+  "duplicate_labels": [],
+  "undefined_references": [],
+  "undefined_citations": [],
+  "overfull_boxes": 0,
+  "unresolved_log_warnings": [],
+  "retired_aliases_in_reader_formulas": {
+    "psi1_psi2": false,
+    "old_cap_macro": false,
+    "duplicate_J_b": false
+  },
+  "notation_contract": "Generic R,H; action/width indices when necessary; hats distinguish empirical risks/means; old symbols occur only in explicit artwork/public-signature correspondence."
+}

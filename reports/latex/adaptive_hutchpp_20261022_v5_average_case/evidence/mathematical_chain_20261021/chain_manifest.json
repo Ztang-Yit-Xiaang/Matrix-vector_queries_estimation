@@ -1,0 +1,438 @@
+{
+  "date": "2026-10-21",
+  "primary_report": {
+    "path": "deliverables/UROP_Final_Deliverables_20260924/report_v5/Final_Detailed_Report.pdf",
+    "pages": 30,
+    "sha256": "8ecddff8ab64654a4c38ada02100ca6e7dfa8a0aa2ebe996857d08a57d878d0f"
+  },
+  "workspace": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research",
+  "evidence_scope": "The requested report is primary; October19-20 studies are separately dated extensions.",
+  "claim_types": [
+    "existing informal report result",
+    "connecting mathematical derivation",
+    "finite empirical finding",
+    "Lean-checked scalar sublemma",
+    "open proof obligation"
+  ],
+  "report_results": [
+    {
+      "id": "T1",
+      "report_number": "Proposition 2.1",
+      "pdf_pages": [
+        4
+      ],
+      "report_result_dependencies": [],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/preliminaries.tex",
+      "lean_status": "arithmetic ledger checked; oracle execution refinement pending"
+    },
+    {
+      "id": "T2",
+      "report_number": "Theorem 2.2",
+      "pdf_pages": [
+        4,
+        6
+      ],
+      "report_result_dependencies": [],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/preliminaries.tex",
+      "lean_status": "trace algebra checked; conditional expectation pending"
+    },
+    {
+      "id": "T3",
+      "report_number": "Theorem 2.3",
+      "pdf_pages": [
+        6
+      ],
+      "report_result_dependencies": [
+        "T2"
+      ],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/preliminaries.tex",
+      "lean_status": "full probabilistic theorem pending"
+    },
+    {
+      "id": "T4",
+      "report_number": "Proposition 3.1",
+      "pdf_pages": [
+        7
+      ],
+      "report_result_dependencies": [
+        "T1",
+        "T3"
+      ],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/allocation.tex",
+      "lean_status": "scalar identities checked; MSE link pending"
+    },
+    {
+      "id": "ideal",
+      "report_number": "Corollary 3.2",
+      "pdf_pages": [
+        9
+      ],
+      "report_result_dependencies": [
+        "T4"
+      ],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/allocation.tex",
+      "lean_status": "ideal spectral proof pending"
+    },
+    {
+      "id": "T5",
+      "report_number": "Lemma 4.1",
+      "pdf_pages": [
+        9,
+        10
+      ],
+      "report_result_dependencies": [],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/capture.tex",
+      "lean_status": "structured energy proof pending"
+    },
+    {
+      "id": "T5b",
+      "report_number": "Lemma 4.2",
+      "pdf_pages": [
+        10
+      ],
+      "report_result_dependencies": [],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/capture.tex",
+      "lean_status": "graph and principal-angle proof pending"
+    },
+    {
+      "id": "T6",
+      "report_number": "Proposition 4.3",
+      "pdf_pages": [
+        10,
+        11
+      ],
+      "report_result_dependencies": [],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/capture.tex",
+      "lean_status": "transcript proof pending"
+    },
+    {
+      "id": "T7",
+      "report_number": "Lemma 5.1",
+      "pdf_pages": [
+        12,
+        13
+      ],
+      "report_result_dependencies": [],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/certification.tex",
+      "lean_status": "sample-variance moments pending"
+    },
+    {
+      "id": "T8",
+      "report_number": "Proposition 5.2",
+      "pdf_pages": [
+        13,
+        14
+      ],
+      "report_result_dependencies": [
+        "T7"
+      ],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/certification.tex",
+      "lean_status": "paired probability proof pending"
+    },
+    {
+      "id": "T9",
+      "report_number": "Proposition 5.3",
+      "pdf_pages": [
+        14,
+        15
+      ],
+      "report_result_dependencies": [],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/certification.tex",
+      "lean_status": "pointwise implication checked; joint event and measurable-selection layer pending"
+    },
+    {
+      "id": "T10",
+      "report_number": "Proposition 5.4",
+      "pdf_pages": [
+        15
+      ],
+      "report_result_dependencies": [
+        "T1",
+        "T3"
+      ],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/certification.tex",
+      "lean_status": "scalar ratio and thresholds checked"
+    },
+    {
+      "id": "T11",
+      "report_number": "Proposition 6.1",
+      "pdf_pages": [
+        16,
+        17
+      ],
+      "report_result_dependencies": [
+        "T7",
+        "T14"
+      ],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/confidence.tex",
+      "lean_status": "current bound15 confidence theorem pending"
+    },
+    {
+      "id": "T12",
+      "report_number": "Proposition 6.2",
+      "pdf_pages": [
+        17,
+        18
+      ],
+      "report_result_dependencies": [
+        "T7",
+        "T14"
+      ],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/confidence.tex",
+      "lean_status": "current direct Cantelli component bound pending"
+    },
+    {
+      "id": "T13",
+      "report_number": "Theorem 6.3",
+      "pdf_pages": [
+        18,
+        19
+      ],
+      "report_result_dependencies": [
+        "T3",
+        "T7",
+        "T14"
+      ],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/confidence.tex",
+      "lean_status": "scalar15-to8-to32-to64/s checked; geometry and probability pending"
+    },
+    {
+      "id": "T14",
+      "report_number": "Lemma A.1",
+      "pdf_pages": [
+        29
+      ],
+      "report_result_dependencies": [],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/technical.tex",
+      "lean_status": "exact fourth-chaos identity pending"
+    },
+    {
+      "id": "T15",
+      "report_number": "Proposition A.2",
+      "pdf_pages": [
+        29,
+        30
+      ],
+      "report_result_dependencies": [
+        "T7"
+      ],
+      "source": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/technical.tex",
+      "lean_status": "squared-radius and42/84 arithmetic checked; probabilistic and sqrt bridges pending"
+    }
+  ],
+  "one_valid_report_topological_order": [
+    "T1",
+    "T14",
+    "T2",
+    "T5",
+    "T5b",
+    "T6",
+    "T7",
+    "T9",
+    "T11",
+    "T12",
+    "T15",
+    "T3",
+    "T8",
+    "T10",
+    "T13",
+    "T4",
+    "ideal"
+  ],
+  "additional_prerequisites": [
+    "orthogonal-projector and trace algebra",
+    "conditional measurability and integrability",
+    "iid/fresh probe laws",
+    "positive denominators",
+    "finite fourth moments",
+    "spectral norm and Frobenius bridges",
+    "even-edge sign enumeration",
+    "Chebyshev/Cantelli and joint event",
+    "valid pre-checking norm envelope"
+  ],
+  "connecting_derivations": [
+    {
+      "id": "mixed_moment_covariance",
+      "status": "informal derivation audited; probability Lean proof pending",
+      "dependencies": [
+        "T7",
+        "T8"
+      ]
+    },
+    {
+      "id": "paid_policy_regret",
+      "status": "scalar algebra Lean checked; conditional probability assembly pending",
+      "dependencies": [
+        "T3",
+        "T10"
+      ]
+    },
+    {
+      "id": "floor_decomposition",
+      "status": "algebra and PSD cross-term derivation audited",
+      "dependencies": [
+        "T3"
+      ]
+    },
+    {
+      "id": "cap_transfer",
+      "status": "conditional finite-minimum argument; actual distortion bound unproved",
+      "dependencies": [
+        "T3"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "category": "report_7.1",
+      "path": "Hutch++/Matrix-vector_queries_estimation/results/risk_bridge_rank_deficient_minimizers.csv",
+      "sha256": "c039d24968bc815a93622d94b816895e42726078163c0945bd59ff9bba136547"
+    },
+    {
+      "id": "E2",
+      "category": "report_7.3",
+      "path": "Hutch++/Matrix-vector_queries_estimation/results/direct_rademacher_certification_phase1a_operating_rates.csv",
+      "sha256": "f64938db375f3d68de25026cd563fcee4166b6695aa89c2b9b8105326ca0a4bb"
+    },
+    {
+      "id": "E3",
+      "category": "report_7.4",
+      "path": "Hutch++/Matrix-vector_queries_estimation/results/direct_rademacher_certification_phase1b_budget_summary.csv",
+      "sha256": "72a06dcbc55ebe09c738888742844309e55ad2b5dc80dde28a3391026d365079"
+    },
+    {
+      "id": "E4",
+      "category": "report_7.5",
+      "path": "Hutch++/Matrix-vector_queries_estimation/results/paired_rademacher_risk_difference_phase2a_summary.csv",
+      "sha256": "0b9f5403493183486b2d76183b059fa83e0636a58d53a1dd43d3113504d636e3"
+    },
+    {
+      "id": "E5",
+      "category": "report_7.2",
+      "path": "Hutch++/Matrix-vector_queries_estimation/results/coordinate_gate_failure_audit_20260916/summary.csv",
+      "sha256": "39090cd145e469bae4fa7daf3b6715d6e206c4797d2db37c7e52e1def5f0649f"
+    },
+    {
+      "id": "E6",
+      "category": "report_7.6",
+      "path": "Hutch++/Matrix-vector_queries_estimation/results/pytorch_hessian_benchmark_summary.csv",
+      "sha256": "407b4f08ff2845811b1f8feace5b145bb48f4cc1857be8fce9f52dc2354c0685"
+    },
+    {
+      "id": "E7",
+      "category": "later_extension",
+      "path": "q_finding/results_20261019_v1/main/RESULTS_REPORT.md",
+      "sha256": "879c1848c3c2f0aa22a435d0573e26b2612312ae8b91b0b9c02d09e2573d3bba"
+    },
+    {
+      "id": "E7_rankone",
+      "category": "later_analytic_control",
+      "path": "q_finding/results_20261019_v1/ANALYTIC_RANK_ONE_CONTROL.md",
+      "sha256": "5ab02104f06a5fe380bf0cd20bf00aacd3a3f47af5bc76f36d3ec76aa79bc9da"
+    },
+    {
+      "id": "E7_v2",
+      "category": "later_extension",
+      "path": "q_finding/empirical_q_bound_investigation_20261019_v2/EMPIRICAL_Q_BOUND_REPORT.md",
+      "sha256": "5b4471b7cef83d4b106d91dc8811a028f43a3a32b0f75733da718aaf78c68825"
+    },
+    {
+      "id": "E8",
+      "category": "later_extension",
+      "path": "q_finding/power_quarter_cap_stress_20261019_v3/POWER_QUARTER_CAP_REPORT.md",
+      "sha256": "0d373f7da5f601bdca578ead1b02d3de09ba66dee758ab7f6254d5b76cc398e4"
+    },
+    {
+      "id": "E9",
+      "category": "later_extension",
+      "path": "results/spectral_floor_mechanism_20261019_v4/SPECTRAL_FLOOR_MECHANISM_REPORT.md",
+      "sha256": "c698e21df3fb978567537056a4456208c3e0b4ec4cabba2c29486da273997028"
+    },
+    {
+      "id": "E9_target",
+      "category": "future_question",
+      "path": "results/spectral_floor_mechanism_20261019_v4/NEXT_THEORETICAL_QUESTION.md",
+      "sha256": "d4eb6dbfcbc4b445ea6b315fa73b4f2c875487a90520a81a29e200c3b482d301"
+    },
+    {
+      "id": "E10",
+      "category": "later_extension",
+      "path": "results/checking_24pct_baseline_20261020_v1/RESULTS.md",
+      "sha256": "c1d785e748ecbdc78c82e0d5ef437670342abd5b4234f8b985ab87e0320b65b9"
+    }
+  ],
+  "source_hashes": [
+    {
+      "path": "deliverables/UROP_Final_Deliverables_20260924/report_v5/Final_Detailed_Report.pdf",
+      "sha256": "8ecddff8ab64654a4c38ada02100ca6e7dfa8a0aa2ebe996857d08a57d878d0f"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/allocation.tex",
+      "sha256": "4301fa609373bc12e4fc6203115c5a87ce1226bd3e863ecc12cff2ebbfe7cee1"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/capture.tex",
+      "sha256": "7eb12ec9b808556564dfcfbbcea56bb9dd4ef83f5594b1b67c068fcfa6ddd051"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/certification.tex",
+      "sha256": "6737e3b2204d134d3f6f2560edc195cd1ed9b4d911e876f7b85ea75d7cf38caa"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/confidence.tex",
+      "sha256": "aadbfd0352d075c17366c8897aedabed3e00714cbf375bfa95d5258374a7ee79"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/discussion.tex",
+      "sha256": "8deb16d6d1caa420c4ed68d0c44523d84ac119bd23d5400a7a712d75f43e3489"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/experiments.tex",
+      "sha256": "e1aea884e98787d2d979120051a713da152cf9f1e71b75845552a074f4f9db8e"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/introduction.tex",
+      "sha256": "540bdbcd5ab3c70dffba67371e8b6e3c11d148ca0dae79bc774e6769fe394a99"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/preliminaries.tex",
+      "sha256": "9a039b38e8e52afbf4c50d3d7d5364921c3332eca8f812686ed1775e4dbe2578"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/provenance.tex",
+      "sha256": "156bc3058aa69bf647f3a04e7f06d7c380ebabdd3e8702135a5f9a1a0ba88f4f"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/technical.tex",
+      "sha256": "e7fc20fcdcd5935614db0b826e530cb528f4f25d37f9c20f51ec60ea885affd4"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/SOURCE_MAP.md",
+      "sha256": "0942e14998f8675865d1978da290c2765cb8a22743c9d32f41b0a79c9e646c33"
+    }
+  ],
+  "lean_local_declarations": 28,
+  "lean_new_scalar_declarations": 8,
+  "full_report_formalization_complete": false,
+  "no_new_simulation": true,
+  "no_new_matrix_vector_queries": true,
+  "no_new_bootstrap": true,
+  "notation_alignment": {
+    "date": "2026-10-21",
+    "register": "deliverables/Mathematical_Chain_20261021/notation.tex",
+    "change_log": "deliverables/Mathematical_Chain_20261021/NOTATION_CHANGES.txt",
+    "lean_api_unchanged": true,
+    "original_report_and_evidence_unchanged": true,
+    "final_count": "ell_x",
+    "one_probe_variance": "sigma_x^2",
+    "residual_projector": "R_Q",
+    "conditional_risk": "calligraphic R_nu(A;Q,ell)",
+    "population_risk": "overline R_A,m(q)",
+    "empirical_risk": "hat R_A,m(q)",
+    "checking_probe_count": "s",
+    "disjoint_pair_count": "n_pair=s/2",
+    "scale_observation_count": "n_scale",
+    "assumption_clarifications": "Explicit probe law, event probability, positive domains, orthonormal columns and residual-spectrum indices."
+  }
+}

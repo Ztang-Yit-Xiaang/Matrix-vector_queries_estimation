@@ -1,0 +1,11 @@
+Literature and pitch audit — 2026-10-21
+
+Reviewed primary full-text allocation, cost, dependence and guarantee arguments in nine papers. Three independent readers cross-checked their assigned methods against the finished review.
+
+Applied corrections: XTrace compares expected squared-error diagnostic with MSE; the cost-error frontier assumes positive tolerance, m>2u and fixed positive slack; Nystrom++ is restricted to PSD with Gaussian laws; adaptive Nystrom criterion overhead is explicitly prior art; Cortinovis–Toni pilot fraction refers to the rank budget; Liu locators identify the arXiv full text read. Authors' comparison ranks and concentration parameters are not silently relabeled as our accepted rank or final count.
+
+The explicit original Hutch++ Algorithm3 widths define the cited quarter-sketch reference. Its Gaussian sketch is distinct from the project's coordinate-sign sketch. No exact unrounded guarantee is transferred to a rounded implementation.
+
+The assessment makes no exhaustive novelty, universal optimality or comparative-superiority claim. Proposed pitch and related-work text are prepared in the review only; the existing manuscript and presentations are preserved. Recommendations are not new experiment executions. The recent Delta bound remains distinct from useful acceptance, adaptive stopping, and net paid-policy improvement.
+
+All9 DOI registrations passed the skill verifier; primary metadata supplied the three arXiv records absent from Crossref. The initial sandbox DNS failure was resolved by a public-metadata-only network check. No packages were installed.

@@ -1,5 +1,8 @@
 # Phase 2C: Structural Priors for Paired Risk-Difference Confidence
 
+**Current-exposition notice — October 15, 2026:** The original factor 164 derivation, API semantics and numerical tables below remain historical and unchanged. The active norm-prior proof now reuses sample variance at sample size two and the existing $K\le15$ lemma: $\operatorname{Var}[(X_1-X_2)^2/2]\le8\sigma^4$, giving per-pair constant 32 and radius $8M_0^2(1/\ell_a+1/\ell_0)\sqrt{(1-\delta)/(s\delta)}$ for even $s$. The original 164 bound remains valid. Nesting, a justified supplied prior, fresh common disjoint pairs, positive paid counts, failure allocation and paid-fallback qualifications remain essential. This is not a degree-two kurtosis bound for degree-four signed pairs or a new practical-acceptance result. Current name: Yit Xiaang Ztang. See [the active structural proof](../docs/proof_structural_paired_difference_confidence.md).
+
+
 **Author:** Yit Xiang Zhang  
 **Faculty advisor:** Prof. Swati Padmanabhan  
 **Original date:** September 7, 2026  
@@ -56,7 +59,7 @@ This controls degree-two \(Z\). It does **not** establish a \(3+12\kappa^2\) kur
 
 ## 4. Theorem 18 — exact boundary for this Chebyshev route
 
-For an unbiased sample variance based on \(n\ge2\) observations and an assumed kurtosis bound \(K\ge1\),
+For conditionally iid observations with variance \(v>0\) and finite fourth central moment \(\mu_4\), define actual kurtosis \(K=\mu_4/v^2\ge1\). The unbiased sample variance based on \(n\ge2\) observations has exact relative variance \(\operatorname{Var}(S_n^2)/v^2=A_n\), where
 \[
 A_n=\frac{K-(n-3)/(n-1)}n
 =\frac{K-1}{n}+\frac2{n(n-1)}.
@@ -65,9 +68,9 @@ The radius \(\sqrt{A_n/\delta_{\rm scale}}\) is strictly below one exactly when
 \[
 \delta_{\rm scale}n(n-1)>(K-1)(n-1)+2.
 \]
-The code finds the smallest feasible integer using exact decimal arithmetic. At \(K=3,\delta_{\rm scale}=0.05\), \(n=41\) is equality and \(n_{\min}=42\), requiring \(s=84\) probes for disjoint pairs.
+The unknown variance scale cancels; evaluating the radius still needs known information about \(K\). A justified numerical upper bound can be substituted into the same expression to obtain a conservative radius. The code's historical grids use such numerical bound inputs, not measured exact kurtoses. The code finds the smallest feasible integer using exact decimal arithmetic. With the numerical input 3 and \(\delta_{\rm scale}=0.05\), \(n=41\) is equality and \(n_{\min}=42\), requiring \(s=84\) probes for disjoint pairs. For zero variance the sample variance is zero deterministically and the ratio is left undefined.
 
-| Assumed kurtosis bound \(K\) | \(\delta_{\rm scale}\) | Minimum \(n\) | Minimum \(s=2n\) |
+| Numerical upper bound substituted for \(K\) | \(\delta_{\rm scale}\) | Minimum \(n\) | Minimum \(s=2n\) |
 |---|---:|---:|---:|
 | 3 | 0.05 | 42 | 84 |
 | 3.12 | 0.05 | 44 | 88 |

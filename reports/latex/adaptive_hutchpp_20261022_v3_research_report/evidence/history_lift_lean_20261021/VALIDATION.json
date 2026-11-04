@@ -1,0 +1,518 @@
+{
+  "commands": [
+    {
+      "command": [
+        "/Users/chenyixin/.elan/bin/lake",
+        "build",
+        "RandNLA.HistoryConfidence",
+        "RandNLA.MatrixConfidence",
+        "RandNLA"
+      ],
+      "cwd": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/lean",
+      "exit_code": 0,
+      "log": "build.log"
+    },
+    {
+      "command": [
+        "/Users/chenyixin/.elan/bin/lake",
+        "env",
+        "lean",
+        "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/history_lift_lean_20261021/AxiomAudit.lean"
+      ],
+      "cwd": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/lean",
+      "exit_code": 0,
+      "log": "signatures-and-axioms.log"
+    },
+    {
+      "command": [
+        "/Users/chenyixin/.elan/bin/lake",
+        "env",
+        "lean",
+        "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/matrix_certificate_lean_20261021/AxiomAudit.lean"
+      ],
+      "cwd": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/lean",
+      "exit_code": 0,
+      "log": "matrix-axioms-regression.log"
+    },
+    {
+      "command": [
+        "/Users/chenyixin/.elan/bin/lake",
+        "env",
+        "lean",
+        "Audit.lean"
+      ],
+      "cwd": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/lean",
+      "exit_code": 0,
+      "log": "legacy-axioms-regression.log"
+    }
+  ],
+  "public_declarations_registered": 77,
+  "public_declarations_audited": 77,
+  "axioms": {
+    "RandNLA.HistoryCertificate.streamLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.measurable_prefix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.finRangeEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.prefix_measurePreserving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.prefix_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.prefix_real_preimage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.original_stream_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paid_stream_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.historySigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.history_stream_independent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.measurable_eventSection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.event_probability_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.integrable_section_probability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.event_probability_le_of_sections": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.le_event_probability_of_sections": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.event_probability_le_integral_of_sections": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.integral_le_event_probability_of_sections": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.fresh_stream_condDistrib": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.conditional_event_probability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.conditional_event_probability_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.le_conditional_event_probability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.conditional_event_probability_le_of_sections": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.le_conditional_event_probability_of_sections": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.ModelHistoryMeasurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.OriginalHistoryMeasurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.PaidHistoryMeasurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.ModelHistoryMeasurable.Ha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.ModelHistoryMeasurable.H0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.OriginalHistoryMeasurable.originalProbes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.OriginalHistoryMeasurable.candidateProbes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.PaidHistoryMeasurable.finalProbes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.measurable_history_quadraticForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.ModelHistoryMeasurable.candidateVariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.ModelHistoryMeasurable.baselineVariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.measurable_nat_dispatch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.originalHistoryAverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.originalHistoryDelta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.originalHistoryRadius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paidHistoryAverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paidHistoryDelta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paidHistoryRadius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.original_history_average_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paid_history_average_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.original_history_delta_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paid_history_delta_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.original_history_radius_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paid_history_radius_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.original_coverage_event_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paid_coverage_event_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.original_joint_harm_event_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paid_joint_harm_event_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.fresh_joint_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.fresh_joint_measurePreserving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.fresh_event_probability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.fresh_event_probability_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.fresh_event_probability_le_of_sections": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.le_fresh_event_probability_of_sections": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.fresh_condDistrib": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.fresh_conditional_event_probability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.fresh_conditional_event_probability_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.le_fresh_conditional_event_probability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.originalHistoryCoverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.originalHistoryJointHarm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paidHistoryCoverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paidHistoryJointHarm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.original_history_section_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paid_history_section_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.integrable_history_confidence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.original_history_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paid_history_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.original_history_fixed_confidence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paid_history_fixed_confidence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.original_procedure_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.paid_procedure_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.HistoryCertificate.PairStream": [],
+    "RandNLA.HistoryCertificate.prefix": [],
+    "RandNLA.HistoryCertificate.eventSection": []
+  },
+  "unexpected_axioms": {},
+  "prohibited_source_tokens": {},
+  "all_registered_declarations_audited": true,
+  "missing_audits": [],
+  "extra_audits": [],
+  "protected_files_checked": 6033,
+  "protected_files_changed": [
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v28_20261021/REVISION_VALIDATION.json",
+      "before_sha256": "8df6738188f01329851756603dd36e3043150b279a8b57d53c2947c8c846537b",
+      "after_sha256": "87f4d8d849b70c74f816f80b072034159b77ea9ccb237b9099b6271809462e7b"
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v28_20261021/SPEAKER_NOTES.md",
+      "before_sha256": "47dc94eedbde15e99f6c34931626d3af1048e3d85700883e20f9a8048116ee43",
+      "after_sha256": "709b50bcb5624090944e03a0fb039b7a18bc1ced17eb9f648469643fe1d73813"
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/output/SLIDE_CHANGELOG.md",
+      "before_sha256": "fee531b8a63ff9dd6b85cbd5716047bdbbe52c54c6b489985f5292bf839164a0",
+      "after_sha256": "164e20977bb421ba2c6ac313e322ee324c6ca87622d92b67fc7d8ac622c8e634"
+    }
+  ],
+  "all_protected_files_byte_identical": false,
+  "concurrent_presentation_changes_retained": [
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v28_20261021/REVISION_VALIDATION.json",
+      "before_sha256": "8df6738188f01329851756603dd36e3043150b279a8b57d53c2947c8c846537b",
+      "after_sha256": "87f4d8d849b70c74f816f80b072034159b77ea9ccb237b9099b6271809462e7b",
+      "origin": "Concurrent Beamer v28 opening-motivation task, recorded in UROP_TRACKER.md; no proof-task agent wrote presentation files.",
+      "disposition": "Retained without modification or rollback.",
+      "scope": "Opening speaker notes / presentation validation / changelog; separate from this Lean task."
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v28_20261021/SPEAKER_NOTES.md",
+      "before_sha256": "47dc94eedbde15e99f6c34931626d3af1048e3d85700883e20f9a8048116ee43",
+      "after_sha256": "709b50bcb5624090944e03a0fb039b7a18bc1ced17eb9f648469643fe1d73813",
+      "origin": "Concurrent Beamer v28 opening-motivation task, recorded in UROP_TRACKER.md; no proof-task agent wrote presentation files.",
+      "disposition": "Retained without modification or rollback.",
+      "scope": "Opening speaker notes / presentation validation / changelog; separate from this Lean task."
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/output/SLIDE_CHANGELOG.md",
+      "before_sha256": "fee531b8a63ff9dd6b85cbd5716047bdbbe52c54c6b489985f5292bf839164a0",
+      "after_sha256": "164e20977bb421ba2c6ac313e322ee324c6ca87622d92b67fc7d8ac622c8e634",
+      "origin": "Concurrent Beamer v28 opening-motivation task, recorded in UROP_TRACKER.md; no proof-task agent wrote presentation files.",
+      "disposition": "Retained without modification or rollback.",
+      "scope": "Opening speaker notes / presentation validation / changelog; separate from this Lean task."
+    }
+  ],
+  "unexpected_protected_changes": [],
+  "experiments_or_oracle_queries_run": false,
+  "proof_checks_passed": true,
+  "history_lift_target_complete": true,
+  "source_version_hash_checks": [
+    {
+      "key": "T13",
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261019_integrated/sections/confidence.tex",
+      "expected_sha256": "aadbfd0352d075c17366c8897aedabed3e00714cbf375bfa95d5258374a7ee79",
+      "actual_sha256": "aadbfd0352d075c17366c8897aedabed3e00714cbf375bfa95d5258374a7ee79",
+      "matches": true
+    },
+    {
+      "key": "T14",
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261019_integrated/sections/technical.tex",
+      "expected_sha256": "e7fc20fcdcd5935614db0b826e530cb528f4f25d37f9c20f51ec60ea885affd4",
+      "actual_sha256": "e7fc20fcdcd5935614db0b826e530cb528f4f25d37f9c20f51ec60ea885affd4",
+      "matches": true
+    },
+    {
+      "key": "integrated_pdf",
+      "path": "deliverables/UROP_Final_Deliverables_20261019_Integrated/Final_Detailed_Report_Integrated_20261019.pdf",
+      "expected_sha256": "bdbabd3e22085b0fa4e8c4680bc1b0c175fb27577da74fa6efa86a16901479dd",
+      "actual_sha256": "bdbabd3e22085b0fa4e8c4680bc1b0c175fb27577da74fa6efa86a16901479dd",
+      "matches": true
+    },
+    {
+      "key": "report_v5_pdf",
+      "path": "deliverables/UROP_Final_Deliverables_20260924/report_v5/Final_Detailed_Report.pdf",
+      "expected_sha256": "8ecddff8ab64654a4c38ada02100ca6e7dfa8a0aa2ebe996857d08a57d878d0f",
+      "actual_sha256": "8ecddff8ab64654a4c38ada02100ca6e7dfa8a0aa2ebe996857d08a57d878d0f",
+      "matches": true
+    },
+    {
+      "key": "separate_observable_norm_version",
+      "path": "deliverables/Delta_Upper_Bound_20261021/Delta_Upper_Bound_20261021.pdf",
+      "expected_sha256": "b64a4fcb98a438f9119c04f0d3387f9a8726a8a47bc7a277fd9abf436771fa35",
+      "actual_sha256": "b64a4fcb98a438f9119c04f0d3387f9a8726a8a47bc7a277fd9abf436771fa35",
+      "matches": true
+    }
+  ],
+  "dependency_register_acyclic": true
+}

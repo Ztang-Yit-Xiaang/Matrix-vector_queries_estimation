@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "raw_path_risk_rows": 49152,
+  "all16alternatives_have_all48matrices_and3072paths": true,
+  "all_four_risks_checked_with40digit_decimal": true,
+  "max_absolute_decimal_reconstruction_difference": 1.25e-15,
+  "all16whole_roster_ideal_ratios_above_one": true,
+  "physical_A_queries": 196608,
+  "actual_check_queries": 0,
+  "actual_final_queries": 0,
+  "policy_budget_rows_checked": 49152,
+  "all_policy_budgets": 96,
+  "config_saved_before_replay": true,
+  "script_and_config_hashes_match": true,
+  "old_q23_q32_replay_max_absolute_difference": 0,
+  "independent_testing_started": false
+}

@@ -1,0 +1,3 @@
+cohort,repetitions,accept,reject,abstain,harmful_accepts_vs_paid_fallback_offline,accepts_without_original_repayment_offline,ideal_headroom_paths_offline
+main,98304,55148,5118,38038,522,8957,1490
+negative_control,18432,0,3,18429,0,0,0

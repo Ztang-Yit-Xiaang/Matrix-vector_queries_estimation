@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "pdf_sha256": "1764a3972880fcb52c6939563080b320f7ff6980e5200d5c32915a596d3b2a8b",
+  "pages_reviewed": 76,
+  "resolution_dpi": 150,
+  "every_page_directly_viewed": true,
+  "blocking_defects_remaining": [],
+  "resolved_defects": [
+    "Unnumbered notation-register numeric links",
+    "Algorithm inside T2",
+    "Allocation schematic inside T4",
+    "Awkward heading wrap",
+    "Near-empty conclusion continuation"
+  ]
+}

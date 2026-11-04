@@ -1,0 +1,37 @@
+\begin{thebibliography}{1}
+
+\bibitem{epperly2024xtrace}
+Ethan~N. Epperly, Joel~A. Tropp, and Robert~J. Webber.
+\newblock {XTrace}: Making the most of every sample in stochastic trace estimation.
+\newblock {\em SIAM Journal on Matrix Analysis and Applications}, 45(1):1--23, 2024.
+
+\bibitem{maurer2009}
+Andreas Maurer and Massimiliano Pontil.
+\newblock Empirical {Bernstein} bounds and sample variance penalization.
+\newblock In {\em Proceedings of the 22nd Annual Conference on Learning Theory}, 2009.
+\newblock Theorems 4 and 11.
+
+\bibitem{meyer2021}
+Raphael~A. Meyer, Cameron Musco, Christopher Musco, and David~P. Woodruff.
+\newblock {Hutch++}: Optimal stochastic trace estimation.
+\newblock arXiv:2010.09649v5, 2021.
+\newblock Version dated 11 June 2021; SOSA 2021.
+
+\bibitem{nguyen2019}
+Hien~D. Nguyen.
+\newblock Concentration-based confidence intervals for {U}-statistics.
+\newblock arXiv:1903.01679v1, 2019.
+\newblock Theorem 1, equations (20)--(21).
+
+\bibitem{peel2010}
+Thomas Peel, Sandrine Anthoine, and Liva Ralaivola.
+\newblock Empirical {Bernstein} inequalities for {U}-statistics.
+\newblock In {\em Advances in Neural Information Processing Systems}, volume~23, 2010.
+\newblock Theorem 3, equations (10)--(13).
+
+\bibitem{persson2022}
+David Persson, Alice Cortinovis, and Daniel Kressner.
+\newblock Improved variants of the {Hutch++} algorithm for trace estimation.
+\newblock {\em SIAM Journal on Matrix Analysis and Applications}, 43(3):1162--1185, 2022.
+
+\end{thebibliography}

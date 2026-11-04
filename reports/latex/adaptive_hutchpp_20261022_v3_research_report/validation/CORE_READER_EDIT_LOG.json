@@ -1,0 +1,383 @@
+{
+  "date": "2026-10-22",
+  "edition": "v3 research report",
+  "scope": "Reader-facing prose cleanup in ten mathematical section sources; no new theorem, experiment or proof build.",
+  "files": [
+    {
+      "file": "sections/preliminaries.tex",
+      "before_sha256": "e77c95ba2bd9e5fe810dec56a4a509473d22af88e08be9ed030245ea304f66a8",
+      "after_sha256": "662cd7c0f8bb88988dfceae893e9e11e6937e1153757bb044c88e44e484aa419",
+      "before_word_tokens": 1132,
+      "after_word_tokens": 1128,
+      "removed_word_tokens": 19,
+      "added_word_tokens": 15,
+      "display_math_blocks_byte_identical": true,
+      "stable_labels_unchanged": true,
+      "edited": true
+    },
+    {
+      "file": "sections/mathematical_chain.tex",
+      "before_sha256": "a008154406d4d85fe1fcd511affa28531a48712c0ed89a6062b7785e725ad1cd",
+      "after_sha256": "6d934ed2b876a755c20a282be68020588d5898b4d055b2c2f4101c6bd3c6f4b7",
+      "before_word_tokens": 745,
+      "after_word_tokens": 748,
+      "removed_word_tokens": 26,
+      "added_word_tokens": 29,
+      "display_math_blocks_byte_identical": true,
+      "stable_labels_unchanged": true,
+      "edited": true
+    },
+    {
+      "file": "sections/allocation.tex",
+      "before_sha256": "830d004f462e2e7edebb72da85de9d6b906c758735d31d96d5a2dc1a40f91836",
+      "after_sha256": "4598f8c6dec460b10dcc1d6b0686ff4b3be984c2aff90dcbd42e353fafc60572",
+      "before_word_tokens": 1011,
+      "after_word_tokens": 1003,
+      "removed_word_tokens": 8,
+      "added_word_tokens": 0,
+      "display_math_blocks_byte_identical": true,
+      "stable_labels_unchanged": true,
+      "edited": true
+    },
+    {
+      "file": "sections/capture.tex",
+      "before_sha256": "578966f05bcf85cd955c728c2015d36f945f4b71aff53e95d52f5ff0880008ed",
+      "after_sha256": "e9820f92657d2a162bdbda8193688be75ec5de03487c83643b351322a6488f36",
+      "before_word_tokens": 691,
+      "after_word_tokens": 681,
+      "removed_word_tokens": 24,
+      "added_word_tokens": 14,
+      "display_math_blocks_byte_identical": true,
+      "stable_labels_unchanged": true,
+      "edited": true
+    },
+    {
+      "file": "sections/certification.tex",
+      "before_sha256": "d02e9f8b7145fd15195d467228c09cb6e7f61c7eaeff09bc082fba0db0a59002",
+      "after_sha256": "ade27e9fe221173fd467b390e716ecf8b3124676369cdee7e952e333935b38e6",
+      "before_word_tokens": 1779,
+      "after_word_tokens": 1767,
+      "removed_word_tokens": 12,
+      "added_word_tokens": 0,
+      "display_math_blocks_byte_identical": true,
+      "stable_labels_unchanged": true,
+      "edited": true
+    },
+    {
+      "file": "sections/confidence.tex",
+      "before_sha256": "b659df0ac244b18aeec8a7362ceb6ea49e6e0a0f9fc21574c930a4420ba4d92b",
+      "after_sha256": "1c080c53f230e5b7509ef5c7b563a6fd832c09089ca324cc0fbe460890f79fb2",
+      "before_word_tokens": 1643,
+      "after_word_tokens": 1606,
+      "removed_word_tokens": 102,
+      "added_word_tokens": 65,
+      "display_math_blocks_byte_identical": true,
+      "stable_labels_unchanged": true,
+      "edited": true
+    },
+    {
+      "file": "sections/delta_bounds.tex",
+      "before_sha256": "ef84c81c403de41acbba5dcd480d8905abb2da07b6c6eb0fed7d6099a4adeeb2",
+      "after_sha256": "c1342b6e99bf8a4871d4e157d6b3f661df6a4893396367f3c88979e9e8f32355",
+      "before_word_tokens": 2862,
+      "after_word_tokens": 2793,
+      "removed_word_tokens": 131,
+      "added_word_tokens": 62,
+      "display_math_blocks_byte_identical": true,
+      "stable_labels_unchanged": true,
+      "edited": true
+    },
+    {
+      "file": "sections/negative_u.tex",
+      "before_sha256": "e266e804012e04b2ad2194e862b8ce333add974ea2cae261b3e7a25bafcb2658",
+      "after_sha256": "cb9185138ab7eafd993476e8e095908bf40ac1630aae53dbceec780da58eaa0d",
+      "before_word_tokens": 3334,
+      "after_word_tokens": 3308,
+      "removed_word_tokens": 71,
+      "added_word_tokens": 45,
+      "display_math_blocks_byte_identical": true,
+      "stable_labels_unchanged": true,
+      "edited": true
+    },
+    {
+      "file": "sections/technical.tex",
+      "before_sha256": "a18fc34395f00396d19f83e20fcec8254ed18f76d847a7e94303a5c9b4b69a1b",
+      "after_sha256": "e70ea19dcf997878f85dbfd90268a0ffd5f0a32c9f886eb59ef34d307faa3878",
+      "before_word_tokens": 673,
+      "after_word_tokens": 644,
+      "removed_word_tokens": 31,
+      "added_word_tokens": 2,
+      "display_math_blocks_byte_identical": true,
+      "stable_labels_unchanged": true,
+      "edited": true
+    },
+    {
+      "file": "sections/related_work.tex",
+      "before_sha256": "3500511603b47b82a1e7c62a3a3f2923fb231fd44f993fae9a86cee330fd3951",
+      "after_sha256": "21b97293c368b0be26282f52fbd5af5de7f14ab30189e992dc4aa17ea2ef0ee2",
+      "before_word_tokens": 894,
+      "after_word_tokens": 874,
+      "removed_word_tokens": 26,
+      "added_word_tokens": 6,
+      "display_math_blocks_byte_identical": true,
+      "stable_labels_unchanged": true,
+      "edited": true
+    }
+  ],
+  "edits": [
+    {
+      "file": "sections/allocation.tex",
+      "reason": "Remove nonmathematical editorial-history comment.",
+      "before": "% Editorially assembled from the preserved September 17 report.\n",
+      "after": ""
+    },
+    {
+      "file": "sections/capture.tex",
+      "reason": "Remove nonmathematical editorial-history comment.",
+      "before": "% Editorially assembled from the preserved September 17 report.\n",
+      "after": ""
+    },
+    {
+      "file": "sections/certification.tex",
+      "reason": "Remove nonmathematical editorial-history comment.",
+      "before": "% Editorially assembled from the preserved September 17 report.\n",
+      "after": ""
+    },
+    {
+      "file": "sections/technical.tex",
+      "reason": "Remove nonmathematical editorial-history comment.",
+      "before": "% Editorially assembled from the preserved September 17 report.\n",
+      "after": ""
+    },
+    {
+      "file": "sections/confidence.tex",
+      "reason": "Remove editorial-history comment.",
+      "before": "% Revised October 15, 2026; earlier confidence routes are preserved in provenance/.\n",
+      "after": ""
+    },
+    {
+      "file": "sections/delta_bounds.tex",
+      "reason": "Remove integration-history comment.",
+      "before": "% Integrated from the preserved October 21 Delta note and mathematical-chain companion.\n",
+      "after": ""
+    },
+    {
+      "file": "sections/preliminaries.tex",
+      "reason": "State the mathematical scope directly.",
+      "before": "The new endpoint's theorem in Section~\\ref{sec:negative-u} is first proved\nfor a fixed model; this convention does not supply its open\nmeasurable-history extension.",
+      "after": "Section~\\ref{sec:negative-u} treats the endpoint in a fixed model.\nExtending it to arbitrary random prechecking histories requires an\nadditional argument."
+    },
+    {
+      "file": "sections/preliminaries.tex",
+      "reason": "Retain necessary figure-symbol correspondence without preservation narrative.",
+      "before": "The preserved artwork writes $H_Q$ for the residual $H$.",
+      "after": "The artwork writes $H_Q$ for the residual $H$."
+    },
+    {
+      "file": "sections/mathematical_chain.tex",
+      "reason": "Use a reader-facing theorem reference instead of an internal result key.",
+      "before": "(T1). For a checked comparison, the original baseline has",
+      "after": "(Proposition~\\ref{thm:T1}). When checking is used, the original baseline has"
+    },
+    {
+      "file": "sections/mathematical_chain.tex",
+      "reason": "Use a numbered mathematical reference.",
+      "before": "Conditional isotropy makes it unbiased after the action is fixed (T2).",
+      "after": "Conditional isotropy makes it unbiased after the action is fixed\n(Theorem~\\ref{thm:T2})."
+    },
+    {
+      "file": "sections/mathematical_chain.tex",
+      "reason": "Use a numbered mathematical reference.",
+      "before": "(T3). Frobenius residual energy",
+      "after": "(Theorem~\\ref{thm:T3}). Frobenius residual energy"
+    },
+    {
+      "file": "sections/mathematical_chain.tex",
+      "reason": "Keep the conditional-law limitation, remove development chronology.",
+      "before": "where $\\delta$ is its declared error allowance. The older results use their\nstated conditional-history assumptions. Section~\\ref{sec:negative-u} proves\nthe new $U_{\\rm sep}$ result for each fixed frozen finite model. Writing it\nas a conditional theorem for arbitrary random histories needs an additional\nmeasurability/kernel argument, which is not claimed here.",
+      "after": "where $\\delta$ is its declared error allowance. Conditional coverage requires\nthe stated checking law given the prechecking information.\nSection~\\ref{sec:negative-u} proves the $U_{\\rm sep}$ result for each fixed\nfinite model; extending it to arbitrary random prechecking histories requires\nan additional measurability and conditional-law argument."
+    },
+    {
+      "file": "sections/allocation.tex",
+      "reason": "Retain figure-symbol correspondence without preservation narrative.",
+      "before": "The preserved artwork writes $H_Q,R_Q$ for $H_q,R_q$.",
+      "after": "The artwork writes $H_Q,R_Q$ for $H_q,R_q$."
+    },
+    {
+      "file": "sections/capture.tex",
+      "reason": "Replace implementation checks with the mathematical zero-risk condition.",
+      "before": "Tiny positive tails are not canonicalized to exact zero. The $\\eta=0$ zero-risk treatment in the frozen implementation also requires its stated capture/backward-residual checks.",
+      "after": "Small positive residual energies must not be replaced by exact zero. At $\\eta=0$, zero Gaussian residual energy requires complete signal capture."
+    },
+    {
+      "file": "sections/certification.tex",
+      "reason": "Remove editorial commentary about the exposition.",
+      "before": "Substitution in the defining sample variance gives the two displayed\ncomponents without introducing auxiliary kernel functions.",
+      "after": "Substitution in the defining sample variance gives the two displayed\ncomponents."
+    },
+    {
+      "file": "sections/confidence.tex",
+      "reason": "Present the mathematical comparison without archived research-process narrative.",
+      "before": "The earlier recorded calculation used the valid but looser bound $K_x\\le81$\nand gave radius $10.00403$ at the same simultaneous setting. Its derivation\nand the earlier truncation--Bernstein route based on the quadratic-form\ntail bound~\\cite{cortinovis2022} remain in the archived source calculations\n\\cite{project2026}. The sharper moment lemma improves the number without\nresolving this budget obstruction.",
+      "after": "For comparison, the valid but looser bound $K_x\\le81$ gives radius\n$10.00403$ at the same simultaneous setting. The sharper moment lemma\nimproves this radius without resolving the budget obstruction.\nQuadratic-form tail bounds~\\cite{cortinovis2022} provide a separate\nconcentration route."
+    },
+    {
+      "file": "sections/confidence.tex",
+      "reason": "Keep the degree distinction and scale boundary, remove historical source-process narrative.",
+      "before": "factor 6561~\\cite{odonnell2007}; the earlier data-only scale constructions\nand their stated budget limits remain separate~\\cite{project2026}.\nThe following certificate instead uses the marginal moments of the actions.",
+      "after": "factor 6561~\\cite{odonnell2007}. Scale estimation and its query requirements\nare treated separately in Proposition~\\ref{thm:T15}. The following\ncertificate instead uses the marginal moments of the actions."
+    },
+    {
+      "file": "sections/confidence.tex",
+      "reason": "Keep both mathematical constants without a preservation claim.",
+      "before": "The per-pair constant 32 improves the original valid constant 164 by using\nthe existing sharper fourth-moment lemma. The frozen numerical records are\nunchanged. Accepting only when the displayed upper bound is nonpositive",
+      "after": "The sharper fourth-moment lemma gives the per-pair constant 32; the looser\nmoment bound would give the valid constant 164 instead. Accepting only when\nthe displayed upper bound is nonpositive"
+    },
+    {
+      "file": "sections/confidence.tex",
+      "reason": "Remove editorial preservation statement.",
+      "before": "The results above retain their original endpoints and assumptions.\n",
+      "after": ""
+    },
+    {
+      "file": "sections/confidence.tex",
+      "reason": "Express the open history extension as a scientific limitation.",
+      "before": "The conditional-$\\mathcal F$ convention in this section applies to its\nstated checking model. The new negative-endpoint theorem is presented\nfor a fixed frozen finite model; its measurable random-history lift\nremains a separate obligation. A known-prior/history result with a\ndifferent endpoint does not close that gap.",
+      "after": "The conditional-$\\mathcal F$ statements in this section require the stated\nchecking model. The candidate-sensitive endpoint in\nSection~\\ref{sec:negative-u} is proved for a fixed finite model; its\nextension to arbitrary random prechecking histories remains open.\nA conditional result for a different endpoint does not establish that extension."
+    },
+    {
+      "file": "sections/delta_bounds.tex",
+      "reason": "Remove audits, formalization status and interface bookkeeping from reader prose.",
+      "before": "This section integrates the independently audited \\emph{informal} proofs in\nthe October 21 Delta note and mathematical-chain companion\n\\cite{deltanote2026,mathematicalchain2026}. Its all-pairs and scalar-range\nendpoints are different from both Theorem~\\ref{thm:T13}'s disjoint-pair\nendpoint and the later $U_{\\rm sep}$. They are not asserted to be complete\nLean-checked theorems. Any separately checked known-prior/history result\nretains its own endpoint and interface.",
+      "after": "The all-pairs and scalar-range bounds developed below\n\\cite{deltanote2026,mathematicalchain2026} use different statistics and\nassumptions from Theorem~\\ref{thm:T13}'s disjoint-pair endpoint and\n$U_{\\rm sep}$."
+    },
+    {
+      "file": "sections/delta_bounds.tex",
+      "reason": "State conditional-law assumptions without machine-checking narrative.",
+      "before": "They can be read as the preceding section's conditional calculations when\nthe assumed iid checking law is specified given $\\mathcal F$; they do not\nthemselves constitute a new machine-checked measurable-history lift.",
+      "after": "Conditional versions require the assumed iid checking law given\n$\\mathcal F$. An extension to arbitrary adaptively generated prechecking\nhistories does not follow from these fixed-model calculations."
+    },
+    {
+      "file": "sections/delta_bounds.tex",
+      "reason": "Remove proof-process status qualifier while preserving the stipulated law.",
+      "before": "checking law given $\\mathcal F$ is explicitly stipulated to be the iid\ncoordinate-sign product law used above, the same \\emph{informal conditional}\nargument gives, at this calibration,",
+      "after": "checking law given $\\mathcal F$ is explicitly stipulated to be the iid\ncoordinate-sign product law used above, the same conditional argument\ngives, at this calibration,"
+    },
+    {
+      "file": "sections/delta_bounds.tex",
+      "reason": "Keep the mathematical history boundary without verification status.",
+      "before": "This statement assumes that conditional model; it does not assert a newly\nchecked history/procedure extension or close the separate measurable-history\nobligation for $U_{\\rm sep}$.",
+      "after": "This statement assumes that conditional model. Extending $U_{\\rm sep}$\nto arbitrary random prechecking histories remains a separate question."
+    },
+    {
+      "file": "sections/delta_bounds.tex",
+      "reason": "State the observable information requirement directly.",
+      "before": "dense residual matrix. Historical scalar-only summaries may not retain\nthese products. The theorem does not retroactively supply empirical\ncoverage for those historical experiments.",
+      "after": "dense residual matrix. A scalar-only transcript may not retain these\nproducts; reacquiring them would incur additional queries."
+    },
+    {
+      "file": "sections/delta_bounds.tex",
+      "reason": "Remove audit narrative; retain the scientific source.",
+      "before": "The following closed-form example, audited in the companion usefulness\nnote~\\cite{deltanote2026}, makes both comparisons on every checking\ntranscript.",
+      "after": "The following closed-form example~\\cite{deltanote2026} makes both\ncomparisons on every checking transcript."
+    },
+    {
+      "file": "sections/delta_bounds.tex",
+      "reason": "Replace formal-import wording with the mathematical requirement.",
+      "before": "widths for an imported bounded-kernel theorem.",
+      "after": "widths for a bounded-kernel concentration theorem."
+    },
+    {
+      "file": "sections/delta_bounds.tex",
+      "reason": "Replace development chronology with the scientific implication.",
+      "before": "Thus negative endpoints were not impossible before $U_{\\rm sep}$.",
+      "after": "Thus the limitation of the common norm envelope does not exclude useful\nscalar-only endpoints."
+    },
+    {
+      "file": "sections/delta_bounds.tex",
+      "reason": "State the limitation without proof-status bookkeeping.",
+      "before": "structure. These informal results do not establish useful power for\nordinary moderate improvements or complete-policy benefit.",
+      "after": "structure. This guarantee does not establish useful power for ordinary\nmoderate improvements or complete-policy benefit."
+    },
+    {
+      "file": "sections/negative_u.tex",
+      "reason": "Replace checked-package/history-interface narrative with direct fixed-model scope.",
+      "before": "claim here. A measurable lift of this new endpoint to random prechecking\nhistories remains open; the older known-prior history result does not supply\nthat lift. The results below match the fixed finite models in the checked\nsource package~\\cite{negativeu2026}.",
+      "after": "claim here. The results below concern this fixed finite model\n\\cite{negativeu2026}; extending the endpoint to arbitrary random\nprechecking histories remains open."
+    },
+    {
+      "file": "sections/negative_u.tex",
+      "reason": "Remove formal-interface bookkeeping while retaining exact coverage assumptions.",
+      "before": "$R_aR_0=R_a$. This geometry is retained by the checked basis interface, although\nthe endpoint proof below needs only symmetry of $H_a$ and the actual baseline\nvariance. Positive semidefiniteness and nesting are not used in that proof.",
+      "after": "$R_aR_0=R_a$. The examples below use this geometry, although the endpoint\nproof needs only symmetry of $H_a$ and the actual baseline variance.\nPositive semidefiniteness and nesting are not used in that proof."
+    },
+    {
+      "file": "sections/negative_u.tex",
+      "reason": "State the mathematical construction scope without execution-verification narrative.",
+      "before": "integer ledger specifies a frozen construction outcome, not a verified random\nrange-finding or retry procedure.",
+      "after": "counts describe a fixed construction outcome. The analysis does not average\nover randomized range-finding outcomes or retries."
+    },
+    {
+      "file": "sections/negative_u.tex",
+      "reason": "Remove deleted formal-status cross-reference and frame open scientific/numerical scope directly.",
+      "before": "to arbitrary measurable random histories, combining repeated checks or\npost-check tuning, and verifying floating-point products, QR, and an executable\noracle ledger remain separate obligations. Section~\\ref{sec:formal-status}\nrecords the precise checked interfaces and these boundaries.",
+      "after": "to arbitrary measurable random histories and combining repeated checks or\npost-check tuning require additional arguments. Floating-point products,\nQR rank decisions and realized implementation costs also lie outside this\nexact-arithmetic, fixed-construction model."
+    },
+    {
+      "file": "sections/negative_u.tex",
+      "reason": "Retain scientific cohort/cost evidence without preservation narrative.",
+      "before": "The preserved 48-matrix,\n3,072-path development diagnostic",
+      "after": "The 48-matrix,\n3,072-path development diagnostic"
+    },
+    {
+      "file": "sections/technical.tex",
+      "reason": "Remove correction-history wording from the mathematical exposition.",
+      "before": "The corrected identity and its consequence are",
+      "after": "The fourth-moment identity and its consequence are"
+    },
+    {
+      "file": "sections/technical.tex",
+      "reason": "Retain coefficient explanation without correction chronology.",
+      "before": "the corrected coefficients 48, $-96$, and 32 retain the repeated-edge adjustments.",
+      "after": "the coefficients 48, $-96$, and 32 include the repeated-edge adjustments."
+    },
+    {
+      "file": "sections/technical.tex",
+      "reason": "Remove internal proof-note/recovery provenance from reader prose; full proofs remain.",
+      "before": "one explicit scale-estimation route. Sources for\nTheorem~\\ref{thm:T13}--Proposition~\\ref{thm:T15}: structural proof\nnote~\\cite{project2026} and the recovery correction~\\cite{project2026}.",
+      "after": "one explicit scale-estimation route."
+    },
+    {
+      "file": "sections/related_work.tex",
+      "reason": "Remove internal Lean-development status from the related-work discussion.",
+      "before": "normalizations must be instantiated before use. No literature inequality\nin this subsection is imported into the current Lean development.",
+      "after": "normalizations must be instantiated before use."
+    },
+    {
+      "file": "sections/related_work.tex",
+      "reason": "Keep future-method requirements without historical self-test/process narrative.",
+      "before": "\\cite{negativeu2026,deltanote2026}. Nor do the historical experiments test\nthese proposed literature substitutions. The next useful comparison must\nretain its population, fixed-action scope, available transcript and complete\nquery ledger.",
+      "after": "\\cite{negativeu2026,deltanote2026}. Evaluating these proposed substitutions\nrequires a comparison with a specified population, fixed-action scope,\navailable transcript and complete query ledger."
+    }
+  ],
+  "all_display_math_blocks_byte_identical": true,
+  "all_stable_labels_unchanged": true,
+  "removed_word_tokens": 450,
+  "added_word_tokens": 238,
+  "net_word_token_reduction": 212,
+  "word_count_method": "Regex word tokens of TeX source; relative prose-change measure, not final PDF word count.",
+  "remaining_process_keyword_hits": [],
+  "dependencies_removed": [
+    "sec:formal-status reference in negative_u.tex"
+  ],
+  "scientific_scope_retained": [
+    "fixed-model versus general prechecking histories",
+    "independent checking/final probes",
+    "positive counts and all construction/checking/rejection costs",
+    "coverage versus useful acceptance versus complete paid-policy MSE",
+    "moderate-improvement power and practical checking affordability remain open"
+  ],
+  "source_ownership": "Only assigned mathematical sections and this validation log changed.",
+  "hash_scope": "Agent edit checkpoint. Final coordinated hashes are in SOURCE_MANIFEST.json.",
+  "final_validation_reference": "VALIDATION_RECORD.md"
+}

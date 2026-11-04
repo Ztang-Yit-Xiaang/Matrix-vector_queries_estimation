@@ -1,0 +1,115 @@
+{
+  "date": "2026-10-22",
+  "edition": "v2_notation",
+  "scope": "Editorial notation and definition cleanup only; no data, proof source, Lean identifier, stochastic experiment or oracle call changed.",
+  "files": {
+    "sections/delta_bounds.tex": {
+      "before_sha256": "ce8b730bc3ec60d77c3b84466b3ef867465a7c354876551d2d2dfb75435e9d81",
+      "after_sha256": "c87bddeb92c2780fa56b2239c2112ecb950aa955c9b14461785fc968abdf5714",
+      "changed": true
+    },
+    "sections/negative_u.tex": {
+      "before_sha256": "4f35925faf16573f5b8326d9d25dba05517c79be881715121d9f18dcd306d411",
+      "after_sha256": "1053574e1eee030bc5733ea2be1e2231652e60176cdaec05527343e74f0ba5b2",
+      "changed": true
+    },
+    "sections/formal_status.tex": {
+      "before_sha256": "ef85040ba4b2256fcae684f4c5692f8895f36eaffb6c2a95b2aa65d699495e45",
+      "after_sha256": "20d40865c184e5f2df7eeee1da98779e22acee6ee567708a306f9af99cf16b32",
+      "changed": true
+    },
+    "sections/related_work.tex": {
+      "before_sha256": "245027114a3f157169ed658fe8f4971818035dcb07520b3741b0f061d94f4fe1",
+      "after_sha256": "3500511603b47b82a1e7c62a3a3f2923fb231fd44f993fae9a86cee330fd3951",
+      "changed": true
+    },
+    "sections/checking_development.tex": {
+      "before_sha256": "c4fb2ad341d0f62126c5737943bc65b6467b85f60e4e3462394978b74258e616",
+      "after_sha256": "a17f5e66279bcf4009f5c9443851443e134db6ae7e6a2ecef8ca21738613974a",
+      "changed": true
+    },
+    "sections/experiments.tex": {
+      "before_sha256": "49c5129616b10aa4f1019e91f2c023b30ddff593a88e6d2e87f592a3eebf384f",
+      "after_sha256": "f163b36e9e7682fca30415dbf6e3d859d10d01a05e8f009d9cd97327d413b25c",
+      "changed": true
+    },
+    "sections/offline_allocation.tex": {
+      "before_sha256": "5ce6c92b653be5a0f3251716da05b90117f58088d578455075d2368ecee74a37",
+      "after_sha256": "413a698484f24b94f554f93a029d146c8eb5e78c65ce5a2bd5cc3f6152e4c176",
+      "changed": true
+    },
+    "sections/discussion.tex": {
+      "before_sha256": "5a1d4cc2edd9df7475e2ef9304d50fddc039dcebabf68ca2bbe630303de4e6b1",
+      "after_sha256": "5a1d4cc2edd9df7475e2ef9304d50fddc039dcebabf68ca2bbe630303de4e6b1",
+      "changed": false
+    }
+  },
+  "transformations": [
+    "X_{x,i}, overline X_x and overline D have one source form.",
+    "Removed S_0^2 manuscript alias; the ordinary baseline sample variance is widehat sigma_{0,s}^2 throughout the new endpoint proof.",
+    "Candidate and baseline norm certificates are consistently indexed widehat M_{x,s}^2.",
+    "Removed repeated residual/basis definitions from the new endpoint and referred to the canonical register.",
+    "Used compact mathcal R_a and mathcal R_0 for already fixed action risks; kept mathcal R_{A,m}(q) for the different sketch-population objective.",
+    "Corrected undefined generic b to action x and Ag_i checking products to A tilde g_i.",
+    "Defined pilot Ritz ordering and largest-gap index before use; replaced W_j pair variance with V_{x,j}.",
+    "Offline residual projectors are R_q/R; removed separate W, P and K projector/residual aliases from the floor identity without changing the identity.",
+    "Renamed counterfactual floor bases Q_ref/Q_tar and explicitly distinguished their fixed-basis risk from the population curve.",
+    "Cap relative excess is Excess_b, distinct from Delta; empirical optimum/near-optimum widths retain hats, analytical rank-one population optimum does not.",
+    "Generic transfer risk is mathcal R(q) and deterministic distortion tolerance epsilon_dist, distinct from confidence delta.",
+    "One historical-artwork notation crosswalk explains unchanged legacy labels and values.",
+    "Formal-status prose supplies one explicit mapping from immutable source-note S_0^2/Mhat_a^2 symbols to canonical manuscript sample-variance and norm-certificate names; public identifiers stay literal.",
+    "The three empirical mean-curve minimizers in the original bridge experiment also carry hats, matching the offline empirical-width convention."
+  ],
+  "rechecks": [
+    "Source-level mathematical-equivalence review performed on rewritten floor and telescoping identities.",
+    "Stable theorem/equation labels retained.",
+    "Numerical tokens in tables unchanged except notation; no stochastic evidence generated.",
+    "Compilation and independent cross-review are to be performed by the integrating parent agent.",
+    "Compared all assigned-file label lists against v1: exact same labels and ordering. Compared every numerical table value cell after the method/row label: unchanged; row-label symbol changes are documented."
+  ],
+  "independent_source_checks": {
+    "sections/delta_bounds.tex": {
+      "labels_preserved": 23,
+      "tables_checked": 0,
+      "numerical_table_value_cells_preserved": true
+    },
+    "sections/negative_u.tex": {
+      "labels_preserved": 31,
+      "tables_checked": 0,
+      "numerical_table_value_cells_preserved": true
+    },
+    "sections/formal_status.tex": {
+      "labels_preserved": 2,
+      "tables_checked": 1,
+      "numerical_table_value_cells_preserved": true
+    },
+    "sections/related_work.tex": {
+      "labels_preserved": 6,
+      "tables_checked": 1,
+      "numerical_table_value_cells_preserved": true
+    },
+    "sections/checking_development.tex": {
+      "labels_preserved": 6,
+      "tables_checked": 2,
+      "numerical_table_value_cells_preserved": true
+    },
+    "sections/experiments.tex": {
+      "labels_preserved": 14,
+      "tables_checked": 4,
+      "numerical_table_value_cells_preserved": true
+    },
+    "sections/offline_allocation.tex": {
+      "labels_preserved": 37,
+      "tables_checked": 6,
+      "numerical_table_value_cells_preserved": true
+    },
+    "sections/discussion.tex": {
+      "labels_preserved": 1,
+      "tables_checked": 0,
+      "numerical_table_value_cells_preserved": true
+    }
+  },
+  "checkpoint_hash_scope": "Subtask edit checkpoint; final coordinated source/record hashes are in SOURCE_MANIFEST.json and RECORDS_FINAL_INVENTORY.json.",
+  "completion_reference": "validation/VALIDATION.json",
+  "root_completion_status": "PASS"
+}

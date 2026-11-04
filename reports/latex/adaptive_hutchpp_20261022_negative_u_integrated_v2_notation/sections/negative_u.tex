@@ -1,0 +1,483 @@
+\section{An observable endpoint that can certify improvement}\label{sec:negative-u}
+A valid upper bound on the risk difference can still be too large to approve
+any candidate. The endpoint in this section addresses that problem by measuring
+the candidate residual, rather than using a baseline norm to bound both actions.
+It has a finite-sample coverage guarantee and is strictly negative with high
+probability in two explicit examples. A separate calculation then shows that
+those examples improve the mean squared error of the complete paid policy.
+These are three different conclusions: coverage, detection of improvement, and
+improvement after checking and rejection costs.
+
+\subsection{Fixed actions, observable inputs, and paid counts}
+\textbf{Probability scope.} Throughout this section, $A$, the two bases, all
+costs, and the tuning parameters are fixed. Probability is over the explicitly
+constructed independent coordinate-sign checking vectors and, where stated,
+an independent final batch. Thus the conditional-$\mathcal F$ convention of
+Sections~\ref{sec:certification}--\ref{sec:confidence} is not an additional
+claim here. A measurable lift of this new endpoint to random prechecking
+histories remains open; the older known-prior history result does not supply
+that lift. The results below match the fixed finite models in the checked
+source package~\cite{negativeu2026}.
+
+Use the same symmetric matrix $A$, orthonormal bases $Q_0,Q_a$,
+residual projectors $R_x$, residual matrices $H_x$, and single-probe
+variances $\sigma_x^2$ as in the notation register. Nested actions satisfy
+$R_aR_0=R_a$. This geometry is retained by the checked basis interface, although
+the endpoint proof below needs only symmetry of $H_a$ and the actual baseline
+variance. Positive semidefiniteness and nesting are not used in that proof.
+
+Let $c_0$ be the construction cost of the original unchecked baseline and
+$c_{\rm pre}\ge c_0$ the committed union of construction calls for the
+candidate-first policy. With $s\ge2$ new checking queries, assume
+\begin{equation}\label{eq:negative-u-counts}
+\ell_0=m-c_0>0,\qquad
+\ell_a=\ell_{\rm paid}=m-c_{\rm pre}-s>0.
+\end{equation}
+The target compares two fixed-action fresh-final risks:
+\begin{equation}\label{eq:negative-u-target}
+\Delta=\mathcal R_a-\mathcal R_0
+       =\frac{\sigma_a^2}{\ell_a}-\frac{\sigma_0^2}{\ell_0}.
+\end{equation}
+It does not equal a realized squared error or the MSE of the selected policy.
+On rejection, that policy returns to $Q_0$ with only $\ell_{\rm paid}$ final
+probes; it does not recover $\ell_0$.
+
+Draw checking vectors $\widetilde g_1,\ldots,\widetilde g_s$ independently,
+each uniformly from $\{-1,+1\}^d$, and share each vector across the two actions.
+Use the already defined observations $X_{x,i}$ and ordinary sample variance
+$\widehat\sigma_{0,s}^{\,2}$. The new candidate-norm certificate and endpoint are
+\begin{equation}\label{eq:negative-u-statistics}
+\begin{aligned}
+\widehat M_{a,s}^{\,2}
+  &=\frac1\vartheta\max_{1\le i\le s}\|H_a\widetilde g_i\|_2^2,\\
+U_{\rm sep}&=\frac{2\widehat M_{a,s}^{\,2}}{\ell_a}
+                 -\frac{\delta_L\widehat\sigma_{0,s}^{\,2}}{\ell_0}.
+\end{aligned}
+\end{equation}
+Here $0<\vartheta<1$ and $0<\delta_L<1$ are fixed before checking.
+No true variance, true norm, or unknown improvement gap is an input to
+$U_{\rm sep}$.
+
+The vector products are observable from full, paid checking products and caches:
+\begin{equation}\label{eq:negative-u-cached}
+H_x\widetilde g_i
+ =R_x\left[A\widetilde g_i-(AQ_x)(Q_x^\top\widetilde g_i)\right].
+\end{equation}
+Indeed, expand $R_x\widetilde g_i=\widetilde g_i-Q_xQ_x^\top\widetilde g_i$
+inside $R_xAR_x\widetilde g_i$. Thus one new $A\widetilde g_i$ serves both
+actions, and taking the norm needs no further oracle call once the full vectors
+and the caches $AQ_x$ exist. Their acquisition must be included in
+$c_{\rm pre}+s$; stored scalar quadratic forms alone are insufficient. The
+integer ledger specifies a frozen construction outcome, not a verified random
+range-finding or retry procedure.
+
+\subsection{Coverage from finite-sign moments}
+\begin{theorem}[Fixed-model coverage and joint false approval]
+\label{thm:negative-u-coverage}
+Under the fixed-action and checking assumptions above,
+\begin{align}
+\Pr\{\Delta\le U_{\rm sep}\}
+ &\ge 1-\delta_L-
+       \left(1-\frac{(1-\vartheta)^2}{3}\right)^s,
+       \label{eq:negative-u-coverage}\\
+\Pr\{U_{\rm sep}<0\ \text{and}\ \Delta\ge0\}
+ &\le\delta_L+
+       \left(1-\frac{(1-\vartheta)^2}{3}\right)^s.
+       \label{eq:negative-u-false-approval}
+\end{align}
+In particular, $s=16$, $\vartheta=1/5$, and $\delta_L=1/40$ give
+\begin{equation}\label{eq:negative-u-calibration}
+\Pr\{\Delta\le U_{\rm sep}\}
+ \ge 1-\frac1{40}-\left(\frac{59}{75}\right)^{16}
+ =0.9534894273\ldots\ .
+\end{equation}
+Thus the proved coverage is at least $95.3489\%$; $95.35\%$ is only a rounded
+description of the displayed bound.
+\end{theorem}
+\begin{proof}
+All random variables have finite support, so the sums and expectations below
+exist without additional moment assumptions.
+
+\emph{Baseline lower confidence bound.}
+Write $Z_i=X_{0,i}-\mu_0$, using $\mu_0=\tr(H_0)$.
+Independence and centering give
+$\E(\sum_i Z_i)^2=s\sigma_0^2$. The identity
+\begin{equation}
+\widehat\sigma_{0,s}^{\,2}=\frac{\sum_i Z_i^2-s\overline Z^{\,2}}{s-1},
+\qquad \overline Z=\frac1s\sum_i Z_i,
+\end{equation}
+therefore yields $\widehat\sigma_{0,s}^{\,2}\ge0$ and $\E \widehat\sigma_{0,s}^{\,2}=\sigma_0^2$.
+If $\sigma_0^2>0$, the elementary Markov inequality gives
+\begin{equation}\label{eq:negative-u-markov}
+\Pr\{\delta_L \widehat\sigma_{0,s}^{\,2}>\sigma_0^2\}
+ \le \frac{\delta_L\E \widehat\sigma_{0,s}^{\,2}}{\sigma_0^2}=\delta_L.
+\end{equation}
+For completeness, Markov follows from
+$\E Y\ge b\Pr\{Y>b\}$ for nonnegative $Y$ and $b>0$.
+If $\sigma_0^2=0$, nonnegativity and $\E \widehat\sigma_{0,s}^{\,2}=0$ instead imply
+$\widehat\sigma_{0,s}^{\,2}=0$ almost surely, and the event in~\eqref{eq:negative-u-markov}
+has probability zero. No division by a zero variance is used.
+
+\emph{Candidate product moments.}
+For any fixed real matrix $H$, set $Y=\|H\widetilde g\|_2^2$ and $G=H^\top H$.
+Since $\E\widetilde g_u\widetilde g_v$ equals one when $u=v$ and zero otherwise,
+\begin{equation}\label{eq:negative-u-norm-moments}
+\begin{aligned}
+\E Y&=\tr G=\|H\|_F^2,\\
+\E Y^2&=(\tr G)^2+2\sum_{u\ne v}G_{uv}^2
+        \le3\|H\|_F^4.
+\end{aligned}
+\end{equation}
+To verify the second identity directly, write
+$Y=\tr G+2\sum_{u<v}G_{uv}\widetilde g_u\widetilde g_v$. Distinct unordered pair products have
+zero cross-expectation because some independent sign has an odd exponent.
+Their squares have expectation one. Finally, Cauchy--Schwarz applied to the
+columns of $H$ gives $G_{uv}^2\le G_{uu}G_{vv}$, and hence
+$\sum_{u,v}G_{uv}^2\le(\tr G)^2$. This proves the bound, with no supplied
+norm or fourth-moment premise.
+
+\emph{A product-norm lower-tail event.}
+Suppose $\|H\|_F^2>0$ and let $\mathcal B=\{Y\ge\vartheta\|H\|_F^2\}$.
+The contribution from $\mathcal B^c$ is at most $\vartheta\|H\|_F^2$, so
+\begin{equation}
+(1-\vartheta)\|H\|_F^2
+ \le\E[Y\mathbf1_{\mathcal B}]
+ \le\sqrt{\E Y^2\,\Pr(\mathcal B)}.
+\end{equation}
+Squaring and using~\eqref{eq:negative-u-norm-moments} proves
+$\Pr(\mathcal B)\ge(1-\vartheta)^2/3$. This is the finite-space
+Paley--Zygmund argument needed here. If $\|H\|_F^2=0$, then $H=0$ and
+every product vanishes, so the strict norm-miss event is empty.
+Apply the positive-norm result to $H_a$ on each independent checking vector:
+\begin{equation}\label{eq:negative-u-norm-failure}
+\Pr\{\widehat M_{a,s}^{\,2}<\|H_a\|_F^2\}
+ \le\left(1-\frac{(1-\vartheta)^2}{3}\right)^s.
+\end{equation}
+Indeed, a miss requires every observed squared product to be smaller than
+$\vartheta\|H_a\|_F^2$; independence is across checking vectors, not between
+the actions sharing one vector.
+
+\emph{Combine the two events.}
+Symmetry of $H_a$ and the coordinate-sign calculation give
+$\sigma_a^2=2\sum_{u\ne v}(H_a)_{uv}^2\le2\|H_a\|_F^2$.
+On the event
+$\widehat M_{a,s}^{\,2}\ge\|H_a\|_F^2$ and
+$\delta_L\widehat\sigma_{0,s}^{\,2}\le\sigma_0^2$, positive denominators imply
+\begin{equation}
+\Delta
+ \le\frac{2\|H_a\|_F^2}{\ell_a}
+                  -\frac{\delta_L\widehat\sigma_{0,s}^{\,2}}{\ell_0}
+ \le U_{\rm sep}.
+\end{equation}
+A union bound using~\eqref{eq:negative-u-markov} and
+\eqref{eq:negative-u-norm-failure} proves coverage. It requires no independence
+between these two events. If $U_{\rm sep}<0$ while $\Delta\ge0$, then
+$U_{\rm sep}<\Delta$, so false approval is a subset of coverage failure.
+The final calibration follows from
+$1-(1-1/5)^2/3=59/75$ and exact rational arithmetic.
+\end{proof}
+
+The theorem bounds the joint event of approval and nonimprovement. It does not
+give the same error probability conditional on approval, and it says nothing
+by itself about how often a beneficial candidate will be approved. For
+$\widehat\sigma_{0,s}^{\,2}>0$, the calibrated observable approval condition is
+\begin{equation}\label{eq:negative-u-threshold}
+\begin{aligned}
+U_{\rm sep}<0
+&\quad\Longleftrightarrow\quad
+\frac{\widehat M_{a,s}^{\,2}}{\widehat\sigma_{0,s}^{\,2}}
+ <\frac{\delta_L\ell_a}{2\ell_0},\\
+\frac{\delta_L\ell_a}{2\ell_0}
+&=\frac7{632}\quad\text{when }(\ell_a,\ell_0)=(140,158).
+\end{aligned}
+\end{equation}
+If $\widehat\sigma_{0,s}^{\,2}=0$, strict approval is impossible because the candidate term is
+nonnegative. The threshold explains why useful power requires a sufficiently
+small candidate residual; coverage alone does not establish it.
+
+\subsection{Exact removal: coverage and detection are different probabilities}
+\begin{proposition}[An explicit three-dimensional example]
+\label{ex:negative-u-perfect}
+\phantomsection\label{eq:negative-u-three-dimensional}
+Use the three-dimensional matrix, nested bases and paid counts of
+Proposition~\ref{ex:delta-conservative}. Here evaluate $U_{\rm sep}$ with
+$\vartheta=1/5$ and $\delta_L=1/40$; this is separate from the earlier
+known-envelope calibration $\delta_\Delta=.05$.
+For the actual coordinate-sign checking law,
+\begin{equation}\label{eq:negative-u-perfect-probabilities}
+\Delta=-\frac1{158},\qquad
+\Pr\{\Delta\le U_{\rm sep}\}=1,\qquad
+\Pr\{U_{\rm sep}<0\}=1-2^{-15}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+The vectors $e_3,u$ are orthonormal and $Au=u$, $Ae_3=e_3$. Direct multiplication
+gives
+\begin{equation}
+\begin{gathered}
+R_0=\begin{pmatrix}1&0&0\\0&1&0\\0&0&0\end{pmatrix},\qquad
+R_a=\begin{pmatrix}1/2&-1/2&0\\-1/2&1/2&0\\0&0&0\end{pmatrix},
+\\R_aR_0=R_a,\qquad H_0=uu^\top,\quad H_a=0.
+\end{gathered}
+\end{equation}
+The captured trace is one for $Q_0$ and two for $Q_a$, while $\tr A=2$.
+For each checking vector,
+\begin{equation}
+X_{0,i}=\frac{(\widetilde g_{i,1}+\widetilde g_{i,2})^2}{2}
+       =1+\widetilde g_{i,1}\widetilde g_{i,2}\in\{0,2\},
+\qquad X_{a,i}=0.
+\end{equation}
+The two baseline values are equiprobable, independently across $i$; hence
+$\sigma_0^2=1$ and $\sigma_a^2=0$, proving the stated $\Delta$.
+
+Let $k_{\rm obs}$ be the number of baseline observations equal to two. Their
+mean is $2k_{\rm obs}/16$, and expansion of the ordinary sample variance gives
+\begin{equation}\label{eq:negative-u-binary-variance}
+\widehat\sigma_{0,s}^{\,2}=\frac{4k_{\rm obs}(16-k_{\rm obs})}{16\cdot15},
+\qquad 0\le \widehat\sigma_{0,s}^{\,2}\le\frac{16}{15}.
+\end{equation}
+For example, substitute $k_{\rm obs}$ copies of two and
+$16-k_{\rm obs}$ copies of zero into the defining sum for $\widehat\sigma_{0,s}^{\,2}$.
+All candidate products vanish, so
+$U_{\rm sep}=-\widehat\sigma_{0,s}^{\,2}/(40\cdot158)$. Therefore every transcript satisfies
+\begin{equation}
+U_{\rm sep}\ge-\frac1{5925}>-\frac1{158}=\Delta.
+\end{equation}
+This proves coverage one without an asymptotic or Monte Carlo argument.
+Strict negativity holds precisely when $0<k_{\rm obs}<16$. Only the all-zero and all-two
+batches fail this condition; their total probability is
+$2(1/2)^{16}=2^{-15}$. Thus detection is
+$32767/32768\approx99.997\%$, distinct from the exact coverage probability one.
+\end{proof}
+
+This uses the same simple geometry as Proposition~\ref{ex:delta-conservative}.
+The conclusion concerns the new candidate-sensitive endpoint, not a claim that
+the earlier conservative endpoint or every norm-based endpoint behaves the
+same way.
+
+\subsection{The actual selected estimator and repayment of checking costs}
+Detection must be connected to the returned estimator. Let $\omega$ denote the
+whole checking transcript and accept on $C=\{\omega:U_{\rm sep}(\omega)<0\}$.
+Set $p=\Pr(C)$, choose $Q_{\rm sel}=Q_a$ on $C$ and $Q_0$ otherwise, and
+write $R_{\rm sel}=I-Q_{\rm sel}Q_{\rm sel}^\top$ and $H_{\rm sel}=R_{\rm sel}AR_{\rm sel}$. Draw new coordinate-sign
+vectors $g_1,\ldots,g_{\ell_{\rm paid}}$ independently of each other and of
+$\omega$. Write $g=(g_1,\ldots,g_{\ell_{\rm paid}})$ for this independent final-vector tuple. The returned estimator is
+\begin{equation}\label{eq:negative-u-selected-estimator}
+\widehat t_{\rm sel}(\omega,g)
+ =\tr(Q_{\rm sel}^\top AQ_{\rm sel})
+    +\frac1{\ell_{\rm paid}}
+       \sum_{j=1}^{\ell_{\rm paid}}g_j^\top H_{\rm sel}g_j.
+\end{equation}
+
+\begin{theorem}[Complete paid-policy MSE and its repayment identity]
+\label{thm:negative-u-paid-policy}
+For fixed orthonormal actions and any checking event $C$ on a finite checking
+space, the independent-final construction above satisfies
+\begin{equation}\label{eq:negative-u-policy-mixture}
+\begin{aligned}
+\E\widehat t_{\rm sel}&=\tr A,\\
+\MSE_{\rm policy}:=\E(\widehat t_{\rm sel}-\tr A)^2
+  &=\frac{p\sigma_a^2+(1-p)\sigma_0^2}{\ell_{\rm paid}}.
+\end{aligned}
+\end{equation}
+In comparison with the original unchecked baseline,
+\begin{equation}\label{eq:negative-u-repayment}
+\boxed{\MSE_{\rm policy}-\frac{\sigma_0^2}{\ell_0}
+ =\sigma_0^2\left(\frac1{\ell_{\rm paid}}-\frac1{\ell_0}\right)
+   -\frac{p(\sigma_0^2-\sigma_a^2)}{\ell_{\rm paid}}.}
+\end{equation}
+For the specific strict-approval policy of
+Proposition~\ref{ex:negative-u-perfect},
+\begin{equation}\label{eq:negative-u-perfect-policy}
+\begin{gathered}
+\MSE_{\rm policy}=\frac1{4587520},\qquad
+\mathcal R_0=\frac1{158},\\
+\frac{\MSE_{\rm policy}}{\mathcal R_0}
+ =\frac{79}{2293760}<1.
+\end{gathered}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Fix a checking transcript. The selected basis is then one of the two fixed
+orthonormal bases. Coordinate isotropy gives
+$\E_g[g_j^\top H_xg_j]=\tr H_x$. Since $R_x$ is an orthogonal projector,
+\begin{equation}
+\tr(Q_x^\top AQ_x)+\tr H_x
+ =\tr(AQ_xQ_x^\top)+\tr(AR_x)=\tr A.
+\end{equation}
+The sign-pair expansion used in Theorem~\ref{thm:T3} gives the single-probe
+variance $\sigma_x^2$, and independence of the final vectors divides it by
+$\ell_{\rm paid}$. Consequently the inner expectation over the final array
+equals $\tr A$ for either branch, and the inner squared-error expectation is
+$\sigma_a^2/\ell_{\rm paid}$ on $C$ and
+$\sigma_0^2/\ell_{\rm paid}$ on $C^c$. Summing those inner expectations over
+the finite checking law proves both assertions in
+\eqref{eq:negative-u-policy-mixture}. This derives the selected estimator's
+mean and MSE on the checking/final product law; it does not assume them as
+conditional-risk premises.
+
+Subtract $\sigma_0^2/\ell_0$ from that mixture and collect the baseline term
+to obtain~\eqref{eq:negative-u-repayment}. In the three-dimensional example,
+$p=1-2^{-15}$, $\sigma_a^2=0$, $\sigma_0^2=1$, and both paid branches use
+140 final probes. Hence
+\begin{equation}
+\MSE_{\rm policy}=\frac{2^{-15}}{140}=\frac1{4587520},\qquad
+\frac{\MSE_{\rm policy}}{1/158}
+ =\frac{158}{140\cdot32768}=\frac{79}{2293760}.
+\end{equation}
+\end{proof}
+
+The first term on the right of~\eqref{eq:negative-u-repayment} is the penalty
+for fewer final probes. The second is the gain from how often selection removes
+variance. This makes explicit why joint false-approval control alone cannot
+prove a beneficial whole policy. The ratio in
+\eqref{eq:negative-u-perfect-policy} is about $0.003444\%$ of the original
+MSE, not an individual realized-error guarantee. The declared four-product
+construction is frozen; no distribution of range-construction success or cost
+of retries has been integrated into this result.
+
+\subsection{A restrictive class with positive residual variance}
+Exact removal is not necessary, but the proved positive-residual class still
+requires very strong variance reduction.
+
+\begin{theorem}[Useful detection and complete-policy improvement in five dimensions]
+\label{thm:negative-u-positive}
+In $\mathbb R^5$, let
+\begin{equation}\label{eq:negative-u-five-dimensional}
+\begin{gathered}
+u=\frac{e_1+e_2}{\sqrt2},\quad
+v=\frac{e_3+e_4}{\sqrt2},\quad w=e_5,\\
+A=uu^\top+t vv^\top+ww^\top,\qquad Q_0=w,\quad Q_a=[w,u],
+\end{gathered}
+\end{equation}
+where $0<t\le1/100$. Use the same declared costs, checking parameters, and
+independent-final policy as in the three-dimensional example. Then
+\begin{align}
+&\sigma_0^2=1+t^2,\qquad \sigma_a^2=t^2>0,\qquad
+\Delta=\frac{t^2}{140}-\frac{1+t^2}{158}<0,
+\label{eq:negative-u-positive-risks}\\
+&\Pr\{U_{\rm sep}<0\}\ge1-2^{-15},
+\label{eq:negative-u-positive-power}\\
+&\E\widehat t_{\rm sel}=\tr A,\qquad
+\MSE_{\rm policy}\le\frac{t^2+2^{-15}}{140},
+\label{eq:negative-u-positive-mse}\\
+&\frac{\MSE_{\rm policy}}{\mathcal R_0}
+ \le\frac{211167}{1433743360}<1.
+\label{eq:negative-u-positive-ratio}
+\end{align}
+The retained single-probe variance fraction satisfies
+$\sigma_a^2/\sigma_0^2\le1/10001$.
+\end{theorem}
+\begin{proof}
+The vectors $u,v,w$ are mutually orthonormal. Thus $Q_0,Q_a$ are orthonormal
+and nested, and projecting the three orthogonal rank-one terms gives
+\begin{equation}
+H_0=uu^\top+t vv^\top,\qquad H_a=t vv^\top.
+\end{equation}
+For one checking vector, set
+$\varepsilon=(\widetilde g)_1(\widetilde g)_2$ and
+$\zeta=(\widetilde g)_3(\widetilde g)_4$. Here $(\widetilde g)_j$ denotes
+coordinate $j$ of this one vector. These are independent fair signs,
+and different checking vectors give independent copies. Direct substitution
+gives
+\begin{equation}\label{eq:negative-u-positive-observations}
+\begin{gathered}
+X_0=1+\varepsilon+t(1+\zeta),\qquad
+X_a=t(1+\zeta),\\
+\|H_a\widetilde g\|^2=t^2(1+\zeta)\in\{0,2t^2\}.
+\end{gathered}
+\end{equation}
+Centering these scalar observations proves the two variances in
+\eqref{eq:negative-u-positive-risks}. Their risk difference is
+$(18t^2-140)/(140\cdot158)<0$ because $t^2\le1/10000$.
+The product bound in~\eqref{eq:negative-u-positive-observations} and
+$\vartheta=1/5$ give $\widehat M_{a,s}^{\,2}\le10t^2$ on every transcript.
+
+Consider a transcript with both values of $\varepsilon$ present, and let
+$k_{\rm obs}\in\{1,\ldots,15\}$ count its positive $\varepsilon$ signs. There are
+$k_{\rm obs}(16-k_{\rm obs})\ge15$ unordered pairs whose $\varepsilon$ signs differ. Each such
+pair has $|X_{0,i}-X_{0,j}|\ge2(1-t)$, regardless of its $\zeta$ signs.
+The deterministic ordinary-sample-variance identity therefore yields
+\begin{equation}\label{eq:negative-u-positive-variance-lower}
+\widehat\sigma_{0,s}^{\,2}=\frac1{16\cdot15}\sum_{i<j}(X_{0,i}-X_{0,j})^2
+ \ge\frac{4k_{\rm obs}(16-k_{\rm obs})(1-t)^2}{16\cdot15}
+ \ge\frac{(1-t)^2}{4}.
+\end{equation}
+Consequently this event implies
+\begin{equation}\label{eq:negative-u-positive-margin}
+U_{\rm sep}\le\frac{20t^2}{140}
+               -\frac{(1-t)^2}{4\cdot40\cdot158}
+             =\frac{t^2}{7}-\frac{(1-t)^2}{25280}<0.
+\end{equation}
+For the last inequality, $25280t^2\le25280/10000$ whereas
+$7(1-t)^2\ge7(99/100)^2=68607/10000>25280/10000$.
+The mixed-$\varepsilon$ event has probability
+$1-2(1/2)^{16}=1-2^{-15}$. Its inclusion in strict approval proves the
+lower bound~\eqref{eq:negative-u-positive-power}; no exact acceptance equality
+is asserted for this class.
+
+Theorem~\ref{thm:negative-u-paid-policy} applies to the actual checking event
+and independent final array. With its actual acceptance probability $p$,
+\begin{equation}
+\MSE_{\rm policy}
+ =\frac{p t^2+(1-p)(1+t^2)}{140}
+ =\frac{t^2+1-p}{140}
+ \le\frac{t^2+2^{-15}}{140}.
+\end{equation}
+The original unchecked baseline has positive MSE $(1+t^2)/158$. Dividing
+the last bound by this value gives
+\begin{equation}
+\begin{aligned}
+\frac{\MSE_{\rm policy}}{\mathcal R_0}
+ &\le\frac{79}{70}\frac{t^2+2^{-15}}{1+t^2}\\
+ &\le\frac{79}{70}\frac{1/10000+1/32768}{1+1/10000}
+ =\frac{211167}{1433743360}.
+\end{aligned}
+\end{equation}
+Here $(x+2^{-15})/(1+x)$ increases for $x\ge0$: cross-multiplication for
+$x\le y$ leaves $(y-x)(1-2^{-15})\ge0$. The same monotonicity gives
+$t^2/(1+t^2)\le1/10001$, completing the proof.
+\end{proof}
+
+The uniform ratio upper bound is approximately $0.000147284$, or $0.0147284\%$
+of original MSE. The theorem proves lower acceptance and upper MSE bounds,
+not exact equalities in this five-dimensional class. The parameter $t$ describes
+the declared power class; it is not provided to the runtime endpoint. The
+restriction $\sigma_a^2/\sigma_0^2\le1/10001$ also shows the limitation:
+reliable detection of modest improvements remains unproved. Moreover, a
+nonzero diagonal residual can have zero Rademacher variance while retaining
+a positive product norm, so a variance reduction alone need not make this norm
+endpoint useful.
+
+\subsection{What this resolves, and what remains open}
+The results establish that this observable fixed-model endpoint has valid
+coverage and can lead to a beneficial complete selected estimator with every
+declared checking and fallback cost charged. They do not establish a general
+affordable adaptive Hutch++ policy. In particular, transporting the new endpoint
+to arbitrary measurable random histories, combining repeated checks or
+post-check tuning, and verifying floating-point products, QR, and an executable
+oracle ledger remain separate obligations. Section~\ref{sec:formal-status}
+records the precise checked interfaces and these boundaries.
+
+The new endpoint is also distinct from the direct all-pairs sample-variance
+contrast $\widehat\Delta$ and the disjoint-pair mean $\overline D$. Sixteen base
+checking vectors yield 120 dependent unordered pairs, or eight independent
+disjoint pairs; they do not yield 120 independent observations. The proof here
+uses a candidate product-norm bound and a baseline sample-variance lower bound,
+not an unproved concentration inequality for the degree-four contrast.
+
+Finally, the favorable frozen examples do not repair the saved development
+actions. For this norm argument, $0<\vartheta<1$ implies
+\begin{equation}
+\left(1-\frac{(1-\vartheta)^2}{3}\right)^s
+ >\left(\frac23\right)^s,\qquad
+\left(\frac23\right)^7=\frac{128}{2187}>0.05.
+\end{equation}
+Thus at least eight new checks are necessary merely for this proved allowance
+to support 95\% coverage with positive baseline allowance. This is a limitation
+of the bound, not a lower bound on actual noncoverage. The preserved 48-matrix,
+3,072-path development diagnostic allows at most $1,2,4,4$ new checks for strict
+ideal aggregate improvement at the four fixed candidate widths
+$24,26,28,32$, respectively. Sixteen new checks cannot repay the recorded
+costs for those actions. Cheaper valid information reuse or a changed declared
+action class requires a new argument; it is not supplied by the examples above.

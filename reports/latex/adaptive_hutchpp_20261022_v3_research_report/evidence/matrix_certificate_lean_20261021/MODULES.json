@@ -1,0 +1,22 @@
+[
+  "lean/RandNLA/ComparisonBudget.lean",
+  "lean/RandNLA/ResidualGeometry.lean",
+  "lean/RandNLA/NormPrior.lean",
+  "lean/RandNLA/RademacherModel.lean",
+  "lean/RandNLA/PairStatistics.lean",
+  "lean/RandNLA/FrozenEstimator.lean",
+  "lean/RandNLA/RademacherFourth.lean",
+  "lean/RandNLA/FourthAlgebra.lean",
+  "lean/RandNLA/WalshFourth.lean",
+  "lean/RandNLA/SharpFourthReduction.lean",
+  "lean/RandNLA/RademacherSharpFourth.lean",
+  "lean/RandNLA/QuadraticSquareDecomposition.lean",
+  "lean/RandNLA/QuarticCoefficient.lean",
+  "lean/RandNLA/RademacherFifteen.lean",
+  "lean/RandNLA/MatrixCertificate.lean",
+  "lean/RandNLA/BudgetCertificate.lean",
+  "lean/RandNLA/BasisComparison.lean",
+  "lean/RandNLA/MatrixClosure.lean",
+  "lean/RandNLA/KnownNormCertificate.lean",
+  "lean/RandNLA/MatrixConfidence.lean"
+]

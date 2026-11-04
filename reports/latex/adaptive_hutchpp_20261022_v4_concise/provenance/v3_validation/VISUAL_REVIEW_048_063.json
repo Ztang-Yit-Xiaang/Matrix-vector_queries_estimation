@@ -1,0 +1,130 @@
+{
+  "date": "2026-10-22",
+  "pdf_sha256": "23a410214b95c5d97d4cfb75dfae07c24557e4e366ebb38da40c8e6c702bb558",
+  "page_count": 63,
+  "dpi": 150,
+  "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+  "initial_receipt": "review_round1/VISUAL_REVIEW_048_063.json",
+  "prior_pdf_sha256": "6eab6132613c82f5ce754596aa5b0af36a33fbf6322c9a5da59d717e4b48ca02",
+  "pages": [
+    {
+      "page": 48,
+      "image_sha256": "9e3d93c5aa0778de89b9342f6430413ca7a301258b66e02cbafdf7393594a78d",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Table9 distinguishes observed95%matrix coverage from a confidence event. Hatted empirical widths, exact rank-one counterexample and restricted quarter-cap finding readable; no clipping."
+    },
+    {
+      "page": 49,
+      "image_sha256": "f26a9f0871678527c50093aa4ca4cb669488eebd6c52328cf1146588410b9d8e",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Training/held-out fixed-allocation setup, mean-risk estimand,19.8%gain and rare-capture example clear. Floor-study generator, case count and Table10 readable; dependence and finite-grid scope stated."
+    },
+    {
+      "page": 50,
+      "image_sha256": "8a90066592d24c176f7a8f9d9eab72bd23e9db0b9289c72dd08b67723cea8e7e",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Small-floor failures and exact fixed-projector decomposition/derivation readable. D(Q),T0(Q),C0(Q) defined separately; no risk/projector or count alias confusion."
+    },
+    {
+      "page": 51,
+      "image_sha256": "962288e91eb35dda4ae8eb55321903defb6dce49215955b2ea2d8f85e8fbb4a6",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "All seven floor-map panels, legends and caption legible. Observed excess, finite-sample uncertainty, unequal precision and capped-oracle versus fixed-width distinction clear."
+    },
+    {
+      "page": 52,
+      "image_sha256": "c1dbf11ad81e31bea5f9d0cd596967293befb9a00193f2a4122585ba18f3ec01",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "direct final view_image inspection by root",
+      "note": "Reopened final figure page: plain figure-notation wording replaces editorial crosswalk reference; caption and plot are legible."
+    },
+    {
+      "page": 53,
+      "image_sha256": "ce55b4ed8055ebd3bfb8c804444fc67a5f1d6c209d81a996975af39c156895d1",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Fixed-basis versus population risk distinction, equation16.4, Table11 and energy/probe decomposition readable. Matched study setup/result/scope concise; empirical mean energy carries a hat."
+    },
+    {
+      "page": 54,
+      "image_sha256": "f5f6d67c295725f0dcdd037b28514811318910c430b078b149d763f1b217b3bf",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Figure8 and Table12 readable, including actual/fixed bases, descriptive ratios, positive counts and best outside candidate versus global optimum. No overlap with footer."
+    },
+    {
+      "page": 55,
+      "image_sha256": "fa4e0737b7bf4f109ec0fa0e9dcf03478612be54c05f102941f2ef8d82b945f4",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Figure9 and boundary-case study identify budget/dimension/floor, extra-path comparison, estimated cap excess and one-matrix scope. New ideal spectral model clearly introduced."
+    },
+    {
+      "page": 56,
+      "image_sha256": "69ef64227394a1c084be8d4b2f384f59d4de0328012646ba0f560ea9f156b510",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "direct final view_image inspection by root",
+      "note": "Reopened final page: u is defined as a row of U before its moments; classification paragraph/table breaks are clean and balanced accuracy remains together."
+    },
+    {
+      "page": 57,
+      "image_sha256": "2187f585e02ee1793ecd7ad8eee7b29b4af11d52879e0e0d380855911dfc177a",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Figure10 and Table14 readable with discovery/held-out cohorts, dependence, empirical cap losses and ideal-feature versus confidence-bound distinction. No clipping or internal process narrative."
+    },
+    {
+      "page": 58,
+      "image_sha256": "15702e389a1634acf975344f90615c44ff755fd56ca8356dab3bc0c611b13215",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Figure11 and risk-distortion example legible. Hatted empirical ratios and ideal/actual distinction retained; explanations do not promote classification accuracy to safety coverage."
+    },
+    {
+      "page": 59,
+      "image_sha256": "820c2b0cdc749e0e19e54fdbfeefcff72b3f5c1e97fd4eab966cab2b3c7f6640",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Allocation conclusions, positive true population curves, extra distortion assumption and Excess_b functional consistent. No J_b duplicate alias; empirical counterexamples not misidentified as exact population counterexamples."
+    },
+    {
+      "page": 60,
+      "image_sha256": "a463457e9d059f9b3ec9e63bdfb7b475b4b8d522df423bfd3fe8e89d0521eebe",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Remaining offline-information and paid-policy limitations are legible and scientifically scoped. Two short bullets occupy a near-empty continuation page; optional pagination improvement."
+    },
+    {
+      "page": 61,
+      "image_sha256": "ccfdc2cccf146415264d1c998c9bd48eb5ea8f492928512e06b3d0b86c074d05",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "References identify research sources and theorem locations; no build/audit/Lean narratives. All entries within margins with no unresolved tokens."
+    },
+    {
+      "page": 62,
+      "image_sha256": "f77503e7319643c3062d09d54e39e4aa8b000fc570ad5052aa24dafc001aeb4b",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Supporting moment and scale results/proofs readable. Generic scalar observation count n and checking count s are explicitly related only in the separate two-probe case. Degree-two versus degree-four distinctions retained."
+    },
+    {
+      "page": 63,
+      "image_sha256": "8c32b5768942d972e71802d6d174038aa0ab424c7624b628a5cf8e36d53d6a9d",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Scale-radius limitations and links to covariance/candidate-sensitive proofs readable. Actual kurtosis versus supplied bound and separate assumptions remain clear; no internal verification-process content."
+    }
+  ],
+  "remaining_actionable_findings": [],
+  "resolved_reader_clarifications": [
+    "Defined Haar row u",
+    "Separated classification paragraph and table",
+    "Removed editorial figure-caption wording"
+  ],
+  "optional_whitespace_note": "Final short limitations before references retained at normal text size; not an overlap or readability defect."
+}

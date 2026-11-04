@@ -1,0 +1,10 @@
+Independent interface review, 2026-10-21
+No actionable mathematical or signature loophole found.
+Final public certificates take FrozenModel, a comparison budget and delta in
+(0,1); FrozenModel has no moment, variance or coverage fields. The factor15
+inequality and coefficient identity are actual theorems. Zero cases avoid
+kurtosis division. Original and paid counts are distinct and all are positive.
+The norm prior is fixed outside the checking sample. The event is joint
+acceptance and harm. Query-ledger semantic accuracy, random-history lifting,
+repeated-check control and useful acceptance remain outside this fixed-model
+scope. The basis MSE interpretation is supplied by BasisComparison.

@@ -1,0 +1,258 @@
+{
+  "date": "2026-10-22",
+  "pdf_sha256": "b45ed64a999fed79609562d38570162afc6d3733da36c957d3f6f49e35107018",
+  "direct_reinspection_pdf_sha256": "cb4fd9274deb4fcc25d22972ea4d1a2033769d568787e10c197375f1e2f1b091",
+  "initial_review_pdf_sha256": "f233abb194c43e984f0aefcbb0fdb547c7c64f2eedb3da633d698422bb8ccab6",
+  "page_count": 74,
+  "render_dpi": 150,
+  "assigned_pages": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "freshly_viewed_changed_pages": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "unchanged_initial_images_hash_confirmed": [
+    19,
+    20,
+    21
+  ],
+  "last_pdf_transition": {
+    "changed_pages": [
+      53,
+      55
+    ],
+    "all_assigned_images_unchanged": true,
+    "record": "validation/LAST_PAGE_CHANGES.json"
+  },
+  "status": "PASS_SCOPED_EDITORIAL_CHECK",
+  "scope": "Rendered-page legibility, clipping/overlap, passage repetition and before-use notation review for pages19\u201337. This is not a new Lean/kernel audit or empirical confidence validation.",
+  "resolved_prior_findings": [
+    {
+      "issue": "Theorem7.3 orphaned start",
+      "resolution": "Complete statement and radius together on page23."
+    },
+    {
+      "issue": "Repeated observations/risk definitions",
+      "resolution": "Removed display; prior definitions referenced on page24."
+    },
+    {
+      "issue": "Repeated3D matrix/basis/ledger setup",
+      "resolution": "Replaced by Proposition8.5 reference; distinct new calibration retained on page32."
+    },
+    {
+      "issue": "Undefined final tuple g",
+      "resolution": "Explicit tuple definition before estimator on page33."
+    },
+    {
+      "issue": "Optional page19 paid-fallback continuation",
+      "resolution": "Accepted as ordinary complete continuation; no actionable layout defect after reviewing pages19\u201320."
+    }
+  ],
+  "remaining_actionable_findings": [],
+  "pages": [
+    {
+      "page": 19,
+      "image": "validation/rendered_pages/page-019.jpg",
+      "image_sha256": "beead197ba27a74b5258b3623dedbdbff2113b299895d6c02864232f916e4ebd",
+      "inspection": "Prior direct150dpi inspection retained after exact image-hash equality confirmation.",
+      "notes": "Simultaneous bounds and directed variance inversion legible. Ordinary continued paid-fallback proposition has no detached heading, overlap or lost content.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 20,
+      "image": "validation/rendered_pages/page-020.jpg",
+      "image_sha256": "1224ba1cbad731805d82e215373830fec07f89a09f0a03e28fa690a255e92196",
+      "inspection": "Prior direct150dpi inspection retained after exact image-hash equality confirmation.",
+      "notes": "Paid/original ratio and exact-kurtosis formulas legible; full action/count indices retained.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 21,
+      "image": "validation/rendered_pages/page-021.jpg",
+      "image_sha256": "dff12c63f52ee63e61a896e789104084064890877758ff76cbdc89e442112cf9",
+      "inspection": "Prior direct150dpi inspection retained after exact image-hash equality confirmation.",
+      "notes": "Conservative-radius proof and generic Cantelli statement legible; theta target distinguished from norm fraction vartheta.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 22,
+      "image": "validation/rendered_pages/page-022.jpg",
+      "image_sha256": "18ee59e89c799fb2b6eddb6bb7fb35bc66fecab0b91953e4d529f9b23e4dd874",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Orphaned Theorem7.3 start removed; disjoint-pair background ends naturally.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 23,
+      "image": "validation/rendered_pages/page-023.jpg",
+      "image_sha256": "3bb0213d8fdd988dc7e49b220d5ac662feaff742bccb633384893bbc6edc6e11",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Theorem7.3 complete statement and radius now start together on this page. Proof and scoped assumptions readable.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 24,
+      "image": "validation/rendered_pages/page-024.jpg",
+      "image_sha256": "4c5f8b8de7bec8febd330b140a476cb531577eab50bfe109909077432bd3a80f",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Repeated observation/risk definition display removed. Fixed-model assumptions reference prior definitions; mixed covariance proof completes legibly.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 25,
+      "image": "validation/rendered_pages/page-025.jpg",
+      "image_sha256": "7459a8625790b46e39444c8e452f9f4a5efed2e5b1a66c1fc19dcc42de08d0b4",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "All-pairs supplied-envelope proof and norm-certificate definitions readable; estimator distinction preserved.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 26,
+      "image": "validation/rendered_pages/page-026.jpg",
+      "image_sha256": "3fdd0da8854afb402b3a8d64900037a8483e53069c08c014978f7ed8bed7cec7",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Norm moments, same-batch union and split min endpoint readable; separate calibration and conditional scope explicit.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 27,
+      "image": "validation/rendered_pages/page-027.jpg",
+      "image_sha256": "c3093381d5ed57b3b79838de2e197862219da3030a13fb5c8058f055cc643956",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Observability and old conservatism model readable; original158/paid140 and different calibrations explicit.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 28,
+      "image": "validation/rendered_pages/page-028.jpg",
+      "image_sha256": "9d8b67b804bc80280b67ff659f8b6419bbd268a4ef911dea11e16a4bd50f0e8b",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Known-envelope conclusion and complete scalar-range proof fit; coefficients c_{x,jk} distinguish actions.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 29,
+      "image": "validation/rendered_pages/page-029.jpg",
+      "image_sha256": "fb266adc2e320d8f079b6493ec68eb98a1e4eb808cef5df48d6ce678ab5cd890",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Scalar-range dimension penalty and endpoint probability scope legible; no unused aliases.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 30,
+      "image": "validation/rendered_pages/page-030.jpg",
+      "image_sha256": "ca55dd9e2a178724a00f3383f9d029fe9418439b678a164bd86ee8a4c23fd808",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Candidate norm and baseline sample-variance indices aligned; coverage theorem and its calibration now fit together.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 31,
+      "image": "validation/rendered_pages/page-031.jpg",
+      "image_sha256": "c3f6e52f342a5cfb25f5aacf8147c243ecc44994355870b6fe3a3dee6198eb1f",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Full coverage proof legible; local centered/Gram/event variables introduced before use; shared events not assumed independent.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 32,
+      "image": "validation/rendered_pages/page-032.jpg",
+      "image_sha256": "4d9458f21f935b44e5469383ac0fc9bb956f996a62bfb3c7742dacd37c162499",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Repeated3D model/ledger replaced by prior-example reference with explicit separate new calibration. Coverage1 and strict detection proofs remain distinct and complete.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 33,
+      "image": "validation/rendered_pages/page-033.jpg",
+      "image_sha256": "4de36dfb0b853a41258a48c15caa9b0a08dd3e1247618f8c1a950ada85b21811",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Final tuple g is explicitly defined before selected estimator. Complete paid-policy MSE theorem/proof legible.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 34,
+      "image": "validation/rendered_pages/page-034.jpg",
+      "image_sha256": "f275e21ef0a0a4ad2286e8e49616c53b53caaf801f577640e83a5ab8d209948f",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Restrictive positive-residual theorem, geometry and variance lower bound readable; original/paid comparators preserved.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 35,
+      "image": "validation/rendered_pages/page-035.jpg",
+      "image_sha256": "df1ef1372d56b47c0aea051697417ef4f6b4dd79d11ff19acbb085c1c4eb6c59",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Positive-class MSE upper bound, scope and allowance limit readable; inequalities are not reported as equalities.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 36,
+      "image": "validation/rendered_pages/page-036.jpg",
+      "image_sha256": "206780ced7165ed10e50b5b387ce1a3201cd985e466fe3163b12c81a90b3bf83",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Cost limitation and formal-status provenance readable; historical notation appears only in explicit source translation.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    },
+    {
+      "page": 37,
+      "image": "validation/rendered_pages/page-037.jpg",
+      "image_sha256": "ec9c7c5a8093b19c48282b1b73240e39009e39cbc652006d6a1fce69ed1f3699",
+      "inspection": "Fresh direct view_image inspection of full150dpi changed image; unchanged across last PDF transition.",
+      "notes": "Continued formal-status table readable without overlapping columns or clipped identifiers; exact declared probability/count scopes explicit.",
+      "findings": [],
+      "status": "PASS_SCOPED_EDITORIAL_CHECK"
+    }
+  ]
+}

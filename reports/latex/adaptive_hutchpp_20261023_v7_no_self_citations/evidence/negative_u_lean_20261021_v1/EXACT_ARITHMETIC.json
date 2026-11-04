@@ -1,0 +1,282 @@
+{
+  "method": "exact rational arithmetic; no stochastic experiment or oracle query",
+  "epsilon_norm": {
+    "exact": "21559177407076402401757871041/1002259575761854648590087890625",
+    "decimal": "0.0215105726385187915448625945357558070766876762"
+  },
+  "total_failure_allowance": {
+    "exact": "372925334408982148932080546453/8018076606094837188720703125000",
+    "decimal": "0.0465105726385187915448625945357558070766876762"
+  },
+  "coverage_lower": {
+    "exact": "7645151271685855039788622578547/8018076606094837188720703125000",
+    "decimal": "0.953489427361481208455137405464244192923312324"
+  },
+  "at_least_95_percent": true,
+  "literal_at_least_95_35_percent": false,
+  "observed_ratio_threshold": {
+    "exact": "7/632",
+    "decimal": "0.0110759493670886075949367088607594936708860759"
+  },
+  "exact_removal_delta": {
+    "exact": "-1/158",
+    "decimal": "-0.00632911392405063291139240506329113924050632911"
+  },
+  "exact_removal_acceptance": {
+    "exact": "32767/32768",
+    "decimal": "0.999969482421875"
+  },
+  "exact_removal_full_policy_ratio": {
+    "exact": "79/2293760",
+    "decimal": "0.0000344412667410714285714285714285714285714285714"
+  },
+  "positive_residual_t": {
+    "exact": "1/100",
+    "decimal": "0.01"
+  },
+  "positive_residual_variance": {
+    "exact": "1/10000",
+    "decimal": "0.0001"
+  },
+  "positive_residual_delta": {
+    "exact": "-699991/110600000",
+    "decimal": "-0.00632903254972875226039783001808318264014466546"
+  },
+  "positive_residual_margin_holds": true,
+  "positive_residual_informal_exact_policy_ratio": {
+    "exact": "211167/1433743360",
+    "decimal": "0.000147283681230091276586627051580556230091276587"
+  },
+  "positive_residual_formal_upper_target": {
+    "exact": "211167/1433743360",
+    "decimal": "0.000147283681230091276586627051580556230091276587"
+  },
+  "seven_check_norm_allowance_infimum": {
+    "exact": "128/2187",
+    "decimal": "0.0585276634659350708733424782807498856881572931"
+  },
+  "transcript_counts": [
+    {
+      "k": 0,
+      "sample_variance": {
+        "exact": "0",
+        "decimal": "0"
+      },
+      "U_sep": {
+        "exact": "0",
+        "decimal": "0"
+      },
+      "covers_delta": true,
+      "strict_accept": false
+    },
+    {
+      "k": 1,
+      "sample_variance": {
+        "exact": "1/4",
+        "decimal": "0.25"
+      },
+      "U_sep": {
+        "exact": "-1/25280",
+        "decimal": "-0.0000395569620253164556962025316455696202531645570"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 2,
+      "sample_variance": {
+        "exact": "7/15",
+        "decimal": "0.466666666666666666666666666666666666666666667"
+      },
+      "U_sep": {
+        "exact": "-7/94800",
+        "decimal": "-0.0000738396624472573839662447257383966244725738397"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 3,
+      "sample_variance": {
+        "exact": "13/20",
+        "decimal": "0.65"
+      },
+      "U_sep": {
+        "exact": "-13/126400",
+        "decimal": "-0.000102848101265822784810126582278481012658227848"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 4,
+      "sample_variance": {
+        "exact": "4/5",
+        "decimal": "0.8"
+      },
+      "U_sep": {
+        "exact": "-1/7900",
+        "decimal": "-0.000126582278481012658227848101265822784810126582"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 5,
+      "sample_variance": {
+        "exact": "11/12",
+        "decimal": "0.916666666666666666666666666666666666666666667"
+      },
+      "U_sep": {
+        "exact": "-11/75840",
+        "decimal": "-0.000145042194092827004219409282700421940928270042"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 6,
+      "sample_variance": {
+        "exact": "1",
+        "decimal": "1"
+      },
+      "U_sep": {
+        "exact": "-1/6320",
+        "decimal": "-0.000158227848101265822784810126582278481012658228"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 7,
+      "sample_variance": {
+        "exact": "21/20",
+        "decimal": "1.05"
+      },
+      "U_sep": {
+        "exact": "-21/126400",
+        "decimal": "-0.000166139240506329113924050632911392405063291139"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 8,
+      "sample_variance": {
+        "exact": "16/15",
+        "decimal": "1.06666666666666666666666666666666666666666667"
+      },
+      "U_sep": {
+        "exact": "-1/5925",
+        "decimal": "-0.000168776371308016877637130801687763713080168776"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 9,
+      "sample_variance": {
+        "exact": "21/20",
+        "decimal": "1.05"
+      },
+      "U_sep": {
+        "exact": "-21/126400",
+        "decimal": "-0.000166139240506329113924050632911392405063291139"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 10,
+      "sample_variance": {
+        "exact": "1",
+        "decimal": "1"
+      },
+      "U_sep": {
+        "exact": "-1/6320",
+        "decimal": "-0.000158227848101265822784810126582278481012658228"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 11,
+      "sample_variance": {
+        "exact": "11/12",
+        "decimal": "0.916666666666666666666666666666666666666666667"
+      },
+      "U_sep": {
+        "exact": "-11/75840",
+        "decimal": "-0.000145042194092827004219409282700421940928270042"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 12,
+      "sample_variance": {
+        "exact": "4/5",
+        "decimal": "0.8"
+      },
+      "U_sep": {
+        "exact": "-1/7900",
+        "decimal": "-0.000126582278481012658227848101265822784810126582"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 13,
+      "sample_variance": {
+        "exact": "13/20",
+        "decimal": "0.65"
+      },
+      "U_sep": {
+        "exact": "-13/126400",
+        "decimal": "-0.000102848101265822784810126582278481012658227848"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 14,
+      "sample_variance": {
+        "exact": "7/15",
+        "decimal": "0.466666666666666666666666666666666666666666667"
+      },
+      "U_sep": {
+        "exact": "-7/94800",
+        "decimal": "-0.0000738396624472573839662447257383966244725738397"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 15,
+      "sample_variance": {
+        "exact": "1/4",
+        "decimal": "0.25"
+      },
+      "U_sep": {
+        "exact": "-1/25280",
+        "decimal": "-0.0000395569620253164556962025316455696202531645570"
+      },
+      "covers_delta": true,
+      "strict_accept": true
+    },
+    {
+      "k": 16,
+      "sample_variance": {
+        "exact": "0",
+        "decimal": "0"
+      },
+      "U_sep": {
+        "exact": "0",
+        "decimal": "0"
+      },
+      "covers_delta": true,
+      "strict_accept": false
+    }
+  ],
+  "scope": "Numbers cross-check derivations; Lean proof status is in VALIDATION.json, not inferred here."
+}

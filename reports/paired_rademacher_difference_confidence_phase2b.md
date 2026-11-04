@@ -1,5 +1,10 @@
 # Phase 2B report: direct paired risk-difference confidence
 
+**Current-exposition notice — October 15, 2026:** This dated data-only audit retains its original routes, numerical constants and abstention verdict. Current notation uses $\Delta$ for $\Delta_R$, $\mathcal F$ before certification, and even $s$ queries with $s/2$ disjoint pairs. The generic scalar count $n=s/2$ remains in this historical scale calculation. The norm-prior result is a different contract: its strengthened constant 32 uses degree-two constituent moments, while the centered signed-pair fourth-moment factor remains 6561. See [the active paired proof](../docs/proof_paired_rademacher_difference_confidence.md) and [current structural proof](../docs/proof_structural_paired_difference_confidence.md). No old output is recomputed.
+
+
+**Interpretation update, 2026-10-14:** For positive signed-pair variance $v_D$, actual kurtosis is $K=\mu_{4,D}/v_D^2$. The exact sample-variance identity gives relative variance $[K-1+2/(n-1)]/n$; the scale cancels, but a computable radius requires known information about $K$. The historical degree-four route substitutes the proved bound $K\le6561$. Its vacuity does not establish the exact kurtosis of every signed pair or rule out other confidence methods. A relative radius at least one prevents the finite variance upper bound through this inversion, while the lower bound remains valid. Zero variance is handled deterministically.
+
 ## Executive verdict
 
 \[

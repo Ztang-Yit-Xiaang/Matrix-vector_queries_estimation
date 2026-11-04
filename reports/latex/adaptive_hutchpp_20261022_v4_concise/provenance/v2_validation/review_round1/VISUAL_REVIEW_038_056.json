@@ -1,0 +1,208 @@
+{
+  "date": "2026-10-22",
+  "reviewer": "notation_late_audit",
+  "review_type": "Fresh independent full-resolution per-page visual and passage-notation review",
+  "pdf_sha256": "f233abb194c43e984f0aefcbb0fdb547c7c64f2eedb3da633d698422bb8ccab6",
+  "page_count": 74,
+  "dpi": 150,
+  "page_range": [
+    38,
+    56
+  ],
+  "all_images_directly_inspected_with_view_image": true,
+  "overall_status": "PASS_WITH_TWO_MINOR_EDITORIAL_FINDINGS",
+  "pages": [
+    {
+      "page": 38,
+      "image": "validation/rendered_pages/page-038.jpg",
+      "image_sha256": "9a89d0a8a7012c7867c3e837c30239ddc93f548c71797572e02261f65596ec6c",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Formal-status table continuation is fully visible. Wrapped public declaration names fit their column; model assumptions and checked/open scope are legible. No overlap or clipping."
+    },
+    {
+      "page": 39,
+      "image": "validation/rendered_pages/page-039.jpg",
+      "image_sha256": "8adde387500184c1bb7c04fc366b50ca8078e5c5c52d0c0e2eec746c2aa3f84b",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Formal-status closing text transitions cleanly to related work. Paired observation z_i and kernel h are defined before use; equation 11.2 is separated from the footer."
+    },
+    {
+      "page": 40,
+      "image": "validation/rendered_pages/page-040.jpg",
+      "image_sha256": "509410411bef1dc9c3cb9a8405f9531346f66ab324dbc62aa47af8ff52499136",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Certified population widths and kernel interval are explicit and distinct from sample ranges. Literature coefficient table and equations are legible, with no collisions or off-page content."
+    },
+    {
+      "page": 41,
+      "image": "validation/rendered_pages/page-041.jpg",
+      "image_sha256": "01f31d54ce1fdb829cfc0faf1a21e8f17d6a57d97cdd94022b1192c8ee39022a",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Checking-study strata, costs and fixed-allocation comparison are readable. Historical heuristic evidence remains distinct from confidence theory. Page-ending continuation is ordinary pagination."
+    },
+    {
+      "page": 42,
+      "image": "validation/rendered_pages/page-042.jpg",
+      "image_sha256": "b749dd05244847bb339140d3d133413c8b02a0237cd7ee54f7b4cf843e60cf8e",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Repayment table, shared checking products, saved-data limitations and cohort-risk frontier are legible. Checking vectors retain tilde notation and the finite-cohort averaging convention is stated. No clipping or overlap."
+    },
+    {
+      "page": 43,
+      "image": "validation/rendered_pages/page-043.jpg",
+      "image_sha256": "48321012f97b1c1d0cba4df14e0c7393213d7f993777933b4d73f39f1b412ecb",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Affordability table and experimental bridge text fit. Empirical curve minimizers have hats and are explicitly distinguished from population optima. No repeated passage."
+    },
+    {
+      "page": 44,
+      "image": "validation/rendered_pages/page-044.jpg",
+      "image_sha256": "26184255e47c28c4e18cf7dc7188e1c65d0b071dd98375f3d7709cd7b8035cb0",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Numerical tables fit with readable headers. Pilot Ritz ordering and gap index are defined before the selection formula; q/r/ell meanings remain consistent."
+    },
+    {
+      "page": 45,
+      "image": "validation/rendered_pages/page-045.jpg",
+      "image_sha256": "72054324814ad62ddece7752b979a1dedd99e0c592558c14c696ba81e258e42a",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Capture-failure explanation and pair-variance definitions are legible. V_{x,j} uses two observations from the same named action, with expectation sigma_x^2. No text or formula collisions."
+    },
+    {
+      "page": 46,
+      "image": "validation/rendered_pages/page-046.jpg",
+      "image_sha256": "103b494aeef8292db50a3ae8507d0fc73c3efc0885cb9624bc156b06ff4d2273",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Direct full-page inspection of Figure 3: all three panels, legends, annotations and caption are visible. Panel-specific MSE, Ritz-spectrum and signal-sketch meanings agree with the text."
+    },
+    {
+      "page": 47,
+      "image": "validation/rendered_pages/page-047.jpg",
+      "image_sha256": "f28994966be31b12ade815c68c84b5e8cf7b85fc0d742191a67dbc4f4f9f89b8",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Heuristic operating-rate table and paid-policy discussion are clear. Mean risks, pathwise ratios and medians remain explicitly distinguished; no display collision."
+    },
+    {
+      "page": 48,
+      "image": "validation/rendered_pages/page-048.jpg",
+      "image_sha256": "f4687dca58b2fbe9dc4ea4d2fde0c9dc271a8e725db716f8d600f572e6306080",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Direct full-page inspection of Figure 4: method labels, legends, threshold labels, notes and long caption all fit. Decision rates are clearly distinguished from variance estimates and confidence guarantees."
+    },
+    {
+      "page": 49,
+      "image": "validation/rendered_pages/page-049.jpg",
+      "image_sha256": "4589d9ea4b70091d503c8d24dfed5bdda9b601e4dcc1741a7184e464d6da1d05",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Direct full-page inspection of Figure 5: ECDF title, x/y labels, legends and explanatory notes fit. Rho_i and both averaged paid-risk/original-risk terms are defined in the caption. No overlap."
+    },
+    {
+      "page": 50,
+      "image": "validation/rendered_pages/page-050.jpg",
+      "image_sha256": "4a5a2efba6e79569c99f7b2cb9317dbd2608391db2b376f71e63ef4009a3d972",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Hessian results table and exploratory-evidence limitations are fully visible. Symmetric-operator and PSD interpretations remain distinguished; no unnecessary new mathematical aliases."
+    },
+    {
+      "page": 51,
+      "image": "validation/rendered_pages/page-051.jpg",
+      "image_sha256": "af33b4662818385128caacf3dc858e42014dbe9d9779f6cb6d007f793c464c23",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Discussion is dense but readable and remains within margins. Coverage, acceptance, paid-policy MSE, cost limits and open history/execution obligations are separately explained."
+    },
+    {
+      "page": 52,
+      "image": "validation/rendered_pages/page-052.jpg",
+      "image_sha256": "a75ce7e0e2b3fc4ed68eb04e42a3e90d1612bdd73417350beca8e1103f3cad27",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Population expected-risk objective is distinguished from fixed-action risk; the rank-dependent denominator remains inside expectation. R_q/H_q are canonical and Excess_b is distinct from Delta. Equations fit."
+    },
+    {
+      "page": 53,
+      "image": "validation/rendered_pages/page-053.jpg",
+      "image_sha256": "c0607732da1514828621b068b6c45a43cea43358978d3e56ed252b2dbcd86893",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Historical-artwork crosswalk identifies preserved labels without redefining current Delta or R. Empirical hats in the cap table and analytical unhatted rank-one optimum are consistent; no clipping."
+    },
+    {
+      "page": 54,
+      "image": "validation/rendered_pages/page-054.jpg",
+      "image_sha256": "b2452e506d8b23cb9f2ab13ae34950867db04518a9ac98461d6acc4c86158466",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "MINOR_BEFORE_USE_FINDINGS",
+      "findings": "Page layout is clean. Two small before-use/overload findings: rounding fraction c is not defined, and orthogonal orientation U should be introduced before equation 16.1."
+    },
+    {
+      "page": 55,
+      "image": "validation/rendered_pages/page-055.jpg",
+      "image_sha256": "d53dc02098b15c76b1c493cd144afd4cb467803ec8f10b21d9406a98c5af8d57",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Stress-test table, empirical optimum hats, confidence qualifications and finite-grid limitations are legible and consistent. No overlap or repeated passage."
+    },
+    {
+      "page": 56,
+      "image": "validation/rendered_pages/page-056.jpg",
+      "image_sha256": "3cbee5846828faebf46881fc5e2d2dded1f95a36673e04820d4018ed99c1a6b5",
+      "direct_visual_inspection": true,
+      "layout": "PASS",
+      "notation_status": "PASS",
+      "findings": "Direct full-page inspection of Figure 6: all seven panels, cell labels, legend, threshold note and caption are visible. Scientific notation is readable and finite-sample scope is explicit."
+    }
+  ],
+  "actionable_findings": [
+    {
+      "page": 54,
+      "source": "sections/offline_allocation.tex",
+      "passage": "Fixed ratios use q=floor(cm+0.5).",
+      "issue": "c is not introduced here and is reused later for a different curve-scale quantity.",
+      "recommended_fix": "State nearest-integer rounding of the chosen fraction of m in words, or explicitly define the fraction locally."
+    },
+    {
+      "page": 54,
+      "source": "sections/offline_allocation.tex",
+      "passage": "Power-spectrum construction A_eta,a=U diag(...) U^T, equation 16.1.",
+      "issue": "The orthogonal orientation/eigenvector matrix U is used without an explicit before-use definition in this construction.",
+      "recommended_fix": "Add that U is an orthogonal eigenvector matrix before displaying the construction."
+    }
+  ],
+  "scope_limits": [
+    "No file edits outside this review record.",
+    "No data, figure assets, proof source or public Lean declaration changed by review.",
+    "This record identifies the rendered PDF hash above; any final recompilation requires comparing/reviewing changed pages."
+  ]
+}

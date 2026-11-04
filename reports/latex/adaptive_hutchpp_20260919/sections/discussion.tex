@@ -1,4 +1,12 @@
 \section{Discussion and conclusion}\label{sec:discussion}
+\paragraph{Main conclusion.}
+Under a fixed query budget, an additional subspace direction is worthwhile
+only when its realized residual-risk reduction exceeds the construction and
+evaluation cost. Visible spectral features alone do not certify that this
+condition holds. The project therefore changes the emphasis from predicting a
+favorable split from the spectrum to justifying a decision using the residual
+risk that the realized estimator actually incurs.
+
 The analysis identifies several distinctions that an adaptive
 trace-estimation policy must respect. Attempted sketch width is not accepted
 rank. Accepted rank is not dominant-subspace capture. An ideal spectral tail
@@ -7,6 +15,7 @@ empirical comparison is not a finite-sample certificate, and safe acceptance
 is not the same as a safe complete policy after information costs have been
 paid.
 
+\paragraph{Capture limitations.}
 The capture results explain two different failures. An invertible square
 signal sketch can be poorly conditioned, amplifying a small nonzero tail.
 A discrete signal sketch can also miss a direction exactly, even with
@@ -15,14 +24,22 @@ helps explain tail-sensitive empirical mean curves; the second supplies an
 exact local pilot-transcript limitation. Neither implies a universal
 frequency of failure or a fixed oversampling amount that is always optimal.
 
+\paragraph{Certification limitations.}
 The certification results also require two levels of interpretation.
 Ordinary sample variance was useful under the preregistered empirical
 decision gate. Charging for certification revealed a tradeoff between
 aggregate mean-risk protection and harm on many ordinary paths. The explicit
-confidence routes considered here were too conservative at the tested
-sample sizes. This gap between empirical signal and available guarantees
-is a research question, not a license to interpret an empirical guard as
-a theorem.
+relative sample-variance and squared-deviation component bounds remain too
+conservative at the tested sample sizes. Using the sharper degree-two fourth-moment bound simplifies
+the lower-tail analysis and tightens the norm-prior certificate; it does not
+establish useful certification within the tested query budget. The exact sample-variance identity retains the observation's
+actual kurtosis $K$; the numerical confidence constructions use stated
+upper bounds for $K$. Their vacuity does not establish that every residual
+has a large kurtosis or that every small-budget certificate must fail.
+The relative confidence calculation eliminates the unknown variance scale,
+but requires justified control of $K$ to produce an observable radius.
+This gap between empirical signal and available guarantees remains a
+research question.
 
 \paragraph{Limitations.}
 The conditional-risk bridges use finite frozen orientations and path
@@ -33,18 +50,21 @@ assumes valid prior information and does not establish that this information
 can be obtained within the same budget. Our route-specific negative results
 do not exclude other confidence constructions.
 
-\paragraph{Open problem.}
+\paragraph{Future work and open problems.}
 A focused continuation is to derive an observable, budget-feasible
 one-sided upper confidence bound for the common-probe difference
 \[
-\Delta_R=\frac{\sigma_a^2}{\ell_a}-\frac{\sigma_0^2}{\ell_0}.
+\Delta=\frac{\sigma_a^2}{\ell_a}-\frac{\sigma_0^2}{\ell_0}.
 \]
 Such a result should exploit paired information when justified, charge all
 committed construction and certification queries, preserve the freshness of
 final residual probes, and specify a feasible fallback. A fresh-query
 capture test or a genuine small-ball analysis is an alternative direction.
-No new allocator is proposed or implemented in this manuscript.
+Another direction is structured or leverage-guided sketching, provided that
+score estimation and missed-direction risks are charged to the same query
+budget. These directions remain open problems: no new allocator is proposed
+or implemented in this manuscript.
 
-In summary, the project changes the emphasis from predicting a favorable
-split from visible spectral features to justifying a decision using the
-residual risk that the realized estimator actually incurs.
+The practical goal of these extensions is not merely to find a favorable
+allocation, but to make the allocation decision observable, budget-feasible,
+and defensible under the realized risk of the estimator.

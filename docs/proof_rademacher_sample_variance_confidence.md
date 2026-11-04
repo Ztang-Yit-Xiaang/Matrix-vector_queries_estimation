@@ -1,422 +1,170 @@
-# Phase 1C: Sample-Variance Confidence Theorem
+# Sample-variance confidence: current proof and preserved routes
 
-**Audit classification:** the exact moment identities, Hoeffding decomposition, joint Chebyshev certificate, and net-safe acceptance implication are `PROVED` on their stated domains. The $81+$Chebyshev certificate is `PROVED BUT BUDGET-VACUOUS` on the frozen $s\le32$ grid. The sharper Hoeffding-component route is `INCOMPLETE` because its constants do not close numerically.
+**Current exposition, October 15, 2026.** This active note uses the manuscript's notation: $\mathcal F$ freezes actions before certification, $\mathcal G$ fixes the chosen action before final estimation, $\ell$ counts final probes, $s$ counts certification queries, and $K$ is actual kurtosis. Historical local theorem numbers 18–19 correspond to manuscript T7 and T11. The original frozen 81/truncation records remain below as provenance.
 
-## 1. Why this theorem is the next question
+The conditional risk is a function of **both** the basis and the final count: $\mathcal R_G(Q,\ell)=2E_G(Q)/\ell$ and $\mathcal R_R(Q,\ell)=2E_R(Q)/\ell$. After fixing the final-probe law, suppress its subscript and write $\mathcal R(Q,\ell)$. At construction width $q$, the allocation specialization is $\mathcal R(q):=\mathcal R(Q_q,\ell_q)$, with accepted rank $r_q$ and $\ell_q=m-q-r_q$ before any extra checking charge. For certification action $x$, put $R_x:=R_{Q_x}$, $H_x:=H_{Q_x}$ and $\mathcal R_x:=\mathcal R_R(Q_x,\ell_x)=\sigma_x^2/\ell_x$. The paid specialization uses $\ell_a=m-c_{\rm pre}-s$, while the original baseline uses $\ell_0=m-c_0$; actual committed costs replace the simple construction ledger when checking is included.
 
-Phase 1A found that ordinary sample variance can empirically distinguish the realized Rademacher risks of two already-constructed bases. Phase 1B then showed that the comparison may still pay for itself after construction and certification costs, but only as insurance against rare catastrophic paths. What remains is a theorem-level question: can the sample variances enclose both unknown variance numerators simultaneously with a useful finite-sample radius?
+## 1. Frozen-action assumptions
 
-The word *simultaneously* matters. The candidate is accepted only after comparing it with the baseline. Two unrelated pointwise statements, each advertised at the public failure probability, do not establish a joint event at that same probability.
-
-## 2. Assumption ledger
-
-Condition on the sigma-algebra $\mathcal G$ containing both preconstructed actions and every decision made before certification. For each action $x\in\{a,0\}$, let $Q_x\in\mathbb R^{d\times r_x}$ have orthonormal columns and define
+Let $A$ be symmetric, $Q_x$ have orthonormal columns, and $R_x=I-Q_xQ_x^\top$, $H_x=R_xAR_x$ for $x\in\{a,0\}$. Conditional on $\mathcal F$, the actions, paid costs and positive final counts are fixed. Fresh certification probes $g_i$ are iid coordinate-Rademacher, independent of $\mathcal F$, and shared between actions. Define
 
 \[
-R_x=I-Q_xQ_x^T.
+X_{x,i}=g_i^\top H_xg_i,\quad \mu_x=\operatorname{tr}(H_x),\quad
+\sigma_x^2=\operatorname{Var}(X_{x,i}\mid\mathcal F).
 \]
 
-The matrix $A\in\mathbb R^{d\times d}$ is symmetric. Conditional on $\mathcal G$, the vectors $g_1,\ldots,g_s$ are independent and identically distributed coordinate-Rademacher vectors and are independent of $\mathcal G$. Put
+All moments below are conditional on $\mathcal F$. The unbiased sample variance is $\widehat\sigma_{x,s}^2=\sum_i(X_{x,i}-\bar X_x)^2/(s-1)$, with $s\ge2$. A fixed action index is suppressed in a single-action lemma. Final estimator probes are a separate fresh batch.
+
+## 2. Exact sample-variance identity (T7; legacy Theorem 18)
+
+### A general pair-average lemma
+
+Let $X$ and $X'$ be independent observations with the common law of the iid sample, and let $\psi$ be a symmetric square-integrable kernel. Set
 
 \[
-X_{x,j}=g_j^TR_xAR_xg_j,
-\qquad
-\sigma_x^2=\operatorname{Var}(X_{x,j}\mid\mathcal G).
+U_s=\frac{2}{s(s-1)}\sum_{i<j}\psi(X_i,X_j),\qquad
+\theta=\mathbb E\psi(X,X'),
+\]
+\[
+\psi_1(x)=\mathbb E\psi(x,X')-\theta,\qquad
+\psi_2(x,y)=\psi(x,y)-\theta-\psi_1(x)-\psi_1(y).
 \]
 
-The unbiased sample variance is
+The first function measures one observation's contribution after averaging its partner; the second is the remaining pair interaction. Substitution into the pair sum gives
 
 \[
-S_{x,s}^2
-=
-\frac1{s-1}\sum_{j=1}^s(X_{x,j}-\overline X_x)^2,
-\qquad s\ge2.
+U_s-\theta=\frac2s\sum_i\psi_1(X_i)
++\frac{2}{s(s-1)}\sum_{i<j}\psi_2(X_i,X_j),
+\qquad \mathbb E[\psi_2(X,X')\mid X]=0.
 \]
 
-All probability and expectation statements below are conditional on $\mathcal G$. We suppress the conditioning only when it improves readability.
+Each observation appears in exactly $s-1$ pairs, which explains the first coefficient. The zero conditional mean of the second function is called degeneracy. The notation $\psi_1,\psi_2$ is local to this general lemma.
 
-## 3. Exact first and second moments of sample variance
+### Substitute the sample-variance kernel
 
-### Theorem 18: Exact sample-variance moments
-
-Let $X_1,\ldots,X_s$ be conditionally iid, with conditional mean $\mu$, variance $\sigma^2$, and finite fourth central moment
+For $\psi(x,y)=(x-y)^2/2$, $\theta=\sigma^2$. Direct expectation and subtraction give $\psi_1(x)=[(x-\mu)^2-\sigma^2]/2$ and $\psi_2(x,y)=-(x-\mu)(y-\mu)$. The complete application therefore reads
 
 \[
-\mu_4=\mathbb E[(X_1-\mu)^4\mid\mathcal G].
+\widehat\sigma_s^2
+=\frac1{s-1}\sum_i(X_i-\bar X)^2
+=\frac1{s(s-1)}\sum_{i<j}(X_i-X_j)^2,
+\]
+\[
+\boxed{\widehat\sigma_s^2-\sigma^2
+=\frac1s\sum_i[(X_i-\mu)^2-\sigma^2]
+-\frac{2}{s(s-1)}\sum_{i<j}(X_i-\mu)(X_j-\mu).}
 \]
 
-Then
+The first component measures fluctuations in individual squared deviations. The second is the degenerate pair interaction. The first need not vanish: only for special laws such as $X=\mu\pm\sigma$ is its squared deviation constant. The pair formula follows also from $\sum_{i<j}(X_i-X_j)^2=s\sum_i(X_i-\bar X)^2$. The factor one-half in the kernel cancels the 2 in the general pair average. Overlapping pair terms are not independent.
+
+### Short proof of the exact moments
+
+For this proof only, write $Z_i=X_i-\mu$. Both components in the boxed formula have mean zero, proving $\mathbb E\widehat\sigma_s^2=\sigma^2$. Independence and centering give
 
 \[
-\mathbb E[S_s^2\mid\mathcal G]=\sigma^2
+\operatorname{Var}\!\left(\frac1s\sum_i(Z_i^2-\sigma^2)\right)
+=\frac{\mu_4-\sigma^4}{s},\qquad
+\operatorname{Var}\!\left(-\frac{2}{s(s-1)}\sum_{i<j}Z_iZ_j\right)
+=\frac{2\sigma^4}{s(s-1)}.
 \]
 
-and
+Distinct pair products are uncorrelated, including when they share an index: at least one independent centered factor remains to the first power. The covariance of the two displayed components vanishes for the same reason. Adding the variances proves
 
 \[
-\boxed{
-\operatorname{Var}(S_s^2\mid\mathcal G)
-=
-\frac1s
-\left[
-\mu_4-
-\frac{s-3}{s-1}\sigma^4
-\right].
-}
+\operatorname{Var}(\widehat\sigma_s^2)
+=\frac{\mu_4-\sigma^4}{s}+\frac{2\sigma^4}{s(s-1)}
+=\frac{\sigma^4}{s}\left(K-1+\frac2{s-1}\right),
+\qquad K=\frac{\mu_4}{\sigma^4}\quad(\sigma^2>0).
 \]
 
-#### Proof strategy
+If $\sigma^2=0$, $X=\mu$ almost surely and every sample variance is zero; leave $K$ undefined. All these statements are conditional when the action is frozen before iid fresh probes. In the residual application, $\mu=\operatorname{tr}(H_x)$. An unknown actual $K$ leaves a parameterized identity; an empirical kurtosis estimate alone is not a proved confidence bound.
 
-Center first, rewrite sample variance using the raw sum and sample mean, and expand the square. Independence removes every term containing an unpaired centered factor.
+## 3. Known quadratic-chaos moment bounds
 
-#### Proof
+For $Z=g^\top H_xg-\operatorname{tr}(H_x)=g^\top Cg$, with $C=H_x-\operatorname{diag}(H_x)$, the centered polynomial has degree two. Generic hypercontractivity gives $\mathbb EZ^4\le81\sigma^4$. The manuscript appendix's corrected fourth-moment calculation sharpens this to $\mathbb EZ^4\le15\sigma^4$. For positive variance these are inequalities $K\le81$ and $K\le15$, not equalities; zero variance is handled directly.
 
-Write $Y_i=X_i-\mu$, and set
+The centered signed-pair difference has degree at most four and its generic fourth-moment factor is 6561. The degree-two bounds cannot be substituted for that different variable.
+
+## 4. Simultaneous Chebyshev bound (T11; legacy Theorem 19)
+
+For total failure allowance $0<\delta_{\rm joint}<1$, allocate $\delta_{\rm joint}/2$ to each action. The exact moment identity, the proved $K\le15$ and a union bound give
 
 \[
-A_s=\sum_{i=1}^sY_i^2,
-\qquad
-B_s=\sum_{i=1}^sY_i.
+\varepsilon=\sqrt{\frac{2[14+2/(s-1)]}{s\delta_{\rm joint}}}.
 \]
 
-Since $\sum_i(Y_i-\overline Y)^2=A_s-B_s^2/s$, we have
+With probability at least $1-\delta_{\rm joint}$, both sample variances differ from their true variances by at most $\varepsilon\sigma_x^2$. The radius decreases with $s>1$ because both $14/s$ and $2/[s(s-1)]$ decrease. At $s=32$, $\delta_{\rm joint}=0.05$, it is approximately $4.192928>1$; all smaller counts also fail the below-one requirement. This is vacuity of this conservative route, not universal impossibility.
+
+The valid baseline lower bound is $\sigma_0^2\ge\widehat\sigma_{0,s}^2/(1+\varepsilon)$. A finite candidate upper bound through the same inversion requires $\varepsilon<1$. The older frozen $K\le81$ calculation gives radius $10.00403$ and remains valid as historical evidence. With actual known $K$, a single-action radius at $s=32$, $\delta=0.05$ is below one exactly when $K<2.53548$; at $K=1$ it is about $0.200805$. Unknown actual kurtosis does not supply an observable radius.
+
+## 5. Direct one-sided component calculation (T12)
+
+### One general one-sided lemma
+
+For an unbiased scalar estimator $\widehat\theta$ of $\theta$ with finite variance, Cantelli gives
 
 \[
-S_s^2=\frac{A_s-B_s^2/s}{s-1}.
+\Pr(\theta-\widehat\theta\ge t)
+\le\frac{\operatorname{Var}(\widehat\theta)}{\operatorname{Var}(\widehat\theta)+t^2},\qquad t>0.
 \]
 
-The conditional expectations satisfy
+Equivalently, for $0<\delta<1$,
 
 \[
-\mathbb E[A_s]=s\sigma^2,
-\qquad
-\mathbb E[B_s^2]=s\sigma^2.
+\Pr\!\left(\theta\le\widehat\theta+
+\sqrt{\frac{1-\delta}{\delta}\operatorname{Var}(\widehat\theta)}\right)\ge1-\delta.
 \]
 
-Therefore
+A proved variance upper bound can replace the variance in this radius. To prove the tail inequality, put $Y=\theta-\widehat\theta$. Markov applied to $(Y+b)^2$ gives $(v+b^2)/(t+b)^2$, where $v=\operatorname{Var}(Y)$; choosing $b=v/t$ gives $v/(v+t^2)$. Zero variance means a deterministic equality and needs no division by $t=0$.
+For a fixed positive-variance action, define only
 
 \[
-\mathbb E[S_s^2]
-=
-\frac{s\sigma^2-\sigma^2}{s-1}
-=
-\sigma^2.
+V_i=\frac{(X_i-\mu)^2}{\sigma^2},\qquad
+\bar V=\frac1s\sum_iV_i.
 \]
 
-For the second moment, independence and centering give
+Then $\mathbb EV_i=1$ and $\operatorname{Var}(\bar V)=(K-1)/s$. Substituting directly into the one-sided lemma gives
 
 \[
-\mathbb E[A_s^2]
-=
-s\mu_4+s(s-1)\sigma^4.
+\boxed{\Pr(\bar V\le1-t)
+\le\frac{K-1}{K-1+st^2}
+\le\frac{14}{14+st^2},\qquad t>0.}
 \]
 
-They also give
+The second inequality uses the existing degree-two result $K\le15$. For $0<t<1$ and $s\le32$, the last upper bound is strictly greater than $14/(14+32)=7/23\approx0.304348$. Thus this conservative bound cannot certify a failure target of 0.05. This is a floor on the calculated probability upper bound, not on actual failure probability. If $K=1$, $V_i=1$ almost surely and the exact lower-tail probability is zero.
+
+No truncation cutoff, bias estimate, or structural norm ratio is needed. This controls the individual squared-deviation component, not the complete sample variance:
 
 \[
-\mathbb E[B_s^4]
-=
-s\mu_4+3s(s-1)\sigma^4.
+\frac{\widehat\sigma_s^2}{\sigma^2}
+=\frac{s}{s-1}\left[\bar V-\frac{(\bar X-\mu)^2}{\sigma^2}\right].
 \]
 
-Finally, expanding $A_sB_s^2$ shows that the terms with distinct unpaired indices vanish, leaving
+The subtracted sample-mean correction still requires control. Normalization by unknown $\mu,\sigma$ is for analysis, not an observable decision rule. The earlier frozen truncation–Bernstein construction and its 0.81873 upper-bound floor remain valid historical results; they are not rerun or silently replaced by new experimental evidence.
+
+## 6. Paid acceptance and its limits
+
+For general fixed counts, a simultaneous directed event supports acceptance when
 
 \[
-\mathbb E[A_sB_s^2]
-=
-s\mu_4+s(s-1)\sigma^4.
+\widehat\sigma_{a,s}^2\le
+\frac{1-\varepsilon_{a,-}}{1+\varepsilon_{0,+}}
+\frac{\ell_a}{\ell_0}\widehat\sigma_{0,s}^2,
+\qquad 0\le\varepsilon_{a,-}<1,\quad \varepsilon_{0,+}\ge0.
 \]
 
-Substitution into
+For the paid candidate identify $\ell_a=\ell_{\rm paid}=m-c_{\rm pre}-s$, while the original baseline has $\ell_0=m-c_0$. Positive counts are required. This rule chains the candidate risk upper bound to the original-baseline risk lower bound. It controls acceptance together with harm, not the same failure probability conditional on acceptance. Returning to the baseline basis after paid checking does not refund queries, so accepted-action safety is distinct from complete-policy safety. The frozen implementation's abstention rules and numerical outputs are unchanged.
 
-\[
-\mathbb E[(S_s^2)^2]
-=
-\frac1{(s-1)^2}
-\left[
-\mathbb E[A_s^2]
--\frac2s\mathbb E[A_sB_s^2]
-+\frac1{s^2}\mathbb E[B_s^4]
-\right]
-\]
+## 7. Current proof ledger
 
-and simplification yield
+- **Proved:** exact sample-variance moments; explicit pair decomposition; quadratic-chaos moment bounds; simultaneous conservative Chebyshev; direct Cantelli component bound; paid-denominator acceptance implication.
+- **Valid but too loose on the stated grid:** the 15-based joint Chebyshev bound and the displayed 14-based component Cantelli bound.
+- **Incomplete:** a useful observable full-sample-variance certificate at this budget, including the sample-mean correction; useful complete-policy safety.
+- **Historical and still valid:** the originally audited 81-based Chebyshev and frozen truncation–Bernstein constructions.
 
-\[
-\mathbb E[(S_s^2)^2]
-=
-\frac{\mu_4}{s}
-+
-\frac{s^2-2s+3}{s(s-1)}\sigma^4.
-\]
+## Historical supporting construction, retained October 15, 2026
 
-Subtracting $(\mathbb E S_s^2)^2=\sigma^4$ gives
-
-\[
-\operatorname{Var}(S_s^2)
-=
-\frac{\mu_4}{s}
--
-\frac{s-3}{s(s-1)}\sigma^4,
-\]
-
-which is the claimed identity. The same formula is also recorded in the sample-variance literature; see [Benhamou, *A few properties of sample variance*](https://arxiv.org/abs/1809.03774). $\square$
-
-## 4. The Rademacher-chaos fourth moment
-
-For a symmetric residual matrix $H=R_xAR_x$, the centered quadratic form is
-
-\[
-Z
-=
-g^THg-\operatorname{tr}(H)
-=
-2\sum_{i<j}H_{ij}g_ig_j.
-\]
-
-Thus $Z$ is a homogeneous degree-two Rademacher polynomial. The Bonami hypercontractive inequality gives, for a degree-at-most-two polynomial at $p=4$,
-
-\[
-\|Z\|_4\le(4-1)^{2/2}\|Z\|_2=3\|Z\|_2.
-\]
-
-Raising both sides to the fourth power yields
-
-\[
-\boxed{
-\mathbb E[Z^4]
-\le81(\mathbb E[Z^2])^2
-=81\sigma^4.
-}
-\]
-
-The constant $81$ is conservative. Phase 1C does not replace it by a smaller number merely because a smaller constant looks plausible empirically. The original hypercontractive line of results goes back to [Bonami's 1970 paper](https://www.numdam.org/article/AIF_1970__20_2_335_0.pdf).
-
-Combining this bound with Theorem 18 gives, when $\sigma^2>0$,
-
-\[
-\frac{\operatorname{Var}(S_s^2)}{\sigma^4}
-\le
-\frac1s
-\left[
-81-\frac{s-3}{s-1}
-\right]
-=
-\frac1s\left(80+\frac2{s-1}\right).
-\]
-
-If $\sigma^2=0$, the variable $X$ is almost surely constant and $S_s^2=0$ almost surely. That boundary is handled directly; the proof never divides by $\sigma^2$ there.
-
-## 5. Simultaneous Chebyshev certificate
-
-### Theorem 19: Two-action scale-free certificate
-
-Let $0<\delta_{\mathrm{joint}}<1$. Allocate
-
-\[
-\delta_{\mathrm{point}}=\frac{\delta_{\mathrm{joint}}}{2}
-\]
-
-to each of the two fixed actions. Define
-
-\[
-\varepsilon_{\mathrm{Ch}}(s,\delta_{\mathrm{joint}})
-=
-\sqrt{
-\frac{2[80+2/(s-1)]}{s\delta_{\mathrm{joint}}}
-}.
-\]
-
-Then, with conditional probability at least $1-\delta_{\mathrm{joint}}$, both actions satisfy
-
-\[
-|S_{x,s}^2-\sigma_x^2|
-\le
-\varepsilon_{\mathrm{Ch}}\sigma_x^2.
-\]
-
-#### Proof
-
-For each action with positive variance, Chebyshev's inequality and the preceding relative-variance bound give
-
-\[
-\Pr\left(
-|S_{x,s}^2-\sigma_x^2|
-\ge\varepsilon\sigma_x^2
-\right)
-\le
-\frac{80+2/(s-1)}{s\varepsilon^2}.
-\]
-
-Choosing the displayed radius makes the right side equal to $\delta_{\mathrm{joint}}/2$. A union bound over the two fixed actions gives total failure probability at most $\delta_{\mathrm{joint}}$. Zero-variance actions satisfy the event with probability one. $\square$
-
-## 6. Why the proved certificate is budget-vacuous
-
-At the primary joint failure probability,
-
-\[
-\varepsilon_{\mathrm{Ch}}(32,0.05)
-=
-\sqrt{\frac{2(80+2/31)}{32(0.05)}}
-\approx10.004.
-\]
-
-The squared radius is
-
-\[
-\frac{2}{\delta_{\mathrm{joint}}}
-\left(
-\frac{80}{s}+\frac2{s(s-1)}
-\right).
-\]
-
-Both summands strictly decrease for real $s>1$. Hence the radius is strictly decreasing, and its smallest value on the integer grid $2\le s\le32$ occurs at $s=32$. Since that smallest value is already greater than one,
-
-\[
-\boxed{
-\varepsilon_{\mathrm{Ch}}(s,0.05)>1
-\quad\text{for every }2\le s\le32.
-}
-\]
-
-This is an analytic impossibility for this *particular certificate*, not evidence that sample variance contains no information. Phase 1A already demonstrated empirical information. The theorem is too conservative to turn that information into a multiplicative lower confidence bound at the available sample sizes.
-
-## 7. Hoeffding decomposition and the first unsupported sharper step
-
-Sample variance has the U-statistic representation
-
-\[
-S_s^2
-=
-\binom{s}{2}^{-1}\sum_{i<j}\frac{(X_i-X_j)^2}{2}.
-\]
-
-Let $h(x,y)=(x-y)^2/2$. Direct conditional expectation gives
-
-\[
-h_1(x)
-=
-\mathbb E[h(x,X')]-\sigma^2
-=
-\frac{(x-\mu)^2-\sigma^2}{2}.
-\]
-
-Subtracting the mean and the two first projections gives
-
-\[
-h_2(x,y)
-=
-h(x,y)-\sigma^2-h_1(x)-h_1(y)
-=
--(x-\mu)(y-\mu).
-\]
-
-Therefore
-
-\[
-\boxed{
-S_s^2-\sigma^2
-=
-\frac2s\sum_{i=1}^s h_1(X_i)
-+
-\binom{s}{2}^{-1}\sum_{i<j}h_2(X_i,X_j).
-}
-\]
-
-For fixed $x$,
-
-\[
-\mathbb E[h_2(x,X')]=-(x-\mu)\mathbb E[X'-\mu]=0.
-\]
-
-Thus $h_2$ is canonical. In contrast, $h_1(X)$ is generally a nonconstant random variable, so the complete sample-variance kernel is not completely degenerate.
-
-This distinction is not cosmetic. Adamczak's result is explicitly a moment inequality for **completely degenerate** U-statistics; see the [original paper](https://arxiv.org/abs/math/0506026). Applying it to the full sample variance would skip the first projection and would be invalid.
-
-The sharper route allocates
-
-\[
-\delta_{x,\mathrm{linear}}
-=
-\delta_{x,\mathrm{degenerate}}
-=
-\frac{\delta_{\mathrm{joint}}}{4}
-\]
-
-for each action. The four component probabilities therefore sum exactly to the public joint failure probability.
-
-### Audit verdict for the sharper route
-
-The decomposition itself is `PROVED`. The first unresolved implementation-ready step is a numerical, scale-free tail bound for
-
-\[
-h_1(X)=\frac{Z^2-\sigma^2}{2},
-\]
-
-where $Z$ is degree-two chaos. This is a degree-at-most-four Rademacher polynomial, but a useful certificate requires explicit constants, not only asymptotic moment growth. The canonical term also requires every norm and universal constant in the selected U-statistic theorem to be reduced to an explicit function of $s$ and $\delta$. Phase 1C does not close either component below one on the frozen grid.
-
-Accordingly, the sharper theorem is `INCOMPLETE`. No constant is fitted from the frozen data.
-
-## 8. Net-safe acceptance relative to the original baseline
-
-Assume a simultaneous relative radius $0\le\varepsilon<1$ has been proved. Then
-
-\[
-\frac{S_x^2}{1+\varepsilon}
-\le
-\sigma_x^2
-\le
-\frac{S_x^2}{1-\varepsilon}.
-\]
-
-The candidate is guaranteed no worse than the original baseline whenever
-
-\[
-\frac{S_a^2}{(1-\varepsilon)\ell_{\mathrm{paid}}}
-\le
-\frac{S_0^2}{(1+\varepsilon)\ell_0}.
-\]
-
-Rearranging positive factors gives the implemented rule
-
-\[
-\boxed{
-S_a^2
-\le
-\frac{1-\varepsilon}{1+\varepsilon}
-\frac{\ell_{\mathrm{paid}}}{\ell_0}
-S_0^2.
-}
-\]
-
-The factor $\ell_{\mathrm{paid}}/\ell_0$ cannot be dropped. Without it, the rule compares the two variance numerators or paid-order risks; it does not certify improvement over the original unstarted baseline.
-
-If the baseline estimate is zero, if either denominator is nonpositive, if the estimates are invalid, or if $\varepsilon\ge1$, the implementation abstains. In particular, the proved Chebyshev method abstains everywhere on the Phase 1C grid.
-
-## 9. Final theorem ledger
-
-### PROVED
-
-- Conditional unbiasedness and the exact variance formula for sample variance.
-- The $81$ fourth-moment implication for centered quadratic Rademacher chaos under the stated hypercontractive theorem.
-- The simultaneous two-action Chebyshev certificate with an explicit equal failure split.
-- The analytic monotonicity and vacuity result for every $s\le32$ at joint failure probability $0.05$.
-- The Hoeffding decomposition and canonical status of $h_2$.
-- The net-safe accepted-candidate implication with the paid/original denominator factor.
-
-### PROVED BUT BUDGET-VACUOUS
-
-- The $81+$Chebyshev certificate: valid, but its relative radius exceeds one throughout the frozen budget grid.
-
-### INCOMPLETE
-
-- A sharper explicit scale-free radius combining the nondegenerate linear projection and canonical U-statistic remainder.
-
-### OPEN
-
-- Whether another estimator or a sharper theorem yields a nonvacuous simultaneous certificate at $s\le32$.
-- A candidate timing architecture that remains useful on ordinary paths.
-- An online allocator; none is implemented in Phase 1C.
+The remainder is the earlier Phase 1D/2A derivation, preserved with its original local symbols and frozen constants. Its $h_1,h_2$ are the two functions already substituted explicitly above; its pre-certification $\mathcal G$ corresponds to current $\mathcal F$, and $\Delta_R$ is current $\Delta$. These historical symbols are not additional current quantities. The original threshold grid and probability-bound floor are unchanged.
 
 ## 10. Phase 1D extension: analytic no-go for the frozen linear-tail route
 

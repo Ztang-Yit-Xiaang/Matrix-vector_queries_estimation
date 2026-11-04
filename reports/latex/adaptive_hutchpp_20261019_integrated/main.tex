@@ -1,0 +1,86 @@
+% Compile from this directory. The local PDF is built from these sources.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx,booktabs,longtable,array,float,tabularx}
+\usepackage{lmodern}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\MSE}{\operatorname{MSE}}
+\newcommand{\off}{\operatorname{off}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Exp}{\mathbb E}
+\newcommand{\pcap}{\widehat\Delta_{25}}
+\newcommand{\vcite}[1]{\textup{\textsf{[#1]}}}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{bookmark}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{identity}[theorem]{Identity}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+\DeclareMathOperator{\rank}{rank}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\hutchpp}{Hutch\raisebox{.35ex}{\scriptsize++}}
+\newfloat{algorithm}{tbp}{loa}
+\floatname{algorithm}{Algorithm}
+\floatstyle{ruled}
+\restylefloat{algorithm}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{.2em}
+\setcounter{topnumber}{2}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\textfraction}{.08}
+\hypersetup{pdftitle={Adaptive Hutch++: Query Allocation, Subspace Capture, Risk Certification, and Offline MSE Boundaries},
+ pdfauthor={Yit Xiaang Ztang},
+ pdfsubject={Unified source edition with audited V1--V4 offline allocation evidence}}
+\title{Adaptive \hutchpp: Query Allocation,\\Subspace Capture, Risk Certification,\\and Offline MSE Boundaries}
+% Author name confirmed on September 30, 2026.
+\author{Yit Xiaang Ztang\\
+ \small Faculty advisor: Prof.\ Swati Padmanabhan}
+\date{October 19, 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Hutch++ reduces stochastic trace-estimation error by using matrix--vector queries to construct and evaluate a low-rank subspace, then estimating the residual trace with fresh probes. Under a fixed query budget, the sketch width must trade improved capture against fewer residual samples. This integrated edition preserves the original theory of rank-aware accounting, exact probe-specific conditional risk, capture failure, and budget-charged risk certification. It adds a distinct \emph{offline} investigation of the expected-MSE allocation curve. Across deliberately constructed matrices, no common small sketch-ratio cap is reliable. A quarter-budget cap achieved estimated MSE within 5\% of the unrestricted offline optimum on a restricted floor-shifted power-law grid, but lower spectral floors produced reproducible failures, sometimes exceeding 100\% excess MSE. An exact fixed-projector decomposition separates identity-created off-diagonal risk, power-component residual risk, and their cross contribution; controlled calculations further distinguish direct floor effects from changes in randomized subspace capture. An ideal Haar-averaged spectral diagnostic explains many observed cap outcomes, yet two held-out false-safe cases reveal the importance of \emph{width-dependent distortion} between ideal and actual randomized-range risk curves. No universal quarter-budget theorem, uniformly superior online selector, or affordable confidence-certified allocation is asserted.
+\end{abstract}
+\clearpage
+\input{sections/readers_guide}
+\tableofcontents
+\clearpage
+
+\input{sections/introduction}
+\input{sections/preliminaries}
+\input{sections/allocation}
+\input{sections/capture}
+\input{sections/certification}
+\input{sections/confidence}
+\input{sections/experiments}
+\clearpage
+\input{sections/discussion}
+
+\clearpage
+\input{sections/offline_allocation}
+\clearpage
+\input{sections/evidence_source_map}
+\clearpage
+\phantomsection\addcontentsline{toc}{section}{References}
+\bibliographystyle{plain}
+\bibliography{references}
+\clearpage
+\appendix
+\input{sections/technical}
+\input{sections/provenance}
+\end{document}

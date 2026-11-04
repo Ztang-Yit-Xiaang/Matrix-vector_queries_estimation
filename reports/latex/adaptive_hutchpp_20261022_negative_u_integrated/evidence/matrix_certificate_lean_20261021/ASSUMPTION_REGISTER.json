@@ -1,0 +1,119 @@
+{
+  "date": "2026-10-21",
+  "target": "fixed-pre-checking-matrix known-norm T13 inputs and coverage",
+  "source_versions": {
+    "T13": {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261019_integrated/sections/confidence.tex",
+      "sha256": "aadbfd0352d075c17366c8897aedabed3e00714cbf375bfa95d5258374a7ee79"
+    },
+    "T14": {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261019_integrated/sections/technical.tex",
+      "sha256": "e7fc20fcdcd5935614db0b826e530cb528f4f25d37f9c20f51ec60ea885affd4"
+    },
+    "integrated_pdf": {
+      "path": "deliverables/UROP_Final_Deliverables_20261019_Integrated/Final_Detailed_Report_Integrated_20261019.pdf",
+      "sha256": "bdbabd3e22085b0fa4e8c4680bc1b0c175fb27577da74fa6efa86a16901479dd"
+    },
+    "report_v5_pdf": {
+      "path": "deliverables/UROP_Final_Deliverables_20260924/report_v5/Final_Detailed_Report.pdf",
+      "sha256": "8ecddff8ab64654a4c38ada02100ca6e7dfa8a0aa2ebe996857d08a57d878d0f"
+    },
+    "separate_observable_norm_version": {
+      "path": "deliverables/Delta_Upper_Bound_20261021/Delta_Upper_Bound_20261021.pdf",
+      "sha256": "b64a4fcb98a438f9119c04f0d3387f9a8726a8a47bc7a277fd9abf436771fa35"
+    }
+  },
+  "source_numbers": {
+    "T13": "Theorem 6.3",
+    "T14": "Lemma A.1 (constant15 consequence used by T13)"
+  },
+  "constant_chain": [
+    "actual quadratic fourth moment <=15 variance^2",
+    "two-observation pair variance <=8 variance^2",
+    "shared-action pair contrast variance <=32 M0^4 C^2",
+    "s=2n independent queries/pairs => average variance <=64 M0^4 C^2/s",
+    "radius=8 M0^2 C sqrt((1-delta)/(s delta))"
+  ],
+  "historical_constants_not_used": [
+    81,
+    41,
+    164,
+    328
+  ],
+  "newer_theorem_separate": {
+    "all_pairs": false,
+    "same_batch_random_norm": false,
+    "prior_known_before_checking": true,
+    "newer_directory_unchanged": true
+  },
+  "supplied_assumptions": {
+    "FrozenModel": [
+      "finite real symmetric A",
+      "finite-index real symmetric idempotent R0 and Ra",
+      "Ra*R0=Ra",
+      "fixed real M0>=0",
+      "sum_ij(H0_ij)^2<=M0^2, H0=R0*A*R0",
+      "model fields and all choices are fixed outside checking sample omega"
+    ],
+    "OriginalComparison": [
+      "natural total budget, baseline construction, committed union construction, norm acquisition, and pair count",
+      "positive pair count n",
+      "baseline construction <= committed construction",
+      "original and paid ledger feasibility"
+    ],
+    "PaidComparison": [
+      "natural budget, actual committed union construction, norm acquisition, positive pair count n",
+      "paid ledger feasibility"
+    ],
+    "confidence": [
+      "0<delta<1"
+    ],
+    "basis_interpretation": [
+      "Q0^T Q0=I and Qa^T Qa=I",
+      "actual residuals I-Q Q^T",
+      "fresh final probes use their explicitly defined product law"
+    ],
+    "semantic_cost_attribution": [
+      "all actual cached/construction calls included once",
+      "norm-information calls charged separately from construction here",
+      "no checking products reused as final samples"
+    ]
+  },
+  "derived_not_assumed": [
+    "actual probability law and coordinate independence",
+    "all monomial parity moments",
+    "quadratic-form expectation and variance",
+    "actual fourth central moment <=15 variance^2, including zero",
+    "nested residual identities and Frobenius contraction",
+    "actual two-observation mean and variance",
+    "dependence-safe shared-probe contrast bound",
+    "independence across disjoint pairs",
+    "actual average mean, L2 membership, measurability and variance envelope",
+    "actual fresh final-estimator unbiasedness and MSE",
+    "Cantelli coverage and accept-and-harm joint-event bound",
+    "positive final counts and even checking count"
+  ],
+  "comparison_counts": {
+    "s": "2*n",
+    "report_c_pre": "committedConstruction+normInformation",
+    "paid_candidate": "m-committedConstruction-normInformation-2*n",
+    "original_reference": "m-baselineConstruction",
+    "two_paid_actions": "both m-committedConstruction-normInformation-2*n"
+  },
+  "final_interfaces": [
+    "RandNLA.MatrixCertificate.original_known_norm_certificate",
+    "RandNLA.MatrixCertificate.paid_known_norm_certificate",
+    "RandNLA.MatrixCertificate.known_norm_average_variance"
+  ],
+  "first_remaining_obligation_for_fixed_model_target": null,
+  "outside_this_completion": [
+    "the report T14 corrected 48/-96/+32 trace-form identity",
+    "the report T14 spectral refinement 3+12*kappa^2",
+    "general measurable random-prehistory/regular-conditional-law lifting",
+    "multiple-candidate or repeated-check simultaneous error control",
+    "cheap valid norm acquisition",
+    "useful acceptance or complete paid-policy repayment",
+    "execution-level QR/oracle-accounting refinement",
+    "newer all-pairs/observable-norm theorem Lean formalization"
+  ]
+}

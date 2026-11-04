@@ -1,0 +1,16 @@
+{
+  "decision": "STOP_BEFORE_INDEPENDENT_PRODUCTION",
+  "phase": "development only",
+  "complete_matrices": 48,
+  "paths_per_alternative": 3072,
+  "predefined_alternatives": 16,
+  "alternatives_with_aggregate_paid_headroom": 0,
+  "best_predefined_qa": 28,
+  "best_predefined_s": 8,
+  "best_ratio_of_mean_ideal_paid_risk": 1.1165726929268889,
+  "production_started": false,
+  "new_independent_test_matrices": 0,
+  "new_independent_test_seeds": 0,
+  "reason": "Even pointwise ideal paid selection loses in mean on every complete predefined alternative. Do not repeat a selector experiment on these actions/costs.",
+  "scope": "The declared development cohort and finite action/count grid only; not a universal impossibility result."
+}

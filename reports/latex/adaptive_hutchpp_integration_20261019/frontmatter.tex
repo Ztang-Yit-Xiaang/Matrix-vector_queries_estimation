@@ -1,0 +1,65 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.93in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage{amsmath,amssymb,booktabs,tabularx,array}
+\usepackage{xcolor,hyperref,fancyhdr,enumitem}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black,pdfauthor={Yit Xiaang Ztang},pdftitle={Adaptive Hutch++ - Integrated Research Edition - October 2026}}
+\definecolor{navy}{HTML}{17304B}
+\definecolor{muted}{HTML}{556575}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\pagestyle{fancy}\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}
+\begin{document}
+\pagenumbering{roman}
+\vspace*{0.35in}
+{\color{navy}\rule{0.92\linewidth}{1.3pt}}\par
+\vspace{0.23in}
+{\Huge\bfseries\mbox{Adaptive Hutch++:}\par}
+\vspace{0.12in}
+{\LARGE\bfseries Query Allocation, Subspace Capture,\par}
+\vspace{0.07in}
+{\LARGE\bfseries Risk Certification, and Offline MSE Boundaries\par}
+\vspace{0.17in}
+{\color{muted}\large Integrated research edition \textbar\ 19 October 2026\par}
+\vspace{0.2in}
+{\large Yit Xiaang Ztang\par}
+Faculty advisor: Prof. Swati Padmanabhan\\
+Undergraduate Research Opportunities Program\par
+\vspace{0.2in}
+{\color{navy}\rule{0.92\linewidth}{0.55pt}}\par
+\vspace{0.08in}
+{\large\bfseries Updated abstract}
+
+Hutch++ reduces stochastic trace-estimation error by using matrix--vector queries to construct and evaluate a low-rank subspace, then estimating the residual trace with fresh probes. Under a fixed query budget, the sketch width must trade improved capture against fewer residual samples. This integrated edition preserves the original theory of rank-aware accounting, exact probe-specific conditional risk, capture failure, and budget-charged risk certification. It adds a distinct \emph{offline} investigation of the expected-MSE allocation curve. Across deliberately constructed matrices, no common small sketch-ratio cap is reliable. A quarter-budget cap achieved estimated MSE within 5\% of the unrestricted offline optimum on a restricted floor-shifted power-law grid, but lower spectral floors produced reproducible failures, sometimes exceeding 100\% excess MSE. An exact fixed-projector decomposition separates identity-created off-diagonal risk, power-component residual risk, and their cross contribution; controlled calculations further distinguish direct floor effects from changes in randomized subspace capture. An ideal Haar-averaged spectral diagnostic explains many observed cap outcomes, yet two held-out false-safe cases reveal the importance of \emph{width-dependent distortion} between ideal and actual randomized-range risk curves. No universal quarter-budget theorem, uniformly superior online selector, or affordable confidence-certified allocation is asserted.
+
+\vfill
+\textcolor{muted}{\small\emph{Document status.} Research integration draft based on the 30-page October 15 manuscript and user-provided V1--V4 research summaries. The original 30 pages are reproduced verbatim in Part I; Part II is a new, separately authored update. This is not an in-place reconstruction of the unavailable original TeX project.}
+\newpage
+{\Large\bfseries Reader's guide and scientific status}
+\vspace{0.1in}
+\textbf{Part I (original manuscript, 30 pages).} Reproduced without changes to the existing theorems, proofs, figures, experimental tables, or historical discussion. It establishes the estimator and its conditional MSE, distinguishes attempted sketch width from accepted rank, examines capture failures, and analyzes the cost of online certification.
+
+\textbf{Part II (October 19 research update).} Adds offline expected-MSE allocation, empirical upper envelopes, power-law floor stress tests, exact floor-energy decomposition, fixed-basis counterfactuals, budget trade-offs, ideal-Haar diagnostics, independent validation, and a narrowly scoped future theoretical question.
+
+\vspace{0.06in}
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}p{0.17\linewidth}X@{}}
+\toprule
+Evidence level & Appropriate reading\\
+\midrule
+Exact identities & The original conditional-risk results and new fixed-projector / budget-decomposition formulas are mathematical equalities under their assumptions.\\
+Finite-grid data & Observed optima and cap losses describe specific synthetic matrix configurations, sketches, budgets, and Monte Carlo paths; they are not matrix-population guarantees.\\
+Independent checks & The frozen ideal-Haar diagnostic was evaluated on new generated configurations but still produced two false-safe cases. Repeated budgets and matched orientations are dependent.\\
+Open theory & Relative risk-curve distortion near capped and unrestricted optima remains unbounded for actual randomized range sketches.\\
+\bottomrule
+\end{tabularx}
+
+\textbf{Important separation.} A \emph{capped offline oracle} is allowed to search all widths inside the cap with expensive external information; an \emph{online adaptive policy} must pay for selecting its width within the same production query budget. The new empirical results do not remove the original certification tax.
+
+\textbf{Cross-reference convention.} Part I retains its printed pages 1--30 and Sections 1--8. The newly authored Part II starts at printed page 31 with Section 9. The earlier manuscript's Section 8 is a historical discussion and does not incorporate the later experiments; the final discussion of Part II supplies the updated interpretation.
+
+\textbf{Source and reproducibility boundary.} The new chapter is drafted from the accompanying source summaries \texttt{E1\_BroadSweep}, \texttt{E2\_UpperBounds}, \texttt{E3\_FloorStress}, and \texttt{E4\_Phase4\_Mechanism} supplied in this conversation, plus the uploaded floor/budget map. The underlying Phase 4 checkpoint arrays, remaining four original Phase 4 figures, and the active TeX tree were \emph{not} included in this working container. Hence the integrated prose cites reported results but does not claim an independent raw-data reproduction or an in-place source revision.
+
+\vfill
+\textcolor{muted}{\small\emph{Title and framing updated for this working edition; authorship and scientific claims require final author review before external submission.}}
+\end{document}

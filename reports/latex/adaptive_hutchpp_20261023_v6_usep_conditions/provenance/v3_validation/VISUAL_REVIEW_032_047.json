@@ -1,0 +1,124 @@
+{
+  "date": "2026-10-22",
+  "pdf_sha256": "23a410214b95c5d97d4cfb75dfae07c24557e4e366ebb38da40c8e6c702bb558",
+  "page_count": 63,
+  "dpi": 150,
+  "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+  "initial_receipt": "review_round1/VISUAL_REVIEW_032_047.json",
+  "prior_pdf_sha256": "6eab6132613c82f5ce754596aa5b0af36a33fbf6322c9a5da59d717e4b48ca02",
+  "pages": [
+    {
+      "page": 32,
+      "image_sha256": "0381e843f6d03416771703ef00d6913b0552c2549a4d00d1dab08600f575dd0f",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Exact-removal example separates coverage and detection. Matrix/projector displays, checking coordinates and selected-estimator definition are legible; no clipping or overlap."
+    },
+    {
+      "page": 33,
+      "image_sha256": "8f1fc189b9d06e1b4619b6fd9294aca976de4309c89ca4e2f1c2207d528ecbb3",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Complete paid-policy theorem states the independent-final mixture and original-baseline repayment identity clearly. Exact MSE ratio and cost interpretation fit; proof and following heading have sensible spacing."
+    },
+    {
+      "page": 34,
+      "image_sha256": "b7033919afd557a3f33fc5eab60ea734c662bc0f4f2c11688a9ed384e4bd9e48",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Restrictive positive-residual class retains geometry, t-range, positive variances, acceptance lower bound and policy-MSE upper bound. Long sample-variance inequality and endpoint bound fit within margins."
+    },
+    {
+      "page": 35,
+      "image_sha256": "0e00bd9d3998d693eab079aa0020653de6496729c6c299a1a96547ffae29656b",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Positive-residual proof and limitations are readable. Coverage, detection, actual selected MSE, modest-power/history limitations and saved-cohort affordability remain separate; no internal verification narrative."
+    },
+    {
+      "page": 36,
+      "image_sha256": "ebb532d59e553ace41ce3f28ac7af73d2f5550b7c9122f7e2460642dc6d68476",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Related-work allocation comparison, paired kernel and certified-range definition are readable. Quarter-sketch prior art and dependence assumptions remain explicit; no empirical superiority claim added."
+    },
+    {
+      "page": 37,
+      "image_sha256": "0b257c0bc6f63b3a955dfcca6ae0dcf327a0d271cb98046661cd3097262204bd",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Literature coefficient table fits. Bounded-range and dependent-pair limitations remain explicit; numerical checking-study setup begins with fixed-allocation gains and held-out denominator rather than internal audit history."
+    },
+    {
+      "page": 38,
+      "image_sha256": "adfa31e47cc105c7e05c46ef8d58f614143efdfad4f19222dff80e107dbd9f34",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Checking-repayment setup retains dimensions, ranks, cohorts, widths, eight checks, original 50 versus paid 24 final probes and independent fresh final observations. Table and concise interpretation agree; no overlap."
+    },
+    {
+      "page": 39,
+      "image_sha256": "aa724d7be768a9699664c57f8da85971a66b13a1a1cf201e25c237588596deb1",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Development cohort retains 48 matrices, 3072 paths, candidate widths/counts, finite-cohort weights and affordability frontier. Numerical evidence begins cleanly; conditional-risk diagnostics are distinguished from new-bound coverage."
+    },
+    {
+      "page": 40,
+      "image_sha256": "03be1055ccb38a37ce60c1c74c055c7646d63b40677a5adbdebb79af11e16e83",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Bridge comparison and orientation study present setup, key table and interpretation compactly. Rank, tail, final-probe law and accepted-rank/capture distinction remain explicit; tables fit."
+    },
+    {
+      "page": 41,
+      "image_sha256": "3b7c3f66e02aac724140a87de020690eee1eee27cf5d865a8bbfe8dbdbbe5e6c",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Figure 3 retains all three panels, legends and denominators; caption distinguishes expected conditional MSE, Ritz spectra and signal-sketch rank. Following rare-path and checking-statistic setup is readable."
+    },
+    {
+      "page": 42,
+      "image_sha256": "33a73b7decc33fa3f53d51574bbd8cb07b995e752800d2317e3191b03ad29f14",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Checking-method prose defines within-action pairs and factor-two heuristic. Operating-rate table retains denominators/intervals; paid versus original comparison and pairing limitations are clear, with no cluttering verification narrative."
+    },
+    {
+      "page": 43,
+      "image_sha256": "ca4e2209d67e5db70a7052608f2710a7bd19f9b208ba1fc8c6855c3fbb12412c",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Figure 4 methods, interval legend, threshold labels, row descriptions and caption fit. Candidate/baseline identity, same-action pair meaning, 200-path/200-repetition averaging and decision-rate denominators remain explicit."
+    },
+    {
+      "page": 44,
+      "image_sha256": "71337ef11f1128efb304819cc405fac27399f1fd28f056b7b6fcd0a6651da2a1",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Figure 5 retains complete legends, ECDF axes and interpretation. The caption identifies original baseline, charged construction/checking costs, per-path averaged numerator, denominator and absence of confidence band; no clipping."
+    },
+    {
+      "page": 45,
+      "image_sha256": "9f1e27bc59506472ac4f8652b85f20a856e5dd9cb6d5d632caf001205275b1d6",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Synthetic-Hessian example gives matrix-free setup, reference cost outside production budgets, 30-trial denominator and table. Interpretation is concise with symmetric/PSD and generalization limitations; whitespace follows a deliberate section break."
+    },
+    {
+      "page": 46,
+      "image_sha256": "f5908f6839b2dedb69e0f341604693ceea65b0b74ac641c2d3111e7187bf9a0e",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Discussion is concise and research-facing. It preserves allocation tradeoff, separate coverage/acceptance/policy claims, 1/10001 restriction, affordability limits and open moderate-power/history/execution questions without internal formal-check records."
+    },
+    {
+      "page": 47,
+      "image_sha256": "482db43da19ea53e09fbc26414c2c0a6716d0d98c6b9879be30db868db05afa5",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Offline objective setup distinguishes rank-aware population risk from fixed-action risk. All equations fit; empirical hats, positive denominators, cap excess versus Delta and historical figure-symbol crosswalk remain consistent."
+    }
+  ],
+  "remaining_actionable_findings": []
+}

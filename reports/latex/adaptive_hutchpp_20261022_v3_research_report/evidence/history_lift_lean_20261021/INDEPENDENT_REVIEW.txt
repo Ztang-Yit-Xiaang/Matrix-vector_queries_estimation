@@ -1,0 +1,33 @@
+Independent interface and scope review, 2026-10-21
+
+Reviewer: /root/history_kernel, separate from the authors of FreshStream,
+HistoryMeasurability, HistoryTransfer, HistoryCertificate and HistoryProcedure.
+
+The reviewer found no unsupported step in the stated checking lift:
+- M(h) is measurable, nonnegative and valid through FrozenModel at every h.
+- n(h), delta(h) and all cost choices are fixed measurably before checking.
+- Product freshness includes all information represented by H.
+- Event measurability follows from coordinates, exact variances, finite sums,
+  countable natural-index dispatch and arithmetic; it is not a desired input.
+- Section bounds follow from the actual fixed-matrix certificate and proved
+  finite-prefix law; they are not assumptions of the concrete theorem.
+- Global allowance E[delta(H)] and conditional allowance delta(H) are correct.
+- Original and paid denominators remain distinct and positive.
+- Actual-space transport explicitly assumes measurable X,Y, independence and
+  the stream marginal. Joint/conditional laws then follow from those inputs.
+- Conditioning is exactly sigma(X), never acceptance.
+
+Scope caveats agreed by author and reviewer:
+- Calling X the complete prechecking history is a modeling interpretation;
+  the formal theorem conditions precisely on its explicit comap sigma algebra.
+- Same-batch norm information and choices based on this checking stream cannot
+  be inserted as history-only choices while retaining freshness.
+- The post-check selected final estimator and executable oracle/QR refinement
+  remain separate from this checking-certificate lift.
+
+The reviewer also inspected validator coverage: kernel builds, exact public
+signatures, transitive axiom sets, prior matrix/legacy regressions, protected
+hashes and compiled artifact fingerprints. Private helper lemmas and the
+unnamed probability instance are checked by compilation and by transitive
+public-theorem dependencies. The suggested custom-axiom scanner hardening
+was incorporated. Final validation status is in VALIDATION.json.

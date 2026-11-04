@@ -1,0 +1,25 @@
+{
+  "version": "independent_paid_checking_20261021_v1",
+  "date": "2026-10-21",
+  "gate": "Saved V1 paired paths show headroom under SCREEN_CONFIG.json; no independent test outcomes inspected",
+  "seed_master": 202610214763,
+  "matrix_roster": {
+    "main": {"dimension": 256, "budget": 96, "signal_ranks": [8,20,23,24,28,32,40,64], "floors": [0.000001,0.01], "independent_orientations": 3, "q0": 23, "qa": 32, "q_standard": 32, "checks": 8},
+    "negative_control": {"dimension": 500, "budget": 160, "signal_ranks": [5,15,30], "floors": [0.000001], "independent_orientations": 3, "q0": 38, "qa": 39, "q_standard": 53, "checks": 16}
+  },
+  "matrix_law": "A=eta*I+(1-eta)*U*U^T; U from reduced QR of iid Gaussian columns with positive-diagonal convention",
+  "proposal_rule": "Main: always propose floor(m/3) from round(0.24*m). Negative control: always propose q0+1. No rank, floor or outcomes enter proposal.",
+  "selector": "Ordinary unbiased sample variances of paired common fresh coordinate-Rademacher quadratic forms. Strictly accept iff candidate sample variance <0.5*baseline sample variance; reject iff candidate>2*baseline; otherwise abstain/fallback. All ties fallback.",
+  "thresholds": {"accept_factor": 0.5, "reject_factor": 2.0},
+  "sketch_paths_per_matrix": 64,
+  "checking_and_final_repetitions_per_path": 32,
+  "seed_contract": "SeedSequence([seed_master, stream_id, matrix_index, path_index, repetition]); stream 1 matrix (path/repetition=0),2 range sketch (repetition=0),3 checks,4 final probes. Save uint64 derived seeds. Sketch uses d by max(q) sign array; all action prefixes nested.",
+  "methods": ["plain24", "standard_m3", "observable_checking", "paid_fallback", "ideal_paid_diagnostic"],
+  "freshness": "Final signs independent of sketch and checking. Common random final signs may couple counterfactual methods; never used for selection. No check observations reused as final probes.",
+  "cost": "Attempted q plus actual basis rank r. Candidate fully committed before s common checks. Same paid L=m-qa-ra-s for both actions. Plain/standard each get all remaining probes at equal total m. Every application charged with MatVecOracle; report separate physical simulation and per-policy ledgers.",
+  "evaluation": "Primary complete-policy MSE uses actually sampled fresh final estimates against known trace. Exact residual variance is isolated to offline diagnostic ideal paid selector and headroom/decision diagnostics, never observable policy.",
+  "metrics": ["mean squared error for every complete policy", "ratio of mean MSEs", "fraction of sketch paths harmed using all32 fresh-final/check repetitions", "pathwise p01,p10,median,p90,p99,max", "decision frequencies and offline decision diagnostics", "rare failures and top1/top5 percent MSE contribution", "per-matrix results and equal-matrix aggregate", "actual query cost decomposition", "matrix-cluster uncertainty separately from within-matrix sketch variation"],
+  "inclusion": "Retain all57 matrices,3648 sketch paths and116736 check/final repetitions. No post-outcome threshold, sample size, seed or roster retuning. Report numerical failures and zero baselines explicitly.",
+  "confidence_certificate": "Not run. No acquired norm prior, no confidence or universal safety claim.",
+  "uncertainty": {"bootstrap_repetitions": 2000, "seed": 202610214764, "scope": "paired matrix-cluster resampling within each fixed main/negative-control roster; conditional designed-roster evidence"}
+}

@@ -1,0 +1,30 @@
+{
+  "changed_tex": [
+    "main.tex",
+    "supplement.tex",
+    "concise/average_allocation.tex",
+    "concise/numerical_evidence.tex",
+    "concise/risk_bounds.tex",
+    "supplement_sections/delta_bounds.tex",
+    "supplement_sections/negative_u.tex",
+    "supplement_sections/offline_allocation.tex",
+    "supplement_sections/restricted_obstructions.tex"
+  ],
+  "removed_bib_keys": [
+    "project2026",
+    "negativeu2026",
+    "deltanote2026",
+    "mathematicalchain2026"
+  ],
+  "preserved_external_citation_keys": [
+    "meyer2021",
+    "halko2011",
+    "cortinovis2022",
+    "odonnell2007",
+    "persson2022",
+    "epperly2024xtrace",
+    "maurer2009",
+    "peel2010",
+    "nguyen2019"
+  ]
+}

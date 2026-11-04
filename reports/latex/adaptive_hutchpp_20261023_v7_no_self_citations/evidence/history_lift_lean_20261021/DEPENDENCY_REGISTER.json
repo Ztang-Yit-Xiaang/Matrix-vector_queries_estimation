@@ -1,0 +1,61 @@
+{
+  "acyclic": true,
+  "nodes": {
+    "fixed_matrix_certificate": [
+      "actual_fourth15",
+      "actual_pair_and_average_moments",
+      "nested_geometry",
+      "charged_budget"
+    ],
+    "actual_fourth15": [],
+    "actual_pair_and_average_moments": [],
+    "nested_geometry": [],
+    "charged_budget": [],
+    "infinite_pair_stream": [],
+    "finite_prefix_law": [
+      "infinite_pair_stream"
+    ],
+    "stream_section_certificates": [
+      "fixed_matrix_certificate",
+      "finite_prefix_law"
+    ],
+    "coordinate_measurability": [],
+    "variable_count_measurability": [
+      "coordinate_measurability",
+      "charged_budget"
+    ],
+    "actual_events_measurable": [
+      "coordinate_measurability",
+      "variable_count_measurability"
+    ],
+    "history_product_independence": [
+      "infinite_pair_stream"
+    ],
+    "constant_conditional_stream_law": [
+      "history_product_independence"
+    ],
+    "conditional_event_section_identity": [
+      "constant_conditional_stream_law",
+      "actual_events_measurable"
+    ],
+    "unconditional_history_certificate": [
+      "stream_section_certificates",
+      "actual_events_measurable"
+    ],
+    "conditional_history_certificate": [
+      "stream_section_certificates",
+      "conditional_event_section_identity"
+    ],
+    "explicit_procedure_freshness": [],
+    "actual_procedure_joint_and_conditional_law": [
+      "explicit_procedure_freshness"
+    ],
+    "actual_procedure_certificate": [
+      "actual_procedure_joint_and_conditional_law",
+      "unconditional_history_certificate",
+      "conditional_history_certificate"
+    ]
+  },
+  "external_terminal_nodes": "fixed-matrix sources and 195-declaration audit in results/matrix_certificate_lean_20261021/",
+  "kernel_imports": "individual Lean module imports and MODULES.json"
+}

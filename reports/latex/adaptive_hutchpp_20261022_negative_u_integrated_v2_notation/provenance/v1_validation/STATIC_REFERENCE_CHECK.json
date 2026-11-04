@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "labels": 155,
+  "unique_labels": true,
+  "missing_references": [],
+  "missing_citations_in_final_log": false,
+  "overfull_boxes": 0,
+  "errors": 0,
+  "page_count": 76,
+  "claim_rows": 49,
+  "claim_source_paths_exist": true,
+  "portable_inspected_input_hashes_matched": 72
+}

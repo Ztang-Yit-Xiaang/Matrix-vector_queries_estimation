@@ -1,0 +1,76 @@
+{
+  "date": "2026-10-22",
+  "edition": "notation-v2",
+  "status": "PASS_INFORMAL_MATHEMATICAL_AND_NOTATION_FIDELITY_REVIEW",
+  "historical_integration_receipt": "provenance/v1_validation/delta_fidelity.json",
+  "preserved_companion_inputs": [
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/main.tex",
+      "expected": "4b11f2955272b9892089e0435b00b28d75df8edd58510b737c3f3929317d3631",
+      "actual": "4b11f2955272b9892089e0435b00b28d75df8edd58510b737c3f3929317d3631",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/USEFULNESS_AUDIT.txt",
+      "expected": "a786d50ff14590b7120c7a26c8e80a6adc8e5b7c1b37ce22817278d9ca563f8b",
+      "actual": "a786d50ff14590b7120c7a26c8e80a6adc8e5b7c1b37ce22817278d9ca563f8b",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/PROOF_STATUS.json",
+      "expected": "8103b1a90c0239d59f65db6fedfd6f4d5ce3feb5c15c3236549b70335dbc74a5",
+      "actual": "8103b1a90c0239d59f65db6fedfd6f4d5ce3feb5c15c3236549b70335dbc74a5",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/AUDIT.txt",
+      "expected": "79e841351fb04919cfb1458ab7eb38ed637af65279ac9c277b081564fe1db015",
+      "actual": "79e841351fb04919cfb1458ab7eb38ed637af65279ac9c277b081564fe1db015",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/CHECKS.json",
+      "expected": "531e75b2822a3170b97bfa1e6c9880c9c6ed14a740ed95551cf2cbbbefdaad85",
+      "actual": "531e75b2822a3170b97bfa1e6c9880c9c6ed14a740ed95551cf2cbbbefdaad85",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/notation.tex",
+      "expected": "5736e41a86425e79f6a80556314cf0a207ddf5530c8df334d324f54c721663a9",
+      "actual": "5736e41a86425e79f6a80556314cf0a207ddf5530c8df334d324f54c721663a9",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/foundations.tex",
+      "expected": "9a7444919f252b7348d76cb1683bbf1be953c7e8cf99a222cca2b8312ae72b81",
+      "actual": "9a7444919f252b7348d76cb1683bbf1be953c7e8cf99a222cca2b8312ae72b81",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/inference.tex",
+      "expected": "05fd52d6423daf920760a03e6b97290052c390cec2c0ab19887ffe43c976c16d",
+      "actual": "05fd52d6423daf920760a03e6b97290052c390cec2c0ab19887ffe43c976c16d",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/policy.tex",
+      "expected": "fadb426fd4918a4f7b45407dc5cfe2c6dbbc1e126828cbd01debbd794e6c2057",
+      "actual": "fadb426fd4918a4f7b45407dc5cfe2c6dbbc1e126828cbd01debbd794e6c2057",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/scope.tex",
+      "expected": "e99eb47568e4e9a2d084b527111cadfee0092616694d04eee82ff9eb94c15afa",
+      "actual": "e99eb47568e4e9a2d084b527111cadfee0092616694d04eee82ff9eb94c15afa",
+      "matches": true
+    }
+  ],
+  "current_section_sha256": "ef84c81c403de41acbba5dcd480d8905abb2da07b6c6eb0fed7d6099a4adeeb2",
+  "proof_review": "Core/late reciprocal independent mathematical reviews plus final scoped visual/exposition receipts. The direct mixed-covariance, all-pairs bound and scalar-range proof retain their mathematical content; indices and redundant setup are simplified.",
+  "exact_numerical_check": "validation/EXACT_VALUES.json",
+  "legacy_identifier_check": "validation/STATIC_REFERENCE_NOTATION_CHECK.json",
+  "new_machine_checked_complete_allpairs_or_scalar_theorem": false,
+  "no_new_Lean_build": true,
+  "no_new_stochastic_experiments": true,
+  "no_byte_identical_statement_prose_claim": true
+}

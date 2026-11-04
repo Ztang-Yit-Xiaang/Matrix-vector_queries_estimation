@@ -1,6 +1,21 @@
 # Current State: Adaptive Hutch++ UROP
 
-**Last updated:** 2026-09-22
+## Current research report — 2026-10-22 (v5, average-case addition)
+
+The [concise report](../../deliverables/UROP_Final_Deliverables_20261022_v5_Average_Case/Adaptive_Hutchpp_Concise_Report_20261022_v5.pdf) and [technical supplement](../../deliverables/UROP_Final_Deliverables_20261022_v5_Average_Case/Adaptive_Hutchpp_Technical_Supplement_20261022_v5.pdf) add the conditional average-allocation result with minimal expansion. The [editable source](reports/latex/adaptive_hutchpp_20261022_v5_average_case/README.md) and [evidence companion](reports/latex/adaptive_hutchpp_20261022_v5_average_case/AVERAGE_CASE_EVIDENCE.md) distinguish mean-shape assumptions, recorded averages, missing population uncertainty and the existing finite-scalar Lean scope.
+
+Earlier editions, data, figures and proof interfaces remain preserved. No new experiment, bootstrap, oracle query or Lean build was run. Earlier current-version pointers below are historical where superseded. The [tracker](../../UROP_TRACKER.md) remains the scientific source of truth.
+
+
+**Last updated:** 2026-10-22
+
+## Current notation and confidence exposition — 2026-10-15
+
+The authoritative manuscript is `Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/main.tex`; author Yit Xiaang Ztang. Current proof and teaching notes use $\ell$ for final probes, $s$ for certification queries, $k$ for dominant rank, $r$ for accepted rank and $\Delta$ for the same candidate-minus-original-baseline risk. $\mathcal F$ freezes actions before certification; $\mathcal G$ fixes the chosen action before final probes. The general pair-average lemma is followed by fully substituted sample-variance formulas and the short proof from two uncorrelated components.
+
+Actual $K=\mu_4/\sigma^4$ remains an exact positive-variance ratio. The existing degree-two bound 15 gives joint-Chebyshev radius 4.192928 at $s=32$, total failure 0.05. Direct Cantelli removes truncation auxiliaries for the individual squared-deviation component, with conservative bound $14/(14+st^2)>7/23$ on $0<t<1,s\le32$; that is an upper-bound floor, not actual failure or full-sample-variance control. The norm-prior paired certificate now has per-pair constant 32 and radius $8M_0^2(1/\ell_a+1/\ell_0)\sqrt{(1-\delta)/(s\delta)}$ for even $s$. Its valid supplied prior, nesting, fresh disjoint common pairs, positive paid counts, failure allocation and paid-fallback limitations remain essential. The signed-pair degree-four factor 6561 is unchanged.
+
+The earlier 81/truncation/164 constructions and frozen numerical records remain valid history. The v3 Exact_Kurtosis teaching deck is an earlier teaching edition with the valid 164 construction; it is not refreshed in this exposition revision. The current detailed report/proof notes carry the sharper 32 result. No algorithm, empirical grid, query, bootstrap or useful complete-policy guarantee is added by this exposition revision. The four source teaching chapters and combined walkthrough are synchronized. Portable package, deck and mirror status are recorded separately by the main revision workflow; earlier dated pointers below are historical.
 
 ## Current meeting deliverable: understanding-first teaching revision
 

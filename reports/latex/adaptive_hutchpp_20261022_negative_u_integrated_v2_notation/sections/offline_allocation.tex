@@ -1,0 +1,478 @@
+\section{From conditional risk to offline MSE-optimal allocation}
+\label{sec:offline}
+\subsection{Target, information, and comparison unit}
+The original manuscript proves exact conditional unbiasedness and risk formulas (Theorems~\ref{thm:T2}--\ref{thm:T3}), and identifies the marginal trade-off when another accepted sketch direction consumes two queries (Proposition~\ref{thm:T4}). The later experiments address a different but compatible question: \emph{without charging the offline evaluator, how large does a fixed sketch width need to be to achieve low expected MSE?} This question can expose structural allocation limits, but it does not implement an online selector.
+
+Fix a symmetric operator $A\in\mathbb R^{d\times d}$ and a total matrix--vector query budget $m$. A coordinate-Rademacher range sketch $S_q$ with $q$ columns constructs an accepted orthonormal basis $Q_q$ of rank $r_q\le q$. Put
+\begin{equation}
+R_q=I-Q_qQ_q^\top,\qquad H_q=R_qAR_q,\qquad
+E_R(Q_q)=\|\off(H_q)\|_F^2,\qquad \ell_q=m-q-r_q>0.
+\label{eq:rank-budget}
+\end{equation}
+Here $\off(H)=H-\diag(\diag(H))$. The final independent coordinate-Rademacher probes are averaged out analytically, yielding the unconditional population objective for one \emph{fixed planned width}:
+\begin{equation}
+\boxed{\RR_{A,m}(q)=\Exp_{S_q}\left[\frac{2E_R(Q_q)}{m-q-r_q}\right].}
+\label{eq:population-mse}
+\end{equation}
+It is essential that the denominator is applied \emph{inside} the expectation when rank can vary across sketch paths. The fixed feasible width set $\mathcal Q(A,m)$ must be planned so that final probes remain available for every sketch outcome allowed by the adopted rank model; observed fortuitous rank rejection cannot expand the feasible domain after looking at results. For the strictly positive spectra below, full accepted sketch rank remains an allowed outcome, so the fixed domain is $2q<m$; actual $r_q$ is still retained on each path. Positive eigenvalues do not guarantee full rank for every discrete range sketch.
+
+The subscript $q$ identifies the basis generated at that attempted width; $R_q$ is the same residual projector used throughout the report. For a cap $b\in\mathbb N_0$ and tolerance $\varepsilon>0$, define
+\begin{equation}\label{eq:cap-def}
+\RR^*_{A,m}=\min_{q\in\mathcal Q(A,m)}\RR_{A,m}(q),\qquad
+\RR^b_{A,m}=\min_{\substack{q\in\mathcal Q(A,m)\\q\le b}}\RR_{A,m}(q).
+\end{equation}
+\begin{equation}\label{eq:nearq}
+\begin{aligned}
+q_\varepsilon(A,m)
+ &=\min\{q\in\mathcal Q(A,m):\RR_{A,m}(q)\le(1+\varepsilon)\RR^*_{A,m}\},\\
+\operatorname{Excess}_b(A,m)&=\frac{\RR^b_{A,m}}{\RR^*_{A,m}}-1.
+\end{aligned}
+\end{equation}
+Write $q^*(A,m)\in\arg\min_q\RR_{A,m}(q)$ for the population optimum.
+When a minimum ties, the smallest attaining width is used. In empirical tables,
+$\widehat q^*$ and $\widehat q_\varepsilon$ instead refer to the minima of the
+sample-mean curve; reported Monte Carlo values never establish the unknown
+population minimizer exactly. Here the relative ratio is defined only for $\RR^*_{A,m}>0$; structurally zero and unresolved Monte Carlo zeros require absolute comparisons and separate flags. Our principal cap is $b=\lfloor m/4\rfloor$ with $\varepsilon=0.05$. \emph{A cap means that some suitable width exists within a search range. It does not mean that $q^*\le b$, or that choosing $q=b$ is optimal.}
+
+Finite-sample experiments replace \eqref{eq:population-mse} by the mean over independent sketch paths, and minimize \emph{after} taking that sample mean. This estimated offline optimum may be optimistic because the same paths are used to choose and assess a width. Paired and independent follow-up evaluations help diagnose, but do not eliminate, unseen rare-event risk. Numerical optimum and near-optimum widths below retain hats to identify
+these sample-mean estimates.
+Throughout this continuation, ``estimated'', ``observed'', and ``tested grid'' are intentional qualifications.\quad\vcite{E1,E2,E3,E4}
+
+\paragraph{Historical artwork notation.}
+The preserved figures retain their original labels. In that artwork,
+$\Delta_{25}$ means the relative quarter-cap excess, written
+$\operatorname{Excess}_b$ here with $b=\lfloor m/4\rfloor$; $P$ denotes the
+residual projector $R$; $T,C$ denote $T_0,C_0$ in the floor decomposition;
+and any displayed empirical optimum or near-optimum width is
+$\widehat q^*$ or $\widehat q_\varepsilon$, respectively. Floor-indexed
+``Fixed $Q_0$'' and ``Fixed $Q_{.005}$'' identify reference-floor bases,
+not the confidence comparison's baseline and candidate. These figure labels
+do not redefine the signed risk difference $\Delta$, the residual
+projector, or a population optimum. Figure bytes and numerical values are
+unchanged.
+
+\subsection{Broad-grid empirical envelopes and a rank-aware counterexample}
+The V1 investigation contains 433 fixed matrix configurations spanning 35 spectral/graph groups and budgets $m\in\{60,96,160,256\}$, for 1,732 matrix--budget cases. V2 adds 58 new fixed matrices and targeted precision refinements, bringing the V1--V2 investigated set to 491 distinct matrices and a reported 107,648 full sketch paths. These totals \emph{do not} include V3 or Phase 4 as additional independent draws from one matrix population.\quad\vcite{E1,E2}
+
+\begin{table}[htbp]
+\centering\small
+\caption{V2 finite-grid empirical envelopes on the 433 refined original configurations. $\widehat q_{5\%}$ is the smallest \emph{estimated} 5\%-near-optimal width. The 95\%-coverage caps are integer order statistics, not theoretical confidence limits.}
+\label{tab:global-cap}
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+$m$ & Median $\widehat q^*/m$ & 95th $\widehat q^*/m$ & Max. $\widehat q^*/m$ & Cap $\widehat q_{5\%}$ & Cap ratio\\\midrule
+60 & .08333 & .41667 & .46667 & 24 & .40000\\
+96 & .12500 & .40625 & .44792 & 37 & .38542\\
+160& .13125 & .42125 & .46875 & 69 & .43125\\
+256& .12891 & .39609 & .46094 & 96 & .37500\\\bottomrule
+\end{tabular}
+\end{table}
+Eleven exact-low-rank matrices have sampled-zero minima without a structural
+population-zero guarantee (44 cases across the four original budgets). They
+remain flagged; excluding these matrices leaves the reported V2 5\%-coverage
+caps unchanged. Numerical near-zero values are not replaced by an arbitrary
+absolute risk floor. The caps above are the smallest integer bounds sufficient to contain a 5\%-near-optimal \emph{offline} allocation for at least $\lceil0.95\cdot433\rceil=412$ observed configurations per budget, under the estimated curves. The old four-budget maximum does not bound intermediate budgets: a targeted step-spectrum experiment at $m=208$ reached $\widehat q^*=102$ ($\widehat q^*/m=0.490385$) and $\widehat q_{5\%}=101$. For the same case, the estimated optimal width switched from zero through budget 194 to 95 at budget 195. This is a measured budget-dependent transition, not a universal phase-transition theorem.\quad\vcite{E2}
+
+Small fractions can also be obstructed by \emph{exact} sketch misses. For $u=(e_1+e_2)/\sqrt2$ and $A=uu^\top$, each coordinate-Rademacher range column is orthogonal to $u$ with probability $1/2$. If all $q$ columns miss, the accepted rank is zero and conditional risk is $1/(m-q)$; otherwise the rank-one range is captured and risk is zero. Consequently,
+\begin{equation}
+\boxed{\RR_{A,m}(q)=\frac{2^{-q}}{m-q},\qquad q^*=m-2\quad (0\le q\le m-2).}
+\label{eq:rank1-counterexample}
+\end{equation}
+This analytic counterexample rules out any universal small-fraction cap for the stated coordinate-Rademacher sketch law with rank-aware query accounting. For $m\ge3$, the preceding feasible width has risk $4/3$ times the minimum;
+hence $q_{1\%}=q_{5\%}=q_{10\%}=m-2$ as well. It is \emph{not} included in the sampled-grid quantiles. A Gaussian range sketch captures this specific rank-one direction almost surely with one column; the conclusion is range-sketch-law-specific.\quad\vcite{E1,E2}
+
+\subsection{Family structure: a promising but restricted quarter-cap finding}
+In V2, an offline $q\le\lfloor m/4\rfloor$ capped oracle achieved estimated expected MSE within 5\% of the unrestricted estimated optimum on all 55 exploratory rotated power-law configurations and all 11 independently seeded validation configurations, each evaluated at the four primary budgets. The spectra were
+\begin{equation}
+\lambda_i=0.005+0.995i^{-a},\qquad a\in\{0.5,0.8,1.2,1.8,2.5\}.
+\label{eq:power-base}
+\end{equation}
+The new-seed validation used a restricted exponent, dimension and orientation selection. The empirical statement concerned \emph{near-optimal existence}, not $\widehat q^*/m\le1/4$; observed optimal ratios in this family exceeded 1/4, reaching about .2833 at $m=60$. Broad power-law generalization was therefore a hypothesis for falsification, not a fact. V3 tested that hypothesis with different floors.\quad\vcite{E2}
+
+\subsection{Equal-budget policies and Monte Carlo reliability}
+\label{sec:policy-reliability}
+
+The broad sweep also compares fixed allocations at the same production budget
+$m=q+r_q+\ell$. A common ratio was selected offline on 19 spectral/graph
+groups (988 matrix--budget cases), minimizing mean MSE divided by
+$\|A\|_F^2$ across the four primary budgets. Entire related groups shared a
+training or held-out split. The training-selected ratio was 24\%.
+On the same 186 held-out matrices from 16 groups (744 budget cases), standard
+$q=\lfloor m/3\rfloor$ gave mean normalized MSE $0.00765074$, versus
+$0.00613645$ for the selected rule, a 19.793\% reduction. The predefined
+15\% rule performed better on this held-out sample: $0.00596219$, or
+22.070\% below standard. It was not selected by retuning on those held-out
+results. Fixed ratios round the chosen fraction of $m$ to the nearest integer; these savings compare
+means of Frobenius-normalized risks, not averages of unstable per-case
+ratios. They describe this designed group split rather than a universal
+best allocation.\quad\vcite{E1}
+
+Small allocations can conceal rare poor capture. For the double-Walsh,
+$d=512$, nearly low-rank matrix with head rank eight and tail $10^{-5}$
+(\texttt{af53d49d614d0926}) at $m=256$, the 3\% policy uses $q=8$.
+Its mean exact conditional MSE rose from $2.30001\times10^{-11}$ on
+64 paths to $4.59231\times10^{-6}$ on 1,024 paths, an observed
+199,665-fold increase, despite accepted rank eight on every path.
+A separate 16,384-fresh-path prefix check measured
+$4.15007\times10^{-6}$ at $q=8$, still with 26.6\% relative Monte Carlo
+standard error, versus $8.33630\times10^{-12}$ at the prespecified
+$q=10$. This local-prefix comparison does not establish an unrestricted
+population optimum. Stable selected widths or aggregate envelopes do not
+guarantee reliable risk estimation at every smaller width.\quad\vcite{E1,E2}
+
+
+\section{Power-law stress testing: the quarter cap is floor-dependent}
+\label{sec:floor-stress}
+\subsection{Frozen cap, new spectra, and the observed boundary}
+The V3 design froze the 25\% cap and the 5\% MSE tolerance before observing new risk curves, and studied the following matrices,
+where $U$ is an orthogonal eigenvector matrix:
+\begin{equation}
+\begin{gathered}
+A_{\eta,a}=U\diag\!\left(\eta+(1-\eta)i^{-a}\right)_{i=1}^{d}U^\top,\\
+a\in\{.5,.8,1.2,1.8,2.5\},\qquad
+\eta\in\{0,10^{-6},10^{-4},.001,.005,.02\}.
+\end{gathered}
+\label{eq:floor-spectrum}
+\end{equation}
+The 92 deliberately selected spectral configurations included matched $d=512$ double-Walsh orientations and a limited set of Haar and $d=2048/8192$ endpoints. Seven budgets were tested: $m=60,96,128,160,192,208,256$. There were 48,128 reported distinct V3 sketch paths after targeted refinements; repeated paths and budgets do not create additional independent matrices. At $\eta=0$, all eigenvalues $i^{-a}$ remain positive: this is an \emph{unshifted full-rank power spectrum}, not an exact-low-rank control.\quad\vcite{E3}
+
+\begin{table}[htbp]
+\centering\small
+\caption{V3 quarter-cap stress outcomes. Point failures count common-$N=256$ matrix--budget cases with estimated cap excess $>5\%$; latest maxima reflect unequal targeted refinement. These are designed-grid descriptors.}
+\label{tab:floor-stress}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Additive floor $\eta$ & Cases & Point failures & Worst latest excess\\\midrule
+0 (unshifted) & 126 & 70 & 186.00\%\\
+$10^{-6}$ & 126 & 70 & 170.65\%\\
+$10^{-4}$ & 70 & 34 & 58.32\%\\
+0.001 & 70 & 9 & 15.95\%\\
+0.005 & 126 & 0 & 1.40\%\\
+0.02 & 126 & 0 & 0\%\\\bottomrule
+\end{tabular}
+\end{table}
+
+Two contrasting measured configurations sharpen the interpretation. At $d=512$, double-Walsh orientation, $a=1.2$, $m=60$ and $\eta=.005$, the refined cap loss was 1.400\%: $\widehat q^*=16$ exceeds $m/4=15$, but a width $\widehat q_{5\%}=14$ within the cap is adequate. At $a=2.5$, $\eta=0$, $d=512$ and $m=256$, $q=64$ (the best capped width) incurred MSE $4.8642\times10^{-10}$, versus $1.7028\times10^{-10}$ at $q=103$, for approximately 185.65\% excess. The small \emph{absolute} risk values do not make the resolved relative loss disappear. The behavior also fails to reduce to a single monotone exponent cutoff.\quad\vcite{E3}
+
+At $a=1.8$, $\eta=.001$ and $m=96$, later precision checks gave 5.625\% cap loss with an observed-path bootstrap interval 5.442--5.849\%. In contrast, some $a=1.2,\eta=.001$ points remain around the 5\% boundary and are unresolved on their original V3 grid; a point estimate near 5\% is not an exact classification. The V3 figure below is a visualization of \emph{worst observed cap loss across two matched seeds per cell}, not a population confidence map.\quad\vcite{E3}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/floor_budget_map_v3.pdf}
+\caption{\textbf{Where does the quarter-budget cap work?} Canonical V3 vector figure, verified identical to the uploaded copy. For $d=512$, double-Walsh orientation, and two matched orientation seeds per cell, each cell records the worst observed percentage excess MSE of the offline capped optimum relative to the unrestricted optimum. Rows vary the additive floor, columns the exponent, and panels the budget. The 92 V3 configurations share six orientation blocks; this displayed subset uses
+two matched double-Walsh seeds. Latest targeted precision is unequal: $N=256$,
+$1024$, or $4096$ paths. Colored classifications are finite-sample diagnostics and some boundary cases remain uncertain. The figure does not represent a fixed allocation $q=m/4$ or a theoretical region of validity.}
+\label{fig:floor-map}
+\end{figure}
+
+\subsection{Consequence for the original empirical hypothesis}
+V3 confirms the restricted positive observation at floors $.005$ and $.02$ across its tested configurations and extends the 66 historical power-law configurations to three additional budgets, with reported cap losses below 5\% on those reused matrices. But a general statement for all power-law spectra is \emph{refuted} by reproducible failures at smaller, strictly positive floors, including different orientations and higher dimensions. PSD, positive eigenvalues, and even an additive positive floor alone are inadequate assumptions for a small quarter-budget cap. This motivates looking at how the floor changes the \emph{actual} Rademacher residual-risk curve rather than merely categorizing failure cells.\quad\vcite{E3}
+
+\section{Why a spectral floor changes the randomized-residual risk}
+\label{sec:mechanism}
+\subsection{An exact fixed-projector decomposition}
+The earlier manuscript already observes that Rademacher deflation can create off-diagonal variance even for a diagonal matrix (Section~\ref{sec:allocation}). Phase 4 refines this observation into an exact decomposition useful for the power-law stress tests; this is an elementary identity, \emph{not} a new trace-estimation algorithm.
+
+Write $A_\eta=\eta I+(1-\eta)B_0$ for $0\preceq B_0\preceq I$
+and fix an orthonormal basis $Q$ of rank $r$, with residual projector
+$R=I-QQ^\top$. Here $B_0$ is the normalized power component.
+For coordinate $i$, let $\tau_i=(QQ^\top)_{ii}$ be the captured leverage.
+Define
+\begin{equation}
+\begin{aligned}
+D(Q)&=\|\off(R)\|_F^2,\qquad
+T_0(Q)=\|\off(RB_0R)\|_F^2,\\
+C_0(Q)&=\langle\off(R),\off(RB_0R)\rangle_F.
+\end{aligned}
+\label{eq:components}
+\end{equation}
+\begin{identity}[Fixed-projector Rademacher energy, with normalized PSD power component]
+For this fixed $R$ and $B_0$,
+\begin{equation}
+\boxed{E_R(Q;A_\eta)=\eta^2D(Q)+(1-\eta)^2T_0(Q)+2\eta(1-\eta)C_0(Q).}
+\label{eq:decomposition}
+\end{equation}
+Moreover,
+\begin{equation}
+\begin{aligned}
+D(Q)&=\sum_i \tau_i(1-\tau_i)=r-\sum_i \tau_i^2\le r(1-r/d),\\
+C_0(Q)&=\sum_i \tau_i(RB_0R)_{ii},\qquad 0\le C_0(Q)\le D(Q),\\
+C_0(Q)^2&\le D(Q)T_0(Q).
+\end{aligned}
+\label{eq:floor-bounds}
+\end{equation}
+\end{identity}
+\emph{Derivation.} Since $RA_\eta R=\eta R+(1-\eta)RB_0R$,
+expanding the squared Frobenius norm of its off-diagonal part proves
+\eqref{eq:decomposition}. As $R$ is a projector, $\|R\|_F^2=d-r$
+and $R_{ii}=1-\tau_i$; subtracting squared diagonal entries gives
+$D=r-\sum_i \tau_i^2$. Cauchy--Schwarz and $\sum_i \tau_i=r$ imply
+$D\le r(1-r/d)$. Next $R(RB_0R)=RB_0R$, so
+\[
+C_0=\tr(RB_0R)-\sum_iR_{ii}(RB_0R)_{ii}
+   =\sum_i \tau_i(RB_0R)_{ii}.
+\]
+The assumptions $0\preceq B_0\preceq I$ give $0\preceq RB_0R\preceq R$,
+hence $0\le(RB_0R)_{ii}\le1-\tau_i$, proving $0\le C_0\le D$.
+The final inequality in \eqref{eq:floor-bounds} is Frobenius
+Cauchy--Schwarz. For an indefinite $B_0$, the cross term need not be
+nonnegative; positivity of the total $A_\eta$ does not justify changing
+this component-level hypothesis.
+
+A delocalized low-rank projector may have $D$ close to $r(1-r/d)$, giving a floor-created off-diagonal contribution of order $\eta^2r$ for fixed $Q$. Ordinary Rademacher Hutchinson on $\eta I$ without projection has exactly zero variance, unlike a generic non-coordinate residual projector. The fixed-$Q$ response in \eqref{eq:decomposition} is a convex quadratic in $\eta$ (quadratic coefficient $D+T_0-2C_0\ge0$) but need not be monotone. Crucially, the actual basis is $Q_{\eta,q}=\operatorname{orth}(A_\eta S_q)$, so its projector also varies with $\eta$. Formula \eqref{eq:decomposition} alone cannot explain that \emph{basis} effect.\quad\vcite{E4}
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/figure1_energy_decomposition.pdf}
+\caption{\textbf{Spectral-floor residual-energy decomposition.} One matched $d=512$ double-Walsh orientation, $a=1.8$, and $N=256$ common sketch paths per floor. Top: unweighted basis-dependent components (see the historical-artwork notation crosswalk above). Bottom: directly evaluated energy and its three weighted contributions reconstruct the exact off-diagonal residual energy. Bands are mean $\pm1.96$ observed-path MCSE, not simultaneous or unseen-tail guarantees. Exact zero components are omitted from logarithmic axes without replacement. This figure contains energies, not the risk denominator or optimized allocations.}
+\label{fig:mech-components}
+\end{figure}
+
+\subsection{Controlled separation of direct and basis effects}
+For a matched range-sketch path, let $Q_{\rm ref}$ be the basis
+obtained at reference floor $\eta_{\rm ref}$ and $Q_{\rm tar}$ the basis
+recomputed at target floor $\eta_{\rm tar}$, at the same attempted width $q$.
+For this counterfactual comparison write
+$\mathcal R(A,Q,q)=2E_R(Q;A)/(m-q-\operatorname{rank}Q)$, with positive
+remaining count. This is a fixed-basis risk, not the population curve
+$\mathcal R_{A,m}(q)$. The comparison admits the exact split
+\begin{align}
+&\mathcal R(A_{\eta_{\rm tar}},Q_{\rm tar},q)
+ -\mathcal R(A_{\eta_{\rm ref}},Q_{\rm ref},q)\nonumber\\
+&=\underbrace{\mathcal R(A_{\eta_{\rm tar}},Q_{\rm ref},q)
+ -\mathcal R(A_{\eta_{\rm ref}},Q_{\rm ref},q)}_{\text{direct coefficient contrast}}\nonumber\\
+&\quad+\underbrace{\mathcal R(A_{\eta_{\rm tar}},Q_{\rm tar},q)
+ -\mathcal R(A_{\eta_{\rm tar}},Q_{\rm ref},q)}_{\text{basis/rank contrast}}.
+\label{eq:fixed-q-split}
+\end{align}
+Averaging both sides over matched sketch paths preserves the identity.
+The size and even sign of each contrast depend on the reference floor;
+this is not a universal causal variance partition.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Phase 4 controlled fixed-$q$ counterfactual: $d=512$, double-Walsh, $a=1.8$, $m=96$, $q=24$, changing floor from 0 to .005, with 256 common sketch paths. The fixed-basis row is an offline diagnostic, not a production policy.}
+\label{tab:direct-basis}
+\begin{tabular}{@{}lr@{}}\toprule
+Comparison & Reported mean MSE\\\midrule
+$A_0$ at reference $Q_{\rm ref}$ & $8.0754270\times10^{-6}$\\
+$A_{.005}$ at fixed $Q_{\rm ref}$ & $3.3857915\times10^{-5}$\\
+$A_{.005}$ at recomputed $Q_{\rm tar}$ & $9.9740511\times10^{-5}$\\\midrule
+Direct contrast & $+2.5782488\times10^{-5}$\\
+Basis/rank contrast & $+6.5882596\times10^{-5}$\\\bottomrule
+\end{tabular}
+\end{table}
+In this \emph{particular} matched comparison, the basis contrast accounts for 71.87\% of the total fixed-width risk increase. Across 28 reported matched $(a,m)$ contrasts at $q=\lfloor m/4\rfloor$, the reference-dependent signed basis fractions vary widely, from about 12.3\% to 111.1\%, and the direct effect can have the opposite sign. It is therefore misleading to claim that increasing the floor simply ``adds residual noise'' or always increases the MSE. A successful explanation must consider the recomputed basis as well as the floor coefficient.\quad\vcite{E4}
+
+At $a=1.8,m=96$, the actual capped-excess estimate fell from about 50.44\% at $\eta=0$ to 5.985\% at $.001$, 2.134\% at $.0015$, and zero at $.003/.005/.02$ in the controlled grid. These are \emph{ratio} changes after optimizing over widths and cannot be inferred by scaling an individual MSE curve vertically. When comparing two separately optimized floors, a \emph{third} telescoping term is needed: the target curve's risk reduction from moving the selected width. The reported $\eta:0\to.005$ example changes the optimum from $q=35$ to $q=22$; its direct, basis, and allocation contrasts at the selected widths sum to the full optimized-risk change.\quad\vcite{E4}
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/figure2_actual_and_fixed_basis.pdf}
+\caption{\textbf{Actual versus fixed-basis floor responses.} The same $256$ sketches and fixed $d=512$ double-Walsh orientation are coupled across floors at $a=1.8,m=96$. Actual curves average $2E_R/(m-q-r_q)$ before optimization. Fixed-basis curves evaluate the target matrix at a reference-floor basis of the same attempted width: they are offline counterfactuals. Panel~(c) reoptimizes each curve with categorical floor spacing; panel~(d) fixes $q$ and uses reference floor zero. Direct and basis contrasts add exactly; optimized comparisons also require an allocation term. Pointwise normal/paired bands and sample-selected minima do not remove selection optimism.}
+\label{fig:mech-basis}
+\end{figure}
+
+\subsection{Exact decomposition of energy gain versus lost probes}
+For two fixed candidate widths $q_1<q_2$ on a common sketch path, abbreviate their realized energies and positive probe counts as $E_1,E_2$ and $\ell_1,\ell_2$. The following pathwise equality holds with arbitrary rank differences:
+\begin{equation}
+\frac{2E_2}{\ell_2}-\frac{2E_1}{\ell_1}
+=\underbrace{\frac{2(E_2-E_1)}{\ell_2}}_{\text{residual-energy change}}
++\underbrace{2E_1\left(\frac1{\ell_2}-\frac1{\ell_1}\right)}_{\text{probe-capacity penalty}}.
+\label{eq:budget-split}
+\end{equation}
+Expectations preserve this additive identity; no assumption of independent energies, deterministic rank, or ratio of their means is needed. When $r_{q_j}=q_j$ deterministically and both mean energies are positive, the familiar full-rank comparison is
+\begin{equation}
+\RR_{A,m}(q_2)<\RR_{A,m}(q_1)
+\quad\Longleftrightarrow\quad
+\frac{\overline E(q_2)}{\overline E(q_1)}<\frac{m-2q_2}{m-2q_1},
+\qquad \overline E(q)=\Exp E_R(Q_q).
+\label{eq:energy-threshold}
+\end{equation}
+Observed full numerical rank on a finite set of coordinate-Rademacher sketches does not justify using a deterministic population-rank assumption without further argument.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Phase 4 matched $a=1.8,m=96$ experiment. $q_1$ is the best width inside the quarter cap; $q_2$ is the best \emph{strictly outside} width, not necessarily the global optimum. The energy and probe ratios are descriptive finite-sample full-rank factorizations; $\widehat E_j$ is the observed-path mean energy at $q_j$.}
+\label{tab:outside}
+\begin{tabular}{@{}rrrrrl@{}}\toprule
+$\eta$ & $q_1\to q_2$ & $\widehat E_2/\widehat E_1$ & $\ell_2/\ell_1$ & Net MSE change & Outside candidate\\\midrule
+0 & $24\to35$ & .3601 & .5417 & $-2.70744\times10^{-6}$ & Better\\
+.001 & $24\to28$ & .7863 & .8333 & $-1.03045\times10^{-6}$ & Better\\
+.0015 & $24\to27$ & .8567 & .8750 & $-5.33237\times10^{-7}$ & Better\\
+.003 & $24\to25$ & .9651 & .9583 & $+3.73602\times10^{-7}$ & Worse\\
+.005 & $22\to25$ & .9139 & .8846 & $+3.25310\times10^{-6}$ & Worse\\\bottomrule
+\end{tabular}
+\end{table}
+At the smallest floors the energy reduction wins despite fewer final probes. At $\eta=.005$, although the power-component risk change still favors larger $q$, the floor and cross contributions reverse the total; the extra width is not worth its sampling cost. The component split \eqref{eq:decomposition} and the allocation split \eqref{eq:budget-split} are \emph{different decompositions of the same difference}, and their terms must not be added as if they were separate increments.\quad\vcite{E4}
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/figure5_query_budget_tradeoff.pdf}
+\caption{\textbf{Residual-energy benefit versus lost probe capacity.} Controlled $d=512$ double-Walsh curves use $N=256$ common paths. Panels~(a,b) compare the best capped width with the best width strictly outside the cap, which need not be the global optimum. All observed ranks equal $q$, allowing the displayed finite-sample ratio factorization. In~(b), both exact additive contributions use the same positive capped-risk normalization; their sum gives the net MSE change. Panel~(c) compares capped and unrestricted mean-curve minima; labels are $\widehat q_{\rm cap}\to\widehat q^*$. The pathwise identity remains valid with random ranks.}
+\label{fig:mech-cost}
+\end{figure}
+
+\paragraph{Independent-path check of a transition boundary.}
+For the preserved controlled matrix $d=512,a=1.8,\eta=.002,m=60$,
+point cap-loss estimates changed from $4.878\%$ to $4.121\%$ to $6.255\%$
+at $N=64,128,256$. A separately seeded $2048$-path complete-domain check
+gave $6.179\%$ excess (paired bootstrap $5.673$--$6.689\%$), with
+$\widehat q^*=18$, $\widehat q_{5\%}=16$, and cap $15$.
+Widths $15/18$ frozen before the new paths and first-half-selected/fresh-half
+comparisons also exceeded $5\%$. Residual energy fell $24.655\%$ while
+probe capacity fell $20\%$ ($30\to24$ probes); the energy benefit
+$-3.21287\times10^{-5}$ plus probe penalty $2.60623\times10^{-5}$
+reconstructs the net improvement $-6.06636\times10^{-6}$.
+This refines one existing matrix at $m=60$; it adds neither a new matrix
+configuration nor unrestricted curves at other budgets.\quad\vcite{E4}
+
+\section{A spectral diagnostic, its held-out validation, and its failures}
+\label{sec:proxy}
+\subsection{Haar-averaged ideal top-eigenspace deflation}
+The floor-crossing index $i_{\mathrm{floor}}=((1-\eta)/\eta)^{1/a}$, for $0<\eta<1$, describes where the power term approaches the additive floor. It need not predict cap adequacy: it can exceed $d$, excludes probe cost, and ignores the coordinate diagonal correction. Phase 4 therefore examined an idealized but analytically tractable alternative. Let $U$ be Haar orthogonal and assume an \emph{ideal} projector removes exactly the first $q$ eigenvectors; $\lambda_{q+1},\ldots,\lambda_d$ remain. Averaging off-diagonal residual energy over Haar orientation gives
+\begin{equation}
+\boxed{E_H(q)=\frac{d\sum_{i>q}\lambda_i^2-\left(\sum_{i>q}\lambda_i\right)^2}{d+2}.}
+\label{eq:haar-energy}
+\end{equation}
+This follows by subtracting the Haar-averaged squared coordinate diagonal from the invariant Frobenius norm of the ideal residual matrix; the spherical fourth moments are $\Exp u_i^4=3/[d(d+2)]$ and $\Exp u_i^2u_j^2=1/[d(d+2)]$ for $i\ne j$. It is an \emph{exact computation for an idealized Haar projector model}, not the expected risk of the actual sketch-generated $Q_q$, not exact for double-Walsh orientation, and not a universal lower bound.
+
+For power spectra, denote $b_1(q)=\sum_{i>q}i^{-a}$ and $b_2(q)=\sum_{i>q}i^{-2a}$. Formula \eqref{eq:haar-energy} expands into
+\begin{equation}
+E_H(q)=\frac{\eta^2 q(d-q)+(1-\eta)^2\{db_2(q)-b_1(q)^2\}
++2\eta(1-\eta)q b_1(q)}{d+2}.
+\label{eq:haar-power}
+\end{equation}
+This identity displays a mechanism involving \emph{two} spectral tail moments, floor amplitude, dimension, and the sketch width. Define the offline spectral surrogate and its quarter-cap excess
+\begin{equation}
+G_{\lambda,m}(q)=\frac{2E_H(q)}{m-2q},\qquad
+J_H(\lambda,m)=\frac{\min_{q\le\lfloor m/4\rfloor}G_{\lambda,m}(q)}{\min_{q}G_{\lambda,m}(q)}-1,
+\label{eq:JH}
+\end{equation}
+with positive reference and the corresponding full-rank feasible domain. This \emph{spectral oracle feature} is not cheaply observable from an arbitrary matrix--vector oracle.\quad\vcite{E4}
+
+Phase 4 completed 37,952 new matrix/path evaluations: 35,904 complete
+seven-budget curves and 2,048 additional $m=60$ boundary curves. Matched
+floors reuse sketches, so these correspond to 14,400 distinct common-$S$
+draws. Its 40 new rotated validation matrices share three independent
+orientation blocks and ten sketch blocks; four targeted refinements add
+paths, not matrix coverage. The two coordinate controls are separate.
+All 122 recorded automated tests passed (54 preserved and 68 new), with
+independent numerical, seed, query-ledger and table audits. These checks
+support reproducibility, not unseen-tail or population-risk
+certification.\quad\vcite{E4}
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/figure3_spectral_indicators.pdf}
+\caption{\textbf{Spectral indicators against observed capped-oracle excess MSE.} Discovery uses $30$ old $d=512$ double-Walsh matrices ($210$ budget cases). Validation uses $40$ new rotated matrices ($280$ cases), with $36$ at $N=512$ and four targeted refinements at $N=2048$, sharing three independently seeded orientation blocks and ten sketch blocks. These repeated cases are dependent. Unshifted spectra have infinite floor-crossing scale and are omitted only from panel~(a); symlog axes preserve exact zero loss. $J_H$ is an ideal-Haar spectral feature, not actual randomized-range risk or a proved bound.}
+\label{fig:mech-indicators}
+\end{figure}
+
+\subsection{Frozen validation: high discrimination does not imply safe acceptance}
+The stated Phase 4 primary diagnostic was frozen as ``predict quarter-cap failure when $J_H>0.05$'' before its final untouched validation evaluations. It was applied to 40 new rotated matrix configurations at seven budgets each; these 280 budget cases reuse matrices, budgets, and matched orientation/sketch blocks. After four selected precision refinements, the evaluation protocol classified 221 cases as pass and 59 as fail, with no remaining uncertainty \emph{under that protocol}. The reported performance is:
+\begin{table}[htbp]
+\centering\small
+\caption{Phase 4 latest held-out diagnostic results on 280 designed-grid budget cases (40 fixed rotated matrices). Classification uses prespecified observed-path and split-sample agreement. Repeated budgets and matched orientations mean cases are not 280 independent population draws.}
+\label{tab:validation}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Frozen diagnostic & False safe & False failure & Accuracy & Balanced accuracy\\\midrule
+Ideal-Haar $J_H>5\%$ & 2 & 0 & 99.29\% & 98.31\%\\
+Frobenius-tail control & 9 & 6 & 94.64\% & 91.02\%\\
+Floor-only control & 2 & 83 & 69.64\% & 79.53\%\\
+Exponent-only control & 0 & 81 & 71.07\% & 81.67\%\\\bottomrule
+\end{tabular}
+\end{table}
+Among those cases, the ideal-Haar diagnostic correctly classified many cap outcomes, improving markedly on the floor-only baseline. Yet it gave two \emph{false-safe} decisions: configurations predicted to have at most 5\% excess whose measured cap losses exceeded 5\%. This prevents interpretation as a safe certificate. The reported freezing and validation provenance includes a quarantined timing prototype, excluded from the final prediction/data ledger; final untouched identities and scopes are documented in the source summaries. The final checkpoint, seed, prediction-ledger, figure-source, and independent
+audit records are available in the preserved Phase~4 directory and were
+reconciled for this source edition. The predictor was frozen at 22:41:38 UTC;
+the replacement untouched validation identities were frozen at 22:43:34, and
+parameter-only predictions at 22:45:53 preceded their dispatch. The quarantined
+prototype is excluded from fit, performance metrics, and research path counts.\quad\vcite{E4}
+
+\begin{table}[htbp]
+\centering\small
+\caption{The two false-safe examples, sharing $a=2.1$, $\eta=.0003$, $d=512$, $m=128$ and $J_H=1.424\%$ but differing in eigenvector orientation. Percentages are observed expected-MSE cap excesses.}
+\label{tab:false-safe}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Orientation & Ideal $J_H$ & Actual excess & Actual $\widehat q^*$ & $\widehat q_{5\%}$\\\midrule
+Double-Walsh & 1.424\% & 6.159\% & 38 & 33\\
+Haar & 1.424\% & 5.976\% & 37 & 33\\\bottomrule
+\end{tabular}
+\end{table}
+The quarter cap is $\lfloor128/4\rfloor=32$, so these near-optimal widths lie just \emph{outside} the cap. Observed-path paired intervals for their cap losses (5.911--6.407\% and 5.726--6.206\%) remain above 5\%, and independent fixed-width follow-up comparisons corroborate the losses. These are Monte Carlo diagnostics for the stated matrices, not simultaneous population-risk proofs.\quad\vcite{E4}
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/figure4_frozen_validation.pdf}
+\caption{\textbf{Frozen diagnostic validation and prediction errors.} The primary rule predicts failure iff $J_H>0.05$, without refitting on held-out outcomes. A truth label requires paired full-curve and first-half-selected/fresh-half comparisons to agree on the same side of $5\%$; latest refinements resolve all $280$ rotated cases under this protocol. Structural-zero coordinate controls are excluded because their relative excess is undefined. Counts are designed-grid cases, not independent Bernoulli trials. The two false-safe cases remain errors. Excess-feature errors measure the difference in relative cap loss, not absolute MSE.}
+\label{fig:mech-validation}
+\end{figure}
+
+\subsection{Why the surrogate makes false-safe predictions: curve-shape distortion}
+The failure is not principally caused by averaging an ideal projector across Haar orientations. When ideal top-eigenvector deflation is recomputed for the \emph{same exact frozen} $U$ used in each example, its cap losses are about 1.406\% (double-Walsh) and 1.443\% (Haar), still well below the actual 6.159\% and 5.976\% losses. In the double-Walsh case, ideal risk at $q=38$ is 2.35\% \emph{higher} than at the capped width $q=32$, but the actual-to-ideal fixed-$U$ risk factor decreases from 4.156 to 3.825. Their combined effect favors the larger actual width:
+\begin{equation}
+\frac{\widehat{\mathcal R}_{A,m}(38)}{\widehat{\mathcal R}_{A,m}(32)}
+\approx 1.0235\,\frac{3.825}{4.156}\approx 0.942.
+\label{eq:width-distortion-example}
+\end{equation}
+Thus $q=38$ can be substantially better under the \emph{actual} randomized-range risk despite looking worse under ideal deflation. The corresponding Haar experiment shows the same direction of distortion, with factors 4.137 to 3.880 across its relevant widths. These finite-sample ratios are diagnostics of actual-to-ideal distortion, \emph{not} a proved pointwise lower bound $\RR\ge G$.\quad\vcite{E4}
+
+The scientific lesson is more specific than ``the randomized basis is imperfect'': \emph{variation in capture-induced distortion across the competing widths changes which allocation is near-optimal.} A surrogate can predict the wrong cap outcome even when its overall shape seems reasonable and its classification accuracy is high. Phase 4 also documents examples in which $J_H$ predicts a failure correctly but substantially overestimates its numerical magnitude. It is an explanatory feature, not a calibrated excess-MSE estimator. Exact eigenvalues, $\eta$, and $a$ are offline generator information; no cheap online feature estimator was implemented.\quad\vcite{E4}
+
+\section{Discussion: integrated interpretation and an actionable theoretical question}
+\label{sec:integrated-discussion}
+\subsection{What can be claimed after the additional experiments?}
+The combined results support a tiered scientific interpretation rather than a single optimal ratio:
+\begin{enumerate}
+\item \textbf{Established identities.} The original rank-aware conditional MSE remains exact; fixed-projector floor-energy decomposition \eqref{eq:decomposition}, the budget change \eqref{eq:budget-split}, and the ideal-Haar \emph{model} identity \eqref{eq:haar-energy} have precise, different assumptions. The fixed-basis formula is not an oracle for the actual randomized $Q_q$.
+\item \textbf{Finite-grid empirical allocation findings.} The V1--V2 maxima approach one-half of $m$ for some full-rank step spectra and demonstrate abrupt measured budget transitions. For floor-shifted power-law tests at $\eta=.005/.02$, a quarter-budget \emph{capped oracle} is near-optimal within 5\%; at smaller positive floors it can fail decisively. These observations do not establish a continuum theorem in $(\eta,a,d,m)$.
+\item \textbf{Independently checked explanatory diagnostic.} The frozen ideal-Haar $J_H$ label achieved reported 98.31\% balanced accuracy in a designed-grid held-out study, with two real false-safe classifications; it is neither an error guarantee nor an efficient online selection rule.
+\item \textbf{The paid-selection budget problem remains.} The earlier work shows that probing to compare candidate risks consumes final-probe capacity and that returning to the baseline after checking cannot refund committed queries. The separate $U_{\rm sep}$ continuation now proves fixed-model coverage and useful paid-policy benefit in explicit favorable classes. Offline existence and spectral interpretation, however, do not establish affordable selection across the V1--V4 allocation population.
+\end{enumerate}
+
+The old manuscript's sample-variance and paired-probe certification analyses therefore remain relevant, but should not be conflated with the new offline study. A subsequent \emph{online} algorithm would need to obtain all selection information under the same budget and use fresh final probes to retain the unbiasedness and conditional-risk results.
+
+\subsection{A conditional transfer inequality and the missing research step}
+Let $\mathcal R(q)=\mathcal R_{A,m}(q)>0$ denote a true fixed-matrix population expected-MSE curve over a common feasible width set, and let $G(q)>0$ be a positive idealized spectral curve (for example
+$G_{\lambda,m}$). For either curve, $\operatorname{Excess}_b$ denotes the
+capped minimum divided by the unrestricted minimum, minus one. Suppose, as an \emph{additional hypothesis}, that for a common scale $c>0$ and a deterministic curve-distortion tolerance
+$0\le\varepsilon_{\rm dist}<1$,
+\begin{equation}
+c(1-\varepsilon_{\rm dist})G(q)\le \mathcal R(q)\le c(1+\varepsilon_{\rm dist})G(q)
+\quad\text{for every }q\in\mathcal Q.
+\label{eq:distortion-hypothesis}
+\end{equation}
+Define $\operatorname{Excess}_b(G)=\min_{q\le b}G(q)/\min_{q\in\mathcal Q}G(q)-1$, with $b=\lfloor m/4\rfloor$ and capped widths restricted to $\mathcal Q$.
+Then minimizing each side separately over capped and unrestricted widths yields
+\begin{equation}
+\boxed{1+\operatorname{Excess}_b(\mathcal R)\le\frac{1+\varepsilon_{\rm dist}}{1-\varepsilon_{\rm dist}}\bigl(1+\operatorname{Excess}_b(G)\bigr).}
+\label{eq:transfer}
+\end{equation}
+The tolerance $\varepsilon_{\rm dist}$ is not a confidence-failure probability. The argument is simply $\min_{q\le b}\mathcal R(q)\le c(1+\varepsilon_{\rm dist})\min_{q\le b}G(q)$ and $\min_q\mathcal R(q)\ge c(1-\varepsilon_{\rm dist})\min_qG(q)$. An arbitrary common scale $c$ cancels, so it is \emph{relative curve shape}, particularly near competing minima, that matters. The inequality is elementary and \emph{does not assert that a small $\varepsilon_{\rm dist}$ exists}. The two false-safe cases show that applying the naive implication $J_H\le0.05\Rightarrow\operatorname{Excess}_b\le0.05$ to estimated curves is empirically unsafe without a margin or capture-distortion control. They do not constitute an exact population counterexample; no such population implication has been established.
+
+This suggests the following precise theoretical project, beyond the scope of the present experiments:
+\begin{quote}\itshape
+For specified finite floor-shifted power spectra, dimension/budget ranges, and a delocalized eigenvector-orientation model, can we bound how randomized range capture distorts the \emph{relative} coordinate-Rademacher expected-risk curve near the capped and unrestricted optima, sufficiently to transfer a near-optimal existence statement from an ideal spectral model?
+\end{quote}
+A useful bound must explicitly address (i) randomized range capture by $A_\eta S$, including the $\eta S$ contribution, (ii) diagonal correction and the off-diagonal floor/power/cross terms, (iii) rank-rejection and probe-count denominators jointly with energy, and (iv) the influence of eigenvector orientation. The exact rank-one missed-direction example and coordinate-diagonal zero-risk examples prohibit unrestricted claims. Fixed-$U$ false-safe diagnostics indicate that bounding the \emph{variation} of distortion across near-optimal widths is more relevant than bounding its absolute size alone.\quad\vcite{E4}
+
+\subsection{Unresolved scientific and presentation limitations}
+\begin{itemize}
+\item \textbf{Finite stochastic precision.} Monte Carlo risk estimates, selected minima, bootstrap intervals, and independent-path checks cannot exclude all rare, unobserved capture failures. Some V3 boundaries were unresolved on their original design; a separate V4 held-out protocol labeled all 280 latest cases, but does not turn them into probability-one or matrix-population guarantees.
+\item \textbf{Sampling scope.} Spectra and orientation blocks were intentionally constructed. Budgets for the same matrix are dependent; related floor/exponent settings share eigenvectors. Neither reported classification accuracy nor sample coverage estimates an iid distribution of all matrices.
+\item \textbf{No universal empirical cap.} The spectral-floor stress tests reject power-law-wide $m/4$ generality, and the analytic rank-one coordinate-Rademacher example rules out any universal small cap under rank-aware accounting. Positivity of a spectral floor alone is insufficient.
+\item \textbf{Offline information.} The exact spectrum, optimal capped width, and ideal-Haar $J_H$ were computed with offline information. No online selector, per-query information-cost analysis for these features, or safe fallback was implemented by V1--V4. The later fixed-model endpoint and separate saved development gate do not convert those spectral features into an online selector.
+\item \textbf{Source-integrated evidence.} All six new empirical vector figures
+(the V3 map and five Phase~4 figures) are included with source-data mappings.
+The completed research audits are preserved, not rerun or replaced by this
+editorial integration. Earlier protocol-based recovery limitations in
+Appendix~\ref{sec:record} concern the historical certification studies and are
+not claims of missing V1--V4 records.
+\end{itemize}
+
+\textbf{Positioning of the offline results.} This part of the report explains how off-diagonal residual MSE, randomized capture quality, and query opportunity cost shape offline allocation boundaries, together with a validated-but-imperfect spectral diagnostic. Further proof work should target explicit distortion conditions rather than a universal $q/m$ heuristic already ruled out by counterexamples. The separate confidence continuation establishes useful explicit examples; the open bridge to an allocator is affordable useful power on broader populations, with selection/history scope and the complete paid policy justified.
+

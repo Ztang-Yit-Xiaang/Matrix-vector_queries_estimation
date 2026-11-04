@@ -1,0 +1,226 @@
+% Revised October 15, 2026; earlier confidence routes are preserved in provenance/.
+\section{Confidence bounds and their budget limits}\label{sec:confidence}
+The risk estimates in Section~\ref{sec:certification} are useful only if their
+uncertainty is small enough to justify a decision after paying for the checks.
+Continue with the common checking model of Section~\ref{sec:certification}.
+Actions, the integer checking count $s\ge2$, and the positive final counts
+are fixed by $\mathcal F$. The comparator is the original unstarted
+baseline: the paid candidate has $\ell_a=\ell_{\rm paid}$, whereas the
+baseline retains $\ell_0$. Checking and cached construction products are
+charged as in the query ledger; final estimation uses a separate fresh
+batch. All probabilities and moments below are conditional on
+$\mathcal F$.
+
+\subsection{Exact variability and simultaneous variance bounds}
+For a fixed action $x$, use its actual kurtosis $K_x$ from
+Lemma~\ref{thm:T7} when $\sigma_x^2>0$.
+Lemma~\ref{thm:T7} gives the exact identity
+\begin{equation}
+\operatorname{Var}(\widehat\sigma_{x,s}^{\,2})
+=\frac{\sigma_x^4}{s}\left(K_x-1+\frac2{s-1}\right).
+\end{equation}
+The two actions need not have the same actual kurtosis. The degree-two
+moment calculation in Lemma~\ref{thm:T14} proves $K_x\le15$ for each
+positive-variance residual quadratic form. Zero variance is deterministic
+and needs no kurtosis ratio.
+
+For any $t>0$, Chebyshev gives
+\begin{equation}
+\Pr\!\left(\left|\frac{\widehat\sigma_{x,s}^{\,2}}{\sigma_x^2}-1\right|\ge t\right)
+\le\frac{K_x-1+2/(s-1)}{st^2}.
+\end{equation}
+The unknown scale cancels in this relative calculation. Evaluating a
+numerical radius still requires known or rigorously controlled information
+about $K_x$; an empirical kurtosis estimate alone is not a guaranteed bound.
+
+\begin{proposition}[The conservative simultaneous variance bound is budget-vacuous]\label{thm:T11}
+Let $0<\delta_{\rm joint}<1$ be the total failure probability for the two
+fixed actions. Allocate $\delta_{\rm joint}/2$ to each and set
+\begin{equation}
+\varepsilon=\sqrt{\frac{2[14+2/(s-1)]}{s\delta_{\rm joint}}}.
+\end{equation}
+With probability at least $1-\delta_{\rm joint}$, both actions satisfy
+\begin{equation}
+\sigma_x^2\ge\frac{\widehat\sigma_{x,s}^{\,2}}{1+\varepsilon},
+\qquad
+\sigma_x^2\le\frac{\widehat\sigma_{x,s}^{\,2}}{1-\varepsilon}
+\quad\text{when }\varepsilon<1,
+\qquad x\in\{a,0\}.
+\end{equation}
+At $\delta_{\rm joint}=0.05$, the specified radius exceeds one for every
+$2\le s\le32$, so this inversion supplies no finite candidate variance
+upper bound on that grid. The baseline lower bound remains valid.
+\end{proposition}
+\begin{proof}
+Substitute the proved inequality $K_x\le15$ into the exact relative variance
+and apply Chebyshev with failure probability $\delta_{\rm joint}/2$.
+A union bound supplies simultaneous coverage without independence between
+the actions. Both $14/s$ and $2/[s(s-1)]$ decrease for $s\ge2$.
+The smallest radius on the grid therefore occurs at $s=32$, where
+\begin{equation}
+\varepsilon=\sqrt{\frac{2(14+2/31)}{1.6}}\approx4.192928>1.
+\end{equation}
+The zero-variance actions satisfy the claimed inequalities deterministically.
+\end{proof}
+
+This is a limitation of the specified conservative radius, not of the exact
+kurtosis of every residual. For comparison, at $s=32$ and one-action failure
+probability $0.05$, the exact-$K_x$ relative radius is below one precisely when
+$K_x<1+32(0.05)-2/31\approx2.53548$. Splitting the same total probability
+between two actions changes that threshold to approximately $1.73548$.
+These calculations do not make either actual kurtosis observable.
+
+The earlier recorded calculation used the valid but looser bound $K_x\le81$
+and gave radius $10.00403$ at the same simultaneous setting. Its derivation
+and the earlier truncation--Bernstein route based on the quadratic-form
+tail bound~\cite{cortinovis2022} remain in the archived source calculations
+\cite{project2026}. The sharper moment lemma improves the number without
+resolving this budget obstruction.
+
+\subsection{A one-sided inequality and a direct component calculation}
+\paragraph{One-sided variance inequality.}
+For any unbiased scalar estimator $\widehat\theta$ of $\theta$ with finite
+variance, Cantelli's inequality gives, for $t>0$,
+\begin{equation}\label{eq:cantelli}
+\Pr(\theta-\widehat\theta\ge t)
+\le\frac{\operatorname{Var}(\widehat\theta)}
+{\operatorname{Var}(\widehat\theta)+t^2}.
+\end{equation}
+Consequently, for $0<\delta<1$,
+\begin{equation}\label{eq:one-sided-radius}
+\Pr\!\left(\theta\le\widehat\theta+
+\sqrt{\frac{1-\delta}{\delta}\operatorname{Var}(\widehat\theta)}\right)
+\ge1-\delta.
+\end{equation}
+A proved variance upper bound can replace the variance in this radius.
+Zero variance gives deterministic equality. We use the first form for the
+component calculation and the second for the paired certificate.
+
+\begin{proposition}[The conservative one-sided component bound remains too loose]\label{thm:T12}
+For one positive-variance action, define
+\begin{equation}
+V_i=\frac{(X_{x,i}-\mu_x)^2}{\sigma_x^2},\qquad
+\overline V=\frac1s\sum_{i=1}^s V_i.
+\end{equation}
+For $t>0$,
+\begin{equation}
+\Pr(\overline V\le1-t)
+\le\frac{K_x-1}{K_x-1+st^2}
+\le\frac{14}{14+st^2}.
+\end{equation}
+When $0<t<1$ and $2\le s\le32$, the last computed upper bound exceeds
+$7/23\approx0.304348$, so it cannot meet a failure target of $0.05$.
+This is a statement about that bound, not a lower bound on the actual
+failure probability.
+\end{proposition}
+\begin{proof}
+The normalized squared deviation has mean one and variance $K_x-1$.
+Independence gives $\operatorname{Var}(\overline V)=(K_x-1)/s$.
+Apply~\eqref{eq:cantelli} with $\theta=1$ and
+$\widehat\theta=\overline V$, then use the proved bound $K_x\le15$.
+For the stated grid,
+\begin{equation}
+\frac{14}{14+st^2}>\frac{14}{14+s}\ge\frac7{23}>0.05.
+\end{equation}
+If $K_x=1$, then $V_i=1$ almost surely. The exact lower-tail probability
+and the exact-$K_x$ fraction are zero; their denominator $st^2$ is positive.
+\end{proof}
+
+This calculation directly controls the first component in
+Lemma~\ref{thm:T7} without a cutoff, bias estimate, or tail-envelope function.
+It does not control the complete sample variance. The exact relation is
+\begin{equation}
+\frac{\widehat\sigma_{x,s}^{\,2}}{\sigma_x^2}
+=\frac{s}{s-1}\left[\overline V-
+\frac{(\overline X_x-\mu_x)^2}{\sigma_x^2}\right].
+\end{equation}
+The subtracted sample-mean correction still requires control. The
+normalization by $\mu_x$ and $\sigma_x$ is for analysis, not an observable
+decision rule. If $\sigma_x^2=0$, the sample variance is zero deterministically
+and no normalization is needed.
+
+\subsection{Paired differences under a valid norm prior}
+Take an even number $s\ge2$ of checking queries and form $s/2$ disjoint pairs
+of fresh common probes. Write
+\begin{equation}
+D_j=\frac{(X_{a,2j-1}-X_{a,2j})^2}{2\ell_a}
+-\frac{(X_{0,2j-1}-X_{0,2j})^2}{2\ell_0},
+\qquad
+\overline D=\frac2s\sum_{j=1}^{s/2}D_j.
+\end{equation}
+The pairs are conditionally iid with $\mathbb ED_j=\Delta$; the two action
+contributions within a pair may be dependent. This disjoint-pair average
+differs from the all-pairs sample-variance difference $\widehat\Delta$ in
+Proposition~\ref{thm:T8}, although both estimate the same target.
+
+The centered difference $D_j-\Delta$ has degree at most four in the signs.
+The degree-two bound $K_x\le15$ for each action cannot be applied to its
+kurtosis. Hypercontractivity supplies the distinct degree-four fourth-moment
+factor 6561~\cite{odonnell2007}; the earlier data-only scale constructions
+and their stated budget limits remain separate~\cite{project2026}.
+The following certificate instead uses the marginal moments of the actions.
+
+\begin{samepage}
+\begin{theorem}[A valid norm prior supplies a finite paired radius]\label{thm:T13}
+In addition to the fixed-action assumptions above, suppose that
+$0\le M_0<\infty$ is fixed before certification and satisfies
+$\|H_0\|_F\le M_0$. The candidate extends the baseline subspace, so
+$R_aR_0=R_a$. Use the even checking batch and disjoint-pair average just
+defined. For $0<\delta<1$,
+\begin{equation}
+\boxed{\Pr\!\left(\Delta\le\overline D+
+8M_0^2\left(\frac1{\ell_a}+\frac1{\ell_0}\right)
+\sqrt{\frac{1-\delta}{s\delta}}\right)\ge1-\delta.}
+\end{equation}
+\end{theorem}
+\end{samepage}
+\begin{proof}
+Nesting gives $H_a=R_aH_0R_a$, hence $\|H_a\|_F\le M_0$ and
+$\sigma_x^2\le2M_0^2$ for both actions. For one action, the two-check
+sample variance is $\widehat\sigma_{x,2}^{\,2}=(X_{x,1}-X_{x,2})^2/2$.
+Lemma~\ref{thm:T7} at sample size two and Lemma~\ref{thm:T14} give
+\begin{equation}
+\operatorname{Var}(\widehat\sigma_{x,2}^{\,2})=\frac{K_x+1}{2}\sigma_x^4\le8\sigma_x^4
+\quad\text{when }\sigma_x^2>0.
+\end{equation}
+If an action has zero variance, then $\widehat\sigma_{x,2}^{\,2}=0$ almost surely and the variance
+bound holds directly. The triangle inequality for centered $L^2$ norms
+allows arbitrary dependence between the two actions and gives
+\begin{equation}
+\operatorname{Var}(D_j)
+\le8\left(\frac{\sigma_a^2}{\ell_a}+\frac{\sigma_0^2}{\ell_0}\right)^2
+\le32M_0^4\left(\frac1{\ell_a}+\frac1{\ell_0}\right)^2.
+\end{equation}
+Averaging the $s/2$ independent pairs divides this variance by $s/2$.
+Substituting the result into~\eqref{eq:one-sided-radius} gives the displayed
+radius. If $M_0=0$, both residuals vanish and the radius-zero conclusion is
+deterministic.
+\end{proof}
+
+The per-pair constant 32 improves the original valid constant 164 by using
+the existing sharper fourth-moment lemma. The frozen numerical records are
+unchanged. Accepting only when the displayed upper bound is nonpositive
+controls the joint event of acceptance and a harmful candidate. It does not
+automatically control harm conditional on acceptance or make paid fallback
+as safe as the original unstarted baseline. A probabilistic norm prior needs
+its own failure allowance, and any queries used to obtain it must be charged.
+A finite radius alone does not establish useful acceptance within the budget.
+
+Appendix~\ref{sec:technical} supplies the fourth-moment calculation and the
+exact scale-estimation boundary. Neither converts a degree-two moment bound
+into a degree-four one.
+
+The results above retain their original endpoints and assumptions.
+Theorem~\ref{thm:T13} is a supplied-prior theorem for disjoint pairs;
+it is not the observable all-pairs endpoint introduced in
+Section~\ref{sec:delta-bounds}, nor the candidate-sensitive $U_{\rm sep}$
+in Section~\ref{sec:negative-u}. The conservative calculations in
+Propositions~\ref{thm:T11}--\ref{thm:T12} rule out their specified
+computed bounds at the stated budgets. They do not invalidate those
+bounds or prove universal nonacceptance.
+
+The conditional-$\mathcal F$ convention in this section applies to its
+stated checking model. The new negative-endpoint theorem is presented
+for a fixed frozen finite model; its measurable random-history lift
+remains a separate obligation. A known-prior/history result with a
+different endpoint does not close that gap.

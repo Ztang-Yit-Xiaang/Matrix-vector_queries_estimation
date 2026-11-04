@@ -1,0 +1,12 @@
+{
+  "old_pdf_sha256": "6eab6132613c82f5ce754596aa5b0af36a33fbf6322c9a5da59d717e4b48ca02",
+  "final_pdf_sha256": "23a410214b95c5d97d4cfb75dfae07c24557e4e366ebb38da40c8e6c702bb558",
+  "old_page_count": 63,
+  "page_count": 63,
+  "changed_pages": [
+    1,
+    52,
+    56
+  ],
+  "all_other_page_images_identical": true
+}

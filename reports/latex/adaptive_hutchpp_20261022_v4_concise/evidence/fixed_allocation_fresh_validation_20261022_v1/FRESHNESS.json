@@ -1,0 +1,12 @@
+{
+  "old_matrix_count": 433,
+  "old_path_seed_count": 36160,
+  "new_unique_seed_count": 24768,
+  "seed_overlap": 0,
+  "id_overlap": 0,
+  "checked_sources": [
+    "q_finding/results_20261019_v1/main/manifest.json",
+    "q_finding/results_20261019_v1/main/checkpoints/*.npz"
+  ],
+  "note": "Inspected Oct21 sweep is a deterministic reanalysis of this same V1 source. Fresh namespace and seeds are not alone a matrix-freshness claim; random parameters and double-Walsh rotations/native random graphs create new cases."
+}

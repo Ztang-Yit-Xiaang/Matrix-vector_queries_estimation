@@ -1,0 +1,27 @@
+# U_sep assumptions, conclusions and verification scope — v7, 23 October 2026
+
+This companion record explains existing results; it adds no mathematical claim or new Lean build. The authoritative sources are the unchanged FULL_CONDITION_CHECK.txt (35-point October23 audit) and negative-U OUTCOME.md (October22 checked outcome), copied under evidence/usep_conditions_20261023/. The original source paths remain in UROP_TRACKER.md.
+
+| Level | Inputs / assumptions | Conclusion and exact scope |
+|---|---|---|
+| Raw fixed-model coverage | Fixed finite real Ha,H0; candidate Ha symmetric; positive real La,L0; integer s>=2; fixed 0<theta<1, deltaL>0. iid checking vectors with mutually independent fair UNNORMALIZED +/-1 coordinates. Both actions may share a vector. | endpointSep_coverage derives P(Delta<=U_sep)>=1-deltaL-[1-(1-theta)^2/3]^s; endpointSep_joint_safety controls joint strict approval and Delta>=0. No PSD, nesting, known norm, positive variance or independence of norm/variance EVENTS required. Candidate norm moments and baseline sample-variance unbiasedness are derived under the law, not supplied final-theorem hypotheses. |
+| Structural Hutch++ application | Symmetric A, orthonormal action bases; actual construction/acquisition costs c0<=cpre; natural positive original=m-c0 and paid=m-cpre-s. All settings fixed before checking. The existing StructuralActions wrapper retains nesting although raw coverage does not use it. | Delta is candidate paid independent fresh-final MSE minus original unchecked-baseline MSE; not realized squared error or whole-policy MSE. residualProduct_from_cached verifies one reconstruction route, not universal input necessity or an executable acquisition program. |
+| 95% calibration | Total failure allowance at most .05. Concrete s16, theta1/5, deltaL1/40. | endpointSep_coverage_sixteen/calibration_coverage_interval: exact lower bound0.9534894273614812...<0.9535. At least95.3489% is valid; approximately95.35% is only rounded. |
+| Exact3D detection | Explicit u=(e1+e2)/sqrt2, A=uu^T+e3e3^T, Q0=e3,Qa=[e3,u]; counts158/140,16checks and stated calibration; declared construction outcome. | U_sep_coverage_probability: coverage1. U_sep_acceptance_probability: strict acceptance1-2^-15, a separate exact checking-law probability. Here Ha=0, stronger than zero scalar sign variance. |
+| Restrictive5D detection | Exact disjoint-coordinate u,v,w geometry, A=uu^T+t vv^T+ww^T,Q0=w,Qa=[w,u],0<t<=.01; same counts/calibration. | acceptance_probability_lower>=1-2^-15. Retained fraction t^2/(1+t^2)<=1/10001 is strongly sufficient within this geometry; neither universal threshold nor runtime input. No exact5D acceptance equality claimed formal. |
+| Complete selected-policy MSE | Finite checking event selecting fixed orthonormal actions, common positive paid count on BOTH branches, independent fresh-final sign array; original comparator uses unchecked count. | selectedTraceEstimator_mean/mse derive actual product-law mean and mixture MSE. Exact3D complete ratio79/2293760, MSE1/4587520; specified5D ratio upper bound211167/1433743360. These calculations integrate checks/finals, not construction success/retries, and do not follow from confidence coverage alone. |
+
+## Paid input route and no refunds
+
+ell_original=m-c0 and ell_paid=m-cpre-s, with ell0=ell_original and ella=ell_paid in the common risk notation. All actually incurred attempts, retries, construction/cache acquisitions and checking remain spent; shared products count once. Acceptance and rejection both leave ell_paid. The full Ag_i and required AQ_x caches suffice for H_x g_i=R_x[Ag_i-(AQ_x)(Q_x^Tg_i)]. Endpoint inputs are the baseline scalar sample variance and candidate product norms, not necessarily those particular full caches. Other valid acquisition routes require their own fully charged ledger. Arithmetic, projection and storage are not free.
+
+## Boundaries preserved
+
+- The existing checked15-module/250-declaration receipt is historical; current audit reports source AND built artifact hashes and the pinned manifest match. This editorial task performs no new Lean build. The exact36-interface CSV is unchanged. It is not a blanket formalization claim for every supplementary theorem.
+- General measurable-history/procedure transport for this new endpoint, adaptive or repeated comparisons/stopping/post-check tuning, numerical execution/QR/conservative rounding and generic affordable moderate-improvement power remain open. The older known-prior/disjoint-pair history theorem and separate Gaussian-construction allocation bound do not fill these gaps.
+- A nonzero diagonal residual may have zero Rademacher variance but a nonzero product norm; zero scalar variance alone does not imply Ha=0 or easy acceptance.
+- The later600-path pilot is descriptive fixed-cohort evidence, not measured coverage or a population guarantee. It is not added to the main numerical section. Frozen config defines pooled primary aggregation; the earlier FIDELITY's equal-rank primary wording discrepancy remains recorded in the full audit. Neither summary establishes coverage.
+
+## Bibliography-only revision, 23 October 2026
+
+Self/project-record citations are removed from both PDFs and the active bibliography. Internal evidence/source mappings and historical source records remain for traceability; external references, assumptions, mathematics and formal-verification scope are unchanged. Prior released-edition records are preserved in provenance/v6_records/.

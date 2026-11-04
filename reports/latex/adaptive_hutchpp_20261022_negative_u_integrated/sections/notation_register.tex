@@ -1,0 +1,47 @@
+\section*{Canonical notation register}\label{sec:notation-register}
+\addcontentsline{toc}{section}{Canonical notation register}
+The report uses $A\in\mathbb R^{d\times d}$ for a finite real symmetric
+matrix, $d$ for its dimension and $I$ for the identity matrix.
+The standard coordinate vectors are $e_i$. The transpose is $\top$,
+$\|\cdot\|_F$ is the Frobenius norm, $\|\cdot\|_2$ is the Euclidean
+vector norm or spectral matrix norm as indicated by its argument, and
+$\off(H)$ deletes the diagonal of $H$. Positive semidefiniteness is an
+additional assumption in the spectral models, not in the basic trace and
+variance identities.
+
+{\small\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}p{.24\linewidth}p{.70\linewidth}@{}}
+\toprule Symbol & Meaning \\\midrule\endfirsthead
+\toprule Symbol & Meaning (continued) \\\midrule\endhead
+$m,q,r$ & Total query budget, attempted sketch width, and accepted basis rank; $r\le q$. A failed sketch column still costs a query.\\
+$s,\ell_x$ & Checking-vector count and fresh final-vector count for action $x$. A paired contrast count is stated separately.\\
+$x\in\{0,a\}$ & Original baseline and candidate action. A paid fallback uses basis $Q_0$ with the reduced paid count.\\
+$Q_x,R_x,H_x$ & Orthonormal basis, residual projector $R_x=I-Q_xQ_x^\top$, and residual matrix $H_x=R_xAR_x$.\\
+$c_0,c_{\rm pre}$ & Original baseline construction cost and union of all committed construction/cache costs before checking.\\
+$\ell_0,\ell_a$ & Original count $m-c_0$ and paid candidate count $m-c_{\rm pre}-s$. Both must be positive.\\
+$\ell_{\rm paid}$ & Common paid final count when either acceptance or rejection uses $m-c_{\rm pre}-s$ probes. Then $\ell_a=\ell_{\rm paid}$.\\
+$\mathcal F,\mathcal G$ & Information fixing actions before checking and selected action before final estimation. The new endpoint is first proved for a fixed model, with its random-history lift explicitly open.\\
+$\widetilde g_i,g_j$ & Fresh checking vectors ($i=1,\ldots,s$) and separate fresh final vectors ($j=1,\ldots,\ell_x$), respectively. Coordinate signs are independent within and across vectors.\\
+$X_{xi},\mu_x$ & Checking observation $\widetilde g_i^\top H_x\widetilde g_i$ and its mean $\mu_x=\tr(H_x)$. The same checking vector is shared across actions.\\
+$\sigma_x^2$ & Single-probe variance $\Var(X_{xi})=2\|\off(H_x)\|_F^2$.\\
+$\mathcal R_x$ & Fresh-final conditional MSE $\sigma_x^2/\ell_x$. The older explicit form $\mathcal R_R(Q_x,\ell_x)$ denotes this same Rademacher risk.\\
+$\Delta$ & Candidate minus original-baseline risk: $\sigma_a^2/\ell_a-\sigma_0^2/\ell_0$. A paid-fallback comparison is explicitly identified when used instead.\\
+$\widehat\sigma_{x,s}^{\,2}$ & Ordinary unbiased sample variance of the $s$ observations for action $x$; $S_0^2$ in the new endpoint is exactly $\widehat\sigma_{0,s}^{\,2}$.\\
+$\widehat\Delta$ & All-pairs sample-variance contrast $\widehat\sigma_{a,s}^{\,2}/\ell_a-\widehat\sigma_{0,s}^{\,2}/\ell_0$.\\
+$\overline D$ & Mean of independent disjoint-pair contrasts. It has expectation $\Delta$, but is not $\widehat\Delta$.\\
+$U_{\rm old},U_{\rm sep}$ & Distinct observable confidence endpoints: the historical baseline-norm route and the new candidate-sensitive construction. Neither is the known-prior T13 endpoint.\\
+$\vartheta,\delta_L$ & Norm threshold fraction (baseline for $U_{\rm old}$, candidate for $U_{\rm sep}$) and baseline Markov error allowance in $U_{\rm sep}$; $0<\vartheta,\delta_L<1$.\\
+$W_x$ & Certified population range width of a scalar observation. It is not a residual projector and not automatically the observed range.\\
+\bottomrule
+\end{longtable}}
+
+\paragraph{Local notation in retained results.}
+$Q$ without a subscript denotes a generic action; $R_Q,H_Q$ in the retained
+identities are $R_x,H_x$ with that action substituted. $\mathcal R_G$ denotes
+the Gaussian-probe comparison only. $S$ is a sketch matrix, whereas $S_0^2$
+is explicitly a sample variance. The spectral-model rank $k$, sketch ratios,
+and the offline cap statistic $\widehat\Delta_{25}$ are local to their
+sections; none replaces $r$ or the risk difference $\Delta$.
+All further moment, envelope and confidence parameters are defined locally
+before their formulas. New results have descriptive identifiers distinct
+from the 17 retained T-identifiers.

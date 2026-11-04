@@ -3,6 +3,8 @@
 **Theorem–proof research report · September 17, 2026**  
 UROP / randomized numerical linear algebra · Faculty advisor: Prof. Swati Padmanabhan
 
+**Notation and proof simplification — October 15, 2026:** $K$ denotes actual kurtosis, defined by the exact fourth-moment ratio for positive variance. T7 retains the exact equality; numerical bounds are invoked explicitly only for the corresponding conservative confidence route. The relative variance scale cancels. A radius at least one prevents the finite candidate variance upper bound through inversion, not the baseline variance lower bound. The authoritative current LaTeX edition is [main.tex](latex/adaptive_hutchpp_20260919/main.tex). Historical numerical evidence and the original 164-based construction are preserved; current exposition uses the existing sharper moment lemma to obtain 32.
+
 ## Abstract
 
 Adaptive Hutch++ asks how to divide a fixed matrix–vector query budget between constructing a low-rank approximation and estimating its residual trace. This report develops the mathematical distinctions that emerged while investigating that question. Attempted sketch width, accepted numerical rank, dominant-subspace capture, and residual estimator risk are different quantities. Their differences explain why accurate knee detection, a full-rank basis, or a favorable fitted spectrum need not justify an allocation decision.
@@ -41,14 +43,16 @@ These matrices are mathematical objects; production implementations apply the pr
 | $S$ | Range-sketch matrix; uppercase $S$ is reserved for this object |
 | $q$ | Attempted sketch columns / products forming $AS$ |
 | $r=r_q$ | Accepted basis rank; $r\le q$, not automatically $q$ |
-| $k=r_\star$ | Dominant rank in a synthetic step model, not accepted rank |
+| $k$ | Dominant rank in a synthetic step model, not accepted rank |
 | $B$ | Stopped reusable pilot width; $B\le q$ |
 | $\ell$ | Fresh final residual-probe count |
 | $s$ | Fresh certification-probe count, separate from $\ell$ |
 | $c_{\rm pre}$ | Actual committed candidate-construction cost |
 | $\mathcal F$ | Information fixing candidate actions before certification |
 | $\mathcal G$ | Information fixing the selected action before final estimation, including certification if used |
-| $\widehat\sigma_{x,s}^{,2}$ | Unbiased sample variance for action $x$; written $S_{x,s}^2$ in some legacy notes |
+| $\widehat\sigma_{x,s}^{\,2}$ | Unbiased sample variance for action $x$; written $S_{x,s}^2$ in some legacy notes |
+
+The conditional risk is a function of **both** the basis and the final count: $\mathcal R_G(Q,\ell)=2E_G(Q)/\ell$ and $\mathcal R_R(Q,\ell)=2E_R(Q)/\ell$. After fixing the final-probe law, suppress its subscript and write $\mathcal R(Q,\ell)$. At construction width $q$, the allocation specialization is $\mathcal R(q):=\mathcal R(Q_q,\ell_q)$, with accepted rank $r_q$ and $\ell_q=m-q-r_q$ before any extra checking charge. For certification action $x$, put $R_x:=R_{Q_x}$, $H_x:=H_{Q_x}$ and $\mathcal R_x:=\mathcal R_R(Q_x,\ell_x)=\sigma_x^2/\ell_x$. The paid specialization uses $\ell_a=m-c_{\rm pre}-s$, while the original baseline uses $\ell_0=m-c_0$; actual committed costs replace the simple construction ledger when checking is included.
 
 Conditioning on $\mathcal F$ or $\mathcal G$ freezes the corresponding actions and their residual denominators. Fresh probes are independent of that information and conditionally iid. A random pilot stage or allocation is allowed; freshness, rather than a deterministic stopping time, is the essential condition.
 
@@ -100,8 +104,8 @@ $$E_G(Q)=\|H_Q\|_F^2,\qquad E_R(Q)=\sum_{i\ne j}(H_Q)_{ij}^2.$$
 
 **Statement.** The conditional mean-squared errors are exactly
 
-$$\boxed{\mathcal R_G(Q)=\frac{2E_G(Q)}\ell,
-\qquad \mathcal R_R(Q)=\frac{2E_R(Q)}\ell.}$$
+$$\boxed{\mathcal R_G(Q,\ell)=\frac{2E_G(Q)}\ell,
+\qquad \mathcal R_R(Q,\ell)=\frac{2E_R(Q)}\ell.}$$
 
 Their expectations over basis and decision randomness equal unconditional MSE.
 
@@ -138,34 +142,30 @@ The first imagines one perfectly targeted direction per sketch query. The second
 
 ### T4. Realized successful and failed marginal identities (`PROVED`)
 
-**Assumptions.** Put $D=m-q-r$. A successful extension adds one attempted sketch and one accepted direction, yielding $(q+1,r+1,Q')$, and $D>2$. Use either $E=E_G$ or $E=E_R$ consistently.
+**Assumptions.** Let $\ell=m-q-r$ be the current final count. A successful extension adds one attempted sketch and one accepted direction, leaving $\ell-2>0$ final probes. Fix one energy function, either $E_G$ or $E_R$, denoted here by $E(Q)$.
 
-**Statement.** Writing $E=E(Q)$ and $E'=E(Q')$,
+**Statement and proof.** With the chosen probe law fixed, write $\mathcal R=\mathcal R(Q,\ell)$ and $\mathcal R'=\mathcal R(Q',\ell-2)$. Compare the two risks directly:
 
-$$\mathcal R'-\mathcal R
-=-\frac{2\{D(E-E')-2E\}}{D(D-2)}.$$
+\[
+\mathcal R'-\mathcal R=\frac{2E(Q')}{\ell-2}-\frac{2E(Q)}\ell.
+\]
 
-If $E>0$, the extension is beneficial exactly when
+Multiplying by the positive denominators and taking $E(Q)>0$ gives
 
-$$\boxed{\frac{E-E'}E>\frac2D}
-\quad\Longleftrightarrow\quad
-\boxed{\frac{E'}E<\frac{D-2}D.}$$
+\[
+\mathcal R'<\mathcal R\iff
+\frac{E(Q)-E(Q')}{E(Q)}>\frac2\ell.
+\]
 
-For a failed-rank extension with **unchanged basis projector** and $D>1$,
+A rejected attempted direction with unchanged projector leaves $\ell-1$ probes. Its risk increment is $2E(Q)/[\ell(\ell-1)]\ge0$, for $\ell>1$. If $E(Q)=0$, no nonnegative risk can strictly improve it and the rejected step stays at zero. A successful direction costs two final probes; its fractional energy reduction must exceed that lost fraction.
 
-$$\mathcal R'-\mathcal R=\frac{2E}{D(D-1)}\ge0.$$
+For $m=160,q=r=k=15$, $\ell=130$, so success requires an energy reduction greater than $2/130\approx1.53846\%$. This is a coupled-path identity; a comparison of empirical mean energies concerns mean risk, not the fraction of improved paths.
 
-**Proof.** For success, subtract $2E/D$ from $2E'/(D-2)$ and collect the numerator. Its denominator is positive, so the sign is the opposite of $D(E-E')-2E$. Division by $DE$ is permissible when $E>0$ and gives the equivalent inequalities. For failure, the unchanged projector keeps the numerator fixed; subtracting $2E/D$ from $2E/(D-1)$ gives the stated expression. $\square$
-
-**Interpretation.** A successful direction costs two final samples: one sketch query and one $AQ$ query. Its fractional energy reduction must exceed $2/D$. A rejected direction costs one sample without changing the residual. If $E=0$, no nonnegative risk can strictly improve it; a failed direction remains at zero rather than being strictly harmful. These cases must not be hidden by adding a numerical floor.
-
-For $m=160,q=r=k=15$, $D=130$. A successful extra direction pays for itself if $E'/E<128/130\approx0.984615$, or the energy drops by more than $1.53846\%$. The identity applies to each coupled path. A condition using ratios of empirical mean energies addresses a mean-risk comparison, not the fraction of individually improved paths.
-
-**A useful caution.** Nested subspaces need not make Rademacher residual energy decrease. Let $A=I_2$, initially $Q$ empty. Then $E_R=0$. Adding $u=(1,1)^\top/\sqrt2$ leaves $H=I-uu^\top$ with two off-diagonal entries $-1/2$, so $E_R'=1/2$. Projection reduced total energy but created off-diagonal energy. Thus T4 does not assume an energy decrease; it tests whether one occurred and was large enough.
+Nested subspaces need not decrease Rademacher energy. For $A=I_2$ and the empty basis $Q$, $E_R(Q)=0$. Adding $u=(1,1)^\top/\sqrt2$ gives $Q'=u$ and two off-diagonal residual entries $-1/2$, hence $E_R(Q')=1/2$. The condition tests whether sufficient decrease occurred; it does not assume it.
 
 ### Corollary T4.1. Ideal spectral marginal and step knee (`PROVED`)
 
-**Assumptions.** Ideal accepted directions are leading eigenvectors. A successful extension captures $\lambda_{r+1}$. Then $E=T(r)$ and $E'=T(r)-\lambda_{r+1}^2$.
+**Assumptions.** In the Gaussian/Frobenius ideal model, $Q$ contains the leading $r$ eigenvectors and $Q'$ adds the next one. Thus $E_G(Q)=T(r)$ and $E_G(Q')=T(r)-\lambda_{r+1}^2$. The risks being compared are $\mathcal R_G(Q,\ell)$ and $\mathcal R_G(Q',\ell-2)$, with $\ell=m-q-r>2$.
 
 **Statement and proof.** Substitution into T4 gives
 
@@ -237,7 +237,7 @@ At $m=160$, the reproduced means were:
 | 15 | $1.2123\times10^{-8}$ | $7.5641\times10^{-12}$ | $1.2059\times10^{-8}$ | $2.4140\times10^{-13}$ |
 | 30 | $1.5521\times10^{-11}$ | $9.5731\times10^{-12}$ | $6.5597\times10^{-12}$ | $5.9134\times10^{-13}$ |
 
-The denominator thresholds $(D-2)/D$ are respectively $148/150$, $128/130$, and $98/100$. They require energy reductions of only $1.3333\%$, $1.5385\%$, and $2\%$. To compare means correctly, multiply each mean-risk ratio by $(D-2)/D$ to obtain the corresponding ratio of mean energies. The large reductions in the table are not explained by the denominator; the denominator penalizes the extra direction.
+The denominator thresholds $(\ell-2)/\ell$ are respectively $148/150$, $128/130$, and $98/100$. They require energy reductions of only $1.3333\%$, $1.5385\%$, and $2\%$. To compare means correctly, multiply each mean-risk ratio by $(\ell-2)/\ell$ to obtain the corresponding ratio of mean energies. The large reductions in the table are not explained by the denominator; the denominator penalizes the extra direction.
 
 The [mechanism audit](q_rank_vs_realized_risk_mechanism.md) connected poorly conditioned near-square signal blocks, principal-angle errors, and tail-dominated conditional risk along nested paths. However, median behavior often preferred $k$, Gaussian bootstrap intervals for the mean difference at $m=160$ included zero, and sensitivity experiments produced shifts of zero, one, two, or more. Rare one- or two-path failures can dominate a finite mean. The strongest conclusion is therefore **modest oversampling can protect against rare capture failures; exactly one extra column is not a universal optimum**.
 
@@ -263,7 +263,7 @@ $$A'S=AS,\qquad A'Q=AQ.$$
 
 ### 3. The new target and the common-probe workflow
 
-Condition on $\mathcal F$, fixing candidate $a$ and baseline $0$. For fresh Rademacher certification probes, put
+Condition on $\mathcal F$, fixing candidate $a$ and baseline $0$. For fresh Rademacher certification probes, write $R_x:=R_{Q_x}$ and $H_x:=H_{Q_x}$, and put
 
 $$X_{x,j}=g_j^\top H_xg_j,\qquad
 \sigma_x^2=\operatorname{Var}(X_{x,j}\mid\mathcal F)=2E_R(Q_x),\quad x\in\{a,0\}.$$
@@ -279,46 +279,69 @@ The cache must exist before certification and be charged to construction. A batc
 
 ### T7. Exact sample-variance moments and Hoeffding decomposition (`PROVED`)
 
-**Assumptions.** Conditional on the frozen action, $X_1,\ldots,X_s$ are iid, $s\ge2$, with mean $\mu$, variance $\sigma^2$, and finite fourth central moment $\mu_4$. Define
+Conditional on the frozen action, assume iid $X_1,\ldots,X_s$, $s\ge2$, mean $\mu$, variance $\sigma^2$ and finite fourth central moment $\mu_4$. The following general lemma explains the decomposition before its sample-variance application.
 
-$$\widehat\sigma_s^{,2}=\frac1{s-1}\sum_{i=1}^s(X_i-\bar X)^2.$$
+### A general pair-average lemma
 
-**Statement.** Its expectation and variance are
+Let $X$ and $X'$ be independent observations with the common law of the iid sample, and let $\psi$ be a symmetric square-integrable kernel. Set
 
-$$\mathbb E\widehat\sigma_s^{,2}=\sigma^2,\qquad
-\operatorname{Var}(\widehat\sigma_s^{,2})
-=\frac1s\left[\mu_4-\frac{s-3}{s-1}\sigma^4\right].$$
+\[
+U_s=\frac{2}{s(s-1)}\sum_{i<j}\psi(X_i,X_j),\qquad
+\theta=\mathbb E\psi(X,X'),
+\]
+\[
+\psi_1(x)=\mathbb E\psi(x,X')-\theta,\qquad
+\psi_2(x,y)=\psi(x,y)-\theta-\psi_1(x)-\psi_1(y).
+\]
 
-Here and below moments are conditional when the action is random. Its U-statistic representation and decomposition are
+The first function measures one observation's contribution after averaging its partner; the second is the remaining pair interaction. Substitution into the pair sum gives
 
-$$\widehat\sigma_s^{,2}=\binom{s}{2}^{-1}\sum_{i<j}\frac{(X_i-X_j)^2}{2}
-=\frac1{s(s-1)}\sum_{i<j}(X_i-X_j)^2,$$
+\[
+U_s-\theta=\frac2s\sum_i\psi_1(X_i)
++\frac{2}{s(s-1)}\sum_{i<j}\psi_2(X_i,X_j),
+\qquad \mathbb E[\psi_2(X,X')\mid X]=0.
+\]
 
-$$h_1(x)=\frac{(x-\mu)^2-\sigma^2}{2},\qquad
-h_2(x,y)=-(x-\mu)(y-\mu),$$
+Each observation appears in exactly $s-1$ pairs, which explains the first coefficient. The zero conditional mean of the second function is called degeneracy. The notation $\psi_1,\psi_2$ is local to this general lemma.
 
-$$\widehat\sigma_s^{,2}-\sigma^2
-=\frac2s\sum_i h_1(X_i)+\binom{s}{2}^{-1}\sum_{i<j}h_2(X_i,X_j).$$
+### Substitute the sample-variance kernel
 
-**Proof of the moments.** Set $Z_i=X_i-\mu$, $M=\sum_iZ_i^2$, and $L=\sum_iZ_i$. Then $\widehat\sigma_s^{,2}=(M-L^2/s)/(s-1)$. Independence and centering give
+For $\psi(x,y)=(x-y)^2/2$, $\theta=\sigma^2$. Direct expectation and subtraction give $\psi_1(x)=[(x-\mu)^2-\sigma^2]/2$ and $\psi_2(x,y)=-(x-\mu)(y-\mu)$. The complete application therefore reads
 
-$$\mathbb EM=s\sigma^2,\quad\mathbb EL^2=s\sigma^2,$$
+\[
+\widehat\sigma_s^2
+=\frac1{s-1}\sum_i(X_i-\bar X)^2
+=\frac1{s(s-1)}\sum_{i<j}(X_i-X_j)^2,
+\]
+\[
+\boxed{\widehat\sigma_s^2-\sigma^2
+=\frac1s\sum_i[(X_i-\mu)^2-\sigma^2]
+-\frac{2}{s(s-1)}\sum_{i<j}(X_i-\mu)(X_j-\mu).}
+\]
 
-$$\mathbb EM^2=s\mu_4+s(s-1)\sigma^4,$$
+The first component measures fluctuations in individual squared deviations. The second is the degenerate pair interaction. The first need not vanish: only for special laws such as $X=\mu\pm\sigma$ is its squared deviation constant. The pair formula follows also from $\sum_{i<j}(X_i-X_j)^2=s\sum_i(X_i-\bar X)^2$. The factor one-half in the kernel cancels the 2 in the general pair average. Overlapping pair terms are not independent.
 
-$$\mathbb EL^4=s\mu_4+3s(s-1)\sigma^4,\qquad
-\mathbb E(ML^2)=\mathbb EM^2.$$
+### Short proof of the exact moments
 
-For the last identity, every cross term from $L^2-M$ contains at least one independent centered factor to its first power. Substitution proves unbiasedness and
+For this proof only, write $Z_i=X_i-\mu$. Both components in the boxed formula have mean zero, proving $\mathbb E\widehat\sigma_s^2=\sigma^2$. Independence and centering give
 
-$$\mathbb E(\widehat\sigma_s^{,2})^2
-=\frac{\mu_4}s+\frac{s^2-2s+3}{s(s-1)}\sigma^4.$$
+\[
+\operatorname{Var}\!\left(\frac1s\sum_i(Z_i^2-\sigma^2)\right)
+=\frac{\mu_4-\sigma^4}{s},\qquad
+\operatorname{Var}\!\left(-\frac{2}{s(s-1)}\sum_{i<j}Z_iZ_j\right)
+=\frac{2\sigma^4}{s(s-1)}.
+\]
 
-Subtract $\sigma^4$ to obtain the variance formula.
+Distinct pair products are uncorrelated, including when they share an index: at least one independent centered factor remains to the first power. The covariance of the two displayed components vanishes for the same reason. Adding the variances proves
 
-**Proof of the decomposition.** The deterministic identity $\sum_{i<j}(X_i-X_j)^2=s\sum_i(X_i-\bar X)^2$ gives the U-statistic formula. For $h(x,y)=(x-y)^2/2$, computing $\mathbb E[h(x,X')]-\sigma^2$ gives $h_1$. Subtracting $\sigma^2+h_1(x)+h_1(y)$ from $h(x,y)$ gives $h_2$. Summing over pairs yields the displayed coefficients. Finally $\mathbb E[h_2(X,X')\mid X]=0$ by centering, so only the second component is canonical/degenerate in general. $\square$
+\[
+\operatorname{Var}(\widehat\sigma_s^2)
+=\frac{\mu_4-\sigma^4}{s}+\frac{2\sigma^4}{s(s-1)}
+=\frac{\sigma^4}{s}\left(K-1+\frac2{s-1}\right),
+\qquad K=\frac{\mu_4}{\sigma^4}\quad(\sigma^2>0).
+\]
 
-**Interpretation.** The linear projection is generally nonzero, although special distributions can make it vanish. A theorem for completely degenerate U-statistics cannot bound the full sample variance without also controlling this projection. If $\sigma^2=0$, then $X$ is constant almost surely and the sample variance is exactly zero; no division by $\sigma^2$ is needed.
+If $\sigma^2=0$, $X=\mu$ almost surely and every sample variance is zero; leave $K$ undefined. All these statements are conditional when the action is frozen before iid fresh probes. In the residual application, $\mu=\operatorname{tr}(H_x)$. An unknown actual $K$ leaves a parameterized identity; an empirical kurtosis estimate alone is not a proved confidence bound.
 
 ### T8. Direct common-probe risk differences (`PROVED`)
 
@@ -326,10 +349,10 @@ Subtract $\sigma^4$ to obtain the variance formula.
 
 **Statement.** The statistic
 
-$$\widehat\Delta=\frac{\widehat\sigma_{a,s}^{,2}}{\ell_a}
--\frac{\widehat\sigma_{0,s}^{,2}}{\ell_0}$$
+$$\widehat\Delta=\frac{\widehat\sigma_{a,s}^{\,2}}{\ell_a}
+-\frac{\widehat\sigma_{0,s}^{\,2}}{\ell_0}$$
 
-is unbiased for $\Delta=\sigma_a^2/\ell_a-\sigma_0^2/\ell_0$, and is itself a paired order-two U-statistic. For $Y_x=\widehat\sigma_{x,s}^{,2}/\ell_x$,
+is unbiased for $\Delta=\sigma_a^2/\ell_a-\sigma_0^2/\ell_0$, and is itself a paired order-two U-statistic. For $Y_x=\widehat\sigma_{x,s}^{\,2}/\ell_x$,
 
 $$\operatorname{Var}(Y_a-Y_0)=\operatorname{Var}(Y_a)+\operatorname{Var}(Y_0)-2\operatorname{Cov}(Y_a,Y_0).$$
 
@@ -339,9 +362,9 @@ $$\operatorname{Var}(Y_a-Y_0)=\operatorname{Var}(Y_a)+\operatorname{Var}(Y_0)-2\
 
 ### T9. Simultaneous bounds imply safe acceptance (`PROVED`, conditional certificate)
 
-**Assumptions.** On an event $E$ of probability at least $1-\delta_{\rm joint}$, every action in a fixed finite pre-certification candidate set satisfies $L_x\le\mathcal R_x\le U_x$. The baseline belongs to the set. Selection is measurable.
+**Assumptions.** On an event $\mathcal E$ of probability at least $1-\delta_{\rm joint}$, every action in a fixed finite pre-certification candidate set satisfies $L_x\le\mathcal R_x\le U_x$. The baseline belongs to the set. Selection is measurable.
 
-**Statement.** Any accepted action satisfying $U_a\le L_0$ has $\mathcal R_a\le\mathcal R_0$ on $E$. If no candidate passes and the baseline is still feasible with the same risk used in the bounds, choosing it preserves this comparison.
+**Statement.** Any accepted action satisfying $U_a\le L_0$ has $\mathcal R_a\le\mathcal R_0$ on $\mathcal E$. If no candidate passes and the baseline is still feasible with the same risk used in the bounds, choosing it preserves this comparison.
 
 **Proof.** On the single simultaneous event, the selected action obeys
 
@@ -353,14 +376,14 @@ If the action is the unchanged feasible baseline, the inequality holds with equa
 
 **Directed variance form.** Suppose the available event states
 
-$$\sigma_a^2\le\frac{\widehat\sigma_a^{,2}}{1-\varepsilon_{a,-}},\qquad
-\sigma_0^2\ge\frac{\widehat\sigma_0^{,2}}{1+\varepsilon_{0,+}},$$
+$$\sigma_a^2\le\frac{\widehat\sigma_a^{\,2}}{1-\varepsilon_{a,-}},\qquad
+\sigma_0^2\ge\frac{\widehat\sigma_0^{\,2}}{1+\varepsilon_{0,+}},$$
 
-where $0\le\varepsilon_{a,-}<1$ and $0\le\varepsilon_{0,+}<\infty$. An accepted candidate is safe relative to the original baseline if
+where $0\le\varepsilon_{a,-}<1$ and $0\le\varepsilon_{0,+}<\infty$. For the paid candidate explicitly identify $\ell_a=\ell_{\rm paid}=m-c_{\rm pre}-s$; the original baseline has $\ell_0=m-c_0$. An accepted candidate is safe relative to the original baseline if
 
-$$\boxed{\widehat\sigma_a^{,2}\le
+$$\boxed{\widehat\sigma_a^{\,2}\le
 \frac{1-\varepsilon_{a,-}}{1+\varepsilon_{0,+}}
-\frac{\ell_{\rm paid}}{\ell_0}\widehat\sigma_0^{,2}.}$$
+\frac{\ell_{\rm paid}}{\ell_0}\widehat\sigma_0^{\,2}.}$$
 
 This follows by dividing the two valid bounds by their positive denominators and chaining inequalities. Only the candidate-underestimation radius must be below one algebraically. A very large baseline-overestimation radius is weak but not undefined.
 
@@ -389,32 +412,37 @@ If the baseline risk is zero, ratios are undefined and no nonnegative-risk candi
 
 Phase 1A reconstructed 200 frozen paths for each of three ranks and two tail levels, with four batches of 50 certification repetitions and nested $s\in\{4,8,16,32\}$. The wide artifact has 960,000 rows. The same fresh certification probes served all actions, budgets, estimators, and both tail levels. These comparisons are paired, not independent experiments.
 
-The estimators were ordinary sample variance, the independent-pair mean, and two medians of block means. For $W_j=(X_{2j-1}-X_{2j})^2/2$, $\mathbb EW_j=\sigma^2$; the sample variance and pair mean are unbiased families. `mom_w1` takes the median of individual $W_j$ values; `mom_w2` takes the median of two-$W$ block means. At $s=16$ they have eight and four blocks. Neither is generally unbiased. At $s=4$ both coincide with the pair mean, and at $s=8$ `mom_w2` does too; these degeneracies are not independent evidence.
+The three methods displayed in the empirical discrimination figure estimate the single-probe residual variance separately for each action. Ordinary sample variance averages the squared deviations of all $s$ residual observations from their sample mean, using denominator $s-1$. The two median-of-means (MoM) variants first form disjoint pair estimates $W_j=(X_{2j-1}-X_{2j})^2/2$, where both observations come from the same action and $\mathbb EW_j=\sigma^2$. At $s=16$, the first variant takes the median of eight pair estimates; the second groups them into four averages of two, then takes the median of those four averages. Thus “pair” does not mean one candidate observation and one baseline observation. The independent-pair mean served as an additional ablation. Ordinary sample variance and the pair mean are unbiased; the MoM variants generally are not. At $s=4$ both MoM variants coincide with the pair mean, and at $s=8$ the two-pair variant does too; these degeneracies are not independent evidence.
 
-The primary comparison was $q=k+1$ against $q=k$ at $m=160$, $\eta=10^{-6}$, $s=16$. The empirical guard used $\varepsilon=1/3$, so acceptance required an estimated candidate risk no more than half the estimated baseline risk. Rejection used the reverse ratio; equality or insufficient separation meant abstention. No finite-sample confidence event was attached to this rule.
+
+Every displayed method compares the same candidate $q=k+1$ with the same baseline $q=k$ at $m=160$, $\eta=10^{-6}$, $s=16$. Both actions reuse the same 16 fresh Rademacher probes. Each action's variance estimate is divided by its own remaining final-probe count to estimate risk. This offline discrimination comparison leaves the checking cost external; the following budget-charged experiment charges it to the budget. The empirical guard used $\varepsilon=1/3$, so acceptance required an estimated candidate risk no more than half the estimated baseline risk. Rejection used the reverse ratio; equal estimated risks or insufficient separation meant abstention. No finite-sample confidence event was attached to this rule.
 
 | Sample-variance primary metric | Point estimate | Conditional 95% bootstrap interval |
 |---|---:|---:|
 | False-safe rate among truly worse paths | 0.0134% | [0.0028%, 0.0305%] |
 | False-rejection rate among truly better paths | 0.5157% | [0.2991%, 0.7722%] |
-| Top-5% true-better catastrophic detection | 79.6667% | [69.0662%, 89.2833%] |
+| Improvement detection on high-risk paths | 79.6667% | [69.0662%, 89.2833%] |
 | Acceptance among all truly better paths | 52.0991% | [40.3055%, 63.5069%] |
 
 Rates average repetitions within each frozen path, eligible paths within rank, then ranks equally. False-safe denominators contain only truly worse paths; false-rejection denominators only truly better paths. Catastrophic sets are defined within rank from the exact baseline risk and restricted to truly better primary candidates. The 10,000-replicate bootstrap resamples eligible path clusters within rank, not individual repetitions. Empty required rank populations are unevaluable rather than silently discarded. Truth ties and undefined zero-risk relative errors are treated separately.
 
 The benign $\eta=10^{-10}$ control false-safe estimate was 0.0008% with interval [0%, 0.0025%]. Sample variance passed the complete primary gate. The MoM false-safe point estimates were 4.6971% and 1.5478%; they did not pass. The preregistered verdict was **QUALIFIED GO**, not strong go. The pair mean remained an ablation rather than a verdict-selecting method.
 
-![Data figure 2 — empirical direct-risk signal](../figures/urop_validated_20260916/figure2_empirical_signal.png)
+![Data figure 2 — empirical direct-risk signal](../figures/urop_layout_captions_20261016/figure2_empirical_signal.png)
+
+Here, detecting an improvement means selecting the truly better candidate on the eligible high-risk baseline paths. It does not diagnose whether a particular realized trace estimate is inaccurate. The plotted values are decision rates, not the variance estimates themselves. **Wrong selection rate** measures how often a truly worse candidate is selected, among paths where it is worse; lower is better. **Improvement detection rate** measures how often a truly better candidate is selected, among eligible paths in the within-rank top 5% of baseline risk; higher is better. The **0.5% ceiling** is the maximum desired wrong selection rate, and the **75% target** is the minimum desired improvement detection rate on those high-risk cases. These evaluation criteria differ from the factor-two rule that makes each individual decision. The displayed point estimates are 0.0134% / 79.67% for sample variance, 4.6971% / 72.00% for MoM 1, and 1.5478% / 75.60% for MoM 2. Thus sample variance meets both displayed point-estimate criteria; MoM 1 misses both; MoM 2 meets only the improvement detection target. Bootstrap intervals retain uncertainty, and these empirical rates are not confidence safety guarantees.
 
 **Data figure 2.** The original data-rendered comparison is retained. Its small false-safe rate is an empirical operating rate on a frozen population, not theorem-level conditional safety. [Full caption, source tables, and interval definitions](urop_figure_guide_20260916.md); [Phase 1A report](direct_rademacher_risk_certification_phase1a.md).
 
 ### Empirical finding E3. Paying for certification changed the conclusion
 
-In the primary Phase 1B emulation, the same selection information was charged against the total budget. Across 600 frozen paths, the equal-rank average of within-rank **ratios of mean risks** was 0.036329, with conditional bootstrap interval [0.014628, 0.639830]. The paid oracle was 0.035411 and the paid fallback 1.172197.
+In the primary Phase 1B emulation, the same selection information was charged against the total budget. Across 600 frozen paths, the equal-rank average of within-rank **ratios of mean risks** was 0.036329, with conditional bootstrap interval [0.014628, 0.639830]. Ideal selection using the true risks gave 0.035411 and paid fallback gave 1.172197. The ideal benchmark chooses the lower-risk option from the frozen candidate and baseline using exact conditional risks, while paying the same construction and checking costs. It knows expected risks, not an individual realized error; it cannot choose never to start or search other allocations.
 
 Nevertheless, **575 of 600 individual paths—95.83%—were harmed** relative to their original baseline. The pooled median pathwise ratio was 1.160714. The historical value 1.172197 described an equal-rank average of within-rank medians in the relevant summary, not that pooled median. Means of ratios, ratios of means, and averages of medians are distinct statistics.
 
-![Data figure 3 — certification cost and rare-path insurance](../figures/urop_validated_20260916/figure3_certification_cost.png)
+![Data figure 3 — certification cost and rare-path insurance](../figures/urop_cost_labels_20261016/figure3_certification_cost.png)
+
+**Reading panel (b).** The empirical cumulative distribution function uses $\rho_i=\overline{\mathcal R}_{\mathrm{paid},i}/\mathcal R_{0,i}$ for each of the 600 frozen paths. The numerator averages true selected-action risk over 200 checking repetitions (candidate on accept, baseline otherwise), after all costs. The denominator is the path's original unstarted baseline risk. At $x$, the vertical value $100\sum_{i=1}^{600}\mathbf1\{\rho_i\le x\}/600$ is the percentage of paths with ratio no larger than $x$. The 575/600 harmed paths have higher average policy risk; this is not a count of inaccurate individual estimates. There is no confidence band.
 
 **Data figure 3.** A favorable aggregate mean can coexist with harm on most paths because a small set of catastrophic baselines dominates total risk. This is a form of rare-path protection, not uniform improvement. The baseline here is the preregistered adjacent action, not automatically Standard Hutch++ at $q=\lfloor m/3\rfloor$. The figure preserves every path in its empirical distribution. [Full caption and sources](urop_figure_guide_20260916.md); [Phase 1B report](direct_rademacher_risk_certification_phase1b_budget.md).
 
@@ -424,79 +452,64 @@ Nevertheless, **575 of 600 individual paths—95.83%—were harmed** relative to
 
 ### 4. Imported moment control, with its scope made explicit
 
-For a multilinear polynomial of degree at most $h$ in independent uniform signs, hypercontractivity gives $\|P\|_4\le3^{h/2}\|P\|_2$. Taking $h=2$ yields the retained quadratic-chaos fourth-moment bound $\mu_4\le81\sigma^4$. Taking $h=4$ instead gives the fourth-moment factor $9^4=6561$. These degree-dependent constants cannot be interchanged. The imported inequality is stated in [O'Donnell's hypercontractivity lecture, Corollary 1.3](https://www.cs.cmu.edu/~odonnell/boolean-analysis/lecture16.pdf); the substitutions and applications below are the report's calculations.
+For a multilinear polynomial of degree at most $p$ in independent uniform signs, hypercontractivity gives $\|P\|_4\le3^{p/2}\|P\|_2$. Taking $p=2$ yields the retained quadratic-chaos fourth-moment bound $\mu_4\le81\sigma^4$. Taking $p=4$ instead gives the fourth-moment factor $9^4=6561$. These degree-dependent constants cannot be interchanged. The imported inequality is stated in [O'Donnell's hypercontractivity lecture, Corollary 1.3](https://www.cs.cmu.edu/~odonnell/boolean-analysis/lecture16.pdf); the substitutions and applications below are the report's calculations.
 
-### T11. The frozen 81-plus-Chebyshev certificate is budget-vacuous (`PROVED`)
+### T11. The sharpened joint Chebyshev route remains budget-vacuous (`PROVED`)
 
-**Assumptions.** Use T7 with $\mu_4\le81\sigma^4$, and require simultaneous two-action control with total failure probability $\delta_{\rm joint}$. Allocate $\delta_{\rm joint}/2$ to each action. Handle zero variance directly as in T7.
+T7 uses actual $K$. The existing T14 result proves $K\le15$ for each positive-variance residual quadratic form. Splitting total failure $\delta_{\rm joint}$ equally across the two fixed actions gives the conservative common radius
 
-**Statement.** A valid common relative-deviation radius is
+\[
+\varepsilon=\sqrt{\frac{2[14+2/(s-1)]}{s\delta_{\rm joint}}}.
+\]
 
-$$\varepsilon_{\rm Ch}(s,\delta_{\rm joint})
-=\sqrt{\frac{2[80+2/(s-1)]}{s\delta_{\rm joint}}}.$$
+Chebyshev and a union bound give simultaneous relative control with probability at least $1-\delta_{\rm joint}$; zero-variance actions satisfy it deterministically. The radius decreases with $s>1$. At $s=32$, $\delta_{\rm joint}=0.05$, it is $4.192928>1$, and smaller counts give larger radii. Thus this inversion supplies no finite candidate variance upper bound on the stated grid. The baseline lower bound $\widehat\sigma_{0,s}^2/(1+\varepsilon)$ remains valid. This is route-specific, not a universal small-budget impossibility.
 
-At $\delta_{\rm joint}=0.05$, it exceeds one for every $2\le s\le32$.
+The original frozen bound $K\le81$ yields radius $10.00403$ at the same setting. That valid historical calculation and its numerical records remain unchanged. A known actual smaller $K$ may give a smaller theoretical radius; unknown actual kurtosis is not an observable confidence input.
 
-**Proof.** T7 gives
+### T12. Direct one-sided component control and its budget limit (`PROVED`)
 
-$$\frac{\operatorname{Var}(\widehat\sigma_s^{,2})}{\sigma^4}
-\le\frac{80+2/(s-1)}s.$$
+### One general one-sided lemma
 
-Chebyshev at relative deviation $\varepsilon$ bounds the one-action failure probability by this quantity divided by $\varepsilon^2$. Equating it to $\delta_{\rm joint}/2$ yields the radius; the union bound supplies simultaneity without requiring action independence. Both $80/s$ and $2/[s(s-1)]$ decrease for $s\ge2$. Thus the smallest radius on the grid is at 32, where
+For an unbiased scalar estimator $\widehat\theta$ of $\theta$ with finite variance, Cantelli gives
 
-$$\varepsilon_{\rm Ch}(32,0.05)
-=\sqrt{\frac{2(80+2/31)}{1.6}}\approx10.00403>1.$$
+\[
+\Pr(\theta-\widehat\theta\ge t)
+\le\frac{\operatorname{Var}(\widehat\theta)}{\operatorname{Var}(\widehat\theta)+t^2},\qquad t>0.
+\]
 
-All smaller sample sizes are also vacuous for a positive denominator $1-\varepsilon$. $\square$
+Equivalently, for $0<\delta<1$,
 
-**Interpretation.** The event is valid, but it cannot provide a finite multiplicative variance **upper** bound by dividing the observed variance by $1-\varepsilon$. This is an analytic conclusion, not a failed numerical search. It neither disproves Phase 1A's observed signal nor establishes impossibility for other certificates. The joint confidence API must expose `joint_delta`, with explicit per-action/component splits; an unlabelled `delta` is ambiguous.
+\[
+\Pr\!\left(\theta\le\widehat\theta+
+\sqrt{\frac{1-\delta}{\delta}\operatorname{Var}(\widehat\theta)}\right)\ge1-\delta.
+\]
 
-### T12. The frozen truncation–Bernstein linear route is also vacuous (`PROVED`)
+A proved variance upper bound can replace the variance in this radius. To prove the tail inequality, put $Y=\theta-\widehat\theta$. Markov applied to $(Y+b)^2$ gives $(v+b^2)/(t+b)^2$, where $v=\operatorname{Var}(Y)$; choosing $b=v/t$ gives $v/(v+t^2)$. Zero variance means a deterministic equality and needs no division by $t=0$.
+For a fixed positive-variance action, define only
 
-**Assumptions and imported theorem.** Let $C=H-\operatorname{diag}(H)$ be nonzero, symmetric, and zero diagonal. Then $Z=g^\top Cg$, $\sigma^2=2\|C\|_F^2$, and $\kappa=\|C\|_2/\|C\|_F\le1$. [Cortinovis–Kressner, Theorem 2, equation (8)](https://link.springer.com/article/10.1007/s10208-021-09525-9) bounds its tail by
+\[
+V_i=\frac{(X_i-\mu)^2}{\sigma^2},\qquad
+\bar V=\frac1s\sum_iV_i.
+\]
 
-$$\Pr(|Z|\ge t)\le2\exp\!\left[-\frac{t^2}{8\|C\|_F^2+8t\|C\|_2}\right].$$
+Then $\mathbb EV_i=1$ and $\operatorname{Var}(\bar V)=(K-1)/s$. Substituting directly into the one-sided lemma gives
 
-Substitute $t=u\sigma$ and define $V=Z^2/\sigma^2$. Then $\mathbb EV=1$ and
+\[
+\boxed{\Pr(\bar V\le1-t)
+\le\frac{K-1}{K-1+st^2}
+\le\frac{14}{14+st^2},\qquad t>0.}
+\]
 
-$$\Pr(V\ge v)\le p_\kappa(v)
-=\min\left\{1,2\exp\!\left[-\frac{v}{4+4\sqrt{2v}\,\kappa}\right]\right\}.$$
+The second inequality uses the existing degree-two result $K\le15$. For $0<t<1$ and $s\le32$, the last upper bound is strictly greater than $14/(14+32)=7/23\approx0.304348$. Thus this conservative bound cannot certify a failure target of 0.05. This is a floor on the calculated probability upper bound, not on actual failure probability. If $K=1$, $V_i=1$ almost surely and the exact lower-tail probability is zero.
 
-The zero-variance branch is deterministic and needs no normalization. The normalized nondegenerate Hoeffding component is exactly $s^{-1}\sum_i(V_i-1)$, since $2h_1/\sigma^2=V-1$.
+No truncation cutoff, bias estimate, or structural norm ratio is needed. This controls the individual squared-deviation component, not the complete sample variance:
 
-**Truncation calculation.** For $T>0$, define $V^{(T)}=\min(V,T)$ and
+\[
+\frac{\widehat\sigma_s^2}{\sigma^2}
+=\frac{s}{s-1}\left[\bar V-\frac{(\bar X-\mu)^2}{\sigma^2}\right].
+\]
 
-$$a_T=(4\sqrt2\kappa+4/\sqrt T)^{-1},\qquad
-\beta_\kappa(T)=4e^{-a_T\sqrt T}
-\left(\frac{\sqrt T}{a_T}+\frac1{a_T^2}\right).$$
-
-For $v\ge T$, the tail exponent is at least $a_T\sqrt v$. Therefore
-
-$$\mathbb E(V-V^{(T)})=\int_T^\infty\Pr(V>v)\,dv
-\le\int_T^\infty2e^{-a_T\sqrt v}\,dv=\beta_\kappa(T).$$
-
-The last equality follows by substituting $z=\sqrt v$ and integrating $4ze^{-a_Tz}$. Hence $\mathbb EV^{(T)}\ge\max(0,1-\beta_\kappa(T))$. The retained fourth-moment and bounded-range controls give the capped variance envelope
-
-$$\nu_\kappa(T)=\min\left\{81,\frac{T^2}{4},
-81-\max(0,1-\beta_\kappa(T))^2\right\}.$$
-
-The third term subtracts a lower bound on the squared mean from an upper bound on the second moment. For the lower-tail Bernstein bound, $\mathbb EV^{(T)}-V^{(T)}\le\mathbb EV^{(T)}\le1$, so its one-sided boundedness constant is one, not $T$.
-
-**Statement.** In the frozen family $T\ge64$, whenever $0<\varepsilon<1$ and $x=\varepsilon-\beta_\kappa(T)>0$, the proposed lower-tail probability upper bound
-
-$$D_{s,\kappa}(\varepsilon,T)
-=\exp\!\left[-\frac{sx^2}{2(\nu_\kappa(T)+x/3)}\right]$$
-
-satisfies
-
-$$\boxed{D_{s,\kappa}(\varepsilon,T)>e^{-s/160}
-\ge e^{-0.2}\approx0.81873\quad(s\le32).}$$
-
-**Proof.** Since $T^2/4\ge1024$ and $0\le\max(0,1-\beta)\le1$, the minimum defining $\nu$ lies in $[80,81]$. Also $0<x<1$. The exponent's positive magnitude is strictly below $s/160$, because its numerator is below $s$ and its denominator exceeds 160. Exponentiating gives the strict floor. For $s\le32$, $e^{-s/160}\ge e^{-0.2}$. If $\beta\ge\varepsilon$, the cap provides no admissible positive deviation and cannot rescue the bound. Even the most permissive declared allocation is $0.10/2=0.05$, far below the floor. $\square$
-
-**Interpretation.** This is a lower bound on a proposed **upper bound**, not a lower bound on the actual failure probability. The verdict is **STRONG LINEAR NO-GO for this frozen truncation family**. It is uniform over its caps, $\kappa$ values, sample sizes, and confidence allocations. It does not say that underestimation actually occurs with probability 0.81873, that a better small-ball argument is impossible, or that the canonical $h_2$ term alone resolves the full sample variance. The unnecessary canonical-term continuation was stopped rather than expanding an already-vacuous route.
-
-Sources: [Phase 1C report](rademacher_sample_variance_confidence_phase1c.md), [Phase 1D report](rademacher_linear_projection_no_go_phase1d.md), and [sample-variance proof note](../docs/proof_rademacher_sample_variance_confidence.md). Later improvements to degree-two moments do not retroactively alter these frozen 81-based results.
+The subtracted sample-mean correction still requires control. Normalization by unknown $\mu,\sigma$ is for analysis, not an observable decision rule. The earlier frozen truncation–Bernstein construction and its 0.81873 upper-bound floor remain valid historical results; they are not rerun or silently replaced by new experimental evidence.
 
 ### Empirical finding E4. Common-probe cancellation was strong on average, weaker on catastrophes
 
@@ -509,31 +522,46 @@ $$D_j=\frac{(X_{a,2j-1}-X_{a,2j})^2}{2\ell_a}
 
 These variables are conditionally iid across pairs, with $\mathbb ED_j=\Delta$. Their within-pair action dependence is retained. The centered observation is a degree-at-most-four polynomial in the pair's signs, so the general hypercontractive fourth-moment bound is 6561, not 81 or 15. The audited data-only scale constructions in [Phase 2B](paired_rademacher_difference_confidence_phase2b.md) remain **PROVED BUT BUDGET-VACUOUS** for $s\le32$.
 
-### T13. A valid norm prior supplies a finite paired radius (`PROVED`, structural assumptions required)
+### T13. A valid norm prior supplies a sharper finite paired radius (`PROVED`, structural assumptions required)
 
-**Assumptions.** Before certification, a genuine bound $\|H_0\|_F\le M_0$ is available, and candidate and baseline are nested so that $R_aR_0=R_a$. Denominators are fixed and positive. There are $n$ disjoint common-probe pairs. Use the retained quadratic-chaos fourth-moment bound 81.
+**Assumptions.** Before certification, $\mathcal F$ fixes both actions, their positive final counts, a valid finite bound $\|H_0\|_F\le M_0$, and nesting $R_aR_0=R_a$. Use an even integer $s\ge2$ of fresh iid common coordinate-Rademacher probes, forming $s/2$ disjoint pairs. Construction caches are already paid; each new common probe costs one query. Set
 
-**Statement.** For $\bar D=n^{-1}\sum_jD_j$, define
+\[
+D_j=\frac{(X_{a,2j-1}-X_{a,2j})^2}{2\ell_a}
+-\frac{(X_{0,2j-1}-X_{0,2j})^2}{2\ell_0},\qquad
+\bar D=\frac2s\sum_{j=1}^{s/2}D_j.
+\]
 
-$$\bar v=164M_0^4\left(\frac1{\ell_a}+\frac1{\ell_0}\right)^2.$$
+These observations have conditional mean $\Delta=\sigma_a^2/\ell_a-\sigma_0^2/\ell_0$. Within-pair action dependence is retained; distinct pairs are independent. The disjoint-pair average $\bar D$ and the all-pairs statistic $\widehat\Delta$ are distinct estimators of the same target. For the paid comparison, $\ell_a=\ell_{\rm paid}=m-c_{\rm pre}-s$ and $\ell_0=m-c_0$; final estimation uses separate fresh probes.
 
-Then for $0<\delta<1$,
+**Statement.** For $0<\delta<1$,
 
-$$\Pr\left(\Delta\le\bar D+
-\sqrt{\frac{\bar v}{n}\frac{1-\delta}{\delta}}\right)\ge1-\delta.$$
+\[
+\boxed{\Pr\!\left(\Delta\le\bar D+
+8M_0^2\left(\frac1{\ell_a}+\frac1{\ell_0}\right)
+\sqrt{\frac{1-\delta}{s\delta}}\right)\ge1-\delta.}
+\]
 
-**Proof.** Nesting gives $H_a=R_aH_0R_a$, hence $\|H_a\|_F\le M_0$ and $\sigma_x^2\le2M_0^2$ for both actions. For $W=(X_1-X_2)^2/2$, centered iid expansion yields
+**Proof.** Nesting and symmetry imply $H_a=R_aH_0R_a$, hence $\|H_a\|_F\le\|H_0\|_F\le M_0$ and $\sigma_x^2\le2M_0^2$ for each action. The variable $(X_1-X_2)^2/2$ is exactly sample variance at sample size two. The exact moment identity therefore gives
 
-$$\operatorname{Var}(W)=\frac{\mu_4+\sigma^4}{2}\le41\sigma^4.$$
+\[
+\operatorname{Var}\!\left(\frac{(X_1-X_2)^2}{2}\right)
+=\frac{K+1}{2}\sigma^4\le8\sigma^4,
+\]
 
-Indeed $\mathbb E(Z_1-Z_2)^4=2\mu_4+6\sigma^4$; divide by four and subtract $\sigma^4$. The triangle inequality for centered $L^2$ norms now gives
+using the already proved degree-two bound $K\le15$. A zero-variance contribution is deterministic and needs no kurtosis ratio. The triangle inequality for centered $L^2$ norms, which does not require independence between the two actions, gives
 
-$$\operatorname{Var}(D_j)\le41
-\left(\frac{\sigma_a^2}{\ell_a}+\frac{\sigma_0^2}{\ell_0}\right)^2\le\bar v.$$
+\[
+\operatorname{Var}(D_j)
+\le8\left(\frac{\sigma_a^2}{\ell_a}+\frac{\sigma_0^2}{\ell_0}\right)^2
+\le32M_0^4\left(\frac1{\ell_a}+\frac1{\ell_0}\right)^2.
+\]
 
-Independence across pairs gives $\operatorname{Var}(\bar D)\le\bar v/n$. Cantelli's one-sided inequality yields the displayed radius. To see its constant directly, for a centered variable $Y$ of variance $v$, Markov's inequality on $(Y+b)^2$ gives $\Pr(Y\ge t)\le(v+b^2)/(t+b)^2$. Minimizing over $b\ge0$ at $b=v/t$ gives $v/(v+t^2)$. Apply this to $Y=\Delta-\bar D$ and solve for failure probability $\delta$. $\square$
+Averaging $s/2$ independent pairs divides this variance by $s/2$. Substitute the resulting bound into Cantelli to obtain the displayed radius. If $M_0=0$, both residuals vanish and the zero-radius statement is deterministic.
 
-**Interpretation.** If $M_0=0$, both residuals vanish and the radius-zero conclusion is deterministic, avoiding the $t=0$ division in the auxiliary Cantelli calculation. The prior is an assumption, not a statistic magically supplied at no query cost. If its validity is itself probabilistic, that failure probability must enter the total confidence budget. A finite radius does not establish useful acceptance, solve prior estimation, or make abstention safe relative to an unstarted baseline. This is the qualified structural result recovered in [Phase 2C](structural_paired_difference_confidence_phase2c.md).
+**Scope.** The constant 32 sharpens the original valid constant 164: the moment multiplier 8 replaces 41 by using $K\le15$ instead of $K\le81$. Neither inequality is a bound on the kurtosis of the degree-four variable $D_j-\Delta$, whose generic fourth-moment factor remains 6561. No old numerical grid or algorithm is changed.
+
+Accepting only when the displayed upper bound is nonpositive controls the joint event of acceptance and $\Delta>0$. It does not give the same failure probability conditional on acceptance or certify paid fallback. Multiple candidates/stages require simultaneous failure allocation. A probabilistic norm prior contributes its own failure allowance; any queries used to obtain it must be charged. Finiteness alone does not prove useful acceptance or affordable prior acquisition.
 
 ### T14. A corrected degree-two fourth moment (`PROVED`; not a degree-four replacement)
 
@@ -556,7 +584,7 @@ The same identity gives a lower bound $3-24\kappa^2$ on the normalized fourth mo
 
 ### T15. The exact scale-estimation boundary (`PROVED`, route-specific)
 
-**Assumptions.** A scalar observation has variance $v>0$ and fourth central moment at most $Kv^2$, with $K\ge1$. Estimate its variance with $n\ge2$ iid observations and use the T7–Chebyshev relative radius at failure probability $0<\delta_{\rm scale}<1$.
+**Assumptions.** A scalar observation has variance $v>0$ and finite fourth central moment $\mu_4$. Define actual kurtosis $K=\mu_4/v^2\ge1$. Estimate its variance with $n\ge2$ iid observations and use the exact-$K$ T7–Chebyshev relative radius at failure probability $0<\delta_{\rm scale}<1$.
 
 **Statement.** That radius is below one exactly when
 
@@ -564,7 +592,12 @@ $$\boxed{\delta_{\rm scale}n(n-1)>(K-1)(n-1)+2.}$$
 
 At $K=3$ and $\delta_{\rm scale}=0.05$, the first feasible integer is $n=42$. If each observation uses two probes, this requires $s=84$, not 82.
 
-**Proof.** T7 bounds the relative sample-variance variance by $[(K-1)+2/(n-1)]/n$. Chebyshev's relative radius squared divides this by $\delta_{\rm scale}$. Requiring it below one and multiplying by the positive $n(n-1)\delta_{\rm scale}$ gives the inequality. At $n=41$, both sides equal 82; strict feasibility fails. At 42, the left side is 86.1 and the right side 84. The expression decreases with $n$, proving first feasibility at 42. $\square$
+**Proof.** T7 gives relative sample-variance variance exactly $[(K-1)+2/(n-1)]/n$. Chebyshev's relative radius squared divides this by $\delta_{\rm scale}$. Requiring it below one and multiplying by the positive $n(n-1)\delta_{\rm scale}$ gives the inequality. At $n=41$, both sides equal 82; strict feasibility fails. At 42, the left side is 86.1 and the right side 84. The expression decreases with $n$, proving first feasibility at 42. $\square$
+
+A known numerical upper bound for $K$ may be substituted to obtain a
+conservative radius. Its threshold describes that bound, not the exact
+kurtosis of every observation; the historical numerical grids retain this
+interpretation.
 
 This boundary neither proves that a norm prior is necessary for every certificate nor licenses assuming $K=3$ for an arbitrary signed-pair observation. It diagnoses one explicit scale-estimation route. Sources for T13–T15: [structural proof note](../docs/proof_structural_paired_difference_confidence.md) and [the recovery correction](recovery_audit_20260914.md).
 
@@ -583,9 +616,9 @@ The recovered orientation experiment used $d=100,m=60$, six spectra, 30 Haar ori
 
 The coordinate result is not erased by the rotated gain. Coordinate-Rademacher sketches are not rotation invariant, and the exact Rademacher residual risk depends on coordinates too.
 
-![Data figure 1 — a full-rank pilot with incomplete signal capture](../figures/urop_validated_20260916/figure1_capture_failure.png)
+![Data figure 1 — a full-rank pilot with incomplete signal capture](../figures/urop_layout_captions_20261016/figure1_capture_failure.png)
 
-**Data figure 1.** All ten coordinate paths, selected Ritz spectra, and the exact failing signal sketch. The plotted risk is conditional risk, not one final-probe squared error. Trial 7 has signal-sketch rank four but accepted rank eight. [Full caption and data provenance](urop_figure_guide_20260916.md).
+**Data figure 1.** (a) Standard Hutch++ and the gated method’s exact conditional mean-squared trace-estimation errors for all ten coordinate-aligned trials. Each value is an expectation over fresh final Rademacher probes with that trial’s constructed basis fixed, not a realized squared error or an average across trials. Standard uses $(q,r,\ell)=(20,20,20)$ and gated uses $(8,8,44)$, both within 60 queries. (b) Descending eigenvalues of the gated pilot’s $8\times8$ matrix $Q^\top A Q$ for trial 7 (highest gated risk) and trial 2 (median gated risk among the other nine). The reference has five values near one, whereas the failure has four; both have rank-eight bases and sharp tail gaps. These paths were selected descriptively to illustrate the difference. (c) Trial 7’s signal sketch has rank four despite accepted basis rank eight. The exact missed-direction witness establishes incomplete signal capture; the Ritz gap alone does not establish complete capture. [Additional data provenance](urop_figure_guide_20260916.md).
 
 In the seed-2026 replay, rows three and four of the failing signal block are exact negatives. Rational elimination verifies rank four. Therefore $w=(e_3+e_4)/\sqrt2$ satisfies $S^\top w=0$ and $Aw=w$. T6 applies. Numerically, $\|Q^\top w\|_2\approx8.07\times10^{-14}$ and the largest signal-subspace angle is 90 degrees. The small tail supplies additional accepted directions, so full numerical rank eight does not imply five captured signal directions.
 

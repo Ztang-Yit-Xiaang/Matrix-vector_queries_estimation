@@ -1,0 +1,74 @@
+{
+  "thm:T1": {
+    "number": "2.1",
+    "page": "7"
+  },
+  "thm:T2": {
+    "number": "2.2",
+    "page": "8"
+  },
+  "thm:T3": {
+    "number": "2.3",
+    "page": "10"
+  },
+  "thm:T4": {
+    "number": "4.1",
+    "page": "13"
+  },
+  "thm:T5": {
+    "number": "5.1",
+    "page": "15"
+  },
+  "thm:T6": {
+    "number": "5.3",
+    "page": "16"
+  },
+  "thm:T7": {
+    "number": "6.1",
+    "page": "17"
+  },
+  "thm:T8": {
+    "number": "6.2",
+    "page": "18"
+  },
+  "thm:T9": {
+    "number": "6.3",
+    "page": "19"
+  },
+  "thm:T10": {
+    "number": "6.4",
+    "page": "19"
+  },
+  "thm:T11": {
+    "number": "7.1",
+    "page": "21"
+  },
+  "thm:T12": {
+    "number": "7.2",
+    "page": "22"
+  },
+  "thm:T13": {
+    "number": "7.3",
+    "page": "22"
+  },
+  "thm:T14": {
+    "number": "A.1",
+    "page": "72"
+  },
+  "thm:T15": {
+    "number": "A.2",
+    "page": "72"
+  },
+  "thm:T5b": {
+    "number": "5.2",
+    "page": "15"
+  },
+  "cor:ideal": {
+    "number": "4.2",
+    "page": "14"
+  },
+  "eq:decomposition": {
+    "number": "17.2",
+    "page": "57"
+  }
+}

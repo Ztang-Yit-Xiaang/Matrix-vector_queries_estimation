@@ -1,0 +1,172 @@
+[
+  {
+    "id": "meyer2021",
+    "title": "Hutch++: Optimal Stochastic Trace Estimation",
+    "authors": [
+      "Raphael A. Meyer",
+      "Cameron Musco",
+      "Christopher Musco",
+      "David P. Woodruff"
+    ],
+    "year": 2021,
+    "status": "published SOSA",
+    "doi": "10.1137/1.9781611976496.16",
+    "read_url": "https://arxiv.org/pdf/2010.09649v5",
+    "locations": [
+      "Section 1.2, Algorithm 1",
+      "Section 5, Algorithm 3 and Theorem 10, PDF pages 9-10"
+    ],
+    "normalized_cost": "q+r+ell=m; full-rank quarter variant q=r=(m+2)/4; ell=(m-2)/2",
+    "laws": "Algorithm 3 Gaussian sketch, Rademacher residual probes"
+  },
+  {
+    "id": "persson2022",
+    "title": "Improved Variants of the Hutch++ Algorithm for Trace Estimation",
+    "authors": [
+      "David Persson",
+      "Alice Cortinovis",
+      "Daniel Kressner"
+    ],
+    "year": 2022,
+    "status": "published SIMAX 43(3),1162-1185",
+    "doi": "10.1137/21M1447623",
+    "read_url": "https://arxiv.org/html/2109.10659v3",
+    "locations": [
+      "Section 2.1 equations 8,11-14",
+      "Algorithm 2 and Lemma 2.3",
+      "Section 2.2 Algorithm 3",
+      "Section 3 Algorithms 5 and adaptive discussion equation 25"
+    ],
+    "normalized_cost": "Prototype 2u+s_norm+ell; practical reuse 2u+ell; PSD Nystrom++ q+ell=m",
+    "guarantee_scope": "independent-batch prototype 1-2delta under side condition; practical reuse not covered by that proof"
+  },
+  {
+    "id": "jiang2021",
+    "title": "Optimal Sketching for Trace Estimation",
+    "authors": [
+      "Shuli Jiang",
+      "Hai Pham",
+      "David P. Woodruff",
+      "Qiuyi (Richard) Zhang"
+    ],
+    "year": 2021,
+    "status": "published NeurIPS",
+    "doi": "10.48550/arXiv.2111.00664",
+    "read_url": "https://arxiv.org/pdf/2111.00664",
+    "locations": [
+      "Section 3 Theorems 3.2-3.5, PDF pages 7-9",
+      "Section 5"
+    ],
+    "normalized_cost": "two initial sketches plus residual queries; no separate AQ phase",
+    "notation_warning": "comparison rank is not accepted rank"
+  },
+  {
+    "id": "epperly2024xtrace",
+    "title": "XTrace: Making the Most of Every Sample in Stochastic Trace Estimation",
+    "authors": [
+      "Ethan N. Epperly",
+      "Joel A. Tropp",
+      "Robert J. Webber"
+    ],
+    "year": 2024,
+    "status": "published SIMAX45(1),1-23",
+    "doi": "10.1137/23M1548323",
+    "read_url": "https://tropp.caltech.edu/papers/ETW24-XTrace-Making-SIMAX.pdf",
+    "supplement_url": "https://arxiv.org/pdf/2301.07825v2",
+    "locations": [
+      "Sections1.2.1-1.2.2 equations1.4-1.9",
+      "Section3.1 Proposition3.1",
+      "Section3.2",
+      "Theorem1.1",
+      "Supplement SM1 pages25-26"
+    ],
+    "normalized_cost": "XTrace m/2 test vectors, m total calls; XNysTrace m calls",
+    "scope": "leave-one-out correlations; squared-error diagnostic may underestimate MSE in expectation"
+  },
+  {
+    "id": "cortinovis2026",
+    "title": "Detecting When One Probe Vector is Enough for Preconditioned Log-Determinant Approximation",
+    "authors": [
+      "Alice Cortinovis",
+      "Daniele Toni"
+    ],
+    "year": 2026,
+    "status": "published NLAA33(4),e70106; first published2026-07-02",
+    "doi": "10.1002/nla.70106",
+    "read_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/nla.70106",
+    "locations": [
+      "Sections2,4; equations14,34,37"
+    ],
+    "normalized_cost": "m_op=L_rank+h=alpha L_rank+h N_SLQ",
+    "scope": "regularized logdet; heuristic pilot allocation; fraction3/4 of rank budget"
+  },
+  {
+    "id": "epperly2024diagnostics",
+    "title": "Efficient Error and Variance Estimation for Randomized Matrix Computations",
+    "authors": [
+      "Ethan N. Epperly",
+      "Joel A. Tropp"
+    ],
+    "year": 2024,
+    "status": "published SISC46(1),A508-A528",
+    "doi": "10.1137/23M1558537",
+    "read_url": "https://tropp.caltech.edu/papers/ET24-Efficient-Error-SISC.pdf",
+    "locations": [
+      "Section3.2 Theorem3.2 equation3.5,pA518",
+      "Section3.3"
+    ],
+    "scope": "jackknife expectation upper estimate; not realized high-probability Delta UCB"
+  },
+  {
+    "id": "hallman2025",
+    "title": "Two Variations on the XTrace Algorithm",
+    "authors": [
+      "Eric Hallman"
+    ],
+    "year": 2025,
+    "status": "preprint first submitted2025-12-02",
+    "doi": "10.48550/arXiv.2512.02316",
+    "read_url": "https://arxiv.org/pdf/2512.02316v1",
+    "locations": [
+      "Sections1.1-1.3 and4"
+    ],
+    "scope": "full-space reuse and sample-column rotations; no extra matvecs; distinct from ambient-coordinate rotations"
+  },
+  {
+    "id": "chen2023",
+    "title": "Krylov-Aware Stochastic Trace Estimation",
+    "authors": [
+      "Tyler Chen",
+      "Eric Hallman"
+    ],
+    "year": 2023,
+    "status": "published SIMAX44(3),1218-1244",
+    "doi": "10.1137/22M1494257",
+    "read_url": "https://arxiv.org/pdf/2205.01736",
+    "locations": [
+      "Section4.1 Algorithm4.1"
+    ],
+    "normalized_cost": "(j_Krylov+n)b+n N_res underlying calls",
+    "scope": "matrix-function method; quadrature and direct matrix-query costs differ"
+  },
+  {
+    "id": "liu2025",
+    "title": "Optimal Stochastic Trace Estimation in Generative Modeling",
+    "authors": [
+      "Xinyang Liu",
+      "Hengrong Du",
+      "Wei Deng",
+      "Ruqi Zhang"
+    ],
+    "year": 2025,
+    "status": "published AISTATS,PMLR258,4600-4608; reviewed arXiv methods",
+    "doi": "10.48550/arXiv.2502.18808",
+    "read_url": "https://arxiv.org/html/2502.18808v1",
+    "metadata_url": "https://proceedings.mlr.press/v258/liu25k.html",
+    "locations": [
+      "arXiv Sections4.1-4.2,5.2",
+      "supplement1.5"
+    ],
+    "scope": "basis refresh across Jacobians; not static instance-dependent q,r,ell allocation in sections read"
+  }
+]

@@ -1,0 +1,205 @@
+\section{Supporting allocation identities}
+\label{sec:offline}
+\subsection{The population curve and an exact sketch-miss counterexample}
+Fix a symmetric $A\in\mathbb R^{d\times d}$ and total query budget $m$.
+A coordinate-Rademacher range sketch $S_q$ constructs an orthonormal basis
+$Q_q$ with accepted rank $r_q\le q$. As before,
+\begin{equation}
+R_q=I-Q_qQ_q^\top,\qquad H_q=R_qAR_q,\qquad
+E_R(Q_q)=\|\off(H_q)\|_F^2,\qquad \ell_q=m-q-r_q>0.
+\label{eq:rank-budget}
+\end{equation}
+Averaging the conditional MSE over the range sketch gives
+\begin{equation}
+\boxed{\mathcal R_{A,m}(q)=\mathbb E_{S_q}
+ \left[\frac{2E_R(Q_q)}{m-q-r_q}\right].}
+\label{eq:population-mse}
+\end{equation}
+The accepted rank can be random, so its denominator remains inside the
+expectation. A finite feasible width set $\mathcal Q(A,m)$ must leave
+positive final counts for every allowed sketch outcome. For the positive
+spectra considered below, full rank is possible, so $2q<m$; full rank is
+not assumed on every discrete-sketch path.
+For a nonempty capped subset $\{q\in\mathcal Q(A,m):q\le b\}$, define
+\begin{equation}\label{eq:cap-def}
+\mathcal R^*_{A,m}=\min_{q\in\mathcal Q(A,m)}\mathcal R_{A,m}(q),\qquad
+\mathcal R^b_{A,m}=\min_{\substack{q\in\mathcal Q(A,m)\\q\le b}}\mathcal R_{A,m}(q).
+\end{equation}
+When $\mathcal R^*_{A,m}>0$ and $\varepsilon>0$, set
+\begin{equation}\label{eq:nearq}
+\begin{aligned}
+q_\varepsilon(A,m)&=\min\{q\in\mathcal Q(A,m):\mathcal R_{A,m}(q)
+ \le(1+\varepsilon)\mathcal R^*_{A,m}\},\\
+\operatorname{Excess}_b(A,m)&=\frac{\mathcal R^b_{A,m}}{\mathcal R^*_{A,m}}-1.
+\end{aligned}
+\end{equation}
+The smallest minimizer is denoted $q^*(A,m)$. Relative excess is undefined
+at a zero minimum; an absolute comparison is then required.
+
+For integer $m\ge3$, let $u=(e_1+e_2)/\sqrt2$ and $A=uu^\top$. Each coordinate-sign sketch
+column misses $u$ with probability $1/2$, independently. On an all-miss
+batch, $r_q=0$, $H_q=A$, $2E_R(Q_q)=1$ and the conditional MSE is
+$1/(m-q)$. Otherwise the range is exactly $\operatorname{span}(u)$ and
+the residual risk is zero. Consequently, for the rank-aware feasible grid,
+\begin{equation}
+\boxed{\mathcal R_{A,m}(q)=\frac{2^{-q}}{m-q},\qquad
+ q^*=m-2\quad(0\le q\le m-2).}
+\label{eq:rank1-counterexample}
+\end{equation}
+For $0\le q<m-2$, the adjacent risk ratio is
+$(m-q)/[2(m-q-1)]<1$, proving the minimizer. For $m\ge3$, the
+preceding width has risk $4/3$ times the minimum, so
+$q_{1\%}=q_{5\%}=q_{10\%}=m-2$. Thus no universal small-fraction cap
+holds for this coordinate-Rademacher sketch law and ledger. A Gaussian
+sketch captures this rank-one range almost surely with one column; the
+counterexample is specific to the stated law.\quad\cite{project2026}
+
+\subsection{A fixed-projector floor decomposition}
+\label{sec:mechanism}
+Write $A_\eta=\eta I+(1-\eta)B_0$, with $0\preceq B_0\preceq I$ and
+$0\le\eta\le1$. Fix an orthonormal rank-$r$ basis $Q$ and its residual
+projector $R=I-QQ^\top$. Let $\tau_i=(QQ^\top)_{ii}$ and define
+\begin{equation}
+\begin{aligned}
+D(Q)&=\|\off(R)\|_F^2,\qquad
+T_0(Q)=\|\off(RB_0R)\|_F^2,\\
+C_0(Q)&=\langle\off(R),\off(RB_0R)\rangle_F.
+\end{aligned}
+\label{eq:components}
+\end{equation}
+Here $D(Q)$ is a deterministic energy, distinct from the paired contrast
+$D_j$ in Section~\ref{sec:confidence}.
+\begin{identity}[Residual energy for a fixed projector]
+For this fixed $R$ and $B_0$,
+\begin{equation}
+\boxed{E_R(Q;A_\eta)=\eta^2D(Q)+(1-\eta)^2T_0(Q)+2\eta(1-\eta)C_0(Q).}
+\label{eq:decomposition}
+\end{equation}
+Moreover,
+\begin{equation}
+\begin{aligned}
+D(Q)&=\sum_i\tau_i(1-\tau_i)=r-\sum_i\tau_i^2\le r(1-r/d),\\
+C_0(Q)&=\sum_i\tau_i(RB_0R)_{ii},\qquad 0\le C_0(Q)\le D(Q),\\
+C_0(Q)^2&\le D(Q)T_0(Q).
+\end{aligned}
+\label{eq:floor-bounds}
+\end{equation}
+\end{identity}
+\begin{proof}
+Since $RA_\eta R=\eta R+(1-\eta)RB_0R$, expand the squared Frobenius
+norm of its off-diagonal part to obtain~\eqref{eq:decomposition}.
+The projector has $\|R\|_F^2=d-r$ and $R_{ii}=1-\tau_i$;
+subtracting its squared diagonal entries gives $D=r-\sum_i\tau_i^2$.
+Cauchy--Schwarz and $\sum_i\tau_i=r$ give $D\le r(1-r/d)$.
+Since $R(RB_0R)=RB_0R$,
+\[
+C_0=\tr(RB_0R)-\sum_iR_{ii}(RB_0R)_{ii}
+   =\sum_i\tau_i(RB_0R)_{ii}.
+\]
+The hypotheses give $0\preceq RB_0R\preceq R$, so
+$0\le(RB_0R)_{ii}\le1-\tau_i$ and hence $0\le C_0\le D$.
+The last bound in~\eqref{eq:floor-bounds} is Frobenius Cauchy--Schwarz.
+\end{proof}
+For an indefinite $B_0$, the cross term need not be nonnegative;
+positivity of the total $A_\eta$ does not replace the hypothesis on $B_0$.
+The fixed-$Q$ response is a convex quadratic in $\eta$ because
+$D+T_0-2C_0=\|\off(R-RB_0R)\|_F^2\ge0$, but need not be monotone.
+The actual basis $Q_{\eta,q}=\operatorname{orth}(A_\eta S_q)$ also changes
+with $\eta$, which this fixed-projector identity does not describe.
+
+\subsection{Energy reduction and final-probe capacity}
+For two widths on a common sketch path, write $E_1,E_2$ for their
+realized Rademacher energies and $\ell_1,\ell_2>0$ for their final counts.
+Direct addition and subtraction gives
+\begin{equation}
+\frac{2E_2}{\ell_2}-\frac{2E_1}{\ell_1}
+ =\frac{2(E_2-E_1)}{\ell_2}
+  +2E_1\left(\frac1{\ell_2}-\frac1{\ell_1}\right).
+\label{eq:budget-split}
+\end{equation}
+Taking expectations preserves this identity with arbitrary random ranks
+and dependent energies. If $r_{q_j}=q_j$ deterministically and the mean
+energies $\overline E(q)=\mathbb E E_R(Q_q)$ are positive, then
+\begin{equation}
+\mathcal R_{A,m}(q_2)<\mathcal R_{A,m}(q_1)
+\quad\Longleftrightarrow\quad
+\frac{\overline E(q_2)}{\overline E(q_1)}<\frac{m-2q_2}{m-2q_1}.
+\label{eq:energy-threshold}
+\end{equation}
+This follows by cross-multiplying the positive, deterministic denominators.
+It is not a comparison of expected ratios on random-rank paths.
+
+\subsection{The ideal-Haar energy calculation}
+\label{sec:proxy}
+Let $U$ be Haar orthogonal and suppose an ideal projector removes its first
+$q$ eigenvectors. If $\lambda_1,\ldots,\lambda_d$ are fixed eigenvalues,
+the ideal residual is $U\operatorname{diag}(0,\ldots,0,
+\lambda_{q+1},\ldots,\lambda_d)U^\top$. Its Haar-averaged off-diagonal
+energy is
+\begin{equation}
+\boxed{E_H(q)=\frac{d\sum_{i>q}\lambda_i^2-\left(\sum_{i>q}\lambda_i\right)^2}{d+2}.}
+\label{eq:haar-energy}
+\end{equation}
+To verify this, a row $u$ of $U$ is uniform on the unit sphere. Sign and
+permutation invariance eliminate odd moments and equate like moments.
+For $d\ge2$, rotation of $(u_i+u_j)/\sqrt2$ gives
+$\mathbb E u_i^4=3\mathbb E u_i^2u_j^2$; expanding
+$1=\mathbb E(\sum_i u_i^2)^2$ therefore gives
+$\mathbb E u_i^4=3/[d(d+2)]$ and
+$\mathbb E u_i^2u_j^2=1/[d(d+2)]$ for $i\ne j$.
+Summing the expected squared diagonal entries of the ideal residual yields
+$[2\sum_{i>q}\lambda_i^2+(\sum_{i>q}\lambda_i)^2]/(d+2)$.
+Subtract this from its invariant squared Frobenius norm
+$\sum_{i>q}\lambda_i^2$ to obtain~\eqref{eq:haar-energy}.
+At $d=1$ both sides are zero directly.
+
+For the power spectrum $\lambda_i=\eta+(1-\eta)i^{-\alpha}$, where $\alpha>0$
+and $0\le\eta\le1$, define
+$b_1(q)=\sum_{i>q}i^{-\alpha}$ and $b_2(q)=\sum_{i>q}i^{-2\alpha}$.
+Expanding~\eqref{eq:haar-energy} gives
+\begin{equation}
+E_H(q)=\frac{\eta^2q(d-q)+(1-\eta)^2\{db_2(q)-b_1(q)^2\}
+ +2\eta(1-\eta)qb_1(q)}{d+2}.
+\label{eq:haar-power}
+\end{equation}
+On the corresponding full-rank feasible grid with positive counts, define
+\begin{equation}
+\begin{aligned}
+G_{\lambda,m}(q)&=\frac{2E_H(q)}{m-2q},\\
+J_H(\lambda,m)&=\frac{\min_{q\le\lfloor m/4\rfloor}G_{\lambda,m}(q)}
+ {\min_qG_{\lambda,m}(q)}-1,
+\end{aligned}
+\label{eq:JH}
+\end{equation}
+where capped widths also belong to the grid and the unrestricted minimum
+is positive. These are exact ideal-Haar calculations, not the expected
+risk of a sketch-generated basis, not exact for a fixed non-Haar orientation,
+and not a universal lower bound. Obtaining their spectral inputs online
+would carry its own information cost.
+
+\subsection{A conditional transfer inequality}
+Let $\mathcal R(q)=\mathcal R_{A,m}(q)>0$ and $G(q)>0$ be two curves on
+one common finite feasible grid $\mathcal Q$, with a nonempty capped subset.
+For either curve $f$, set
+$\operatorname{Excess}_b(f)=\min_{q\in\mathcal Q,q\le b}f(q)/
+\min_{q\in\mathcal Q}f(q)-1$. Suppose a common scale $c>0$ and a
+fixed distortion tolerance $0\le\varepsilon_{\rm dist}<1$ satisfy
+\begin{equation}
+c(1-\varepsilon_{\rm dist})G(q)\le\mathcal R(q)
+ \le c(1+\varepsilon_{\rm dist})G(q)
+ \quad\text{for every }q\in\mathcal Q.
+\label{eq:distortion-hypothesis}
+\end{equation}
+Then
+\begin{equation}
+\boxed{1+\operatorname{Excess}_b(\mathcal R)
+ \le\frac{1+\varepsilon_{\rm dist}}{1-\varepsilon_{\rm dist}}
+       \bigl(1+\operatorname{Excess}_b(G)\bigr).}
+\label{eq:transfer}
+\end{equation}
+Indeed, minimize the upper bound over capped widths and the lower bound
+over all widths. Dividing these positive bounds cancels $c$ and gives the
+inequality. Taking $b=\lfloor m/4\rfloor$ gives the quarter-cap comparison.
+The tolerance measures deterministic curve distortion, not confidence
+failure. Its hypothesis must be proved; a small ideal-Haar excess alone
+does not supply it.

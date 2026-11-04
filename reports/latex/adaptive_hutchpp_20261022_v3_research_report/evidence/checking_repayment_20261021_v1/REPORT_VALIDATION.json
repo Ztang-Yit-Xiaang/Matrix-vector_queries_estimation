@@ -1,0 +1,16 @@
+{
+  "status": "pass_with_browser_preview_limitation",
+  "reviewed_saved_paths": 3648,
+  "report_tables": 7,
+  "report_images": 2,
+  "all_html_images_embedded": true,
+  "referenced_data_files_present": true,
+  "standalone_figures_visually_reviewed": [
+    "figures/pathwise_ecdf.png",
+    "figures/rank_floor_comparison.png"
+  ],
+  "report_text_and_source_tables_independently_reviewed": true,
+  "full_html_browser_rendering": "Unavailable: local server binding was sandbox-denied and browser policy disallowed file URLs. No bypass attempted. Markdown report is also delivered and opened via the app file panel.",
+  "scientific_numerical_validation": "VALIDATION_INDEPENDENT.json",
+  "saved_screen_validation": "VALIDATION_SCREEN_INDEPENDENT.json"
+}

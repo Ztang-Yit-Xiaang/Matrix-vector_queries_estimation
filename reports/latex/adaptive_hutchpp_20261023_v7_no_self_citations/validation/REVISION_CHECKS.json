@@ -1,0 +1,41 @@
+{
+  "edition": 7,
+  "date": "2026-10-23",
+  "self_bib_keys_removed": [
+    "deltanote2026",
+    "mathematicalchain2026",
+    "negativeu2026",
+    "project2026"
+  ],
+  "external_citation_commands_unchanged": true,
+  "displayed_equations_and_labels_unchanged": true,
+  "negative_u_proofs_byte_identical": 4,
+  "claim_ids": 56,
+  "pdfs": {
+    "main": {
+      "pages": 14,
+      "sha256": "350c28e3c1e75a8a9a10f3296cd4c2a8c42fbfab88480ed6bccd17018eb908c2",
+      "bibliography_keys": [
+        "epperly2024xtrace",
+        "maurer2009",
+        "meyer2021",
+        "nguyen2019",
+        "peel2010",
+        "persson2022"
+      ],
+      "compile_issues": []
+    },
+    "supplement": {
+      "pages": 35,
+      "sha256": "1203ac37a8f7392e5e59ac248a35106b5d3d82c781e06adbd33d481193ef1347",
+      "bibliography_keys": [
+        "maurer2009",
+        "nguyen2019",
+        "odonnell2007",
+        "peel2010"
+      ],
+      "compile_issues": []
+    }
+  },
+  "protected_files_unchanged": 1327
+}

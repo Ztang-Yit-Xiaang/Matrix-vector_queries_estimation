@@ -1,0 +1,49 @@
+\section{Close the chain at complete-policy MSE}
+\label{sec:policy}
+All moments and probabilities in this section remain conditional on $\F$ until pathwise empirical summaries are introduced. The same baseline basis has different risk before and after buying information:
+\begin{equation}\label{eq:fallback}
+\RR_{0,\rm original}=\frac{\sigma_0^2}{\ell_0},\qquad
+\RR_{0,\rm paid}=\frac{\sigma_0^2}{\ell_{\rm paid}},\qquad
+\frac{\RR_{0,\rm paid}}{\RR_{0,\rm original}}=\frac{\ell_0}{\ell_{\rm paid}}\quad(\sigma_0^2>0).
+\end{equation}
+For $\ell_{\rm paid}<\ell_0$, fallback is strictly worse when $\sigma_0^2>0$. A candidate beats the original baseline exactly when $\sigma_a^2/\sigma_0^2<\ell_{\rm paid}/\ell_0$. This is Report Proposition 5.4. It must be attached to every confidence statement to identify which baseline is being protected.
+
+\begin{proposition}[The probability-weighted benefit must pay for information]
+\label{prop:policy}
+Condition on $\F$ fixing one baseline, one candidate, $\sigma_0^2,\sigma_a^2$, and positive $\ell_0,\ell_{\rm paid}$. The two already-paid choices both use final count $\ell_{\rm paid}$. Let $p=\PP(\text{accept}\mid\F)$, and use fresh final probes after selection. The policy's conditional MSE, averaged over checking and final probes, is
+\begin{equation}\label{eq:policyrisk}
+\RR_{\rm policy}=\frac{(1-p)\sigma_0^2+p \sigma_a^2}{\ell_{\rm paid}}.
+\end{equation}
+Its excess over the unstarted baseline decomposes as
+\begin{equation}\label{eq:regret}
+\boxed{\RR_{\rm policy}-\frac{\sigma_0^2}{\ell_0}
+ =\sigma_0^2\left(\frac1{\ell_{\rm paid}}-\frac1{\ell_0}\right)
+ +\frac{p(\sigma_a^2-\sigma_0^2)}{\ell_{\rm paid}}.}
+\end{equation}
+Consequently it improves exactly when
+\begin{equation}\label{eq:repay}
+p(\sigma_0^2-\sigma_a^2)>\sigma_0^2\left(1-\frac{\ell_{\rm paid}}{\ell_0}\right).
+\end{equation}
+\end{proposition}
+\begin{proof}
+Conditional on $\G$, the fresh estimator is unbiased and has selected risk $\sigma_a^2/\ell_{\rm paid}$ or $\sigma_0^2/\ell_{\rm paid}$ by \eqref{eq:risk}. Average over the acceptance indicator to obtain \eqref{eq:policyrisk}. Add and subtract $\sigma_0^2/\ell_{\rm paid}$, then multiply by positive $\ell_{\rm paid}$ for \eqref{eq:repay}.
+\end{proof}
+Let $\tau=c_{\rm pre}+s-c_0=\ell_0-\ell_{\rm paid}\ge0$. If $\sigma_0^2>\sigma_a^2$ and $\tau>0$, the condition becomes
+\[
+p>\frac{\sigma_0^2\tau}{\ell_0(\sigma_0^2-\sigma_a^2)}.
+\]
+A very good candidate can be worth checking even when acceptance is infrequent; a slight improvement may never repay the cost. If $\sigma_a^2\ge \sigma_0^2$ and $\tau>0$, no choice of acceptance probability improves this two-action paid policy. Even an ideal post-start selector has minimum risk $\min(\sigma_0^2,\sigma_a^2)/\ell_{\rm paid}$; if that is at least $\sigma_0^2/\ell_0$, checking cannot be rescued by better decision statistics within this specified action set.
+
+\source{Connecting derivation from Report Theorem 2.3 and Proposition 5.4. Its scalar algebra is checked in the new \texttt{RandNLA.Chain} module; the probabilistic tower/selection step remains a separate Lean target. Action-specific post-start counts require the corresponding mixture of their risks, rather than assuming a common denominator.}
+
+\subsection{Mean protection and typical-path harm can coexist}
+For path $i$, denote the original-baseline conditional risk by $\RR_{0,i}=\RR_R(Q_{0,i},\ell_{0,i})>0$ and the checking-averaged policy risk by $\RR_{{\rm policy},i}$. Put $\rho_i=\RR_{{\rm policy},i}/\RR_{0,i}$. Then
+\[
+\frac{\sum_i\RR_{{\rm policy},i}}{\sum_i\RR_{0,i}}
+ =\sum_i\underbrace{\frac{\RR_{0,i}}{\sum_j\RR_{0,j}}}_{\pi_i}\rho_i,
+\qquad \sum_i\pi_i=1.
+\]
+Thus a ratio of mean risks is a baseline-risk-weighted average of pathwise ratios, rather than their ordinary mean or median. A few high-baseline-risk paths can dominate it. The report's equal-rank averages apply this logic within each rank before averaging ranks. This identity explains how a small aggregate ratio can coexist with most paths harmed; it supplies no guarantee for a new matrix population.
+
+\subsection{The actionable missing theorem}
+An eventual allocation theorem needs \emph{all} of the following links: a useful candidate set; an observable UCB with simultaneous validity; a valid prior or fully justified scale/moment estimation; all information charged in $\ell_{\rm paid}$; final-probe freshness; and a lower bound on useful acceptance or a direct expected-regret argument strong enough to satisfy \eqref{eq:repay}. Coverage alone supplies only one of these links.

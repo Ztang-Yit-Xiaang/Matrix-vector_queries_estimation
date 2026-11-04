@@ -1,0 +1,570 @@
+{
+  "date": "2026-10-22",
+  "status": "PASS",
+  "report_pages": 76,
+  "report_pdf_sha256": "1764a3972880fcb52c6939563080b320f7ff6980e5200d5c32915a596d3b2a8b",
+  "compilation": {
+    "toolchain": "existing pdfLaTeX/BibTeX via latexmk",
+    "errors": 0,
+    "undefined_citations_or_references": 0,
+    "duplicate_labels": 0,
+    "overfull_boxes": 0,
+    "dependency_upgrades": false
+  },
+  "proof_checks": {
+    "core_statement_proof_blocks_byte_identical": 17,
+    "additional_offline_identity_proof_byte_identical": 1,
+    "negative_U_existing_audit": "15 modules/250 declarations; all source/snapshot/compiled/signature fingerprints matched; no new build",
+    "older_interfaces": "20 matrix and7 history source/compiled fingerprints and six public interfaces checked separately",
+    "complete_informal_Delta_proofs": "Independent mathematical/source review and exact arithmetic/covariance checks"
+  },
+  "exact_values": {
+    "status": "PASS",
+    "method": "exact rational arithmetic and finite count enumeration; no stochastic experiment",
+    "checking_count_cases": 17,
+    "calibration_coverage": "7645151271685855039788622578547/8018076606094837188720703125000",
+    "calibration_decimal": "0.9534894273614812084551374054642441929233123238353044358",
+    "Delta": "-1/158",
+    "Delta_decimal": "-0.006329113924050632911392405063291139240506329113924050633",
+    "known_envelope_radius": "0.08089407546539552041641533773788085504585531925592953736",
+    "known_envelope_minimum_endpoint": "0.07414302061307484531093010567037030652264856820107721668",
+    "U_old_possible_values": [
+      "0",
+      "1/7"
+    ],
+    "strict_acceptance": "32767/32768",
+    "strict_acceptance_percent": "99.9969482421875",
+    "complete_policy_MSE": "1/4587520",
+    "complete_policy_original_ratio": "79/2293760",
+    "complete_policy_original_ratio_decimal": "0.00003444126674107142857142857142857142857142857142857142857",
+    "ratio_percent_of_original": "0.003444126674107142857142857142857142857142857142857142857",
+    "five_dimensional_ratio_upper": "211167/1433743360",
+    "five_dimensional_ratio_upper_decimal": "0.0001472836812300912765866270515805562300912765866270515806",
+    "five_dimensional_worst_sufficient_endpoint_upper": "-43327/1769600000",
+    "five_dimensional_retained_variance_fraction_upper": "1/10001",
+    "scalar_range_confidence_s16": "0.986636538989841938018798828125",
+    "seven_check_infimum": "0.05852766346593507087334247828074988568815729309556470050",
+    "norm_allowance_minimum_possible_check_count_for_95_percent": 8,
+    "new_stochastic_experiments": 0,
+    "new_oracle_queries": 0,
+    "new_Lean_builds": 0
+  },
+  "evidence": {
+    "primary_theorem_sources": 6,
+    "hashed_source_snapshots": 72,
+    "claim_source_rows": 49,
+    "saved_development_rows": 49152,
+    "matrices": 48,
+    "paths": 3072,
+    "maximum_new_checks": [
+      1,
+      2,
+      4,
+      4
+    ],
+    "historical_experiments_tested_U_sep": false
+  },
+  "preservation": {
+    "historical_figure_and_source_assets_byte_identical": 40,
+    "turn_start_protected_files": 244,
+    "handoff_digest_entries_checked": 345,
+    "handoff_note": "The373 declared lines include28 locale-warning lines;345 actual SHA256 entries all match.",
+    "changes_to_prior_editions_data_or_proof_sources": 0
+  },
+  "visual_review": {
+    "status": "PASS",
+    "pdf_sha256": "1764a3972880fcb52c6939563080b320f7ff6980e5200d5c32915a596d3b2a8b",
+    "pages_reviewed": 76,
+    "resolution_dpi": 150,
+    "every_page_directly_viewed": true,
+    "blocking_defects_remaining": [],
+    "resolved_defects": [
+      "Unnumbered notation-register numeric links",
+      "Algorithm inside T2",
+      "Allocation schematic inside T4",
+      "Awkward heading wrap",
+      "Near-empty conclusion continuation"
+    ]
+  },
+  "portable_preflight": {
+    "status": "PASS",
+    "extracted_preflight_archive": "/private/tmp/hutchpp_report_preflight_20261022_xyry5po2/preflight_source.zip",
+    "fresh_build_directory": "/private/tmp/hutchpp_report_preflight_20261022_xyry5po2/extracted/Adaptive_Hutchpp_20261022_Source",
+    "compile": "latexmk pdfLaTeX/BibTeX, root main.tex, no prior auxiliary files",
+    "new_dependencies_installed": false,
+    "page_count": 76,
+    "page_checks": [
+      {
+        "page": 1,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 2,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 3,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 4,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 5,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 6,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 7,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 8,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 9,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 10,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 11,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 12,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 13,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 14,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 15,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 16,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 17,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 18,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 19,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 20,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 21,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 22,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 23,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 24,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 25,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 26,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 27,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 28,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 29,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 30,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 31,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 32,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 33,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 34,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 35,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 36,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 37,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 38,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 39,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 40,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 41,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 42,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 43,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 44,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 45,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 46,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 47,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 48,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 49,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 50,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 51,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 52,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 53,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 54,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 55,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 56,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 57,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 58,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 59,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 60,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 61,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 62,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 63,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 64,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 65,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 66,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 67,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 68,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 69,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 70,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 71,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 72,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 73,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 74,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 75,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      },
+      {
+        "page": 76,
+        "render_equal_96dpi": true,
+        "text_equal": true,
+        "content_stream_equal": true
+      }
+    ],
+    "all_text_content_streams_and_96dpi_renders_identical": true,
+    "reviewed_pdf_sha256": "1764a3972880fcb52c6939563080b320f7ff6980e5200d5c32915a596d3b2a8b",
+    "rebuilt_pdf_sha256": "44440548477c634afe45bffdff4b739a51cda3635499748fe7ea52807f8d8862"
+  },
+  "new_stochastic_experiments": 0,
+  "new_bootstraps": 0,
+  "new_oracle_queries": 0,
+  "new_Lean_builds": 0,
+  "open": [
+    "New U_sep measurable random-history/procedure lift",
+    "Useful moderate-improvement detection",
+    "Repeated/adaptive/multiple checking and tuning",
+    "Floating-point/QR/executable oracle accounting",
+    "Randomized construction/retry law",
+    "Affordable saved-development-action certification"
+  ]
+}

@@ -1,0 +1,3372 @@
+{
+  "date": "2026-10-22",
+  "status": "PASS",
+  "old_v1_files": [
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/main.bbl",
+      "expected": "ae8de20e4ccd980227241aa84e5d2e852f03da9502bfee2acb23b43d54338bfb",
+      "actual": "ae8de20e4ccd980227241aa84e5d2e852f03da9502bfee2acb23b43d54338bfb",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/main.pdf",
+      "expected": "1764a3972880fcb52c6939563080b320f7ff6980e5200d5c32915a596d3b2a8b",
+      "actual": "1764a3972880fcb52c6939563080b320f7ff6980e5200d5c32915a596d3b2a8b",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/CHANGELOG.md",
+      "expected": "e3cfe48347cdd8383a6aa8f9066d42720d763350d11267de6c85ffa0b6e42d1f",
+      "actual": "e3cfe48347cdd8383a6aa8f9066d42720d763350d11267de6c85ffa0b6e42d1f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/references.bib",
+      "expected": "83bfb8d4282790cdd05f54d8b5ea7a3e0f58e1ec5913a28356aece8a969f992f",
+      "actual": "83bfb8d4282790cdd05f54d8b5ea7a3e0f58e1ec5913a28356aece8a969f992f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/STATEMENT_CROSSWALK.md",
+      "expected": "31925e9d99cd7dc9ae856ae0cf001cf476f483a6ea4e691b877af20277d78d1e",
+      "actual": "31925e9d99cd7dc9ae856ae0cf001cf476f483a6ea4e691b877af20277d78d1e",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/main.toc",
+      "expected": "593f70e02c0824cf1b0c9ad0319544f879161a13ab50a487f035de553f1cea4d",
+      "actual": "593f70e02c0824cf1b0c9ad0319544f879161a13ab50a487f035de553f1cea4d",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/main.tex",
+      "expected": "c6084c6db012765af7a8e56e72edcbeec4c100f3c4d0708a803c8176bb2951f8",
+      "actual": "c6084c6db012765af7a8e56e72edcbeec4c100f3c4d0708a803c8176bb2951f8",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/README.md",
+      "expected": "88ddc1c626aeb853214e91e59131e05944885abca6894bac5edf4896ae1ab1bd",
+      "actual": "88ddc1c626aeb853214e91e59131e05944885abca6894bac5edf4896ae1ab1bd",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/STATEMENT_LEAN_FIDELITY.md",
+      "expected": "d66a1609617c29f96adae318ed638a487fd64fe5a8abe21f41d0bff2e7bdc991",
+      "actual": "d66a1609617c29f96adae318ed638a487fd64fe5a8abe21f41d0bff2e7bdc991",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/CLAIM_TO_SOURCE.md",
+      "expected": "3110ed7b60a159c629d0da3bafb1e480d0f4af076460bc158a79e0df0e70d2e9",
+      "actual": "3110ed7b60a159c629d0da3bafb1e480d0f4af076460bc158a79e0df0e70d2e9",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/INTEGRATION_NOTES.md",
+      "expected": "aff1ae7606f799182feed09a9fddccb834b8ae9d216ec110384ce7b96057c16d",
+      "actual": "aff1ae7606f799182feed09a9fddccb834b8ae9d216ec110384ce7b96057c16d",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/PORTABLE_MANIFEST.json",
+      "expected": "a812acf7e570c0796e133acf008efdecb2ea17e68572e24fea9afcc6348bfc14",
+      "actual": "a812acf7e570c0796e133acf008efdecb2ea17e68572e24fea9afcc6348bfc14",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/VALIDATION_RECORD.md",
+      "expected": "6b5e83d4776de02253362983e5b74cd8e54d930a4410cac92343b55843a53681",
+      "actual": "6b5e83d4776de02253362983e5b74cd8e54d930a4410cac92343b55843a53681",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/main.fdb_latexmk",
+      "expected": "107934879ead09af8ccfa8fc9b0f433fa0149f13c75bfcef7b95d263febf2ab4",
+      "actual": "107934879ead09af8ccfa8fc9b0f433fa0149f13c75bfcef7b95d263febf2ab4",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/CLAIM_TO_SOURCE.csv",
+      "expected": "d6b0c6d71ba49c42144fe8cb09f67b272b2ea41b5b047ecd1997a14cb351acda",
+      "actual": "d6b0c6d71ba49c42144fe8cb09f67b272b2ea41b5b047ecd1997a14cb351acda",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/STATEMENT_LEAN_FIDELITY.csv",
+      "expected": "120d1e5db8a4ddb7cc824e75a9b03f6167a6a07e1a29a3c472a02430f0f2d507",
+      "actual": "120d1e5db8a4ddb7cc824e75a9b03f6167a6a07e1a29a3c472a02430f0f2d507",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/main.aux",
+      "expected": "45e3091a614d3d49e47e934f66126be7c56ae8e335f2db3312b9763233279a72",
+      "actual": "45e3091a614d3d49e47e934f66126be7c56ae8e335f2db3312b9763233279a72",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/main.log",
+      "expected": "24695c05fc0168b938ef123819d786852225ead6e15899996b5a5565f1848847",
+      "actual": "24695c05fc0168b938ef123819d786852225ead6e15899996b5a5565f1848847",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/SOURCE_MAP.md",
+      "expected": "971c7fbc848d5b2edb166b22db2151c0d1c10c8d214a288235c6a5ef20470f01",
+      "actual": "971c7fbc848d5b2edb166b22db2151c0d1c10c8d214a288235c6a5ef20470f01",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/main.fls",
+      "expected": "6b768b7477e641773f5961727c2b2d95093c55f93ce485c517c17e33f1bbcc84",
+      "actual": "6b768b7477e641773f5961727c2b2d95093c55f93ce485c517c17e33f1bbcc84",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/main.blg",
+      "expected": "3996d0ed45fcf11b279fb0087827d5e8699f95e4118f505bcbdc2aaa143625a5",
+      "actual": "3996d0ed45fcf11b279fb0087827d5e8699f95e4118f505bcbdc2aaa143625a5",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/mathematical_chain.tex",
+      "expected": "f037e96287d408a4d7fc29dfcf10efe1a270a64b11a60d5eb32e1da7c02b67cb",
+      "actual": "f037e96287d408a4d7fc29dfcf10efe1a270a64b11a60d5eb32e1da7c02b67cb",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/checking_development.tex",
+      "expected": "c4fb2ad341d0f62126c5737943bc65b6467b85f60e4e3462394978b74258e616",
+      "actual": "c4fb2ad341d0f62126c5737943bc65b6467b85f60e4e3462394978b74258e616",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/discussion.tex",
+      "expected": "5a1d4cc2edd9df7475e2ef9304d50fddc039dcebabf68ca2bbe630303de4e6b1",
+      "actual": "5a1d4cc2edd9df7475e2ef9304d50fddc039dcebabf68ca2bbe630303de4e6b1",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/confidence.tex",
+      "expected": "f640b5a52718db05ee7b4fe02d85f570afb2fe98fc2a3af1be68bfcc285fa88b",
+      "actual": "f640b5a52718db05ee7b4fe02d85f570afb2fe98fc2a3af1be68bfcc285fa88b",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/notation_register.tex",
+      "expected": "756adc3a4c4d4c3361a05f38583418470070480fea732b1826e97861c79dfad8",
+      "actual": "756adc3a4c4d4c3361a05f38583418470070480fea732b1826e97861c79dfad8",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/technical.tex",
+      "expected": "0a9c4e1f12054c4c7e43d0b1acf9bf946d5db2548984307709598d7100ecc60a",
+      "actual": "0a9c4e1f12054c4c7e43d0b1acf9bf946d5db2548984307709598d7100ecc60a",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/evidence_source_map.tex",
+      "expected": "9307588c5bad96f0ce3e596b0f97ee3c8284f937b8fcb0e13d12035fc50c4bc7",
+      "actual": "9307588c5bad96f0ce3e596b0f97ee3c8284f937b8fcb0e13d12035fc50c4bc7",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/related_work.tex",
+      "expected": "245027114a3f157169ed658fe8f4971818035dcb07520b3741b0f061d94f4fe1",
+      "actual": "245027114a3f157169ed658fe8f4971818035dcb07520b3741b0f061d94f4fe1",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/introduction.tex",
+      "expected": "f16f62f9e9cce0b5d19f4fe62b997ee2031c5ec7d47c13fc608a2f21b46a51d3",
+      "actual": "f16f62f9e9cce0b5d19f4fe62b997ee2031c5ec7d47c13fc608a2f21b46a51d3",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/provenance.tex",
+      "expected": "cd07429ef3336c9d02475167cd236c746ab1b495df334621bc2f165660cc650a",
+      "actual": "cd07429ef3336c9d02475167cd236c746ab1b495df334621bc2f165660cc650a",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/capture.tex",
+      "expected": "7eb12ec9b808556564dfcfbbcea56bb9dd4ef83f5594b1b67c068fcfa6ddd051",
+      "actual": "7eb12ec9b808556564dfcfbbcea56bb9dd4ef83f5594b1b67c068fcfa6ddd051",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/negative_u.tex",
+      "expected": "4f35925faf16573f5b8326d9d25dba05517c79be881715121d9f18dcd306d411",
+      "actual": "4f35925faf16573f5b8326d9d25dba05517c79be881715121d9f18dcd306d411",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/formal_status.tex",
+      "expected": "ef85040ba4b2256fcae684f4c5692f8895f36eaffb6c2a95b2aa65d699495e45",
+      "actual": "ef85040ba4b2256fcae684f4c5692f8895f36eaffb6c2a95b2aa65d699495e45",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/certification.tex",
+      "expected": "5a9e3118c4d0e7cd99c6a229182538224a04ce596b92f6d5a0699a8508cca468",
+      "actual": "5a9e3118c4d0e7cd99c6a229182538224a04ce596b92f6d5a0699a8508cca468",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/offline_allocation.tex",
+      "expected": "5ce6c92b653be5a0f3251716da05b90117f58088d578455075d2368ecee74a37",
+      "actual": "5ce6c92b653be5a0f3251716da05b90117f58088d578455075d2368ecee74a37",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/experiments.tex",
+      "expected": "49c5129616b10aa4f1019e91f2c023b30ddff593a88e6d2e87f592a3eebf384f",
+      "actual": "49c5129616b10aa4f1019e91f2c023b30ddff593a88e6d2e87f592a3eebf384f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/readers_guide.tex",
+      "expected": "24e71f2c7b6ba39d8717104e1b6c9930cb4cf2d0519eca5c58eb0b939115e0a1",
+      "actual": "24e71f2c7b6ba39d8717104e1b6c9930cb4cf2d0519eca5c58eb0b939115e0a1",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/delta_bounds.tex",
+      "expected": "ce8b730bc3ec60d77c3b84466b3ef867465a7c354876551d2d2dfb75435e9d81",
+      "actual": "ce8b730bc3ec60d77c3b84466b3ef867465a7c354876551d2d2dfb75435e9d81",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/allocation.tex",
+      "expected": "995582c37397913c728d427c5d05fbe919cadf81ec4227443fe41ee797233108",
+      "actual": "995582c37397913c728d427c5d05fbe919cadf81ec4227443fe41ee797233108",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/preliminaries.tex",
+      "expected": "021b251ce3cfa5e0c3e99222ec4c2898bed40a9445401f6a7643e2dbca5ecda6",
+      "actual": "021b251ce3cfa5e0c3e99222ec4c2898bed40a9445401f6a7643e2dbca5ecda6",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_claim_register_20261022.json",
+      "expected": "43393206e5c13dc292fbb4ce6f69a7a4eee699e284342cb8915a46f966fc10c7",
+      "actual": "43393206e5c13dc292fbb4ce6f69a7a4eee699e284342cb8915a46f966fc10c7",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/Negative_U_Detailed_Result_Archive_20261022.zip",
+      "expected": "fcc39594b4dab8aa3323154ab5831ed4f0f3d661369eee710bbc58d72582dba6",
+      "actual": "fcc39594b4dab8aa3323154ab5831ed4f0f3d661369eee710bbc58d72582dba6",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/CORRECTION_20261015.md",
+      "expected": "17c95b98f32e45db49b557cc6ebb339a794cc7e7659039264e80798c088ab716",
+      "actual": "17c95b98f32e45db49b557cc6ebb339a794cc7e7659039264e80798c088ab716",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/urop_research_report_20260916.md",
+      "expected": "266e3394c35e738c797f87e8872375555fa0cff50b3852f2e97593f9003673f1",
+      "actual": "266e3394c35e738c797f87e8872375555fa0cff50b3852f2e97593f9003673f1",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/proof_notation.md",
+      "expected": "feb396d1c0cedd5bb59b925103e59829eb5b986c44dc18e33d29877fafc77d32",
+      "actual": "feb396d1c0cedd5bb59b925103e59829eb5b986c44dc18e33d29877fafc77d32",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/direct_rademacher_risk_certification_phase1b_budget.md",
+      "expected": "a7ec12932cba1144c540b64df29be756ddef24623cc4eaae07486ccabf563dad",
+      "actual": "a7ec12932cba1144c540b64df29be756ddef24623cc4eaae07486ccabf563dad",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/journal_revision_audit_20260920.md",
+      "expected": "4f2bd08681dec424a60a5ee0e8f1c37c4bdce7b4f013f8f866043d20ac80f711",
+      "actual": "4f2bd08681dec424a60a5ee0e8f1c37c4bdce7b4f013f8f866043d20ac80f711",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/figure_reference_review_20260919.md",
+      "expected": "4abc125a3a5d2233cbfcfb21434ceb32efbf5027a309fc9de149befc788a91e3",
+      "actual": "4abc125a3a5d2233cbfcfb21434ceb32efbf5027a309fc9de149befc788a91e3",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/recovery_audit_20260914.md",
+      "expected": "13fb7c935b3dc728033200095ead7bd01748610cf6bf1e5c25264e23c87f02bd",
+      "actual": "13fb7c935b3dc728033200095ead7bd01748610cf6bf1e5c25264e23c87f02bd",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/theorem_report_audit_20260917.md",
+      "expected": "ea5a327698e99856b1f6db524db11937d4e5640b88995510308e96f5e7c185b7",
+      "actual": "ea5a327698e99856b1f6db524db11937d4e5640b88995510308e96f5e7c185b7",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/paired_rademacher_risk_difference_phase2a.md",
+      "expected": "af99d35efb650120cdad085c3e2491d5c98319c9f39ab1126f5d43407f8f7539",
+      "actual": "af99d35efb650120cdad085c3e2491d5c98319c9f39ab1126f5d43407f8f7539",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/gating_diagnostics_predictability_map.md",
+      "expected": "949fa9daa05a01653de3f752fd30667a22167746b181ce0ef46e03e54860a420",
+      "actual": "949fa9daa05a01653de3f752fd30667a22167746b181ce0ef46e03e54860a420",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/CORRECTION_20261014.md",
+      "expected": "3882daaa86ff29299f321fd05236c80345ba2262881761759b48bac28d58b1f2",
+      "actual": "3882daaa86ff29299f321fd05236c80345ba2262881761759b48bac28d58b1f2",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/urop_claims_register_20260916.md",
+      "expected": "9052cd5a5951dcfb1cd3c3898a0531e2eacd1947a119bc2135ca027b2c7fa742",
+      "actual": "9052cd5a5951dcfb1cd3c3898a0531e2eacd1947a119bc2135ca027b2c7fa742",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/rademacher_linear_projection_no_go_phase1d.md",
+      "expected": "0931e956578a154bac127ffdcde05986cf9125d5091ee2c31902789b3737c784",
+      "actual": "0931e956578a154bac127ffdcde05986cf9125d5091ee2c31902789b3737c784",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/report_v5_original.pdf",
+      "expected": "8ecddff8ab64654a4c38ada02100ca6e7dfa8a0aa2ebe996857d08a57d878d0f",
+      "actual": "8ecddff8ab64654a4c38ada02100ca6e7dfa8a0aa2ebe996857d08a57d878d0f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/coordinate_gate_failure_audit_20260916.md",
+      "expected": "a118453bca8733c81b9f994e73c8ed94511289cf41a54c5a36e01b71e16ef085",
+      "actual": "a118453bca8733c81b9f994e73c8ed94511289cf41a54c5a36e01b71e16ef085",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/proof_structural_paired_difference_confidence.md",
+      "expected": "977ba5f73c32ef6f317f25f94c57c8dfd08671262a5893744a9e959ed90f1c2b",
+      "actual": "977ba5f73c32ef6f317f25f94c57c8dfd08671262a5893744a9e959ed90f1c2b",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/proof_sequential_unbiasedness.md",
+      "expected": "d255cae469783952760046b090ab32ef8f817ad7d3bf7113346211f973f23c1e",
+      "actual": "d255cae469783952760046b090ab32ef8f817ad7d3bf7113346211f973f23c1e",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_SOURCE_MAP.md",
+      "expected": "a1898da4c23943b0d950c5044a8e8d951c878880db8af99efa2d4d8986358cca",
+      "actual": "a1898da4c23943b0d950c5044a8e8d951c878880db8af99efa2d4d8986358cca",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/prompts_and_contract.md",
+      "expected": "9773b3c9ab718ee74a3bcf2ad2474ded378e8ec1e2eba98f51654b6c895918e5",
+      "actual": "9773b3c9ab718ee74a3bcf2ad2474ded378e8ec1e2eba98f51654b6c895918e5",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/proof_rank_aware_risk.md",
+      "expected": "927c9550fc9db6df830b364f48bddece408036234d8d51a995891f295065605e",
+      "actual": "927c9550fc9db6df830b364f48bddece408036234d8d51a995891f295065605e",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/urop_research_progress_report_aug2026.md",
+      "expected": "dfae0be953e12eaeab349a3c17b486c56dd54d34131046bcaf0c24c239ef71b6",
+      "actual": "dfae0be953e12eaeab349a3c17b486c56dd54d34131046bcaf0c24c239ef71b6",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/q_rank_vs_realized_risk_mechanism.md",
+      "expected": "19a068fdeacef0138bbbd8f9296969c9183e417f2fdb00d7b9eee053d12899bd",
+      "actual": "19a068fdeacef0138bbbd8f9296969c9183e417f2fdb00d7b9eee053d12899bd",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/ORIGINAL_SOURCE_MAP.md",
+      "expected": "0942e14998f8675865d1978da290c2765cb8a22743c9d32f41b0a79c9e646c33",
+      "actual": "0942e14998f8675865d1978da290c2765cb8a22743c9d32f41b0a79c9e646c33",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/pytorch_hessian_benchmark.md",
+      "expected": "7b2152c9c34b14f432ba7aaea87c9c895c302410580bbb7f8632d92ef68dfef8",
+      "actual": "7b2152c9c34b14f432ba7aaea87c9c895c302410580bbb7f8632d92ef68dfef8",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/structural_paired_difference_confidence_phase2c.md",
+      "expected": "6da7b8670a4dc27c3aced134f0dfa5e63a8e64ab61e066803d6f2f47b90fe2cb",
+      "actual": "6da7b8670a4dc27c3aced134f0dfa5e63a8e64ab61e066803d6f2f47b90fe2cb",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/paired_rademacher_difference_confidence_phase2b.md",
+      "expected": "d11d4bdecb3062d7f2950b229bb59031247d306a54af0f7715526f8c97279546",
+      "actual": "d11d4bdecb3062d7f2950b229bb59031247d306a54af0f7715526f8c97279546",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/old_main_20261015.tex",
+      "expected": "a4dee5f79b87a24b7c68d602f85a51f45216ecb715e0e3650bd250223592b0df",
+      "actual": "a4dee5f79b87a24b7c68d602f85a51f45216ecb715e0e3650bd250223592b0df",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/rademacher_sample_variance_confidence_phase1c.md",
+      "expected": "47ef158b7d99fab0fb18332aa3201c05ae521d6af394e068355d0f6a23a8c65d",
+      "actual": "47ef158b7d99fab0fb18332aa3201c05ae521d6af394e068355d0f6a23a8c65d",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/direct_rademacher_risk_certification_phase1a.md",
+      "expected": "2c915e03ffcb2eb295798fab549aa50142b80e5de2aac8a766d7c9f58b3a069f",
+      "actual": "2c915e03ffcb2eb295798fab549aa50142b80e5de2aac8a766d7c9f58b3a069f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_README.md",
+      "expected": "4c267dd7f014f0eda925655506b2db9f9b5321238917d49d0595f9bb507b380a",
+      "actual": "4c267dd7f014f0eda925655506b2db9f9b5321238917d49d0595f9bb507b380a",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/proof_rademacher_sample_variance_confidence.md",
+      "expected": "32bec55a895c64a703dd84501806523e1dbe9f6b9c1c7e3e9635d5cb285b819b",
+      "actual": "32bec55a895c64a703dd84501806523e1dbe9f6b9c1c7e3e9635d5cb285b819b",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_main.aux",
+      "expected": "c624b7f36724429084abf426456b7b917da027f632a42456be9742ddb2bbb97c",
+      "actual": "c624b7f36724429084abf426456b7b917da027f632a42456be9742ddb2bbb97c",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/INTEGRATED_SOURCE_MANIFEST.json",
+      "expected": "facbc83aa9c4c309e7063272a98949c0ab17f45aeabc563b552f672218f4841e",
+      "actual": "facbc83aa9c4c309e7063272a98949c0ab17f45aeabc563b552f672218f4841e",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/proof_budget_aware_certification.md",
+      "expected": "7a21de2cbc226614bb4c39622c298860415383fb06e405194bdcae75a2e2ce02",
+      "actual": "7a21de2cbc226614bb4c39622c298860415383fb06e405194bdcae75a2e2ce02",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/source_report.md",
+      "expected": "89172e2c94efc0e64d8f9764bfc5972f8d20f17c1717ddac6c944f4c56d10773",
+      "actual": "89172e2c94efc0e64d8f9764bfc5972f8d20f17c1717ddac6c944f4c56d10773",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_INTEGRATION_NOTES.md",
+      "expected": "fef524df1d12f28d359ff950203e4dfd18a1bf9f50516b010b0635975957d1ff",
+      "actual": "fef524df1d12f28d359ff950203e4dfd18a1bf9f50516b010b0635975957d1ff",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/ORIGINAL_README.md",
+      "expected": "cee9be9ce84c6dcf8b7c08c030aa710b6c9e429c38746940cc49e99a8a697fd2",
+      "actual": "cee9be9ce84c6dcf8b7c08c030aa710b6c9e429c38746940cc49e99a8a697fd2",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/confidence_routes_before_20261015.txt",
+      "expected": "580f129f3fb5a13eadc4e5bbe97f7bd0aa025bb07fc2fc6177fcb362b5971ba5",
+      "actual": "580f129f3fb5a13eadc4e5bbe97f7bd0aa025bb07fc2fc6177fcb362b5971ba5",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/urop_gpt_polished_figures_20260916.md",
+      "expected": "0087fa061e837052fd908fa8faad1803c0a3864d04e0c58c336ab69db78790a4",
+      "actual": "0087fa061e837052fd908fa8faad1803c0a3864d04e0c58c336ab69db78790a4",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/urop_figure_guide_20260916.md",
+      "expected": "83b9f4caa6b47cd44c3645c414743a7d8f3483a7b9655907fcaf4a04f73ba568",
+      "actual": "83b9f4caa6b47cd44c3645c414743a7d8f3483a7b9655907fcaf4a04f73ba568",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/proof_near_oracle_regret.md",
+      "expected": "10e81564d755a36c57df1b176f61bf285ea5b65e4c65a604550aba888d8f994a",
+      "actual": "10e81564d755a36c57df1b176f61bf285ea5b65e4c65a604550aba888d8f994a",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/build_journal_data_figures.py",
+      "expected": "58bcceb2203c9ef2d45f0eeb7879c12fc07c7e79521615f942c6aacde5022d21",
+      "actual": "58bcceb2203c9ef2d45f0eeb7879c12fc07c7e79521615f942c6aacde5022d21",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/figure1_ritz_source.csv",
+      "expected": "629698b4228b33ce4e8f4b0ba13c482b42b0fa05bc65cdbe7252775a21b86cef",
+      "actual": "629698b4228b33ce4e8f4b0ba13c482b42b0fa05bc65cdbe7252775a21b86cef",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/build_journal_schematics.py",
+      "expected": "1dc35f8ab9e695975e6a90722b057dfafba7cabd827011d5ce2ec497b99aa3c2",
+      "actual": "1dc35f8ab9e695975e6a90722b057dfafba7cabd827011d5ce2ec497b99aa3c2",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/PHASE4_CAPTIONS.md",
+      "expected": "f554860815bcb273e2fae2ca3ede34e1dbe0ef7c790195868aa11c24886d723c",
+      "actual": "f554860815bcb273e2fae2ca3ede34e1dbe0ef7c790195868aa11c24886d723c",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/figure3_path_source.csv",
+      "expected": "6f998fbd54f8781076daa75e25fc403aa79969ab5bac9366b480d09da38c94c4",
+      "actual": "6f998fbd54f8781076daa75e25fc403aa79969ab5bac9366b480d09da38c94c4",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/figure3_bootstrap_source.csv",
+      "expected": "4a7864b4e60d7ece61d58ecefbeef645559c88e46086d939ba27afa62982673b",
+      "actual": "4a7864b4e60d7ece61d58ecefbeef645559c88e46086d939ba27afa62982673b",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/figure2_catastrophic_source.csv",
+      "expected": "b8b1ce98c3063c0b959be4412050dec7035b364a4a3abb2e578003065cd5582e",
+      "actual": "b8b1ce98c3063c0b959be4412050dec7035b364a4a3abb2e578003065cd5582e",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/build_validated_urop_figures.py",
+      "expected": "2a053c8580e421be1a2d29ea771aa2e8e1c81f339fce345912a436cb0cac8370",
+      "actual": "2a053c8580e421be1a2d29ea771aa2e8e1c81f339fce345912a436cb0cac8370",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/floor_budget_map_v3_source.csv",
+      "expected": "1bf5e94406d4c6245ce5e2ef1c57271727b4cb34489e39c20328050722c3f47e",
+      "actual": "1bf5e94406d4c6245ce5e2ef1c57271727b4cb34489e39c20328050722c3f47e",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/figure1_signal_source.csv",
+      "expected": "a221e5937d2e7b6a7ade578b60191b90ea583c7cc0483ee7f0e3b0be303e3e5b",
+      "actual": "a221e5937d2e7b6a7ade578b60191b90ea583c7cc0483ee7f0e3b0be303e3e5b",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/figure1_path_source.csv",
+      "expected": "687229b846b7dd569c9b0c9e5ffb6d589cfd85f70244dd14f5eca2f71df9bc74",
+      "actual": "687229b846b7dd569c9b0c9e5ffb6d589cfd85f70244dd14f5eca2f71df9bc74",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/figure2_bootstrap_source.csv",
+      "expected": "f30f19bc0f9849c47153e00772319a2446a1fff25a19b921408cf3a90e6e7e68",
+      "actual": "f30f19bc0f9849c47153e00772319a2446a1fff25a19b921408cf3a90e6e7e68",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/figure2_eligibility_source.csv",
+      "expected": "9986f748537960b236266635e30ae24d4b39d8cd8174dfc01084d96e8a8d34c6",
+      "actual": "9986f748537960b236266635e30ae24d4b39d8cd8174dfc01084d96e8a8d34c6",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/figure2_empirical_signal.png",
+      "expected": "474df70c6f4a60e58e48a831344f8ae628313c27c350afacc7d72e6df8fa3337",
+      "actual": "474df70c6f4a60e58e48a831344f8ae628313c27c350afacc7d72e6df8fa3337",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/models.png",
+      "expected": "36e0aad0f8aa35da8a180ebb08d8e893d0b725e1c91575ab7e2c598f2dfbcc47",
+      "actual": "36e0aad0f8aa35da8a180ebb08d8e893d0b725e1c91575ab7e2c598f2dfbcc47",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/figure2_actual_and_fixed_basis.pdf",
+      "expected": "938a1e974561747bf287c2035518329910bf354ed1c20a0d6b03c7bde034073d",
+      "actual": "938a1e974561747bf287c2035518329910bf354ed1c20a0d6b03c7bde034073d",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/figure1_energy_decomposition.pdf",
+      "expected": "9550f6031c6e8a0f32c592923dfd311414e1400c1b7208c539be4e57d847c5c6",
+      "actual": "9550f6031c6e8a0f32c592923dfd311414e1400c1b7208c539be4e57d847c5c6",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/floor_budget_map_v3.pdf",
+      "expected": "7e85f15eced50ee2bb6e20a8a0984d74f21937c50f95fb86a5613eb2f8aab780",
+      "actual": "7e85f15eced50ee2bb6e20a8a0984d74f21937c50f95fb86a5613eb2f8aab780",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/models.svg",
+      "expected": "58bb801966f2435314a9ace736e8b81acdad60bf263b9da71ee723db8608cb38",
+      "actual": "58bb801966f2435314a9ace736e8b81acdad60bf263b9da71ee723db8608cb38",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/figure5_query_budget_tradeoff.pdf",
+      "expected": "ff475f11da1ec230085d55f693ac9ac40654f5ca49b04b3c6aa7c35f276b3648",
+      "actual": "ff475f11da1ec230085d55f693ac9ac40654f5ca49b04b3c6aa7c35f276b3648",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/figure2_empirical_signal.svg",
+      "expected": "c29e370b8dc5a86d2094d1a36c50d9129c3c3df814e4ad091a3edcac7bac7a4e",
+      "actual": "c29e370b8dc5a86d2094d1a36c50d9129c3c3df814e4ad091a3edcac7bac7a4e",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/figure1_capture_failure.png",
+      "expected": "b5d602133c6f2a6ce4cf8d12d9dac22654ec9e5ba3443fc208bfc6832e09b299",
+      "actual": "b5d602133c6f2a6ce4cf8d12d9dac22654ec9e5ba3443fc208bfc6832e09b299",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/figure3_certification_cost.png",
+      "expected": "0b182621b2077f956c705ff32a88c42ffecc0061867b6d6beea9e6abedd091fa",
+      "actual": "0b182621b2077f956c705ff32a88c42ffecc0061867b6d6beea9e6abedd091fa",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/figure4_frozen_validation.pdf",
+      "expected": "7e4e128d320c01ec74434794eacc805e61ce55c1da5f07b92fd6010c5d273764",
+      "actual": "7e4e128d320c01ec74434794eacc805e61ce55c1da5f07b92fd6010c5d273764",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/workflow.svg",
+      "expected": "c34672980e7c3a8873fa1618a7143d2febaf9f6c298788d428eacb908d5262d9",
+      "actual": "c34672980e7c3a8873fa1618a7143d2febaf9f6c298788d428eacb908d5262d9",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/workflow.png",
+      "expected": "d86cf921c080bb9bd16384f56bac570110651f2186643ec09fe2229c751e44c1",
+      "actual": "d86cf921c080bb9bd16384f56bac570110651f2186643ec09fe2229c751e44c1",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/figure3_certification_cost.svg",
+      "expected": "6cc164155e89c71de2fc0105de1094f925b72778cc4d577abdad2ca4aba6876b",
+      "actual": "6cc164155e89c71de2fc0105de1094f925b72778cc4d577abdad2ca4aba6876b",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figures/figure3_spectral_indicators.pdf",
+      "expected": "9de6389df5287177839363e0dfc91a7f150f023988e7d4e59e540406e50aa4ce",
+      "actual": "9de6389df5287177839363e0dfc91a7f150f023988e7d4e59e540406e50aa4ce",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/verify_exact_values.py",
+      "expected": "3cf99f154bbc8de713d73be422aca3a39d9844956344765894f1a7aeedd3a534",
+      "actual": "3cf99f154bbc8de713d73be422aca3a39d9844956344765894f1a7aeedd3a534",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/evidence_literature_audit.json",
+      "expected": "a7ce87c20145b7a13d1fca2832777915b653e0f1ac1c74b85a376225296fdf94",
+      "actual": "a7ce87c20145b7a13d1fca2832777915b653e0f1ac1c74b85a376225296fdf94",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/EXACT_17_COUNT_CASES.csv",
+      "expected": "7dc4d97322c793d4a02064310c285a90084f3b1e9f94dc013a448b3d1e4ef7b9",
+      "actual": "7dc4d97322c793d4a02064310c285a90084f3b1e9f94dc013a448b3d1e4ef7b9",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/verify_source_preservation.py",
+      "expected": "97c34d1d766d364d2b1f6e37ecc4860e241c8d75da2c9a795b57d57a8b6b5945",
+      "actual": "97c34d1d766d364d2b1f6e37ecc4860e241c8d75da2c9a795b57d57a8b6b5945",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/compilation.log",
+      "expected": "643e45361df9fb3efc3cb54e23cc8f84efe345558429058fab686d5f73b4a6a0",
+      "actual": "643e45361df9fb3efc3cb54e23cc8f84efe345558429058fab686d5f73b4a6a0",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/delta_fidelity.json",
+      "expected": "b38486ac3e13d55e99974cedca1aa5017095e79e0ee6b0d92d07ffc831d6d963",
+      "actual": "b38486ac3e13d55e99974cedca1aa5017095e79e0ee6b0d92d07ffc831d6d963",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/PORTABLE_PREFLIGHT.json",
+      "expected": "b2165aecc04e0d427b4b989a631c84f5d72bca15b9608340bb03cd6b147cf235",
+      "actual": "b2165aecc04e0d427b4b989a631c84f5d72bca15b9608340bb03cd6b147cf235",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/ALL_PAGE_VISUAL_REVIEW.json",
+      "expected": "4cafaa8fd4732353b5f7de7a2631d4ce35233308e968a8da4fc9bf5727090d18",
+      "actual": "4cafaa8fd4732353b5f7de7a2631d4ce35233308e968a8da4fc9bf5727090d18",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/INDEPENDENT_CONTENT_REVIEWS.md",
+      "expected": "2bb308dcc5045c9a835e94b6dcc9215eaa373b2f88c5da7de32d6ee7e1e2a7b5",
+      "actual": "2bb308dcc5045c9a835e94b6dcc9215eaa373b2f88c5da7de32d6ee7e1e2a7b5",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/visual_review_FINAL_042_058.json",
+      "expected": "19932ad6acdca89ef6127f8e00bb4c5b6ec349a46725fb4e954ec7eec917aa35",
+      "actual": "19932ad6acdca89ef6127f8e00bb4c5b6ec349a46725fb4e954ec7eec917aa35",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/visual_review_pages_058_076.json",
+      "expected": "b1bdb48c67c99bbb3f69a31eabb62c3128112e77563c384eb4c797d9ceed58d6",
+      "actual": "b1bdb48c67c99bbb3f69a31eabb62c3128112e77563c384eb4c797d9ceed58d6",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/negative_u_fidelity.json",
+      "expected": "6219b63cc98dfcf13269e1391e833a3e5ecdb6026ea375a10e29652678b00432",
+      "actual": "6219b63cc98dfcf13269e1391e833a3e5ecdb6026ea375a10e29652678b00432",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/visual_review_FINAL_027_041.json",
+      "expected": "7bbc1e68560f482b2caf144225492bd066811f4204d01997fc8c0b58db77e52e",
+      "actual": "7bbc1e68560f482b2caf144225492bd066811f4204d01997fc8c0b58db77e52e",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/STATIC_REFERENCE_CHECK.json",
+      "expected": "c614c9efba3d8ec53e709edd7a4b9ce7fbc687f92c532dc32a08dc69394b7873",
+      "actual": "c614c9efba3d8ec53e709edd7a4b9ce7fbc687f92c532dc32a08dc69394b7873",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/beamer_v37_consistency_check.json",
+      "expected": "f2061eb7fc01456d838148ce3ccffb6b32ad7c3b4ad86771a4f1c86be2326923",
+      "actual": "f2061eb7fc01456d838148ce3ccffb6b32ad7c3b4ad86771a4f1c86be2326923",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/visual_review_pages_041_057.json",
+      "expected": "4f52da7d31546a6f43c2363b108ba4e0717edc63fe6a1afec833dcbf49da2796",
+      "actual": "4f52da7d31546a6f43c2363b108ba4e0717edc63fe6a1afec833dcbf49da2796",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/VALIDATION.json",
+      "expected": "2046498667dcd243871d265f3767f9d2876ab53569f75f208ac41007324adc78",
+      "actual": "2046498667dcd243871d265f3767f9d2876ab53569f75f208ac41007324adc78",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/render_pages.py",
+      "expected": "c4cc13578640cf7e6b8510a587d19d79c90f7a7251f50b9631ab540bcdcdf5bb",
+      "actual": "c4cc13578640cf7e6b8510a587d19d79c90f7a7251f50b9631ab540bcdcdf5bb",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/visual_review_pages_001_025.json",
+      "expected": "ed1c95c73df7901ebf9240982319d4cfeb597305345c324a66dd94ee4c3fe6a8",
+      "actual": "ed1c95c73df7901ebf9240982319d4cfeb597305345c324a66dd94ee4c3fe6a8",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/visual_review_FINAL_001_026.json",
+      "expected": "eae680c8d3ae3e2fc467b8cd6bba11d50f2ec3b45cf4cbaa14b0fa0ad11114db",
+      "actual": "eae680c8d3ae3e2fc467b8cd6bba11d50f2ec3b45cf4cbaa14b0fa0ad11114db",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/STATEMENT_ASSET_PRESERVATION.json",
+      "expected": "afcbee3d51dc1d461b3465697f24cb93b38d64c5c32ca402b0c05ecf1de9c1a5",
+      "actual": "afcbee3d51dc1d461b3465697f24cb93b38d64c5c32ca402b0c05ecf1de9c1a5",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/beamer_v36_consistency_check.json",
+      "expected": "836b2a9862be07a36d32bffa5b8e8796e68239c9a86a7563546577b742e6cdd6",
+      "actual": "836b2a9862be07a36d32bffa5b8e8796e68239c9a86a7563546577b742e6cdd6",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/EXACT_VALUES.json",
+      "expected": "13c98d5ea28c1186e9981efd4c1ea1e804e95080c471c69914d239a5d3adc636",
+      "actual": "13c98d5ea28c1186e9981efd4c1ea1e804e95080c471c69914d239a5d3adc636",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/build_evidence_literature_audit.py",
+      "expected": "7f8d32d458171bc5181c59f10bd074f23f98227f9661c80aaff70e1f7efc98fd",
+      "actual": "7f8d32d458171bc5181c59f10bd074f23f98227f9661c80aaff70e1f7efc98fd",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/HISTORICAL_ASSET_HASHES.json",
+      "expected": "1259e9c370c4625bda6d0b3a18fce8f63c0f9d5ca1ef4c3bd668286fe5c7ed67",
+      "actual": "1259e9c370c4625bda6d0b3a18fce8f63c0f9d5ca1ef4c3bd668286fe5c7ed67",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/validation/visual_review_FINAL_059_076.json",
+      "expected": "d7f9065b6a97c0b41f5a849e2024956bb5c2316ed4048140d16c0ef744a81dc7",
+      "actual": "d7f9065b6a97c0b41f5a849e2024956bb5c2316ed4048140d16c0ef744a81dc7",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_24pct_baseline_20261020_v1/FROZEN_CONFIG.json",
+      "expected": "b5c4613a123fab31a9e91af683b8b711b111ab4b7f112099b925f92c0ff857ae",
+      "actual": "b5c4613a123fab31a9e91af683b8b711b111ab4b7f112099b925f92c0ff857ae",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_24pct_baseline_20261020_v1/RESULTS.md",
+      "expected": "c1d785e748ecbdc78c82e0d5ef437670342abd5b4234f8b985ab87e0320b65b9",
+      "actual": "c1d785e748ecbdc78c82e0d5ef437670342abd5b4234f8b985ab87e0320b65b9",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_24pct_baseline_20261020_v1/VALIDATION.json",
+      "expected": "52e5180c08ae9135200d32a75761db3d4bfd41ffe4b8cdf1cf5bd41c350180de",
+      "actual": "52e5180c08ae9135200d32a75761db3d4bfd41ffe4b8cdf1cf5bd41c350180de",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/allocation_v1/policy_heldout_summary.csv",
+      "expected": "ed5f73f4d5ff86cd68719ca7366b88185a4c0fe3636aa36c494e8a529b6a02ee",
+      "actual": "ed5f73f4d5ff86cd68719ca7366b88185a4c0fe3636aa36c494e8a529b6a02ee",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/allocation_v1/RESULTS_REPORT.md",
+      "expected": "879c1848c3c2f0aa22a435d0573e26b2612312ae8b91b0b9c02d09e2573d3bba",
+      "actual": "879c1848c3c2f0aa22a435d0573e26b2612312ae8b91b0b9c02d09e2573d3bba",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/allocation_v1/common_ratio_tuning.csv",
+      "expected": "a13c57ac4dc598fe3f571316411ee964fc8c03e2b02139bd91a3739fb1fb6852",
+      "actual": "a13c57ac4dc598fe3f571316411ee964fc8c03e2b02139bd91a3739fb1fb6852",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/protected_hashes_before.json",
+      "expected": "45a521e3f9f4a6f3c7810efbe6e329e2e21b180caf802ddbdf1faea5f94d7ebc",
+      "actual": "45a521e3f9f4a6f3c7810efbe6e329e2e21b180caf802ddbdf1faea5f94d7ebc",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/legacy-axioms.log",
+      "expected": "afc7d5066605281242d2127bdb897ac3e163c0c774206290ab65723e2fb7abcc",
+      "actual": "afc7d5066605281242d2127bdb897ac3e163c0c774206290ab65723e2fb7abcc",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/BUILD_ARTIFACTS.json",
+      "expected": "705cf48ea8cd819eedab15a0973848bf6c851fb0b76841786680b892ba22e994",
+      "actual": "705cf48ea8cd819eedab15a0973848bf6c851fb0b76841786680b892ba22e994",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/validate.py",
+      "expected": "5e6b4870793765b9e82c42f0eeeb38248a261a76bde24d4d0729b9a1fd91d0ae",
+      "actual": "5e6b4870793765b9e82c42f0eeeb38248a261a76bde24d4d0729b9a1fd91d0ae",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/PUBLIC_SIGNATURES.txt",
+      "expected": "76cb15d6003275e8dd2d45ff8cea8e03bf03901a2fa407f109e956a37a38fc81",
+      "actual": "76cb15d6003275e8dd2d45ff8cea8e03bf03901a2fa407f109e956a37a38fc81",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/VALIDATION.json",
+      "expected": "6c4fc762697cccc6e67cf73abf49f028cc92b95ded5453a9eaedc1ec0ef955aa",
+      "actual": "6c4fc762697cccc6e67cf73abf49f028cc92b95ded5453a9eaedc1ec0ef955aa",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/README.txt",
+      "expected": "cff98c14158c305c529936898cb2cb2bf5f76fc434aaa6f9b2d0c567a83a4b75",
+      "actual": "cff98c14158c305c529936898cb2cb2bf5f76fc434aaa6f9b2d0c567a83a4b75",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/ASSUMPTION_REGISTER.json",
+      "expected": "74c5062c310d086ed038e8e4e8c4887a5d026122caa5fdfee5749555f9984c7f",
+      "actual": "74c5062c310d086ed038e8e4e8c4887a5d026122caa5fdfee5749555f9984c7f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/DECLARATIONS.json",
+      "expected": "59b37291133f743266483e8ce45155e071a6d6e5cb2704c2966bbd5f23214418",
+      "actual": "59b37291133f743266483e8ce45155e071a6d6e5cb2704c2966bbd5f23214418",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/MODULES.json",
+      "expected": "5e9e2c2a7bb373ef8acfd945aa8cc0214d7478fc8e778e1227d3f6771fecc574",
+      "actual": "5e9e2c2a7bb373ef8acfd945aa8cc0214d7478fc8e778e1227d3f6771fecc574",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/INDEPENDENT_REVIEW.txt",
+      "expected": "a776e4b2c5d67455722950992bd033224dc5cd27ada812abb7e3ba51e22f4516",
+      "actual": "a776e4b2c5d67455722950992bd033224dc5cd27ada812abb7e3ba51e22f4516",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/AxiomAudit.lean",
+      "expected": "fd5d259d4cd56dd640ee028d2814a8457dd9fbb904c20200f33037ba6863170f",
+      "actual": "fd5d259d4cd56dd640ee028d2814a8457dd9fbb904c20200f33037ba6863170f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/signatures-and-axioms.log",
+      "expected": "0ecacfd67b95de636c90acc479c0da0ab862b37192f478fce85b3dc803f95824",
+      "actual": "0ecacfd67b95de636c90acc479c0da0ab862b37192f478fce85b3dc803f95824",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/build.log",
+      "expected": "2db6d85702c500f95042e584a8486464d966054f69c21ebbab1fcbdd8756fe9c",
+      "actual": "2db6d85702c500f95042e584a8486464d966054f69c21ebbab1fcbdd8756fe9c",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/matrix_certificate_lean_20261021/DEPENDENCY_REGISTER.json",
+      "expected": "cac595636e6f653ec60dcc20eca147104e02b0b174f9521f661ec176c9b4c329",
+      "actual": "cac595636e6f653ec60dcc20eca147104e02b0b174f9521f661ec176c9b4c329",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/notation.tex",
+      "expected": "5736e41a86425e79f6a80556314cf0a207ddf5530c8df334d324f54c721663a9",
+      "actual": "5736e41a86425e79f6a80556314cf0a207ddf5530c8df334d324f54c721663a9",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/lean_axiom_audit.txt",
+      "expected": "afc7d5066605281242d2127bdb897ac3e163c0c774206290ab65723e2fb7abcc",
+      "actual": "afc7d5066605281242d2127bdb897ac3e163c0c774206290ab65723e2fb7abcc",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/scope.tex",
+      "expected": "e99eb47568e4e9a2d084b527111cadfee0092616694d04eee82ff9eb94c15afa",
+      "actual": "e99eb47568e4e9a2d084b527111cadfee0092616694d04eee82ff9eb94c15afa",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/inference.tex",
+      "expected": "05fd52d6423daf920760a03e6b97290052c390cec2c0ab19887ffe43c976c16d",
+      "actual": "05fd52d6423daf920760a03e6b97290052c390cec2c0ab19887ffe43c976c16d",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/policy.tex",
+      "expected": "fadb426fd4918a4f7b45407dc5cfe2c6dbbc1e126828cbd01debbd794e6c2057",
+      "actual": "fadb426fd4918a4f7b45407dc5cfe2c6dbbc1e126828cbd01debbd794e6c2057",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/main.tex",
+      "expected": "221a6deaf75c54c0fed64e1f0f167c2160a5b1e046002441dbfba8c7b83fc848",
+      "actual": "221a6deaf75c54c0fed64e1f0f167c2160a5b1e046002441dbfba8c7b83fc848",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/report_audit.txt",
+      "expected": "ca1aa7398135fd2061969098e6d752f4d96ed0e043a9ae3f2e22b878ffcb0287",
+      "actual": "ca1aa7398135fd2061969098e6d752f4d96ed0e043a9ae3f2e22b878ffcb0287",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/CHECKS.json",
+      "expected": "8da8ecb713dfd6d6fdcbf43d51e6e98bbcf862589e956962dfeb75a73e9ff878",
+      "actual": "8da8ecb713dfd6d6fdcbf43d51e6e98bbcf862589e956962dfeb75a73e9ff878",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/Mathematical_Chain_20261021.pdf",
+      "expected": "9e9caf558d24f3aea42413c79d9ddfa5c18e5dc88fbcd3eacbf7d58661c9e818",
+      "actual": "9e9caf558d24f3aea42413c79d9ddfa5c18e5dc88fbcd3eacbf7d58661c9e818",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/NOTATION_CHANGES.txt",
+      "expected": "6b29e0f296fba3dabf0f3538165cb793f24b66c7294e11b9f39e6dea4e394f92",
+      "actual": "6b29e0f296fba3dabf0f3538165cb793f24b66c7294e11b9f39e6dea4e394f92",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/formalization.tex",
+      "expected": "769ec845350de0c0135499bd882032c23e2e3807b363fac35b61d075de4687e9",
+      "actual": "769ec845350de0c0135499bd882032c23e2e3807b363fac35b61d075de4687e9",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/foundations.tex",
+      "expected": "9a7444919f252b7348d76cb1683bbf1be953c7e8cf99a222cca2b8312ae72b81",
+      "actual": "9a7444919f252b7348d76cb1683bbf1be953c7e8cf99a222cca2b8312ae72b81",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/capture.tex",
+      "expected": "2d0c3d319bd53b9af620a3bc60e303697998e6b3ffb46dfcd4d51e8976573cd1",
+      "actual": "2d0c3d319bd53b9af620a3bc60e303697998e6b3ffb46dfcd4d51e8976573cd1",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/chain_manifest.json",
+      "expected": "943e4b6e3146c8f820fea9bb631efa80423ffd0de0c472db8af325a7f89249bb",
+      "actual": "943e4b6e3146c8f820fea9bb631efa80423ffd0de0c472db8af325a7f89249bb",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/experiment_evidence_audit.txt",
+      "expected": "46a835924a81a31b8a27da79a24b9b4a47dc025559866e4ecfead588ba66155f",
+      "actual": "46a835924a81a31b8a27da79a24b9b4a47dc025559866e4ecfead588ba66155f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/experiments.tex",
+      "expected": "34d681d495b420fd916273bf8b4bf99aebc6d8c5a412312de39af890ba52acbe",
+      "actual": "34d681d495b420fd916273bf8b4bf99aebc6d8c5a412312de39af890ba52acbe",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/Mathematical_Chain_20261021_Source.zip",
+      "expected": "c6a9040571c0e43821b21ee7eb0d4841a5a41e75e7c616911881664192cebca0",
+      "actual": "c6a9040571c0e43821b21ee7eb0d4841a5a41e75e7c616911881664192cebca0",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/references.tex",
+      "expected": "a7a3bcbb516a3553c4e35999631b522b844faf18edce0400f5487c2e18ab795a",
+      "actual": "a7a3bcbb516a3553c4e35999631b522b844faf18edce0400f5487c2e18ab795a",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/delta_upper_bound_20261021/AUDIT.txt",
+      "expected": "79e841351fb04919cfb1458ab7eb38ed637af65279ac9c277b081564fe1db015",
+      "actual": "79e841351fb04919cfb1458ab7eb38ed637af65279ac9c277b081564fe1db015",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/delta_upper_bound_20261021/PROOF_STATUS.json",
+      "expected": "8103b1a90c0239d59f65db6fedfd6f4d5ce3feb5c15c3236549b70335dbc74a5",
+      "actual": "8103b1a90c0239d59f65db6fedfd6f4d5ce3feb5c15c3236549b70335dbc74a5",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/delta_upper_bound_20261021/Delta_Upper_Bound_20261021_Source.zip",
+      "expected": "27c632dee672c8542f0f3c1c6b63cbb9a50ed354f3125abdd4c7487af993b6da",
+      "actual": "27c632dee672c8542f0f3c1c6b63cbb9a50ed354f3125abdd4c7487af993b6da",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/delta_upper_bound_20261021/Delta_Upper_Bound_20261021.pdf",
+      "expected": "b64a4fcb98a438f9119c04f0d3387f9a8726a8a47bc7a277fd9abf436771fa35",
+      "actual": "b64a4fcb98a438f9119c04f0d3387f9a8726a8a47bc7a277fd9abf436771fa35",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/delta_upper_bound_20261021/main.tex",
+      "expected": "4b11f2955272b9892089e0435b00b28d75df8edd58510b737c3f3929317d3631",
+      "actual": "4b11f2955272b9892089e0435b00b28d75df8edd58510b737c3f3929317d3631",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/delta_upper_bound_20261021/USEFULNESS_AUDIT.txt",
+      "expected": "a786d50ff14590b7120c7a26c8e80a6adc8e5b7c1b37ce22817278d9ca563f8b",
+      "actual": "a786d50ff14590b7120c7a26c8e80a6adc8e5b7c1b37ce22817278d9ca563f8b",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/delta_upper_bound_20261021/CHECKS.json",
+      "expected": "531e75b2822a3170b97bfa1e6c9880c9c6ed14a740ed95551cf2cbbbefdaad85",
+      "actual": "531e75b2822a3170b97bfa1e6c9880c9c6ed14a740ed95551cf2cbbbefdaad85",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/protected_hashes_before.json",
+      "expected": "454fef62190f6278a7466420c1c1e7d9ee1196416fb4a6cb3cb98498aaee23a0",
+      "actual": "454fef62190f6278a7466420c1c1e7d9ee1196416fb4a6cb3cb98498aaee23a0",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/CONCURRENT_CHANGES.json",
+      "expected": "2ca72ac4bb186175e1d8a19864078d8878d40abae4ade29514355e7d3435f4c8",
+      "actual": "2ca72ac4bb186175e1d8a19864078d8878d40abae4ade29514355e7d3435f4c8",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/BUILD_ARTIFACTS.json",
+      "expected": "6184a23618693479ed1b5616c16694d54187bb715b0f593bf2826528c34714d6",
+      "actual": "6184a23618693479ed1b5616c16694d54187bb715b0f593bf2826528c34714d6",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/validate.py",
+      "expected": "a59010ae44a59c300c43ec4d235fff451a103d60ac0fb40b5ec506c642bb782b",
+      "actual": "a59010ae44a59c300c43ec4d235fff451a103d60ac0fb40b5ec506c642bb782b",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/PUBLIC_SIGNATURES.txt",
+      "expected": "b285f246de2b31757a333116116b71b8058c8b834eb8025a53eb6e25028e77f7",
+      "actual": "b285f246de2b31757a333116116b71b8058c8b834eb8025a53eb6e25028e77f7",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/VALIDATION.json",
+      "expected": "9792173d6536006defd53cf55d7a1a743f9aa2446f967cbd03fe09eff5587614",
+      "actual": "9792173d6536006defd53cf55d7a1a743f9aa2446f967cbd03fe09eff5587614",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/README.txt",
+      "expected": "32d264c2cb6061948d391110ee800ba7b6b0f360f8e46b5751d9d2488779fb8e",
+      "actual": "32d264c2cb6061948d391110ee800ba7b6b0f360f8e46b5751d9d2488779fb8e",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/matrix-axioms-regression.log",
+      "expected": "0ecacfd67b95de636c90acc479c0da0ab862b37192f478fce85b3dc803f95824",
+      "actual": "0ecacfd67b95de636c90acc479c0da0ab862b37192f478fce85b3dc803f95824",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/ASSUMPTION_REGISTER.json",
+      "expected": "c1ef44f7e469532cd81cedc1ac528ad2a96abf8af9abf8c795aa79683b811e1c",
+      "actual": "c1ef44f7e469532cd81cedc1ac528ad2a96abf8af9abf8c795aa79683b811e1c",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/DECLARATIONS.json",
+      "expected": "f7d8518d2bb1078e2c7db20b138a2da84e554915c63079788bd9b4c8153f04cf",
+      "actual": "f7d8518d2bb1078e2c7db20b138a2da84e554915c63079788bd9b4c8153f04cf",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/MODULES.json",
+      "expected": "d0d26619636fc9c5d290c81b682d9c8acc6048c5a1817697001749c33c05a528",
+      "actual": "d0d26619636fc9c5d290c81b682d9c8acc6048c5a1817697001749c33c05a528",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/INDEPENDENT_REVIEW.txt",
+      "expected": "62b09689685f37848be910a31eb98796202d6e2a2662edd5c5a3905922e98ce5",
+      "actual": "62b09689685f37848be910a31eb98796202d6e2a2662edd5c5a3905922e98ce5",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/AxiomAudit.lean",
+      "expected": "595d7a10cc1d0c382660cff3ddf04bb0a7e70d0d264a156ce2d70f306535d2bf",
+      "actual": "595d7a10cc1d0c382660cff3ddf04bb0a7e70d0d264a156ce2d70f306535d2bf",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/signatures-and-axioms.log",
+      "expected": "75c18bc146fc4c960271dd7f0ed017faede337cabd08df4fbfac0792d2ba73f3",
+      "actual": "75c18bc146fc4c960271dd7f0ed017faede337cabd08df4fbfac0792d2ba73f3",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/build.log",
+      "expected": "0de1e4988fa5963f7d44e8f555aa9ae66b259dec0d115574e85e4ab18ae4795b",
+      "actual": "0de1e4988fa5963f7d44e8f555aa9ae66b259dec0d115574e85e4ab18ae4795b",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/DEPENDENCY_REGISTER.json",
+      "expected": "76713fc0c190f0f82398f8a8209f531a9fa096843067c7dbd07d4f4466ac9c36",
+      "actual": "76713fc0c190f0f82398f8a8209f531a9fa096843067c7dbd07d4f4466ac9c36",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/history_lift_lean_20261021/legacy-axioms-regression.log",
+      "expected": "afc7d5066605281242d2127bdb897ac3e163c0c774206290ab65723e2fb7abcc",
+      "actual": "afc7d5066605281242d2127bdb897ac3e163c0c774206290ab65723e2fb7abcc",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_repayment_20261021_v1/REPORT.md",
+      "expected": "0fb3cef000365fc4b72a4892a3abb60244ceaba964692989e010d13beed7c830",
+      "actual": "0fb3cef000365fc4b72a4892a3abb60244ceaba964692989e010d13beed7c830",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_repayment_20261021_v1/FROZEN_EXPERIMENT.json",
+      "expected": "7511c588efa3d1f0b64a4f29c5215331414a66443f5bf0ab95f06dac047af207",
+      "actual": "7511c588efa3d1f0b64a4f29c5215331414a66443f5bf0ab95f06dac047af207",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_repayment_20261021_v1/REPORT_VALIDATION.json",
+      "expected": "632289a206cdeb51cd55c424d072e277712aadc782a8cba188ebf240ce18c759",
+      "actual": "632289a206cdeb51cd55c424d072e277712aadc782a8cba188ebf240ce18c759",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_repayment_20261021_v1/FREEZE_RECEIPT.json",
+      "expected": "39700920e031e3ccf80de86d460608608e25dcd02d5079df3d65bd13e9e9b0e2",
+      "actual": "39700920e031e3ccf80de86d460608608e25dcd02d5079df3d65bd13e9e9b0e2",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_repayment_20261021_v1/matrix_roster.csv",
+      "expected": "ee92ebce6a5182e2e003df1f486478325e9db3d5127415ecf1e9a78e316bc3ea",
+      "actual": "ee92ebce6a5182e2e003df1f486478325e9db3d5127415ecf1e9a78e316bc3ea",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/power-fidelity.md",
+      "expected": "87578319b1a6089cf3f6de409d05a7cbb21aeaf5e41414f59f492353cb12d61c",
+      "actual": "87578319b1a6089cf3f6de409d05a7cbb21aeaf5e41414f59f492353cb12d61c",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/EXACT_ARITHMETIC.json",
+      "expected": "4b222b59c0e93072a88932350b2eaa2af6e02d378ebffa67cc2a8c2c64006fe3",
+      "actual": "4b222b59c0e93072a88932350b2eaa2af6e02d378ebffa67cc2a8c2c64006fe3",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/protected_hashes_before.json",
+      "expected": "fa91f67c2cd8309d2d7b5cc3a5d3e295f66b423caacbd121287b4571419bc7ad",
+      "actual": "fa91f67c2cd8309d2d7b5cc3a5d3e295f66b423caacbd121287b4571419bc7ad",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/example-fidelity.md",
+      "expected": "964c7f933fe8d2c0719f911d25850127ec82b37f371ef012c6f8aeef9f7a152a",
+      "actual": "964c7f933fe8d2c0719f911d25850127ec82b37f371ef012c6f8aeef9f7a152a",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/LITERATURE_AND_POWER.md",
+      "expected": "cc66f976e699c141705c0a673730654f1577b4851a3346d21035a4498cb8deb9",
+      "actual": "cc66f976e699c141705c0a673730654f1577b4851a3346d21035a4498cb8deb9",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/coverage-fidelity.md",
+      "expected": "f32fe73b1f3e50553463e8add5702c0b146a7ab6ba7402201a2ceec1fd7ffa73",
+      "actual": "f32fe73b1f3e50553463e8add5702c0b146a7ab6ba7402201a2ceec1fd7ffa73",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/example-declarations.json",
+      "expected": "3cfcf53a0498b3236dadbdd7eee6da1b8fc0f23767cc2c6ced9dbddb132b1467",
+      "actual": "3cfcf53a0498b3236dadbdd7eee6da1b8fc0f23767cc2c6ced9dbddb132b1467",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/required-signatures.json",
+      "expected": "31d15e9693b315f97c7b77bcf2dfe611001a349381e2ae99e64a9f4cce662452",
+      "actual": "31d15e9693b315f97c7b77bcf2dfe611001a349381e2ae99e64a9f4cce662452",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/INDEPENDENT_SCOPE_REVIEW.md",
+      "expected": "6bb765c331f77a4227a1da94a979f90ec5007a8d6409a8475dd46f8534b7aa6e",
+      "actual": "6bb765c331f77a4227a1da94a979f90ec5007a8d6409a8475dd46f8534b7aa6e",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/BUILD_ARTIFACTS.json",
+      "expected": "adef042bb38236d6fa24914f65827d65b20764da59eea3d2158e20b16c313742",
+      "actual": "adef042bb38236d6fa24914f65827d65b20764da59eea3d2158e20b16c313742",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/check-coverage.py",
+      "expected": "31e19ca6e4f48b535b114d69cfad79d06726f43e003cfce75625c56ac02b6783",
+      "actual": "31e19ca6e4f48b535b114d69cfad79d06726f43e003cfce75625c56ac02b6783",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/example-audit.md",
+      "expected": "3e33e614fa9bf30e773a22ada0b0fec00e8d23594b64772ccf8b962e28ebe4c2",
+      "actual": "3e33e614fa9bf30e773a22ada0b0fec00e8d23594b64772ccf8b962e28ebe4c2",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/example-reproduction.txt",
+      "expected": "ba9c7290f8bd0e4b5e3c7847f58ba9ccde636e3a6ca4e92b466e769a0ba11f7a",
+      "actual": "ba9c7290f8bd0e4b5e3c7847f58ba9ccde636e3a6ca4e92b466e769a0ba11f7a",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/example-build-checkpoint.json",
+      "expected": "3d6ae5a2d66528954cc13ba4123f28fb0aaedccfe65ada3dbc8894fee16a2eb6",
+      "actual": "3d6ae5a2d66528954cc13ba4123f28fb0aaedccfe65ada3dbc8894fee16a2eb6",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/validate.py",
+      "expected": "f6dfe9039b126c9381f9f02c7d66d7201d198fae2ed4b64bfac876a866637c6f",
+      "actual": "f6dfe9039b126c9381f9f02c7d66d7201d198fae2ed4b64bfac876a866637c6f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/refresh-dependency-register.py",
+      "expected": "35d25a6f19437109932ab0287a3879ef4ad4c9c0c421a5ce96251178e1c55048",
+      "actual": "35d25a6f19437109932ab0287a3879ef4ad4c9c0c421a5ce96251178e1c55048",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/PUBLIC_SIGNATURES.txt",
+      "expected": "e5cf2169a746aac1683873c1580ad1bc6258b57a786af4e62735d77fa8872b48",
+      "actual": "e5cf2169a746aac1683873c1580ad1bc6258b57a786af4e62735d77fa8872b48",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/power-independent-review.md",
+      "expected": "ec0e4a21a840d1ff7fc834e0b3dea01df78a51a5d72cd3b9342414da3f7acac6",
+      "actual": "ec0e4a21a840d1ff7fc834e0b3dea01df78a51a5d72cd3b9342414da3f7acac6",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/VALIDATION.json",
+      "expected": "36acc05397ddabea7436bf0e84991e07fb6758abf76c3fde60fd26065a8da496",
+      "actual": "36acc05397ddabea7436bf0e84991e07fb6758abf76c3fde60fd26065a8da496",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/ExampleSkillAudit.lean",
+      "expected": "4a01fb214ccf10c8014440ceeb96de4deae5d586459c2a9385f9ba8903041011",
+      "actual": "4a01fb214ccf10c8014440ceeb96de4deae5d586459c2a9385f9ba8903041011",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/OBSERVABLE_INPUT_AND_COST_LEDGER.md",
+      "expected": "3aed5ad1f9708d77cd041cb369cd634ba45dcb67d63f3aee6de2dc42639df07d",
+      "actual": "3aed5ad1f9708d77cd041cb369cd634ba45dcb67d63f3aee6de2dc42639df07d",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/README.txt",
+      "expected": "ddf8c4b59aa495dc12c487fb18ceab55e8c779cc33fdeea756ea151071cc06ba",
+      "actual": "ddf8c4b59aa495dc12c487fb18ceab55e8c779cc33fdeea756ea151071cc06ba",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/ASSUMPTION_REGISTER.json",
+      "expected": "fff0e66d4082d5fd7e738a3204b3f4b792f67d58c939fc9a6f0bc0ed65737512",
+      "actual": "fff0e66d4082d5fd7e738a3204b3f4b792f67d58c939fc9a6f0bc0ed65737512",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/DECLARATIONS.json",
+      "expected": "7c775f4834824612b85b110f10fbe17b59e5ce40068dc4d9800578243dae167f",
+      "actual": "7c775f4834824612b85b110f10fbe17b59e5ce40068dc4d9800578243dae167f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/MODULES.json",
+      "expected": "90d2411788fddfaa7b5e40451746c18b0820d7defdd27f1f68030c9e8823ae7f",
+      "actual": "90d2411788fddfaa7b5e40451746c18b0820d7defdd27f1f68030c9e8823ae7f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/exact_arithmetic.py",
+      "expected": "6e64c83330697e758525f1b49c91c663713f948459066a97749b9c8a76d80187",
+      "actual": "6e64c83330697e758525f1b49c91c663713f948459066a97749b9c8a76d80187",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/AUDIT_SOURCE_MAP.json",
+      "expected": "17b82208f3f45b74c5ae406d4bfdd3df8e09528046e4b0457021184f6d41dfa1",
+      "actual": "17b82208f3f45b74c5ae406d4bfdd3df8e09528046e4b0457021184f6d41dfa1",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/OUTCOME.md",
+      "expected": "93d3a9f5370216ecc00fc665f2603c57b7472f4285b8db47d1877d31eddb05c6",
+      "actual": "93d3a9f5370216ecc00fc665f2603c57b7472f4285b8db47d1877d31eddb05c6",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/example-assumptions.json",
+      "expected": "555062008f3641c614db8d8d95f65f2b80425ff2ace5e208b0ae09f3bbe1d79c",
+      "actual": "555062008f3641c614db8d8d95f65f2b80425ff2ace5e208b0ae09f3bbe1d79c",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/AxiomAudit.lean",
+      "expected": "fb763e239ea12770627f6ccac8329884e92b6090c8641a0aebf6c7a0286a4d07",
+      "actual": "fb763e239ea12770627f6ccac8329884e92b6090c8641a0aebf6c7a0286a4d07",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/TARGET_FIDELITY.md",
+      "expected": "6ebc9898b7d57b2fd9f9c4f8e781230b14407a075686af29d97e892bf351b333",
+      "actual": "6ebc9898b7d57b2fd9f9c4f8e781230b14407a075686af29d97e892bf351b333",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/AllNewProofsSkillAudit.lean",
+      "expected": "3fde3c164ebafd8f24e5c990a990e252d9b991b9e6dcc9da98401f9ab64f75f5",
+      "actual": "3fde3c164ebafd8f24e5c990a990e252d9b991b9e6dcc9da98401f9ab64f75f5",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/DEPENDENCY_REGISTER.json",
+      "expected": "da6a1b1e83fddcdfab3a2141ecee0b27dadecd43b0343d484603222127930e7d",
+      "actual": "da6a1b1e83fddcdfab3a2141ecee0b27dadecd43b0343d484603222127930e7d",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/skill-check.json",
+      "expected": "3931f08805ae3368801f438be647ef1e3d3d0a302fd3deba6cf43d35db7384e5",
+      "actual": "3931f08805ae3368801f438be647ef1e3d3d0a302fd3deba6cf43d35db7384e5",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/report_handoff_20261022/LITERATURE_NOTES.md",
+      "expected": "1890afc734d5a9cb364d04ff0d315d8ec7638f0dea1f6d4d4cdc8dac7f9782b0",
+      "actual": "1890afc734d5a9cb364d04ff0d315d8ec7638f0dea1f6d4d4cdc8dac7f9782b0",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/allocation_literature_pitch_20261021/PAPER_REGISTER.json",
+      "expected": "89e7db12751b2383da8ca54bd6b9f5c9b7acef45c336878e8cf80ffa2ad5c400",
+      "actual": "89e7db12751b2383da8ca54bd6b9f5c9b7acef45c336878e8cf80ffa2ad5c400",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/allocation_literature_pitch_20261021/REVIEW_AUDIT.txt",
+      "expected": "fecd0f7df33ea3f3f7d3b4a78ac3a7fda3476d251fa9d795f314b03bda42ccb9",
+      "actual": "fecd0f7df33ea3f3f7d3b4a78ac3a7fda3476d251fa9d795f314b03bda42ccb9",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/allocation_literature_pitch_20261021/main.tex",
+      "expected": "e19a0eadba93f14bfc8a3595c3686945ca9ec0279cd5004bc374d52fcd555d7d",
+      "actual": "e19a0eadba93f14bfc8a3595c3686945ca9ec0279cd5004bc374d52fcd555d7d",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/allocation_literature_pitch_20261021/Allocation_Literature_Pitch_20261021.pdf",
+      "expected": "b610a849b19a8d2fff9bbc955af779e03a85eebe59d235dcf579cea382422e5f",
+      "actual": "b610a849b19a8d2fff9bbc955af779e03a85eebe59d235dcf579cea382422e5f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/allocation_literature_pitch_20261021/CHECKS.json",
+      "expected": "203f6de0175e256cc76d8d386a08d1c886d8a95cac12c4f613e6eb441da6d9c1",
+      "actual": "203f6de0175e256cc76d8d386a08d1c886d8a95cac12c4f613e6eb441da6d9c1",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/allocation_literature_pitch_20261021/CITATIONS.md",
+      "expected": "35df53fb72514120c317b34d2c2b2d98ad8c26b1cb8984f3a699ab4be662868f",
+      "actual": "35df53fb72514120c317b34d2c2b2d98ad8c26b1cb8984f3a699ab4be662868f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/observable_confidence_policy_20261021_v1/TRANSCRIPT_AUDIT.md",
+      "expected": "0e0b4084e80ee7a6d5e1a571eba0aca11cdd17b517e27d620e5bd2f849b576f5",
+      "actual": "0e0b4084e80ee7a6d5e1a571eba0aca11cdd17b517e27d620e5bd2f849b576f5",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/observable_confidence_policy_20261021_v1/GATE_DECISION.json",
+      "expected": "cec170b32c586fba772dcdaadd0488c9e96671576c53e74e34d19a38c9cf2f6d",
+      "actual": "cec170b32c586fba772dcdaadd0488c9e96671576c53e74e34d19a38c9cf2f6d",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/observable_confidence_policy_20261021_v1/REPORT.md",
+      "expected": "f3b4b61fbfff9fe63f1b3ea6eb648c85e3885c8b526fbe3d72dccb9d63f42fda",
+      "actual": "f3b4b61fbfff9fe63f1b3ea6eb648c85e3885c8b526fbe3d72dccb9d63f42fda",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/observable_confidence_policy_20261021_v1/BOUND_AUDIT.md",
+      "expected": "f73ebf09fa8231b967e124e2e804a39abf0069964984526ecdd9e7ef8b1caad4",
+      "actual": "f73ebf09fa8231b967e124e2e804a39abf0069964984526ecdd9e7ef8b1caad4",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/observable_confidence_policy_20261021_v1/DEVELOPMENT_MATRIX_ROSTER.csv",
+      "expected": "715cce52c1d27fc6c1241d1b6e162bef85a201b9f7d6d03e0cf99d6bc1a956d3",
+      "actual": "715cce52c1d27fc6c1241d1b6e162bef85a201b9f7d6d03e0cf99d6bc1a956d3",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/observable_confidence_policy_20261021_v1/SCREEN_CONFIG.json",
+      "expected": "231611ba28cb0b5f570bf7db884241e8f7188f100efae5abd7604866b7b93094",
+      "actual": "231611ba28cb0b5f570bf7db884241e8f7188f100efae5abd7604866b7b93094",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_repairability_20261021_v1/AUDIT.json",
+      "expected": "b1aa449b9efbd61737534c23ad5ab72d760becdbb7a8fba31397a856d3a04bda",
+      "actual": "b1aa449b9efbd61737534c23ad5ab72d760becdbb7a8fba31397a856d3a04bda",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_repairability_20261021_v1/REPORT.md",
+      "expected": "c0c2fd015433ba9b50eb3b053e1c1942b9191c0f9560982227ce7d8385b26c83",
+      "actual": "c0c2fd015433ba9b50eb3b053e1c1942b9191c0f9560982227ce7d8385b26c83",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_repairability_20261021_v1/BREAK_EVEN.csv",
+      "expected": "984216ea0545b4a3156ef2c88f4986c104d282b9396c3f1f4e0b189cfed57a44",
+      "actual": "984216ea0545b4a3156ef2c88f4986c104d282b9396c3f1f4e0b189cfed57a44",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_24pct_baseline_20261020_v1/run_verified/SUMMARY.json",
+      "expected": "114eb801ae8befb6b7178198a85cef206c2888f69fea2979303ad3218203d60f",
+      "actual": "114eb801ae8befb6b7178198a85cef206c2888f69fea2979303ad3218203d60f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_24pct_baseline_20261020_v1/run_verified/method_summary.csv",
+      "expected": "dc018cfa13937ad730863c02555b2a2cfb272f31c97ba68ced7eb3bcbabc0fe9",
+      "actual": "dc018cfa13937ad730863c02555b2a2cfb272f31c97ba68ced7eb3bcbabc0fe9",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/lean_VALIDATION.md",
+      "expected": "840ac47de9b2710d69f1a922e5b338c0bea42f1c26f2af374dc56ef94e8c4cfa",
+      "actual": "840ac47de9b2710d69f1a922e5b338c0bea42f1c26f2af374dc56ef94e8c4cfa",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/scope.tex",
+      "expected": "e99eb47568e4e9a2d084b527111cadfee0092616694d04eee82ff9eb94c15afa",
+      "actual": "e99eb47568e4e9a2d084b527111cadfee0092616694d04eee82ff9eb94c15afa",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/lean_README.md",
+      "expected": "20e7a7bf981be2111ec12df6ab28efccef41917aef7f21e5dc85d16645d9ca6c",
+      "actual": "20e7a7bf981be2111ec12df6ab28efccef41917aef7f21e5dc85d16645d9ca6c",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/inference.tex",
+      "expected": "836bf332fa2fcf8c701bb16e8b7546d8ebd032824230bc8a788b7eb02956da2d",
+      "actual": "836bf332fa2fcf8c701bb16e8b7546d8ebd032824230bc8a788b7eb02956da2d",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/policy.tex",
+      "expected": "9cc61f78e7c4e48629ab2e7dd683c49b6668e139e4ca70415f94a06261a2209a",
+      "actual": "9cc61f78e7c4e48629ab2e7dd683c49b6668e139e4ca70415f94a06261a2209a",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/main.tex",
+      "expected": "107abfd7d4217a20fff4d82d2bc4380b3f58fb77086f0fa8eb3f00d0071af11a",
+      "actual": "107abfd7d4217a20fff4d82d2bc4380b3f58fb77086f0fa8eb3f00d0071af11a",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/CHECKS.json",
+      "expected": "8f89c0f30d1c87dd8b8d7e7ca4e32a0f40dc4392f3fe98f4c1a24decf847c49a",
+      "actual": "8f89c0f30d1c87dd8b8d7e7ca4e32a0f40dc4392f3fe98f4c1a24decf847c49a",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/lean_TRANSLATION_PLAN.md",
+      "expected": "f90f2ff6228edc60c98c07584bceb52a9836b6a910ecf2b55b670be257a88db8",
+      "actual": "f90f2ff6228edc60c98c07584bceb52a9836b6a910ecf2b55b670be257a88db8",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/Mathematical_Chain_20261021.pdf",
+      "expected": "9d5b293998e60c34c0f057848ddcc37552866b730bb70fc65da48a2dd9d7e886",
+      "actual": "9d5b293998e60c34c0f057848ddcc37552866b730bb70fc65da48a2dd9d7e886",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/formalization.tex",
+      "expected": "e0d6cf9d32479d6b14f5012ec60b1a88a36cd99dfc00a14144bd9c12914857a6",
+      "actual": "e0d6cf9d32479d6b14f5012ec60b1a88a36cd99dfc00a14144bd9c12914857a6",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/foundations.tex",
+      "expected": "e4d32c4428f8255c3ef1ce1b40a135006409f876d117a8fbc580e90013e0390f",
+      "actual": "e4d32c4428f8255c3ef1ce1b40a135006409f876d117a8fbc580e90013e0390f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/capture.tex",
+      "expected": "4a37333cd80496fd7d58fe62141ada91b5ac9be8a5ed1b84b7145d8a5735bb92",
+      "actual": "4a37333cd80496fd7d58fe62141ada91b5ac9be8a5ed1b84b7145d8a5735bb92",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/chain_manifest.json",
+      "expected": "a3358c24ef8691b6c70c3829a977eb5bf044bc0972bcf2091b6cf8ece0f811c7",
+      "actual": "a3358c24ef8691b6c70c3829a977eb5bf044bc0972bcf2091b6cf8ece0f811c7",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/experiments.tex",
+      "expected": "96ce94d93d733099f065760a977a9c9c04c34d5476ccc32304a03be0db817b99",
+      "actual": "96ce94d93d733099f065760a977a9c9c04c34d5476ccc32304a03be0db817b99",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/INPUT_HASHES.json",
+      "expected": "baca57202ec7ff76523e93b086c283026ad3a68d8cb828523d2051d58988a01b",
+      "actual": "baca57202ec7ff76523e93b086c283026ad3a68d8cb828523d2051d58988a01b",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/Mathematical_Chain_20261021_Source.zip",
+      "expected": "c71ca0320fec99003ec025ff74879928bea92f9eb83ed0430d34cb7a0a0762e2",
+      "actual": "c71ca0320fec99003ec025ff74879928bea92f9eb83ed0430d34cb7a0a0762e2",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/mathematical_chain_20261021/.build/notation_before_20261021/references.tex",
+      "expected": "a7a3bcbb516a3553c4e35999631b522b844faf18edce0400f5487c2e18ab795a",
+      "actual": "a7a3bcbb516a3553c4e35999631b522b844faf18edce0400f5487c2e18ab795a",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_repayment_20261021_v1/tables/rank_floor_comparison.csv",
+      "expected": "c4e77c7563ad05d3f43d9b6dfc007ced5df69e38fe5fd58561e0d57f8d3f5aa3",
+      "actual": "c4e77c7563ad05d3f43d9b6dfc007ced5df69e38fe5fd58561e0d57f8d3f5aa3",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_repayment_20261021_v1/tables/cohort_comparison.csv",
+      "expected": "4f93b7c61f3e9073d2cc66475728cf1adcfa975cda4eda33b003dfddb75d9dac",
+      "actual": "4f93b7c61f3e9073d2cc66475728cf1adcfa975cda4eda33b003dfddb75d9dac",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_repayment_20261021_v1/tables/decisions.csv",
+      "expected": "6abecd4f81fe2d1c8add31775208e945b660b93ae84d378b5a3543faa8d4ab81",
+      "actual": "6abecd4f81fe2d1c8add31775208e945b660b93ae84d378b5a3543faa8d4ab81",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_repayment_20261021_v1/tables/cost_decomposition.csv",
+      "expected": "a4426ec497810b5298e482b17d580427a072ea1660f0d052104f3c7350b4fc3b",
+      "actual": "a4426ec497810b5298e482b17d580427a072ea1660f0d052104f3c7350b4fc3b",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/checking_repayment_20261021_v1/run/SUMMARY.json",
+      "expected": "449341595ce3f20988caaff2355289b8eb18c6526bbd5ad09173663b2c7f577c",
+      "actual": "449341595ce3f20988caaff2355289b8eb18c6526bbd5ad09173663b2c7f577c",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUExampleEndpoint.lean",
+      "expected": "774790781b5fd407eddffbd65ae2446a8b8d502407f8a3aabc1fc8ef3541898b",
+      "actual": "774790781b5fd407eddffbd65ae2446a8b8d502407f8a3aabc1fc8ef3541898b",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUProbability.lean",
+      "expected": "85ad00ca38ad73947473247d841ae71add2186550d19a46f36136c86149965ed",
+      "actual": "85ad00ca38ad73947473247d841ae71add2186550d19a46f36136c86149965ed",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUNorm.lean",
+      "expected": "f4cad7fc1e59796924f55fe82cfb8503537083b4a0f5fa54e889fc3616f1c9d2",
+      "actual": "f4cad7fc1e59796924f55fe82cfb8503537083b4a0f5fa54e889fc3616f1c9d2",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUPolicy.lean",
+      "expected": "b3a5c8bf54b4dcf3602991c7beddb90c9e85bc2ef33881dd6e824deb65e35667",
+      "actual": "b3a5c8bf54b4dcf3602991c7beddb90c9e85bc2ef33881dd6e824deb65e35667",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUExampleStatistics.lean",
+      "expected": "af28aae9f5d3bbc3288f1bda944dba6c0cd3e010c82c41d9f2ba3fbff2df8c30",
+      "actual": "af28aae9f5d3bbc3288f1bda944dba6c0cd3e010c82c41d9f2ba3fbff2df8c30",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUSample.lean",
+      "expected": "229fff1c8288a9d6955227d231b02822052f09cf5f616c41fadf699f49493e12",
+      "actual": "229fff1c8288a9d6955227d231b02822052f09cf5f616c41fadf699f49493e12",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUConfidence.lean",
+      "expected": "aee1f1c083bad0e3ff565db978b47ebe1e642d335999014609ad284a1d29a2ee",
+      "actual": "aee1f1c083bad0e3ff565db978b47ebe1e642d335999014609ad284a1d29a2ee",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUExampleLaw.lean",
+      "expected": "64191996704c702874dc956143808771486a4ddd90127fb30d16b24275a97e80",
+      "actual": "64191996704c702874dc956143808771486a4ddd90127fb30d16b24275a97e80",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUPower.lean",
+      "expected": "340744ad834594c3501fc57b843dd175e9ef33d72283f6ea4dc535e57b02a2bb",
+      "actual": "340744ad834594c3501fc57b843dd175e9ef33d72283f6ea4dc535e57b02a2bb",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUPowerEndpoint.lean",
+      "expected": "b7c8da10d81ba7e08538bbdb45c45dfef0f9d0cd304ce39a0e22b0185544d8d9",
+      "actual": "b7c8da10d81ba7e08538bbdb45c45dfef0f9d0cd304ce39a0e22b0185544d8d9",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUAlgebra.lean",
+      "expected": "7e050de5f478940d9696f58c5f49d431e967723452df7eda7e05ee83ffd8e821",
+      "actual": "7e050de5f478940d9696f58c5f49d431e967723452df7eda7e05ee83ffd8e821",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUExample.lean",
+      "expected": "d68900655f4d78ace2330649fb406b226e0e520be9056117fa28652ccbaecee4",
+      "actual": "d68900655f4d78ace2330649fb406b226e0e520be9056117fa28652ccbaecee4",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUInterface.lean",
+      "expected": "3df0413d1e65bdd602349782e03bd7d13634f4db4b894d3d96de965590c8d0bf",
+      "actual": "3df0413d1e65bdd602349782e03bd7d13634f4db4b894d3d96de965590c8d0bf",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUExampleBridge.lean",
+      "expected": "63b2c379582b3cb3cd18fa04831b3589ea1020136aa01074fecafe8a0cfc86a3",
+      "actual": "63b2c379582b3cb3cd18fa04831b3589ea1020136aa01074fecafe8a0cfc86a3",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/negative_u_lean_20261021_v1/sources/NegativeUCoverage.lean",
+      "expected": "6eec98a628e6dc835d0b1420440108347c3bc7ed9ebf3af6dd8525961eb92b48",
+      "actual": "6eec98a628e6dc835d0b1420440108347c3bc7ed9ebf3af6dd8525961eb92b48",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/observable_confidence_policy_20261021_v1/tables/six_method_anchor_comparison.csv",
+      "expected": "eaa2c596d1cd8353a643c479bf5cc587f182709800cef2db0fce42fd510e4490",
+      "actual": "eaa2c596d1cd8353a643c479bf5cc587f182709800cef2db0fce42fd510e4490",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/observable_confidence_policy_20261021_v1/tables/confidence_calibration.csv",
+      "expected": "1b3e01bd92f1cd243fdce39ac91c0349925241b3207f581ada4a52bdfa4c0f37",
+      "actual": "1b3e01bd92f1cd243fdce39ac91c0349925241b3207f581ada4a52bdfa4c0f37",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/observable_confidence_policy_20261021_v1/tables/complete_alternative_grid.csv",
+      "expected": "02ba0ff63815d3f888839cbce1aec00ff869a5757c20e6749ef6ef16b96d6068",
+      "actual": "02ba0ff63815d3f888839cbce1aec00ff869a5757c20e6749ef6ef16b96d6068",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/observable_confidence_policy_20261021_v1/development/SUMMARY.json",
+      "expected": "b297206ae52ffc5840ce232c858f522222a1ea02d1bfcc95ecd8081bc2bd8c86",
+      "actual": "b297206ae52ffc5840ce232c858f522222a1ea02d1bfcc95ecd8081bc2bd8c86",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/observable_confidence_policy_20261021_v1/development/VALIDATION.json",
+      "expected": "3f97b2875dca4ab72ed1806ea6c4e526eb534cad8400d7560e48ee9b5675ff25",
+      "actual": "3f97b2875dca4ab72ed1806ea6c4e526eb534cad8400d7560e48ee9b5675ff25",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/observable_confidence_policy_20261021_v1/development/path_risks.csv.gz",
+      "expected": "fd662f9e999581da5eb8c117c312b2180784adcb2c718834df996e60b24da213",
+      "actual": "fd662f9e999581da5eb8c117c312b2180784adcb2c718834df996e60b24da213",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/evidence/observable_confidence_policy_20261021_v1/development/OLD_MAIN_VERIFICATION.json",
+      "expected": "3eddbd42ba0bdecc2cb372aba6842c615b3d3b9905d95e0e670ff39373f904c0",
+      "actual": "3eddbd42ba0bdecc2cb372aba6842c615b3d3b9905d95e0e670ff39373f904c0",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/evidence/E1_RESULTS_REPORT.md",
+      "expected": "879c1848c3c2f0aa22a435d0573e26b2612312ae8b91b0b9c02d09e2573d3bba",
+      "actual": "879c1848c3c2f0aa22a435d0573e26b2612312ae8b91b0b9c02d09e2573d3bba",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/evidence/PHASE4_FINAL_INDEPENDENT_AUDIT.md",
+      "expected": "a96aa804c544adf4d851203a572d3a46861d0eb47a173340fd4d800d22ab16a6",
+      "actual": "a96aa804c544adf4d851203a572d3a46861d0eb47a173340fd4d800d22ab16a6",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/evidence/PHASE4_NEXT_THEORETICAL_QUESTION.md",
+      "expected": "d4eb6dbfcbc4b445ea6b315fa73b4f2c875487a90520a81a29e200c3b482d301",
+      "actual": "d4eb6dbfcbc4b445ea6b315fa73b4f2c875487a90520a81a29e200c3b482d301",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/evidence/E4_SPECTRAL_FLOOR_MECHANISM_REPORT.md",
+      "expected": "c698e21df3fb978567537056a4456208c3e0b4ec4cabba2c29486da273997028",
+      "actual": "c698e21df3fb978567537056a4456208c3e0b4ec4cabba2c29486da273997028",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/evidence/PHASE4_QUERY_COST_ANALYSIS.md",
+      "expected": "690864f1e68c158fcaa68e50159ca469113580ecdcc85cc42680d5ebeb39bffc",
+      "actual": "690864f1e68c158fcaa68e50159ca469113580ecdcc85cc42680d5ebeb39bffc",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/evidence/PHASE4_MSE_DECOMPOSITION.md",
+      "expected": "dc5342215b78fc51735ddf7013d43d2ecf9a01e14340f5d3471290b8f88c0149",
+      "actual": "dc5342215b78fc51735ddf7013d43d2ecf9a01e14340f5d3471290b8f88c0149",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/evidence/PHASE4_FINAL_VERIFICATION.json",
+      "expected": "f280232e4d2074fb74033b872ea213570db1ebd16f7ed5a2c044f1286652979e",
+      "actual": "f280232e4d2074fb74033b872ea213570db1ebd16f7ed5a2c044f1286652979e",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/evidence/E3_POWER_QUARTER_CAP_REPORT.md",
+      "expected": "0d373f7da5f601bdca578ead1b02d3de09ba66dee758ab7f6254d5b76cc398e4",
+      "actual": "0d373f7da5f601bdca578ead1b02d3de09ba66dee758ab7f6254d5b76cc398e4",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/evidence/E2_EMPIRICAL_Q_BOUND_REPORT.md",
+      "expected": "5b4471b7cef83d4b106d91dc8811a028f43a3a32b0f75733da718aaf78c68825",
+      "actual": "5b4471b7cef83d4b106d91dc8811a028f43a3a32b0f75733da718aaf78c68825",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_legacy_sections/discussion.tex",
+      "expected": "c833dbdbc17d7c9631b98bf28a944f2cc239357de1199fa38c02e428e74e084e",
+      "actual": "c833dbdbc17d7c9631b98bf28a944f2cc239357de1199fa38c02e428e74e084e",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_legacy_sections/confidence.tex",
+      "expected": "aadbfd0352d075c17366c8897aedabed3e00714cbf375bfa95d5258374a7ee79",
+      "actual": "aadbfd0352d075c17366c8897aedabed3e00714cbf375bfa95d5258374a7ee79",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_legacy_sections/technical.tex",
+      "expected": "e7fc20fcdcd5935614db0b826e530cb528f4f25d37f9c20f51ec60ea885affd4",
+      "actual": "e7fc20fcdcd5935614db0b826e530cb528f4f25d37f9c20f51ec60ea885affd4",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_legacy_sections/evidence_source_map.tex",
+      "expected": "740e8f85e05884d720d5d26b937caad510bc20d86d71c3d6fa778c5e4d01a6fb",
+      "actual": "740e8f85e05884d720d5d26b937caad510bc20d86d71c3d6fa778c5e4d01a6fb",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_legacy_sections/introduction.tex",
+      "expected": "1337921036cde0f22db29a1476b387b765df0aab0967b4272c57b128f85c2760",
+      "actual": "1337921036cde0f22db29a1476b387b765df0aab0967b4272c57b128f85c2760",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_legacy_sections/provenance.tex",
+      "expected": "3e0806256a247e7874303a6d0dd4a2ee6119594b6ea9d664803eea64da2b90ea",
+      "actual": "3e0806256a247e7874303a6d0dd4a2ee6119594b6ea9d664803eea64da2b90ea",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_legacy_sections/capture.tex",
+      "expected": "7eb12ec9b808556564dfcfbbcea56bb9dd4ef83f5594b1b67c068fcfa6ddd051",
+      "actual": "7eb12ec9b808556564dfcfbbcea56bb9dd4ef83f5594b1b67c068fcfa6ddd051",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_legacy_sections/certification.tex",
+      "expected": "6737e3b2204d134d3f6f2560edc195cd1ed9b4d911e876f7b85ea75d7cf38caa",
+      "actual": "6737e3b2204d134d3f6f2560edc195cd1ed9b4d911e876f7b85ea75d7cf38caa",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_legacy_sections/offline_allocation.tex",
+      "expected": "5c9caceab66d1257a94704342c3ea5ebd4271e0a815fe3f3ed9c22e288069772",
+      "actual": "5c9caceab66d1257a94704342c3ea5ebd4271e0a815fe3f3ed9c22e288069772",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_legacy_sections/experiments.tex",
+      "expected": "e1aea884e98787d2d979120051a713da152cf9f1e71b75845552a074f4f9db8e",
+      "actual": "e1aea884e98787d2d979120051a713da152cf9f1e71b75845552a074f4f9db8e",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_legacy_sections/readers_guide.tex",
+      "expected": "7d6a206e8f6d458f0de577d16184410d884a8c2f8c9c0a0f22dd8bcffa3919ed",
+      "actual": "7d6a206e8f6d458f0de577d16184410d884a8c2f8c9c0a0f22dd8bcffa3919ed",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_legacy_sections/allocation.tex",
+      "expected": "4301fa609373bc12e4fc6203115c5a87ce1226bd3e863ecc12cff2ebbfe7cee1",
+      "actual": "4301fa609373bc12e4fc6203115c5a87ce1226bd3e863ecc12cff2ebbfe7cee1",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/oct19_legacy_sections/preliminaries.tex",
+      "expected": "9a039b38e8e52afbf4c50d3d7d5364921c3332eca8f812686ed1775e4dbe2578",
+      "actual": "9a039b38e8e52afbf4c50d3d7d5364921c3332eca8f812686ed1775e4dbe2578",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/previous_edition/assembly_manifest.json",
+      "expected": "cd562ad8ad2438073158fc5215869867064295d7e7c9a3138cf49fcd537376ce",
+      "actual": "cd562ad8ad2438073158fc5215869867064295d7e7c9a3138cf49fcd537376ce",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/previous_edition/record.tex",
+      "expected": "227910b1ec93ef888f366499cc7e44740d0ebc329690cb208f7d3b012c7b9dd7",
+      "actual": "227910b1ec93ef888f366499cc7e44740d0ebc329690cb208f7d3b012c7b9dd7",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/previous_edition/dependencies.png",
+      "expected": "3ec31c2f0b764aa89a837100a3aeedabff4ac5ee0f4b1ddb95dd8f26dcaa876f",
+      "actual": "3ec31c2f0b764aa89a837100a3aeedabff4ac5ee0f4b1ddb95dd8f26dcaa876f",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/provenance/previous_edition/validation_manifest.json",
+      "expected": "5b0480199c7f56dab3371bc2c50235dd778894cd8945787a73bf9f6fd4e4bf99",
+      "actual": "5b0480199c7f56dab3371bc2c50235dd778894cd8945787a73bf9f6fd4e4bf99",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/phase4/figure2_actual_and_fixed_basis_counterfactual_cap_optima.csv",
+      "expected": "18f0281de174c4955ea6d9d37a05f9b3e82499d57db8d01a1c9d54bc013c1db1",
+      "actual": "18f0281de174c4955ea6d9d37a05f9b3e82499d57db8d01a1c9d54bc013c1db1",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/phase4/figure2_actual_and_fixed_basis_fixed_q_effects.csv",
+      "expected": "5f15a7b151996737782348a9ae8d659a773f2b72f47de6e28a23b00da3f35fbb",
+      "actual": "5f15a7b151996737782348a9ae8d659a773f2b72f47de6e28a23b00da3f35fbb",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/phase4/figure3_spectral_indicators_all_cases.csv",
+      "expected": "ab6ab64507fd575597e493cdc29a5c101db32949aded2b9426982e9f6e4c4f71",
+      "actual": "ab6ab64507fd575597e493cdc29a5c101db32949aded2b9426982e9f6e4c4f71",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/phase4/figure4_frozen_validation_cases.csv",
+      "expected": "118da42495913b933910e345fbd6492bbc993fe14288115c1ee49c9cfb45dd95",
+      "actual": "118da42495913b933910e345fbd6492bbc993fe14288115c1ee49c9cfb45dd95",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/phase4/figure2_actual_and_fixed_basis_fixed_basis.csv",
+      "expected": "680f7d3d354497c8b34bc50c12ffe4d7bf0f4e20f61dcd93ab03da542f5e15f9",
+      "actual": "680f7d3d354497c8b34bc50c12ffe4d7bf0f4e20f61dcd93ab03da542f5e15f9",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/phase4/figure1_energy_decomposition_curves.csv",
+      "expected": "f61e952dec4bd91476f70739e24d7760fecc5f55dabda8525927a8ab9a61703b",
+      "actual": "f61e952dec4bd91476f70739e24d7760fecc5f55dabda8525927a8ab9a61703b",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/phase4/figure5_query_budget_tradeoff_budget_trajectory.csv",
+      "expected": "3d0e71d3a055a049f65f485117d253d459b171196f416e363a2a4cff98ff2df7",
+      "actual": "3d0e71d3a055a049f65f485117d253d459b171196f416e363a2a4cff98ff2df7",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/phase4/figure4_frozen_validation_confusion.csv",
+      "expected": "3f16d33394e543f889685ed20bd73ad023c1e90cb4fdfd11f96d8598fad2bbc2",
+      "actual": "3f16d33394e543f889685ed20bd73ad023c1e90cb4fdfd11f96d8598fad2bbc2",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/phase4/figure5_query_budget_tradeoff_outside_pairs.csv",
+      "expected": "a19bd7b7d28154cb75c2be8cf255deff0b086656e6649576823e621ccc575030",
+      "actual": "a19bd7b7d28154cb75c2be8cf255deff0b086656e6649576823e621ccc575030",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/phase4/figure5_query_budget_tradeoff_display_pairs.csv",
+      "expected": "300b13a1595ba9ce83b045abb46cf039854682869ec575c0f1cf7aa57757cada",
+      "actual": "300b13a1595ba9ce83b045abb46cf039854682869ec575c0f1cf7aa57757cada",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/phase4/figure4_frozen_validation_proxy_excess_errors.csv",
+      "expected": "4e0e5feb08b1073c485fb1111124c23adfce6bdc134458e88dcba03972e0a998",
+      "actual": "4e0e5feb08b1073c485fb1111124c23adfce6bdc134458e88dcba03972e0a998",
+      "matches": true
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/figure_sources/phase4/figure2_actual_and_fixed_basis_risk_curves.csv",
+      "expected": "e35cdb3538d27c5aa69e37883ad2e28d34a342e8af6ecad7a90d622004e09a85",
+      "actual": "e35cdb3538d27c5aa69e37883ad2e28d34a342e8af6ecad7a90d622004e09a85",
+      "matches": true
+    }
+  ],
+  "historical_assets": [
+    {
+      "path": "figures/figure2_empirical_signal.png",
+      "expected": "474df70c6f4a60e58e48a831344f8ae628313c27c350afacc7d72e6df8fa3337",
+      "actual": "474df70c6f4a60e58e48a831344f8ae628313c27c350afacc7d72e6df8fa3337",
+      "matches": true
+    },
+    {
+      "path": "figures/models.png",
+      "expected": "36e0aad0f8aa35da8a180ebb08d8e893d0b725e1c91575ab7e2c598f2dfbcc47",
+      "actual": "36e0aad0f8aa35da8a180ebb08d8e893d0b725e1c91575ab7e2c598f2dfbcc47",
+      "matches": true
+    },
+    {
+      "path": "figures/figure2_actual_and_fixed_basis.pdf",
+      "expected": "938a1e974561747bf287c2035518329910bf354ed1c20a0d6b03c7bde034073d",
+      "actual": "938a1e974561747bf287c2035518329910bf354ed1c20a0d6b03c7bde034073d",
+      "matches": true
+    },
+    {
+      "path": "figures/figure1_energy_decomposition.pdf",
+      "expected": "9550f6031c6e8a0f32c592923dfd311414e1400c1b7208c539be4e57d847c5c6",
+      "actual": "9550f6031c6e8a0f32c592923dfd311414e1400c1b7208c539be4e57d847c5c6",
+      "matches": true
+    },
+    {
+      "path": "figures/floor_budget_map_v3.pdf",
+      "expected": "7e85f15eced50ee2bb6e20a8a0984d74f21937c50f95fb86a5613eb2f8aab780",
+      "actual": "7e85f15eced50ee2bb6e20a8a0984d74f21937c50f95fb86a5613eb2f8aab780",
+      "matches": true
+    },
+    {
+      "path": "figures/models.svg",
+      "expected": "58bb801966f2435314a9ace736e8b81acdad60bf263b9da71ee723db8608cb38",
+      "actual": "58bb801966f2435314a9ace736e8b81acdad60bf263b9da71ee723db8608cb38",
+      "matches": true
+    },
+    {
+      "path": "figures/figure5_query_budget_tradeoff.pdf",
+      "expected": "ff475f11da1ec230085d55f693ac9ac40654f5ca49b04b3c6aa7c35f276b3648",
+      "actual": "ff475f11da1ec230085d55f693ac9ac40654f5ca49b04b3c6aa7c35f276b3648",
+      "matches": true
+    },
+    {
+      "path": "figures/figure2_empirical_signal.svg",
+      "expected": "c29e370b8dc5a86d2094d1a36c50d9129c3c3df814e4ad091a3edcac7bac7a4e",
+      "actual": "c29e370b8dc5a86d2094d1a36c50d9129c3c3df814e4ad091a3edcac7bac7a4e",
+      "matches": true
+    },
+    {
+      "path": "figures/figure1_capture_failure.png",
+      "expected": "b5d602133c6f2a6ce4cf8d12d9dac22654ec9e5ba3443fc208bfc6832e09b299",
+      "actual": "b5d602133c6f2a6ce4cf8d12d9dac22654ec9e5ba3443fc208bfc6832e09b299",
+      "matches": true
+    },
+    {
+      "path": "figures/figure3_certification_cost.png",
+      "expected": "0b182621b2077f956c705ff32a88c42ffecc0061867b6d6beea9e6abedd091fa",
+      "actual": "0b182621b2077f956c705ff32a88c42ffecc0061867b6d6beea9e6abedd091fa",
+      "matches": true
+    },
+    {
+      "path": "figures/figure4_frozen_validation.pdf",
+      "expected": "7e4e128d320c01ec74434794eacc805e61ce55c1da5f07b92fd6010c5d273764",
+      "actual": "7e4e128d320c01ec74434794eacc805e61ce55c1da5f07b92fd6010c5d273764",
+      "matches": true
+    },
+    {
+      "path": "figures/workflow.svg",
+      "expected": "c34672980e7c3a8873fa1618a7143d2febaf9f6c298788d428eacb908d5262d9",
+      "actual": "c34672980e7c3a8873fa1618a7143d2febaf9f6c298788d428eacb908d5262d9",
+      "matches": true
+    },
+    {
+      "path": "figures/workflow.png",
+      "expected": "d86cf921c080bb9bd16384f56bac570110651f2186643ec09fe2229c751e44c1",
+      "actual": "d86cf921c080bb9bd16384f56bac570110651f2186643ec09fe2229c751e44c1",
+      "matches": true
+    },
+    {
+      "path": "figures/figure3_certification_cost.svg",
+      "expected": "6cc164155e89c71de2fc0105de1094f925b72778cc4d577abdad2ca4aba6876b",
+      "actual": "6cc164155e89c71de2fc0105de1094f925b72778cc4d577abdad2ca4aba6876b",
+      "matches": true
+    },
+    {
+      "path": "figures/figure3_spectral_indicators.pdf",
+      "expected": "9de6389df5287177839363e0dfc91a7f150f023988e7d4e59e540406e50aa4ce",
+      "actual": "9de6389df5287177839363e0dfc91a7f150f023988e7d4e59e540406e50aa4ce",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/build_journal_data_figures.py",
+      "expected": "58bcceb2203c9ef2d45f0eeb7879c12fc07c7e79521615f942c6aacde5022d21",
+      "actual": "58bcceb2203c9ef2d45f0eeb7879c12fc07c7e79521615f942c6aacde5022d21",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/figure1_ritz_source.csv",
+      "expected": "629698b4228b33ce4e8f4b0ba13c482b42b0fa05bc65cdbe7252775a21b86cef",
+      "actual": "629698b4228b33ce4e8f4b0ba13c482b42b0fa05bc65cdbe7252775a21b86cef",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/build_journal_schematics.py",
+      "expected": "1dc35f8ab9e695975e6a90722b057dfafba7cabd827011d5ce2ec497b99aa3c2",
+      "actual": "1dc35f8ab9e695975e6a90722b057dfafba7cabd827011d5ce2ec497b99aa3c2",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/PHASE4_CAPTIONS.md",
+      "expected": "f554860815bcb273e2fae2ca3ede34e1dbe0ef7c790195868aa11c24886d723c",
+      "actual": "f554860815bcb273e2fae2ca3ede34e1dbe0ef7c790195868aa11c24886d723c",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/figure3_path_source.csv",
+      "expected": "6f998fbd54f8781076daa75e25fc403aa79969ab5bac9366b480d09da38c94c4",
+      "actual": "6f998fbd54f8781076daa75e25fc403aa79969ab5bac9366b480d09da38c94c4",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/figure3_bootstrap_source.csv",
+      "expected": "4a7864b4e60d7ece61d58ecefbeef645559c88e46086d939ba27afa62982673b",
+      "actual": "4a7864b4e60d7ece61d58ecefbeef645559c88e46086d939ba27afa62982673b",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/figure2_catastrophic_source.csv",
+      "expected": "b8b1ce98c3063c0b959be4412050dec7035b364a4a3abb2e578003065cd5582e",
+      "actual": "b8b1ce98c3063c0b959be4412050dec7035b364a4a3abb2e578003065cd5582e",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/build_validated_urop_figures.py",
+      "expected": "2a053c8580e421be1a2d29ea771aa2e8e1c81f339fce345912a436cb0cac8370",
+      "actual": "2a053c8580e421be1a2d29ea771aa2e8e1c81f339fce345912a436cb0cac8370",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/floor_budget_map_v3_source.csv",
+      "expected": "1bf5e94406d4c6245ce5e2ef1c57271727b4cb34489e39c20328050722c3f47e",
+      "actual": "1bf5e94406d4c6245ce5e2ef1c57271727b4cb34489e39c20328050722c3f47e",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/figure1_signal_source.csv",
+      "expected": "a221e5937d2e7b6a7ade578b60191b90ea583c7cc0483ee7f0e3b0be303e3e5b",
+      "actual": "a221e5937d2e7b6a7ade578b60191b90ea583c7cc0483ee7f0e3b0be303e3e5b",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/figure1_path_source.csv",
+      "expected": "687229b846b7dd569c9b0c9e5ffb6d589cfd85f70244dd14f5eca2f71df9bc74",
+      "actual": "687229b846b7dd569c9b0c9e5ffb6d589cfd85f70244dd14f5eca2f71df9bc74",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/figure2_bootstrap_source.csv",
+      "expected": "f30f19bc0f9849c47153e00772319a2446a1fff25a19b921408cf3a90e6e7e68",
+      "actual": "f30f19bc0f9849c47153e00772319a2446a1fff25a19b921408cf3a90e6e7e68",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/figure2_eligibility_source.csv",
+      "expected": "9986f748537960b236266635e30ae24d4b39d8cd8174dfc01084d96e8a8d34c6",
+      "actual": "9986f748537960b236266635e30ae24d4b39d8cd8174dfc01084d96e8a8d34c6",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/phase4/figure2_actual_and_fixed_basis_counterfactual_cap_optima.csv",
+      "expected": "18f0281de174c4955ea6d9d37a05f9b3e82499d57db8d01a1c9d54bc013c1db1",
+      "actual": "18f0281de174c4955ea6d9d37a05f9b3e82499d57db8d01a1c9d54bc013c1db1",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/phase4/figure2_actual_and_fixed_basis_fixed_q_effects.csv",
+      "expected": "5f15a7b151996737782348a9ae8d659a773f2b72f47de6e28a23b00da3f35fbb",
+      "actual": "5f15a7b151996737782348a9ae8d659a773f2b72f47de6e28a23b00da3f35fbb",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/phase4/figure3_spectral_indicators_all_cases.csv",
+      "expected": "ab6ab64507fd575597e493cdc29a5c101db32949aded2b9426982e9f6e4c4f71",
+      "actual": "ab6ab64507fd575597e493cdc29a5c101db32949aded2b9426982e9f6e4c4f71",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/phase4/figure4_frozen_validation_cases.csv",
+      "expected": "118da42495913b933910e345fbd6492bbc993fe14288115c1ee49c9cfb45dd95",
+      "actual": "118da42495913b933910e345fbd6492bbc993fe14288115c1ee49c9cfb45dd95",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/phase4/figure2_actual_and_fixed_basis_fixed_basis.csv",
+      "expected": "680f7d3d354497c8b34bc50c12ffe4d7bf0f4e20f61dcd93ab03da542f5e15f9",
+      "actual": "680f7d3d354497c8b34bc50c12ffe4d7bf0f4e20f61dcd93ab03da542f5e15f9",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/phase4/figure1_energy_decomposition_curves.csv",
+      "expected": "f61e952dec4bd91476f70739e24d7760fecc5f55dabda8525927a8ab9a61703b",
+      "actual": "f61e952dec4bd91476f70739e24d7760fecc5f55dabda8525927a8ab9a61703b",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/phase4/figure5_query_budget_tradeoff_budget_trajectory.csv",
+      "expected": "3d0e71d3a055a049f65f485117d253d459b171196f416e363a2a4cff98ff2df7",
+      "actual": "3d0e71d3a055a049f65f485117d253d459b171196f416e363a2a4cff98ff2df7",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/phase4/figure4_frozen_validation_confusion.csv",
+      "expected": "3f16d33394e543f889685ed20bd73ad023c1e90cb4fdfd11f96d8598fad2bbc2",
+      "actual": "3f16d33394e543f889685ed20bd73ad023c1e90cb4fdfd11f96d8598fad2bbc2",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/phase4/figure5_query_budget_tradeoff_outside_pairs.csv",
+      "expected": "a19bd7b7d28154cb75c2be8cf255deff0b086656e6649576823e621ccc575030",
+      "actual": "a19bd7b7d28154cb75c2be8cf255deff0b086656e6649576823e621ccc575030",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/phase4/figure5_query_budget_tradeoff_display_pairs.csv",
+      "expected": "300b13a1595ba9ce83b045abb46cf039854682869ec575c0f1cf7aa57757cada",
+      "actual": "300b13a1595ba9ce83b045abb46cf039854682869ec575c0f1cf7aa57757cada",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/phase4/figure4_frozen_validation_proxy_excess_errors.csv",
+      "expected": "4e0e5feb08b1073c485fb1111124c23adfce6bdc134458e88dcba03972e0a998",
+      "actual": "4e0e5feb08b1073c485fb1111124c23adfce6bdc134458e88dcba03972e0a998",
+      "matches": true
+    },
+    {
+      "path": "figure_sources/phase4/figure2_actual_and_fixed_basis_risk_curves.csv",
+      "expected": "e35cdb3538d27c5aa69e37883ad2e28d34a342e8af6ecad7a90d622004e09a85",
+      "actual": "e35cdb3538d27c5aa69e37883ad2e28d34a342e8af6ecad7a90d622004e09a85",
+      "matches": true
+    }
+  ],
+  "evidence_snapshots": [
+    {
+      "path": "evidence/checking_24pct_baseline_20261020_v1/RESULTS.md",
+      "expected": "c1d785e748ecbdc78c82e0d5ef437670342abd5b4234f8b985ab87e0320b65b9",
+      "actual": "c1d785e748ecbdc78c82e0d5ef437670342abd5b4234f8b985ab87e0320b65b9",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_24pct_baseline_20261020_v1/VALIDATION.json",
+      "expected": "52e5180c08ae9135200d32a75761db3d4bfd41ffe4b8cdf1cf5bd41c350180de",
+      "actual": "52e5180c08ae9135200d32a75761db3d4bfd41ffe4b8cdf1cf5bd41c350180de",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_24pct_baseline_20261020_v1/FROZEN_CONFIG.json",
+      "expected": "b5c4613a123fab31a9e91af683b8b711b111ab4b7f112099b925f92c0ff857ae",
+      "actual": "b5c4613a123fab31a9e91af683b8b711b111ab4b7f112099b925f92c0ff857ae",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_24pct_baseline_20261020_v1/run_verified/method_summary.csv",
+      "expected": "dc018cfa13937ad730863c02555b2a2cfb272f31c97ba68ced7eb3bcbabc0fe9",
+      "actual": "dc018cfa13937ad730863c02555b2a2cfb272f31c97ba68ced7eb3bcbabc0fe9",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_24pct_baseline_20261020_v1/run_verified/SUMMARY.json",
+      "expected": "114eb801ae8befb6b7178198a85cef206c2888f69fea2979303ad3218203d60f",
+      "actual": "114eb801ae8befb6b7178198a85cef206c2888f69fea2979303ad3218203d60f",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_repayment_20261021_v1/REPORT.md",
+      "expected": "0fb3cef000365fc4b72a4892a3abb60244ceaba964692989e010d13beed7c830",
+      "actual": "0fb3cef000365fc4b72a4892a3abb60244ceaba964692989e010d13beed7c830",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_repayment_20261021_v1/REPORT_VALIDATION.json",
+      "expected": "632289a206cdeb51cd55c424d072e277712aadc782a8cba188ebf240ce18c759",
+      "actual": "632289a206cdeb51cd55c424d072e277712aadc782a8cba188ebf240ce18c759",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_repayment_20261021_v1/FROZEN_EXPERIMENT.json",
+      "expected": "7511c588efa3d1f0b64a4f29c5215331414a66443f5bf0ab95f06dac047af207",
+      "actual": "7511c588efa3d1f0b64a4f29c5215331414a66443f5bf0ab95f06dac047af207",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_repayment_20261021_v1/FREEZE_RECEIPT.json",
+      "expected": "39700920e031e3ccf80de86d460608608e25dcd02d5079df3d65bd13e9e9b0e2",
+      "actual": "39700920e031e3ccf80de86d460608608e25dcd02d5079df3d65bd13e9e9b0e2",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_repayment_20261021_v1/matrix_roster.csv",
+      "expected": "ee92ebce6a5182e2e003df1f486478325e9db3d5127415ecf1e9a78e316bc3ea",
+      "actual": "ee92ebce6a5182e2e003df1f486478325e9db3d5127415ecf1e9a78e316bc3ea",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_repayment_20261021_v1/tables/cohort_comparison.csv",
+      "expected": "4f93b7c61f3e9073d2cc66475728cf1adcfa975cda4eda33b003dfddb75d9dac",
+      "actual": "4f93b7c61f3e9073d2cc66475728cf1adcfa975cda4eda33b003dfddb75d9dac",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_repayment_20261021_v1/tables/decisions.csv",
+      "expected": "6abecd4f81fe2d1c8add31775208e945b660b93ae84d378b5a3543faa8d4ab81",
+      "actual": "6abecd4f81fe2d1c8add31775208e945b660b93ae84d378b5a3543faa8d4ab81",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_repayment_20261021_v1/tables/cost_decomposition.csv",
+      "expected": "a4426ec497810b5298e482b17d580427a072ea1660f0d052104f3c7350b4fc3b",
+      "actual": "a4426ec497810b5298e482b17d580427a072ea1660f0d052104f3c7350b4fc3b",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_repayment_20261021_v1/tables/rank_floor_comparison.csv",
+      "expected": "c4e77c7563ad05d3f43d9b6dfc007ced5df69e38fe5fd58561e0d57f8d3f5aa3",
+      "actual": "c4e77c7563ad05d3f43d9b6dfc007ced5df69e38fe5fd58561e0d57f8d3f5aa3",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_repayment_20261021_v1/run/SUMMARY.json",
+      "expected": "449341595ce3f20988caaff2355289b8eb18c6526bbd5ad09173663b2c7f577c",
+      "actual": "449341595ce3f20988caaff2355289b8eb18c6526bbd5ad09173663b2c7f577c",
+      "matches": true
+    },
+    {
+      "path": "evidence/observable_confidence_policy_20261021_v1/REPORT.md",
+      "expected": "f3b4b61fbfff9fe63f1b3ea6eb648c85e3885c8b526fbe3d72dccb9d63f42fda",
+      "actual": "f3b4b61fbfff9fe63f1b3ea6eb648c85e3885c8b526fbe3d72dccb9d63f42fda",
+      "matches": true
+    },
+    {
+      "path": "evidence/observable_confidence_policy_20261021_v1/BOUND_AUDIT.md",
+      "expected": "f73ebf09fa8231b967e124e2e804a39abf0069964984526ecdd9e7ef8b1caad4",
+      "actual": "f73ebf09fa8231b967e124e2e804a39abf0069964984526ecdd9e7ef8b1caad4",
+      "matches": true
+    },
+    {
+      "path": "evidence/observable_confidence_policy_20261021_v1/TRANSCRIPT_AUDIT.md",
+      "expected": "0e0b4084e80ee7a6d5e1a571eba0aca11cdd17b517e27d620e5bd2f849b576f5",
+      "actual": "0e0b4084e80ee7a6d5e1a571eba0aca11cdd17b517e27d620e5bd2f849b576f5",
+      "matches": true
+    },
+    {
+      "path": "evidence/observable_confidence_policy_20261021_v1/GATE_DECISION.json",
+      "expected": "cec170b32c586fba772dcdaadd0488c9e96671576c53e74e34d19a38c9cf2f6d",
+      "actual": "cec170b32c586fba772dcdaadd0488c9e96671576c53e74e34d19a38c9cf2f6d",
+      "matches": true
+    },
+    {
+      "path": "evidence/observable_confidence_policy_20261021_v1/SCREEN_CONFIG.json",
+      "expected": "231611ba28cb0b5f570bf7db884241e8f7188f100efae5abd7604866b7b93094",
+      "actual": "231611ba28cb0b5f570bf7db884241e8f7188f100efae5abd7604866b7b93094",
+      "matches": true
+    },
+    {
+      "path": "evidence/observable_confidence_policy_20261021_v1/DEVELOPMENT_MATRIX_ROSTER.csv",
+      "expected": "715cce52c1d27fc6c1241d1b6e162bef85a201b9f7d6d03e0cf99d6bc1a956d3",
+      "actual": "715cce52c1d27fc6c1241d1b6e162bef85a201b9f7d6d03e0cf99d6bc1a956d3",
+      "matches": true
+    },
+    {
+      "path": "evidence/observable_confidence_policy_20261021_v1/tables/complete_alternative_grid.csv",
+      "expected": "02ba0ff63815d3f888839cbce1aec00ff869a5757c20e6749ef6ef16b96d6068",
+      "actual": "02ba0ff63815d3f888839cbce1aec00ff869a5757c20e6749ef6ef16b96d6068",
+      "matches": true
+    },
+    {
+      "path": "evidence/observable_confidence_policy_20261021_v1/tables/confidence_calibration.csv",
+      "expected": "1b3e01bd92f1cd243fdce39ac91c0349925241b3207f581ada4a52bdfa4c0f37",
+      "actual": "1b3e01bd92f1cd243fdce39ac91c0349925241b3207f581ada4a52bdfa4c0f37",
+      "matches": true
+    },
+    {
+      "path": "evidence/observable_confidence_policy_20261021_v1/tables/six_method_anchor_comparison.csv",
+      "expected": "eaa2c596d1cd8353a643c479bf5cc587f182709800cef2db0fce42fd510e4490",
+      "actual": "eaa2c596d1cd8353a643c479bf5cc587f182709800cef2db0fce42fd510e4490",
+      "matches": true
+    },
+    {
+      "path": "evidence/observable_confidence_policy_20261021_v1/development/SUMMARY.json",
+      "expected": "b297206ae52ffc5840ce232c858f522222a1ea02d1bfcc95ecd8081bc2bd8c86",
+      "actual": "b297206ae52ffc5840ce232c858f522222a1ea02d1bfcc95ecd8081bc2bd8c86",
+      "matches": true
+    },
+    {
+      "path": "evidence/observable_confidence_policy_20261021_v1/development/VALIDATION.json",
+      "expected": "3f97b2875dca4ab72ed1806ea6c4e526eb534cad8400d7560e48ee9b5675ff25",
+      "actual": "3f97b2875dca4ab72ed1806ea6c4e526eb534cad8400d7560e48ee9b5675ff25",
+      "matches": true
+    },
+    {
+      "path": "evidence/observable_confidence_policy_20261021_v1/development/OLD_MAIN_VERIFICATION.json",
+      "expected": "3eddbd42ba0bdecc2cb372aba6842c615b3d3b9905d95e0e670ff39373f904c0",
+      "actual": "3eddbd42ba0bdecc2cb372aba6842c615b3d3b9905d95e0e670ff39373f904c0",
+      "matches": true
+    },
+    {
+      "path": "evidence/observable_confidence_policy_20261021_v1/development/path_risks.csv.gz",
+      "expected": "fd662f9e999581da5eb8c117c312b2180784adcb2c718834df996e60b24da213",
+      "actual": "fd662f9e999581da5eb8c117c312b2180784adcb2c718834df996e60b24da213",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_repairability_20261021_v1/REPORT.md",
+      "expected": "c0c2fd015433ba9b50eb3b053e1c1942b9191c0f9560982227ce7d8385b26c83",
+      "actual": "c0c2fd015433ba9b50eb3b053e1c1942b9191c0f9560982227ce7d8385b26c83",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_repairability_20261021_v1/BREAK_EVEN.csv",
+      "expected": "984216ea0545b4a3156ef2c88f4986c104d282b9396c3f1f4e0b189cfed57a44",
+      "actual": "984216ea0545b4a3156ef2c88f4986c104d282b9396c3f1f4e0b189cfed57a44",
+      "matches": true
+    },
+    {
+      "path": "evidence/checking_repairability_20261021_v1/AUDIT.json",
+      "expected": "b1aa449b9efbd61737534c23ad5ab72d760becdbb7a8fba31397a856d3a04bda",
+      "actual": "b1aa449b9efbd61737534c23ad5ab72d760becdbb7a8fba31397a856d3a04bda",
+      "matches": true
+    },
+    {
+      "path": "evidence/allocation_literature_pitch_20261021/main.tex",
+      "expected": "e19a0eadba93f14bfc8a3595c3686945ca9ec0279cd5004bc374d52fcd555d7d",
+      "actual": "e19a0eadba93f14bfc8a3595c3686945ca9ec0279cd5004bc374d52fcd555d7d",
+      "matches": true
+    },
+    {
+      "path": "evidence/allocation_literature_pitch_20261021/Allocation_Literature_Pitch_20261021.pdf",
+      "expected": "b610a849b19a8d2fff9bbc955af779e03a85eebe59d235dcf579cea382422e5f",
+      "actual": "b610a849b19a8d2fff9bbc955af779e03a85eebe59d235dcf579cea382422e5f",
+      "matches": true
+    },
+    {
+      "path": "evidence/allocation_literature_pitch_20261021/PAPER_REGISTER.json",
+      "expected": "89e7db12751b2383da8ca54bd6b9f5c9b7acef45c336878e8cf80ffa2ad5c400",
+      "actual": "89e7db12751b2383da8ca54bd6b9f5c9b7acef45c336878e8cf80ffa2ad5c400",
+      "matches": true
+    },
+    {
+      "path": "evidence/allocation_literature_pitch_20261021/CITATIONS.md",
+      "expected": "35df53fb72514120c317b34d2c2b2d98ad8c26b1cb8984f3a699ab4be662868f",
+      "actual": "35df53fb72514120c317b34d2c2b2d98ad8c26b1cb8984f3a699ab4be662868f",
+      "matches": true
+    },
+    {
+      "path": "evidence/allocation_literature_pitch_20261021/CHECKS.json",
+      "expected": "203f6de0175e256cc76d8d386a08d1c886d8a95cac12c4f613e6eb441da6d9c1",
+      "actual": "203f6de0175e256cc76d8d386a08d1c886d8a95cac12c4f613e6eb441da6d9c1",
+      "matches": true
+    },
+    {
+      "path": "evidence/allocation_literature_pitch_20261021/REVIEW_AUDIT.txt",
+      "expected": "fecd0f7df33ea3f3f7d3b4a78ac3a7fda3476d251fa9d795f314b03bda42ccb9",
+      "actual": "fecd0f7df33ea3f3f7d3b4a78ac3a7fda3476d251fa9d795f314b03bda42ccb9",
+      "matches": true
+    },
+    {
+      "path": "evidence/delta_upper_bound_20261021/main.tex",
+      "expected": "4b11f2955272b9892089e0435b00b28d75df8edd58510b737c3f3929317d3631",
+      "actual": "4b11f2955272b9892089e0435b00b28d75df8edd58510b737c3f3929317d3631",
+      "matches": true
+    },
+    {
+      "path": "evidence/delta_upper_bound_20261021/Delta_Upper_Bound_20261021.pdf",
+      "expected": "b64a4fcb98a438f9119c04f0d3387f9a8726a8a47bc7a277fd9abf436771fa35",
+      "actual": "b64a4fcb98a438f9119c04f0d3387f9a8726a8a47bc7a277fd9abf436771fa35",
+      "matches": true
+    },
+    {
+      "path": "evidence/delta_upper_bound_20261021/PROOF_STATUS.json",
+      "expected": "8103b1a90c0239d59f65db6fedfd6f4d5ce3feb5c15c3236549b70335dbc74a5",
+      "actual": "8103b1a90c0239d59f65db6fedfd6f4d5ce3feb5c15c3236549b70335dbc74a5",
+      "matches": true
+    },
+    {
+      "path": "evidence/delta_upper_bound_20261021/USEFULNESS_AUDIT.txt",
+      "expected": "a786d50ff14590b7120c7a26c8e80a6adc8e5b7c1b37ce22817278d9ca563f8b",
+      "actual": "a786d50ff14590b7120c7a26c8e80a6adc8e5b7c1b37ce22817278d9ca563f8b",
+      "matches": true
+    },
+    {
+      "path": "evidence/delta_upper_bound_20261021/AUDIT.txt",
+      "expected": "79e841351fb04919cfb1458ab7eb38ed637af65279ac9c277b081564fe1db015",
+      "actual": "79e841351fb04919cfb1458ab7eb38ed637af65279ac9c277b081564fe1db015",
+      "matches": true
+    },
+    {
+      "path": "evidence/delta_upper_bound_20261021/CHECKS.json",
+      "expected": "531e75b2822a3170b97bfa1e6c9880c9c6ed14a740ed95551cf2cbbbefdaad85",
+      "actual": "531e75b2822a3170b97bfa1e6c9880c9c6ed14a740ed95551cf2cbbbefdaad85",
+      "matches": true
+    },
+    {
+      "path": "evidence/mathematical_chain_20261021/Mathematical_Chain_20261021.pdf",
+      "expected": "9e9caf558d24f3aea42413c79d9ddfa5c18e5dc88fbcd3eacbf7d58661c9e818",
+      "actual": "9e9caf558d24f3aea42413c79d9ddfa5c18e5dc88fbcd3eacbf7d58661c9e818",
+      "matches": true
+    },
+    {
+      "path": "evidence/mathematical_chain_20261021/chain_manifest.json",
+      "expected": "943e4b6e3146c8f820fea9bb631efa80423ffd0de0c472db8af325a7f89249bb",
+      "actual": "943e4b6e3146c8f820fea9bb631efa80423ffd0de0c472db8af325a7f89249bb",
+      "matches": true
+    },
+    {
+      "path": "evidence/mathematical_chain_20261021/formalization.tex",
+      "expected": "769ec845350de0c0135499bd882032c23e2e3807b363fac35b61d075de4687e9",
+      "actual": "769ec845350de0c0135499bd882032c23e2e3807b363fac35b61d075de4687e9",
+      "matches": true
+    },
+    {
+      "path": "evidence/mathematical_chain_20261021/scope.tex",
+      "expected": "e99eb47568e4e9a2d084b527111cadfee0092616694d04eee82ff9eb94c15afa",
+      "actual": "e99eb47568e4e9a2d084b527111cadfee0092616694d04eee82ff9eb94c15afa",
+      "matches": true
+    },
+    {
+      "path": "evidence/mathematical_chain_20261021/policy.tex",
+      "expected": "fadb426fd4918a4f7b45407dc5cfe2c6dbbc1e126828cbd01debbd794e6c2057",
+      "actual": "fadb426fd4918a4f7b45407dc5cfe2c6dbbc1e126828cbd01debbd794e6c2057",
+      "matches": true
+    },
+    {
+      "path": "evidence/mathematical_chain_20261021/experiments.tex",
+      "expected": "34d681d495b420fd916273bf8b4bf99aebc6d8c5a412312de39af890ba52acbe",
+      "actual": "34d681d495b420fd916273bf8b4bf99aebc6d8c5a412312de39af890ba52acbe",
+      "matches": true
+    },
+    {
+      "path": "evidence/mathematical_chain_20261021/CHECKS.json",
+      "expected": "8da8ecb713dfd6d6fdcbf43d51e6e98bbcf862589e956962dfeb75a73e9ff878",
+      "actual": "8da8ecb713dfd6d6fdcbf43d51e6e98bbcf862589e956962dfeb75a73e9ff878",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/README.txt",
+      "expected": "ddf8c4b59aa495dc12c487fb18ceab55e8c779cc33fdeea756ea151071cc06ba",
+      "actual": "ddf8c4b59aa495dc12c487fb18ceab55e8c779cc33fdeea756ea151071cc06ba",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/OUTCOME.md",
+      "expected": "93d3a9f5370216ecc00fc665f2603c57b7472f4285b8db47d1877d31eddb05c6",
+      "actual": "93d3a9f5370216ecc00fc665f2603c57b7472f4285b8db47d1877d31eddb05c6",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/VALIDATION.json",
+      "expected": "36acc05397ddabea7436bf0e84991e07fb6758abf76c3fde60fd26065a8da496",
+      "actual": "36acc05397ddabea7436bf0e84991e07fb6758abf76c3fde60fd26065a8da496",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/required-signatures.json",
+      "expected": "31d15e9693b315f97c7b77bcf2dfe611001a349381e2ae99e64a9f4cce662452",
+      "actual": "31d15e9693b315f97c7b77bcf2dfe611001a349381e2ae99e64a9f4cce662452",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/TARGET_FIDELITY.md",
+      "expected": "6ebc9898b7d57b2fd9f9c4f8e781230b14407a075686af29d97e892bf351b333",
+      "actual": "6ebc9898b7d57b2fd9f9c4f8e781230b14407a075686af29d97e892bf351b333",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/coverage-fidelity.md",
+      "expected": "f32fe73b1f3e50553463e8add5702c0b146a7ab6ba7402201a2ceec1fd7ffa73",
+      "actual": "f32fe73b1f3e50553463e8add5702c0b146a7ab6ba7402201a2ceec1fd7ffa73",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/example-fidelity.md",
+      "expected": "964c7f933fe8d2c0719f911d25850127ec82b37f371ef012c6f8aeef9f7a152a",
+      "actual": "964c7f933fe8d2c0719f911d25850127ec82b37f371ef012c6f8aeef9f7a152a",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/power-fidelity.md",
+      "expected": "87578319b1a6089cf3f6de409d05a7cbb21aeaf5e41414f59f492353cb12d61c",
+      "actual": "87578319b1a6089cf3f6de409d05a7cbb21aeaf5e41414f59f492353cb12d61c",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/ASSUMPTION_REGISTER.json",
+      "expected": "fff0e66d4082d5fd7e738a3204b3f4b792f67d58c939fc9a6f0bc0ed65737512",
+      "actual": "fff0e66d4082d5fd7e738a3204b3f4b792f67d58c939fc9a6f0bc0ed65737512",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/DEPENDENCY_REGISTER.json",
+      "expected": "da6a1b1e83fddcdfab3a2141ecee0b27dadecd43b0343d484603222127930e7d",
+      "actual": "da6a1b1e83fddcdfab3a2141ecee0b27dadecd43b0343d484603222127930e7d",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/OBSERVABLE_INPUT_AND_COST_LEDGER.md",
+      "expected": "3aed5ad1f9708d77cd041cb369cd634ba45dcb67d63f3aee6de2dc42639df07d",
+      "actual": "3aed5ad1f9708d77cd041cb369cd634ba45dcb67d63f3aee6de2dc42639df07d",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/EXACT_ARITHMETIC.json",
+      "expected": "4b222b59c0e93072a88932350b2eaa2af6e02d378ebffa67cc2a8c2c64006fe3",
+      "actual": "4b222b59c0e93072a88932350b2eaa2af6e02d378ebffa67cc2a8c2c64006fe3",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/LITERATURE_AND_POWER.md",
+      "expected": "cc66f976e699c141705c0a673730654f1577b4851a3346d21035a4498cb8deb9",
+      "actual": "cc66f976e699c141705c0a673730654f1577b4851a3346d21035a4498cb8deb9",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/PUBLIC_SIGNATURES.txt",
+      "expected": "e5cf2169a746aac1683873c1580ad1bc6258b57a786af4e62735d77fa8872b48",
+      "actual": "e5cf2169a746aac1683873c1580ad1bc6258b57a786af4e62735d77fa8872b48",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/MODULES.json",
+      "expected": "90d2411788fddfaa7b5e40451746c18b0820d7defdd27f1f68030c9e8823ae7f",
+      "actual": "90d2411788fddfaa7b5e40451746c18b0820d7defdd27f1f68030c9e8823ae7f",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_lean_20261021_v1/BUILD_ARTIFACTS.json",
+      "expected": "adef042bb38236d6fa24914f65827d65b20764da59eea3d2158e20b16c313742",
+      "actual": "adef042bb38236d6fa24914f65827d65b20764da59eea3d2158e20b16c313742",
+      "matches": true
+    },
+    {
+      "path": "evidence/allocation_v1/policy_heldout_summary.csv",
+      "expected": "ed5f73f4d5ff86cd68719ca7366b88185a4c0fe3636aa36c494e8a529b6a02ee",
+      "actual": "ed5f73f4d5ff86cd68719ca7366b88185a4c0fe3636aa36c494e8a529b6a02ee",
+      "matches": true
+    },
+    {
+      "path": "evidence/allocation_v1/common_ratio_tuning.csv",
+      "expected": "a13c57ac4dc598fe3f571316411ee964fc8c03e2b02139bd91a3739fb1fb6852",
+      "actual": "a13c57ac4dc598fe3f571316411ee964fc8c03e2b02139bd91a3739fb1fb6852",
+      "matches": true
+    },
+    {
+      "path": "evidence/allocation_v1/RESULTS_REPORT.md",
+      "expected": "879c1848c3c2f0aa22a435d0573e26b2612312ae8b91b0b9c02d09e2573d3bba",
+      "actual": "879c1848c3c2f0aa22a435d0573e26b2612312ae8b91b0b9c02d09e2573d3bba",
+      "matches": true
+    },
+    {
+      "path": "evidence/report_handoff_20261022/LITERATURE_NOTES.md",
+      "expected": "1890afc734d5a9cb364d04ff0d315d8ec7638f0dea1f6d4d4cdc8dac7f9782b0",
+      "actual": "1890afc734d5a9cb364d04ff0d315d8ec7638f0dea1f6d4d4cdc8dac7f9782b0",
+      "matches": true
+    },
+    {
+      "path": "evidence/negative_u_claim_register_20261022.json",
+      "expected": "43393206e5c13dc292fbb4ce6f69a7a4eee699e284342cb8915a46f966fc10c7",
+      "actual": "43393206e5c13dc292fbb4ce6f69a7a4eee699e284342cb8915a46f966fc10c7",
+      "matches": true
+    },
+    {
+      "path": "evidence/Negative_U_Detailed_Result_Archive_20261022.zip",
+      "expected": "fcc39594b4dab8aa3323154ab5831ed4f0f3d661369eee710bbc58d72582dba6",
+      "actual": "fcc39594b4dab8aa3323154ab5831ed4f0f3d661369eee710bbc58d72582dba6",
+      "matches": true
+    }
+  ],
+  "proof_source_compiled_fingerprints": [
+    {
+      "path": "lean/RandNLA/NegativeUSample.lean",
+      "expected": "229fff1c8288a9d6955227d231b02822052f09cf5f616c41fadf699f49493e12",
+      "actual": "229fff1c8288a9d6955227d231b02822052f09cf5f616c41fadf699f49493e12",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUSample.olean",
+      "expected": "e4772248e57fc1733f426eeb19e1c3b01bd5e536793e00845baba56a3088f3de",
+      "actual": "e4772248e57fc1733f426eeb19e1c3b01bd5e536793e00845baba56a3088f3de",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUAlgebra.lean",
+      "expected": "7e050de5f478940d9696f58c5f49d431e967723452df7eda7e05ee83ffd8e821",
+      "actual": "7e050de5f478940d9696f58c5f49d431e967723452df7eda7e05ee83ffd8e821",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUAlgebra.olean",
+      "expected": "26cd196950b17409d545aa499eb6d9e793924100f58104d3a28d4cef53e76bf9",
+      "actual": "26cd196950b17409d545aa499eb6d9e793924100f58104d3a28d4cef53e76bf9",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUNorm.lean",
+      "expected": "f4cad7fc1e59796924f55fe82cfb8503537083b4a0f5fa54e889fc3616f1c9d2",
+      "actual": "f4cad7fc1e59796924f55fe82cfb8503537083b4a0f5fa54e889fc3616f1c9d2",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUNorm.olean",
+      "expected": "35297fa45874bb053e15a37d50b5bc7a11ff2934e7901ba3c3cd0c9aab73fcbf",
+      "actual": "35297fa45874bb053e15a37d50b5bc7a11ff2934e7901ba3c3cd0c9aab73fcbf",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUProbability.lean",
+      "expected": "85ad00ca38ad73947473247d841ae71add2186550d19a46f36136c86149965ed",
+      "actual": "85ad00ca38ad73947473247d841ae71add2186550d19a46f36136c86149965ed",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUProbability.olean",
+      "expected": "ef00d26f4909aea724c2eb12cb36f9d220ae630bf280e5f2d0d846798be432a0",
+      "actual": "ef00d26f4909aea724c2eb12cb36f9d220ae630bf280e5f2d0d846798be432a0",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUCoverage.lean",
+      "expected": "6eec98a628e6dc835d0b1420440108347c3bc7ed9ebf3af6dd8525961eb92b48",
+      "actual": "6eec98a628e6dc835d0b1420440108347c3bc7ed9ebf3af6dd8525961eb92b48",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUCoverage.olean",
+      "expected": "b2972e9b7b68b604bbf2e6732c8a3b774181d9a385227fd74c4ba793ec7d35cb",
+      "actual": "b2972e9b7b68b604bbf2e6732c8a3b774181d9a385227fd74c4ba793ec7d35cb",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUPolicy.lean",
+      "expected": "b3a5c8bf54b4dcf3602991c7beddb90c9e85bc2ef33881dd6e824deb65e35667",
+      "actual": "b3a5c8bf54b4dcf3602991c7beddb90c9e85bc2ef33881dd6e824deb65e35667",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUPolicy.olean",
+      "expected": "d8b987469f842f6525ae07d49eba07be58318aa1bfdda2a665bb47eb5ee7b9b8",
+      "actual": "d8b987469f842f6525ae07d49eba07be58318aa1bfdda2a665bb47eb5ee7b9b8",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUInterface.lean",
+      "expected": "3df0413d1e65bdd602349782e03bd7d13634f4db4b894d3d96de965590c8d0bf",
+      "actual": "3df0413d1e65bdd602349782e03bd7d13634f4db4b894d3d96de965590c8d0bf",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUInterface.olean",
+      "expected": "ca97fa5335a27e393b675edbc1bc64d881e9c65b078d3422aa3db32d5330ea0d",
+      "actual": "ca97fa5335a27e393b675edbc1bc64d881e9c65b078d3422aa3db32d5330ea0d",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUExample.lean",
+      "expected": "d68900655f4d78ace2330649fb406b226e0e520be9056117fa28652ccbaecee4",
+      "actual": "d68900655f4d78ace2330649fb406b226e0e520be9056117fa28652ccbaecee4",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUExample.olean",
+      "expected": "110492ee9de7642e1ebfa2d43bc96ebd8a782984009b40ec638591187e3a2e2a",
+      "actual": "110492ee9de7642e1ebfa2d43bc96ebd8a782984009b40ec638591187e3a2e2a",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUExampleLaw.lean",
+      "expected": "64191996704c702874dc956143808771486a4ddd90127fb30d16b24275a97e80",
+      "actual": "64191996704c702874dc956143808771486a4ddd90127fb30d16b24275a97e80",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUExampleLaw.olean",
+      "expected": "853bbedba2e60e4e3ffbc647b57c730d00d913cc6b10792dc3e7d9af444aec23",
+      "actual": "853bbedba2e60e4e3ffbc647b57c730d00d913cc6b10792dc3e7d9af444aec23",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUExampleStatistics.lean",
+      "expected": "af28aae9f5d3bbc3288f1bda944dba6c0cd3e010c82c41d9f2ba3fbff2df8c30",
+      "actual": "af28aae9f5d3bbc3288f1bda944dba6c0cd3e010c82c41d9f2ba3fbff2df8c30",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUExampleStatistics.olean",
+      "expected": "3d9a3832d715d68f6ca3fa244f400dbf71ec2dfbb260572681e48e5b33315f62",
+      "actual": "3d9a3832d715d68f6ca3fa244f400dbf71ec2dfbb260572681e48e5b33315f62",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUExampleEndpoint.lean",
+      "expected": "774790781b5fd407eddffbd65ae2446a8b8d502407f8a3aabc1fc8ef3541898b",
+      "actual": "774790781b5fd407eddffbd65ae2446a8b8d502407f8a3aabc1fc8ef3541898b",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUExampleEndpoint.olean",
+      "expected": "df7f7cad24390a8d631e205130209415e4a5cc3a78537fd1b8f985d06d4cf061",
+      "actual": "df7f7cad24390a8d631e205130209415e4a5cc3a78537fd1b8f985d06d4cf061",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUExampleBridge.lean",
+      "expected": "63b2c379582b3cb3cd18fa04831b3589ea1020136aa01074fecafe8a0cfc86a3",
+      "actual": "63b2c379582b3cb3cd18fa04831b3589ea1020136aa01074fecafe8a0cfc86a3",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUExampleBridge.olean",
+      "expected": "59a52dcbb34055e3af88f22b57a9dde565be6425fd584de531a2ea6e51789257",
+      "actual": "59a52dcbb34055e3af88f22b57a9dde565be6425fd584de531a2ea6e51789257",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUPower.lean",
+      "expected": "340744ad834594c3501fc57b843dd175e9ef33d72283f6ea4dc535e57b02a2bb",
+      "actual": "340744ad834594c3501fc57b843dd175e9ef33d72283f6ea4dc535e57b02a2bb",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUPower.olean",
+      "expected": "a260fea6b4b70f4e6ac687b2d6bb80c9873bb7098b62ed8aee1458c37b483ef9",
+      "actual": "a260fea6b4b70f4e6ac687b2d6bb80c9873bb7098b62ed8aee1458c37b483ef9",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUPowerEndpoint.lean",
+      "expected": "b7c8da10d81ba7e08538bbdb45c45dfef0f9d0cd304ce39a0e22b0185544d8d9",
+      "actual": "b7c8da10d81ba7e08538bbdb45c45dfef0f9d0cd304ce39a0e22b0185544d8d9",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUPowerEndpoint.olean",
+      "expected": "cf0fc0c20ea72c6abac2e3121e230f7b69fb4363fa4404e4bdeaf8ca02937219",
+      "actual": "cf0fc0c20ea72c6abac2e3121e230f7b69fb4363fa4404e4bdeaf8ca02937219",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NegativeUConfidence.lean",
+      "expected": "aee1f1c083bad0e3ff565db978b47ebe1e642d335999014609ad284a1d29a2ee",
+      "actual": "aee1f1c083bad0e3ff565db978b47ebe1e642d335999014609ad284a1d29a2ee",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NegativeUConfidence.olean",
+      "expected": "8d6e2818170a19260d6df7c4c71b0e507c8d670ac553d71d6cd278cc95feccc8",
+      "actual": "8d6e2818170a19260d6df7c4c71b0e507c8d670ac553d71d6cd278cc95feccc8",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/ComparisonBudget.lean",
+      "expected": "0a063d4182905d7a3e52330dbece10988aa4a183aae9b307ba5f56c71bd1d0bc",
+      "actual": "0a063d4182905d7a3e52330dbece10988aa4a183aae9b307ba5f56c71bd1d0bc",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/ComparisonBudget.olean",
+      "expected": "0974d8608e756a6199eaa562a8965cdd1fb8795de1e6b4d56019982d7bf20e9d",
+      "actual": "0974d8608e756a6199eaa562a8965cdd1fb8795de1e6b4d56019982d7bf20e9d",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/ResidualGeometry.lean",
+      "expected": "397d9e195c54feb90895023aea1bf9a754e1149d4299af94fffd8d179e1e7610",
+      "actual": "397d9e195c54feb90895023aea1bf9a754e1149d4299af94fffd8d179e1e7610",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/ResidualGeometry.olean",
+      "expected": "68e1fa1ee9301faff245973ddab99462a17f793c8aa7debac897debcfe1b9af3",
+      "actual": "68e1fa1ee9301faff245973ddab99462a17f793c8aa7debac897debcfe1b9af3",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/NormPrior.lean",
+      "expected": "cf2be722397f5cba87baa87fe1fbb1e4745d32e94bc68b07ea1373853937c258",
+      "actual": "cf2be722397f5cba87baa87fe1fbb1e4745d32e94bc68b07ea1373853937c258",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/NormPrior.olean",
+      "expected": "b975bb36039d91740d8288b6bce6d08686672969e0f0fa105d848279e0e034c1",
+      "actual": "b975bb36039d91740d8288b6bce6d08686672969e0f0fa105d848279e0e034c1",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/RademacherModel.lean",
+      "expected": "ba6917b815ea001ca70419fc0139af0aa1c63fd6564d6d3dc3b6155a1536d3ae",
+      "actual": "ba6917b815ea001ca70419fc0139af0aa1c63fd6564d6d3dc3b6155a1536d3ae",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/RademacherModel.olean",
+      "expected": "4557f71c15fae5f8323ca0b2075d681555ef1b62183db62a19b1a8611c985462",
+      "actual": "4557f71c15fae5f8323ca0b2075d681555ef1b62183db62a19b1a8611c985462",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/PairStatistics.lean",
+      "expected": "668c07e6c853f513f2282f3dc1dbb84c3d8b73d97e5efb0cdf99ecd0ddc85aa0",
+      "actual": "668c07e6c853f513f2282f3dc1dbb84c3d8b73d97e5efb0cdf99ecd0ddc85aa0",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/PairStatistics.olean",
+      "expected": "8470debe7f018a31003933106c424a6ec83bf4aa991db5bab49788269a29edc4",
+      "actual": "8470debe7f018a31003933106c424a6ec83bf4aa991db5bab49788269a29edc4",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/FrozenEstimator.lean",
+      "expected": "fabe393cbe2e90ab59eb7b4b0287b9f43ad624b24123543fd2f05fe625b71eaf",
+      "actual": "fabe393cbe2e90ab59eb7b4b0287b9f43ad624b24123543fd2f05fe625b71eaf",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/FrozenEstimator.olean",
+      "expected": "f05d019381ae9876c4ed924ae9cf841e0d0f4c95b71e930f40b81f6b13f88846",
+      "actual": "f05d019381ae9876c4ed924ae9cf841e0d0f4c95b71e930f40b81f6b13f88846",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/RademacherFourth.lean",
+      "expected": "13d539cceee1a1ff667a27906156c04fa1b7db4fbef49fd4589772018c197d48",
+      "actual": "13d539cceee1a1ff667a27906156c04fa1b7db4fbef49fd4589772018c197d48",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/RademacherFourth.olean",
+      "expected": "5927acb48c8dd7ca1df334329034265b8c0d91a95f3ac8ede5f143e1d24278cd",
+      "actual": "5927acb48c8dd7ca1df334329034265b8c0d91a95f3ac8ede5f143e1d24278cd",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/FourthAlgebra.lean",
+      "expected": "99320216dafdab31614dda59686a3a52516bb2bd32381d9ce24643c9bdd311a3",
+      "actual": "99320216dafdab31614dda59686a3a52516bb2bd32381d9ce24643c9bdd311a3",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/FourthAlgebra.olean",
+      "expected": "5833416b80d7e91d1c602e9e32ddcf71b2100f5ee1f5339e2285ee42c831d587",
+      "actual": "5833416b80d7e91d1c602e9e32ddcf71b2100f5ee1f5339e2285ee42c831d587",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/WalshFourth.lean",
+      "expected": "934d1756da29a1c55bc8315665a5f5311e1ff491e32bfd2d0821af98f937fb3b",
+      "actual": "934d1756da29a1c55bc8315665a5f5311e1ff491e32bfd2d0821af98f937fb3b",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/WalshFourth.olean",
+      "expected": "5a5f7023f5c204db8fdea363327ebeb12d8b456d383770607bab9a99a65b95f2",
+      "actual": "5a5f7023f5c204db8fdea363327ebeb12d8b456d383770607bab9a99a65b95f2",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/SharpFourthReduction.lean",
+      "expected": "fc904c2e9d6a4aaa6607932d29b05dda576f50e04f82b6fa6705e04d7d7d0215",
+      "actual": "fc904c2e9d6a4aaa6607932d29b05dda576f50e04f82b6fa6705e04d7d7d0215",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/SharpFourthReduction.olean",
+      "expected": "368b7d11d4b437d601dacf29aac34361ced2bf65ace720c9433451ee2225d391",
+      "actual": "368b7d11d4b437d601dacf29aac34361ced2bf65ace720c9433451ee2225d391",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/RademacherSharpFourth.lean",
+      "expected": "271f440d99011fd057e45d01d0fc83b6d97e0436a8c464afdc85e529b91b4527",
+      "actual": "271f440d99011fd057e45d01d0fc83b6d97e0436a8c464afdc85e529b91b4527",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/RademacherSharpFourth.olean",
+      "expected": "5e84e6d1afe357b9e65ef5b907aa542af7279065ea36a8ce2338cad1815398fa",
+      "actual": "5e84e6d1afe357b9e65ef5b907aa542af7279065ea36a8ce2338cad1815398fa",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/QuadraticSquareDecomposition.lean",
+      "expected": "b0016610556b9e9c3052e6c99caf1027fcedace19ee079da97a4c17106938448",
+      "actual": "b0016610556b9e9c3052e6c99caf1027fcedace19ee079da97a4c17106938448",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/QuadraticSquareDecomposition.olean",
+      "expected": "2b05fc3b9df3253d03892779ef0de53f746b0ebc4a5141a7ccc2f8c78a691a48",
+      "actual": "2b05fc3b9df3253d03892779ef0de53f746b0ebc4a5141a7ccc2f8c78a691a48",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/QuarticCoefficient.lean",
+      "expected": "2603e4ce66485a283a6034fa51b0e92f9610a99e0635eae72c5740921329dc70",
+      "actual": "2603e4ce66485a283a6034fa51b0e92f9610a99e0635eae72c5740921329dc70",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/QuarticCoefficient.olean",
+      "expected": "6c24eba2d709f201e899452d74e67d67a9537078956294efa14d6b29082df148",
+      "actual": "6c24eba2d709f201e899452d74e67d67a9537078956294efa14d6b29082df148",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/RademacherFifteen.lean",
+      "expected": "98bd57fd6fb23822656d2505e5d38c02cf23510a5c4c83de015a05339c3e9865",
+      "actual": "98bd57fd6fb23822656d2505e5d38c02cf23510a5c4c83de015a05339c3e9865",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/RademacherFifteen.olean",
+      "expected": "9b2cd4d45c5547a14e88de2f499afeb37802b1af91077091d17c1df816937210",
+      "actual": "9b2cd4d45c5547a14e88de2f499afeb37802b1af91077091d17c1df816937210",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/MatrixCertificate.lean",
+      "expected": "0a49ae229dc391f2530e3205457bff88066a3b0d38944ce2240780428d110eee",
+      "actual": "0a49ae229dc391f2530e3205457bff88066a3b0d38944ce2240780428d110eee",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/MatrixCertificate.olean",
+      "expected": "42892d24d62ca2e581de6d0d28796ed717643425905ce758b688ad174e7d2251",
+      "actual": "42892d24d62ca2e581de6d0d28796ed717643425905ce758b688ad174e7d2251",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/BudgetCertificate.lean",
+      "expected": "ad33cce316ccc792fcfdadc39fea49247305cb14af71dc9cb45ade5ca5646ea8",
+      "actual": "ad33cce316ccc792fcfdadc39fea49247305cb14af71dc9cb45ade5ca5646ea8",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/BudgetCertificate.olean",
+      "expected": "0980ba28f335e16b554fe130762e602d8b9f768807ac55d0e80bc2a6e69a77c1",
+      "actual": "0980ba28f335e16b554fe130762e602d8b9f768807ac55d0e80bc2a6e69a77c1",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/BasisComparison.lean",
+      "expected": "8258f4b30be851d88dda0f1a5e808d889784e8edfb82c81ec76d7cde99e252b9",
+      "actual": "8258f4b30be851d88dda0f1a5e808d889784e8edfb82c81ec76d7cde99e252b9",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/BasisComparison.olean",
+      "expected": "c93a170cadd574f6d515022b03e6742738e71a1fda40d639f377d586b2132515",
+      "actual": "c93a170cadd574f6d515022b03e6742738e71a1fda40d639f377d586b2132515",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/MatrixClosure.lean",
+      "expected": "717f89c70c713ea33abfaf82979474fe6a0b8f1bb7539ee2cb2a8456a51aefb2",
+      "actual": "717f89c70c713ea33abfaf82979474fe6a0b8f1bb7539ee2cb2a8456a51aefb2",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/MatrixClosure.olean",
+      "expected": "d740ae26529ef6426023ebc17a065bbe46cf5e4f0380a2386f0fbd1026f9b85b",
+      "actual": "d740ae26529ef6426023ebc17a065bbe46cf5e4f0380a2386f0fbd1026f9b85b",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/KnownNormCertificate.lean",
+      "expected": "652db4add01f3208457413b91fc59d668a3b2e60f0fc9cea395d3eb6e6bd03d3",
+      "actual": "652db4add01f3208457413b91fc59d668a3b2e60f0fc9cea395d3eb6e6bd03d3",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/KnownNormCertificate.olean",
+      "expected": "c390a435ac4eebc9432bd34aa0ef02bcb7e82b6c82a77f070c486719b0514318",
+      "actual": "c390a435ac4eebc9432bd34aa0ef02bcb7e82b6c82a77f070c486719b0514318",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/MatrixConfidence.lean",
+      "expected": "5bce88cdb09f4244025d88e214c8bfcd5681c0baa3bb430421d6a32ea58101c1",
+      "actual": "5bce88cdb09f4244025d88e214c8bfcd5681c0baa3bb430421d6a32ea58101c1",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/MatrixConfidence.olean",
+      "expected": "0139a8be9806d578083bf2fe78d88964d00e954b947094d3b114ffb8c26385c8",
+      "actual": "0139a8be9806d578083bf2fe78d88964d00e954b947094d3b114ffb8c26385c8",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/FreshStream.lean",
+      "expected": "25583d51468812da6938bcaeb16d669e6b9ca0e6be7f2c9f5d97c4edb4f990f2",
+      "actual": "25583d51468812da6938bcaeb16d669e6b9ca0e6be7f2c9f5d97c4edb4f990f2",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/FreshStream.olean",
+      "expected": "5e00cec0b0aeae7772abc82c653a0641ed9979cad9afbdf76896f51e75bb24b6",
+      "actual": "5e00cec0b0aeae7772abc82c653a0641ed9979cad9afbdf76896f51e75bb24b6",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/HistoryKernel.lean",
+      "expected": "3fab1b2bcc9111c9453051c4b5c36de8a91bccbb47754e9c2653e574069b16c1",
+      "actual": "3fab1b2bcc9111c9453051c4b5c36de8a91bccbb47754e9c2653e574069b16c1",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/HistoryKernel.olean",
+      "expected": "42b7298e183fa7730968bbb87aa35716969310652629e7077857c5e78b6aa54a",
+      "actual": "42b7298e183fa7730968bbb87aa35716969310652629e7077857c5e78b6aa54a",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/HistoryMeasurability.lean",
+      "expected": "4d535a12b6e94c846a4c3634ade5aa42bdcab6c1b26ae5c0ced68fe13e72f042",
+      "actual": "4d535a12b6e94c846a4c3634ade5aa42bdcab6c1b26ae5c0ced68fe13e72f042",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/HistoryMeasurability.olean",
+      "expected": "36ec1ce52dec038aeeb7cb15443df35ffcd96da693350e6ebe57105e0de3503f",
+      "actual": "36ec1ce52dec038aeeb7cb15443df35ffcd96da693350e6ebe57105e0de3503f",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/HistoryTransfer.lean",
+      "expected": "e0061092369ad9af7a5c4fb8c2b6fc0a4ef12e05ce8a61dfbcfd584c79fcc461",
+      "actual": "e0061092369ad9af7a5c4fb8c2b6fc0a4ef12e05ce8a61dfbcfd584c79fcc461",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/HistoryTransfer.olean",
+      "expected": "9dacafb2bb64d4015b1878acf244f28e8a26fa4975d62dc19cbbc0330532860b",
+      "actual": "9dacafb2bb64d4015b1878acf244f28e8a26fa4975d62dc19cbbc0330532860b",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/HistoryCertificate.lean",
+      "expected": "c0c91865da39359af528afafea72effebdc92764941d67f41201a7e0ef17ab33",
+      "actual": "c0c91865da39359af528afafea72effebdc92764941d67f41201a7e0ef17ab33",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/HistoryCertificate.olean",
+      "expected": "c700818e3785509a258fd224c65896ee2c1d923ca937b8395ac5ea4477c2e04c",
+      "actual": "c700818e3785509a258fd224c65896ee2c1d923ca937b8395ac5ea4477c2e04c",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/HistoryProcedure.lean",
+      "expected": "f491cb732adb5f8a0d06db892bfe00bff130bdae9db2cbd31f1dd4caaf68efba",
+      "actual": "f491cb732adb5f8a0d06db892bfe00bff130bdae9db2cbd31f1dd4caaf68efba",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/HistoryProcedure.olean",
+      "expected": "5862e400c56c5f6ed6e519419ca2e40e004e2a403cb88a2a80ef4d534924431a",
+      "actual": "5862e400c56c5f6ed6e519419ca2e40e004e2a403cb88a2a80ef4d534924431a",
+      "matches": true
+    },
+    {
+      "path": "lean/RandNLA/HistoryConfidence.lean",
+      "expected": "1f45e9820a813759bb9c2ba0bf982e63642b87a2fc66b4d90443c6cfcd4d8852",
+      "actual": "1f45e9820a813759bb9c2ba0bf982e63642b87a2fc66b4d90443c6cfcd4d8852",
+      "matches": true
+    },
+    {
+      "path": "lean/.lake/build/lib/lean/RandNLA/HistoryConfidence.olean",
+      "expected": "abed5b1091dffbafc3ff7ff9eaadfbb80daa799a7926bba53040e2ea553d30e0",
+      "actual": "abed5b1091dffbafc3ff7ff9eaadfbb80daa799a7926bba53040e2ea553d30e0",
+      "matches": true
+    }
+  ],
+  "companion_inputs": [
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/main.tex",
+      "expected": "4b11f2955272b9892089e0435b00b28d75df8edd58510b737c3f3929317d3631",
+      "actual": "4b11f2955272b9892089e0435b00b28d75df8edd58510b737c3f3929317d3631",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/USEFULNESS_AUDIT.txt",
+      "expected": "a786d50ff14590b7120c7a26c8e80a6adc8e5b7c1b37ce22817278d9ca563f8b",
+      "actual": "a786d50ff14590b7120c7a26c8e80a6adc8e5b7c1b37ce22817278d9ca563f8b",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/PROOF_STATUS.json",
+      "expected": "8103b1a90c0239d59f65db6fedfd6f4d5ce3feb5c15c3236549b70335dbc74a5",
+      "actual": "8103b1a90c0239d59f65db6fedfd6f4d5ce3feb5c15c3236549b70335dbc74a5",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/AUDIT.txt",
+      "expected": "79e841351fb04919cfb1458ab7eb38ed637af65279ac9c277b081564fe1db015",
+      "actual": "79e841351fb04919cfb1458ab7eb38ed637af65279ac9c277b081564fe1db015",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/CHECKS.json",
+      "expected": "531e75b2822a3170b97bfa1e6c9880c9c6ed14a740ed95551cf2cbbbefdaad85",
+      "actual": "531e75b2822a3170b97bfa1e6c9880c9c6ed14a740ed95551cf2cbbbefdaad85",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/notation.tex",
+      "expected": "5736e41a86425e79f6a80556314cf0a207ddf5530c8df334d324f54c721663a9",
+      "actual": "5736e41a86425e79f6a80556314cf0a207ddf5530c8df334d324f54c721663a9",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/foundations.tex",
+      "expected": "9a7444919f252b7348d76cb1683bbf1be953c7e8cf99a222cca2b8312ae72b81",
+      "actual": "9a7444919f252b7348d76cb1683bbf1be953c7e8cf99a222cca2b8312ae72b81",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/inference.tex",
+      "expected": "05fd52d6423daf920760a03e6b97290052c390cec2c0ab19887ffe43c976c16d",
+      "actual": "05fd52d6423daf920760a03e6b97290052c390cec2c0ab19887ffe43c976c16d",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/policy.tex",
+      "expected": "fadb426fd4918a4f7b45407dc5cfe2c6dbbc1e126828cbd01debbd794e6c2057",
+      "actual": "fadb426fd4918a4f7b45407dc5cfe2c6dbbc1e126828cbd01debbd794e6c2057",
+      "matches": true
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/scope.tex",
+      "expected": "e99eb47568e4e9a2d084b527111cadfee0092616694d04eee82ff9eb94c15afa",
+      "actual": "e99eb47568e4e9a2d084b527111cadfee0092616694d04eee82ff9eb94c15afa",
+      "matches": true
+    }
+  ],
+  "existing_audit_records": [
+    {
+      "path": "results/negative_u_lean_20261021_v1/VALIDATION.json",
+      "expected": "36acc05397ddabea7436bf0e84991e07fb6758abf76c3fde60fd26065a8da496",
+      "actual": "36acc05397ddabea7436bf0e84991e07fb6758abf76c3fde60fd26065a8da496",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/required-signatures.json",
+      "expected": "31d15e9693b315f97c7b77bcf2dfe611001a349381e2ae99e64a9f4cce662452",
+      "actual": "31d15e9693b315f97c7b77bcf2dfe611001a349381e2ae99e64a9f4cce662452",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/DECLARATIONS.json",
+      "expected": "7c775f4834824612b85b110f10fbe17b59e5ce40068dc4d9800578243dae167f",
+      "actual": "7c775f4834824612b85b110f10fbe17b59e5ce40068dc4d9800578243dae167f",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/ASSUMPTION_REGISTER.json",
+      "expected": "fff0e66d4082d5fd7e738a3204b3f4b792f67d58c939fc9a6f0bc0ed65737512",
+      "actual": "fff0e66d4082d5fd7e738a3204b3f4b792f67d58c939fc9a6f0bc0ed65737512",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/DEPENDENCY_REGISTER.json",
+      "expected": "da6a1b1e83fddcdfab3a2141ecee0b27dadecd43b0343d484603222127930e7d",
+      "actual": "da6a1b1e83fddcdfab3a2141ecee0b27dadecd43b0343d484603222127930e7d",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/AUDIT_SOURCE_MAP.json",
+      "expected": "17b82208f3f45b74c5ae406d4bfdd3df8e09528046e4b0457021184f6d41dfa1",
+      "actual": "17b82208f3f45b74c5ae406d4bfdd3df8e09528046e4b0457021184f6d41dfa1",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/BUILD_ARTIFACTS.json",
+      "expected": "adef042bb38236d6fa24914f65827d65b20764da59eea3d2158e20b16c313742",
+      "actual": "adef042bb38236d6fa24914f65827d65b20764da59eea3d2158e20b16c313742",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/AllNewProofsSkillAudit.lean",
+      "expected": "3fde3c164ebafd8f24e5c990a990e252d9b991b9e6dcc9da98401f9ab64f75f5",
+      "actual": "3fde3c164ebafd8f24e5c990a990e252d9b991b9e6dcc9da98401f9ab64f75f5",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/PUBLIC_SIGNATURES.txt",
+      "expected": "e5cf2169a746aac1683873c1580ad1bc6258b57a786af4e62735d77fa8872b48",
+      "actual": "e5cf2169a746aac1683873c1580ad1bc6258b57a786af4e62735d77fa8872b48",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/TARGET_FIDELITY.md",
+      "expected": "6ebc9898b7d57b2fd9f9c4f8e781230b14407a075686af29d97e892bf351b333",
+      "actual": "6ebc9898b7d57b2fd9f9c4f8e781230b14407a075686af29d97e892bf351b333",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/coverage-fidelity.md",
+      "expected": "f32fe73b1f3e50553463e8add5702c0b146a7ab6ba7402201a2ceec1fd7ffa73",
+      "actual": "f32fe73b1f3e50553463e8add5702c0b146a7ab6ba7402201a2ceec1fd7ffa73",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/example-fidelity.md",
+      "expected": "964c7f933fe8d2c0719f911d25850127ec82b37f371ef012c6f8aeef9f7a152a",
+      "actual": "964c7f933fe8d2c0719f911d25850127ec82b37f371ef012c6f8aeef9f7a152a",
+      "matches": true
+    },
+    {
+      "path": "results/negative_u_lean_20261021_v1/power-fidelity.md",
+      "expected": "87578319b1a6089cf3f6de409d05a7cbb21aeaf5e41414f59f492353cb12d61c",
+      "actual": "87578319b1a6089cf3f6de409d05a7cbb21aeaf5e41414f59f492353cb12d61c",
+      "matches": true
+    }
+  ],
+  "no_new_experiments": true,
+  "no_new_Lean_build": true
+}

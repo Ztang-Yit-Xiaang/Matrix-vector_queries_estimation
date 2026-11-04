@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-22",
+  "changed_active_TeX_files": [
+    "main.tex",
+    "sections/allocation.tex",
+    "sections/capture.tex",
+    "sections/certification.tex",
+    "sections/checking_development.tex",
+    "sections/confidence.tex",
+    "sections/delta_bounds.tex",
+    "sections/evidence_source_map.tex",
+    "sections/experiments.tex",
+    "sections/formal_status.tex",
+    "sections/mathematical_chain.tex",
+    "sections/negative_u.tex",
+    "sections/notation_register.tex",
+    "sections/offline_allocation.tex",
+    "sections/preliminaries.tex",
+    "sections/provenance.tex",
+    "sections/readers_guide.tex",
+    "sections/related_work.tex",
+    "sections/technical.tex"
+  ],
+  "single_global_register": true,
+  "semantic_fidelity_review": "Root T1\u2013T3 plus independent core/late mathematical checks, direct-decomposition exact algebra and final per-page notation reviews. All17 stable result identifiers retained. No byte-identical theorem-prose claim.",
+  "final_repairs": [
+    "Action-specific scalar-range coefficients",
+    "Removed unused centered alias and repeated all-pairs setup",
+    "Reused existing three-dimensional model with separate calibration",
+    "Defined selected final-vector tuple",
+    "Single cap-excess functional rather than J_b alias",
+    "Observed energy/risk averages carry hats",
+    "Leverage tau_i differs from projected vectors",
+    "Historical figure basis/projector labels mapped explicitly",
+    "Removed undefined rounding fraction and defined orthogonal U"
+  ]
+}

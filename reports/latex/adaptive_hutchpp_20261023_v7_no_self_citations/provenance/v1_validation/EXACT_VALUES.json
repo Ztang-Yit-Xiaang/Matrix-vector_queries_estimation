@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "method": "exact rational arithmetic and finite count enumeration; no stochastic experiment",
+  "checking_count_cases": 17,
+  "calibration_coverage": "7645151271685855039788622578547/8018076606094837188720703125000",
+  "calibration_decimal": "0.9534894273614812084551374054642441929233123238353044358",
+  "Delta": "-1/158",
+  "Delta_decimal": "-0.006329113924050632911392405063291139240506329113924050633",
+  "known_envelope_radius": "0.08089407546539552041641533773788085504585531925592953736",
+  "known_envelope_minimum_endpoint": "0.07414302061307484531093010567037030652264856820107721668",
+  "U_old_possible_values": [
+    "0",
+    "1/7"
+  ],
+  "strict_acceptance": "32767/32768",
+  "strict_acceptance_percent": "99.9969482421875",
+  "complete_policy_MSE": "1/4587520",
+  "complete_policy_original_ratio": "79/2293760",
+  "complete_policy_original_ratio_decimal": "0.00003444126674107142857142857142857142857142857142857142857",
+  "ratio_percent_of_original": "0.003444126674107142857142857142857142857142857142857142857",
+  "five_dimensional_ratio_upper": "211167/1433743360",
+  "five_dimensional_ratio_upper_decimal": "0.0001472836812300912765866270515805562300912765866270515806",
+  "five_dimensional_worst_sufficient_endpoint_upper": "-43327/1769600000",
+  "five_dimensional_retained_variance_fraction_upper": "1/10001",
+  "scalar_range_confidence_s16": "0.986636538989841938018798828125",
+  "seven_check_infimum": "0.05852766346593507087334247828074988568815729309556470050",
+  "norm_allowance_minimum_possible_check_count_for_95_percent": 8,
+  "new_stochastic_experiments": 0,
+  "new_oracle_queries": 0,
+  "new_Lean_builds": 0
+}

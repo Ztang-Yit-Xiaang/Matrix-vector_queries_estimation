@@ -1,0 +1,11 @@
+{
+  "matrices": 48,
+  "paths": 3072,
+  "paths_per_matrix": 64,
+  "mean_original": 0.32070737441974567,
+  "mean_ideal_paid": 0.36940427254010094,
+  "equal_matrix_ratio": 1.151842152705289,
+  "direct_equal_path_ratio": 1.1518421527052887,
+  "weighting": "Equal48matrix means, each mean over all64paths; no selected subset.",
+  "matches_prior_report": true
+}

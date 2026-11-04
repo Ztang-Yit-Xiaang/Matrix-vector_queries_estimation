@@ -1,0 +1,54 @@
+\section{Proof order, Lean targets, and completion criteria}
+\label{sec:formal}
+The 17 report statements should be translated in dependency order, rather than their printed order. In particular Appendix A.1 must precede the numerical confidence bounds. The register below uses current rendered numbers and stable source keys; it replaces stale confidence targets in the September plan.
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.15\linewidth}>{\raggedright\arraybackslash}p{.10\linewidth}>{\raggedright\arraybackslash}p{.30\linewidth}>{\raggedright\arraybackslash}p{.36\linewidth}@{}}
+\toprule Report & Key & Required earlier mathematics & Lean status / next proof obligation\\\midrule\endhead
+Prop.\ 2.1 & T1 & Natural counts; retained pilot; feasible disjoint costs & Arithmetic ledger checked. Execution-level oracle correspondence remains separate.\\
+Thm.\ 2.2 & T2 & Projector trace split; conditional isotropy; finite conditional sums; tower property & Trace split checked. Conditional expectation and measurable random allocation pending.\\
+Thm.\ 2.3 & T3 & T2; sign/Gaussian moments; independent final averaging & Exact quadratic-form and conditional MSE proofs pending.\\
+Prop.\ 3.1 & T4 & T1, T3; positive denominators & Scalar success/failure identities checked; connect to proved MSE.\\
+Cor.\ 3.2 & ideal & T4; ordered spectrum; ideal eigenspace; grid feasibility & Tail sums, single crossing, step minimum pending.\\
+Lemma 4.1 & T5 & Orthogonal projectors; finite trace/Frobenius identities & Structured residual-energy expansion pending.\\
+Lemma 4.2 & T5b & Invertible signal block; equal graph range; singular values and principal angles & Graph-norm identity pending; retain square-case restriction.\\
+Prop.\ 4.3 & T6 & Symmetry; eigenvector; sampled-range orthogonality & Missed-direction and transcript equality pending.\\
+Lemma 5.1 & T7 & iid fourth moments; pair identity; orthogonal Hoeffding components & Exact sample-variance moment proof pending.\\
+Prop.\ 5.2 & T8 & T7 for each action; joint paired observations & Unbiased difference and covariance proof pending.\\
+Lemma A.1 & T14 & Independent signs; even-edge fourth-power enumeration; spectral norm estimate & Corrected identity and factor 15 pending; logically before T11--T13.\\
+Prop.\ 6.1 & T11 & T7, T14; Chebyshev; union bound & Current target uses 15 and radius 4.192928, not historical 81.\\
+Prop.\ 6.2 & T12 & $V=Y^2/\sigma^2$; $\Var(V)=K-1$; independence; Cantelli; T14 & Direct component bound pending; truncation is historical.\\
+Thm.\ 6.3 & T13 & T7 at size 2; T14; nested geometry; norm prior; $L^2$ triangle; Cantelli & New scalar $15\to8\to32\to64/s$ steps checked; probability/geometric inputs pending.\\
+Prop.\ 5.3 & T9 & Constructed joint event; measurable selected action & Pointwise safe-acceptance chain checked; probability layer pending.\\
+Prop.\ 5.4 & T10 & T3; positive paid/original counts & Scalar ratio and candidate threshold checked. New policy-mixture algebra checked.\\
+Prop.\ A.2 & T15 & T7; actual $K_{\rm scale}$; $n_{\rm scale}\ge2$; positive domains & Squared-radius equivalence and 42/84 arithmetic checked; probability and square-root bridges pending.\\\bottomrule
+\end{longtable}
+
+\subsection{A practical staged translation}
+\begin{enumerate}
+\item \textbf{Finish deterministic geometry.} Prove residual-energy definitions, projector contractions, structured leakage, and the transcript witness. Keep all dimensions explicit, allowing the empty basis. Never substitute a default matrix norm for the Euclidean spectral norm without a proved bridge.
+\item \textbf{Build fixed-action probability.} Define independent coordinate signs and Gaussian moments; prove quadratic-form expectation/variance and averages. Then prove T7 and the common-probe mixed-moment covariance identity. Keep final probes $g_j$ separate from checking probes $\widetilde g_i$, and centered scalars $Y_{x,i}$ separate from the leakage matrix $Z_Q$.
+\item \textbf{Lift to adaptive decisions.} Introduce $\F\subseteq\G$, candidate measurability, fresh conditional laws, bounded random final count, and tower identities. Prove the full T2--T3 statements and the joint-event consumer T9.
+\item \textbf{Close the report's confidence chain.} Prove T14 once, then current T11/T12, the norm-prior geometry and full Cantelli T13, and exact scale boundary T15. Explicitly distinguish known priors from unknown actual moments.
+\item \textbf{Add the experiment-driven continuation.} Formalize fixed-width expected risk, capped minima and the analytic rank-one counterexample, then curve-distortion transfer. Any theorem about actual power-family capture needs additional proved assumptions; data do not discharge them.
+\item \textbf{Attempt a complete allocator theorem only after the inputs exist.} Join a useful acceptance bound or direct regret control to the paid-policy identity. State the comparison baseline, all costs, and fallback before claiming net benefit.
+\end{enumerate}
+
+\subsection{Match mathematical quantities to Lean parameters}
+Public Lean names are retained. Their mathematical roles are explicit:
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.53\linewidth}>{\raggedright\arraybackslash}p{.39\linewidth}@{}}\toprule
+Lean parameter / module & Quantity in this companion\\\midrule
+\texttt{candidateVariance}, \texttt{baselineVariance} & $\sigma_a^2$, $\sigma_0^2$, not standard deviations.\\
+\texttt{variance \^{} 2} & $\sigma^4=(\sigma^2)^2$.\\
+\texttt{original}, \texttt{paid} in \texttt{Chain} & $\ell_0$, $\ell_{\rm paid}$.\\
+\texttt{candidateProbes}, \texttt{baselineProbes} & $\ell_a$, $\ell_0$ for the chosen comparison.\\
+\texttt{priorSq}, \texttt{priorSq \^{} 2} & $M_0^2$, $M_0^4$; $M_0$ bounds a Frobenius norm.\\
+\texttt{samples} in \texttt{ScaleBoundary} & $n_{\rm scale}$, the number of scale observations.\\
+\texttt{samples} in \texttt{paired\_mean\_variance\_envelope} & $s$, the number of checking probes; $n_{\rm pair}=s/2$.\\\bottomrule
+\end{tabular}\end{center}
+
+\textbf{Completed versus conditional.} The library contains the original 20 supporting lemmas plus eight scalar bridge lemmas in \texttt{RandNLA.Chain}. A supplied two-sample variance identity remains an assumption of a scalar constant calculation until the probability module proves it. Successful compilation verifies the stated implication; it does not supply the missing hypothesis.
+
+\textbf{Acceptance criteria for each full result.} Match the report's quantifiers and conclusions, identify all moment/independence/positivity assumptions, compile against the pinned dependencies, inspect axioms, and record exact scope. No proof hole or custom mathematical axiom counts as completion. The matrix formulas are exact real arithmetic; Python execution refinement and floating-point stability require additional work.
+
+\textbf{Other RandNLA tracks.} The requested report treats leverage-score sampling and TurboQuant as supporting preparation and future directions. It contains no complete theorem set for those tracks to translate. Their later formalization needs its own source inventory, beginning with unbiased sampling rescaling and JL/QJL claims, rather than being inferred from the Hutch++ experiments.

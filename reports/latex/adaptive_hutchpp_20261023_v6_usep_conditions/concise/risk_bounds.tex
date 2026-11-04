@@ -1,0 +1,310 @@
+\section{Checking whether an allocation improves accuracy}
+\label{main:bounds}
+Throughout this section, $A$, both bases, all costs and counts, and the
+tuning parameters are fixed. Probability is over independent coordinate-sign
+checking vectors and, for the returned estimator, a separate independent
+final batch.
+Once the actions and their charged final counts are fixed, the comparison is
+\begin{equation}\label{main:delta}
+\Delta=\mathcal R_a-\mathcal R_0
+       =\frac{\sigma_a^2}{\ell_a}-\frac{\sigma_0^2}{\ell_0}.
+\end{equation}
+A negative value means that the candidate has lower expected squared error
+under independent final estimation. It is neither a realized squared-error difference nor the MSE difference
+of the complete selection policy. This section follows the comparison from its estimate
+to a confidence bound, then to an acceptance decision and the complete policy.
+
+\subsection{Estimating the difference}
+For each of the $s\ge2$ fresh checking vectors $\widetilde g_i$, retain both
+observations $X_{x,i}=\widetilde g_i^\top H_x\widetilde g_i$, $x\in\{0,a\}$.
+Define their sample means and ordinary sample variances by
+\begin{equation}\label{main:sample-variance}
+\overline X_x=\frac1s\sum_{i=1}^s X_{x,i},\qquad
+\widehat\sigma_{x,s}^{\,2}
+ =\frac1{s-1}\sum_{i=1}^s(X_{x,i}-\overline X_x)^2.
+\end{equation}
+The estimated risk difference is
+\begin{equation}\label{main:delta-estimate}
+\widehat\Delta
+ =\frac{\widehat\sigma_{a,s}^{\,2}}{\ell_a}
+  -\frac{\widehat\sigma_{0,s}^{\,2}}{\ell_0},
+\qquad \E\widehat\Delta=\Delta.
+\end{equation}
+This unbiased estimate need not have the correct sign on one checking batch.
+Sharing vectors can help through covariance, but does not guarantee a variance
+reduction.
+
+The identity
+$\sum_{i<j}(x_i-x_j)^2=s\sum_i(x_i-\bar x)^2$
+also writes $\widehat\Delta$ as the all-pairs average
+\begin{equation}\label{main:allpairs}
+\widehat\Delta
+=\frac{2}{s(s-1)}\sum_{i<j}
+\left[
+ \frac{(X_{a,i}-X_{a,j})^2}{2\ell_a}
+-\frac{(X_{0,i}-X_{0,j})^2}{2\ell_0}
+\right].
+\end{equation}
+It is an order-two U-statistic in the independent paired observations.
+For comparison, $\overline D$ denotes the average of the bracketed contrasts
+over disjoint pairs $(1,2),(3,4),\ldots$ only. At $s=16$, these give 120
+dependent all-pairs terms or eight independent disjoint terms. They are
+different statistics with the same target.
+
+\subsection{A sharper bound can still be too conservative}
+Assume the actions are nested, $R_aR_0=R_a$, and a valid, nonnegative
+baseline envelope $M_0$ is fixed before checking, with
+$\|H_0\|_F\le M_0$. Choose a failure
+allowance $0<\delta_\Delta<1$. The all-pairs bound is
+\begin{equation}\label{main:known-envelope}
+\begin{split}
+\Delta\le\widehat\Delta+2M_0^2
+\sqrt{\frac{1-\delta_\Delta}{s\delta_\Delta}
+\left[
+\left(14+\frac2{s-1}\right)\left(\frac1{\ell_a^2}+\frac1{\ell_0^2}\right)
++\frac2{\ell_a\ell_0}
+\right]}
+\end{split}
+\end{equation}
+with probability at least $1-\delta_\Delta$ \cite{deltanote2026}.
+The proof combines the exact mixed sample-variance covariance, a
+degree-two fourth-moment bound and Cantelli's inequality. The supplement
+gives these calculations and the earlier, looser disjoint-pair result.
+
+A norm envelope can be obtained from full checking products rather than
+supplied in advance. For either fixed residual, choose $0<\vartheta<1$ before
+checking and define
+\begin{equation}\label{main:norm-certificate}
+\widehat M_{x,s}^{\,2}
+ =\frac1\vartheta\max_{1\le i\le s}\|H_x\widetilde g_i\|_2^2.
+\end{equation}
+Here $\|\cdot\|_2$ is the Euclidean vector norm.
+Then
+\begin{equation}\label{main:norm-event}
+\Pr\{\|H_x\|_F^2>\widehat M_{x,s}^{\,2}\}
+\le\left(1-\frac{(1-\vartheta)^2}{3}\right)^s.
+\end{equation}
+Replacing $M_0^2$ in \eqref{main:known-envelope} by
+$\widehat M_{0,s}^{\,2}$ is justified on the intersection of two events:
+first apply the fixed-envelope theorem with $M_0=\|H_0\|_F$, then intersect
+its event with \eqref{main:norm-event}. A union bound adds their failure
+allowances. Conditioning the original theorem on an observed norm
+certificate would not justify this substitution.
+
+To see the practical limitation, let $e_j$ be coordinate vector $j$ and set
+\begin{equation}\label{main:perfect-model}
+u=\frac{e_1+e_2}{\sqrt2},\qquad
+A=uu^\top+e_3e_3^\top,\qquad Q_0=e_3,\quad Q_a=[e_3,u].
+\end{equation}
+Take $m=160$, $c_0=2$, $c_{\rm pre}=4$ and $s=16$. Thus the original
+baseline has $\ell_0=158$ final probes, while both paid branches have
+$\ell_a=\ell_{\rm paid}=140$. Projection gives
+$H_0=uu^\top$, $H_a=0$, $\sigma_0^2=1$ and $\sigma_a^2=0$.
+The candidate removes all residual variance:
+\begin{equation}\label{main:perfect-delta}
+\Delta=-\frac1{158}\approx-0.00632911.
+\end{equation}
+Nevertheless, with $M_0^2=1$ and $\delta_\Delta=.05$, the radius in
+\eqref{main:known-envelope} is $0.08089408$. Since
+$\widehat\sigma_{0,16}^{\,2}\le16/15$, every endpoint is at least
+\begin{equation}\label{main:positive-endpoint}
+0.0808940754654-\frac{16}{15\cdot158}
+\approx0.07414302>0.
+\end{equation}
+This formula cannot certify even this perfect candidate. These numbers use
+a different calibration from the observable theorem below.
+
+This is a limitation of that common-norm formula. A scalar-only alternative
+uses the observed ranges
+$\widehat W_{x,s}=\max_iX_{x,i}-\min_iX_{x,i}$.
+For $d\ge2$ and $N_{\rm off}=d(d-1)/2$, its endpoint
+\begin{equation}\label{main:scalar-range}
+\frac{N_{\rm off}\widehat W_{a,s}^2}{\ell_a}
+-\frac{\widehat W_{0,s}^2}{4N_{\rm off}\ell_0}
+\end{equation}
+has coverage at least $1-(3/4)^{s-1}$ in this sign-quadratic-form model.
+It is negative in \eqref{main:perfect-model} whenever both baseline values
+are observed. For partial improvements, however, strict negativity requires
+an observed candidate-to-baseline range ratio below
+$\sqrt{\ell_a/\ell_0}/(2N_{\rm off})$, about
+$3.77\times10^{-6}$ at $d=500$ with these counts.
+The proof and zero-variance cases are in the supplement. The success here
+rules out an impossibility conclusion about all scalar-only bounds.
+
+\subsection{An observable endpoint that can become negative}
+The common baseline norm can overwhelm the gain because it bounds both
+actions at the baseline scale. Instead, bound the candidate from above and
+the baseline from below.
+
+\paragraph{Assumptions for this comparison.}
+Fix $A$, the orthonormal bases $Q_0,Q_a$, all actual costs and positive
+final counts, the integer checking count $s\ge2$, and tuning parameters
+$0<\vartheta<1$, $\delta_L>0$ \emph{before checking}.
+The checks are iid vectors with independent fair, unnormalized $\pm1$
+coordinates; the two actions may share each vector. The application uses
+symmetric $A$. Positive semidefiniteness, nesting and a supplied norm prior
+are unnecessary for coverage. A 95\% guarantee additionally requires
+$\delta_L+[1-(1-\vartheta)^2/3]^s\le.05$.
+The counts are those in \eqref{main:paid-ledger}: $\Delta$ compares the
+candidate's paid fresh-final MSE with the original unchecked baseline's
+fresh-final MSE.
+
+Define the observable endpoint
+\begin{equation}\label{main:U-sep}
+\boxed{
+U_{\rm sep}
+=\frac{2\widehat M_{a,s}^{\,2}}{\ell_a}
+ -\frac{\delta_L\widehat\sigma_{0,s}^{\,2}}{\ell_0}.}
+\end{equation}
+No unknown norm, variance or improvement gap is an input
+\cite{negativeu2026}.
+
+\begin{theorem}[Fixed-model coverage]\label{main:coverage}
+Under the assumptions above,
+\begin{equation}\label{main:coverage-prob}
+\Pr\{\Delta\le U_{\rm sep}\}
+\ge1-\delta_L-\left(1-\frac{(1-\vartheta)^2}{3}\right)^s.
+\end{equation}
+This is a confidence statement over the checking batch, not a claim about
+acceptance frequency or complete-policy benefit.
+\end{theorem}
+\begin{proof}[Proof outline]
+For fixed $H$, set $Y=\|H\widetilde g\|_2^2$ and $G=H^\top H$.
+The sign law gives
+\begin{equation}\label{main:product-moments}
+\E Y=\|H\|_F^2,\qquad
+\E Y^2=(\tr G)^2+2\sum_{j\ne k}G_{jk}^2\le3\|H\|_F^4.
+\end{equation}
+The candidate norm event \eqref{main:norm-event} bounds its variance from
+above. Markov's inequality and the unbiased, nonnegative baseline sample
+variance bound the baseline variance from below. A union bound combines
+the two events, even though they use the same batch. Zero-variance cases
+require no division by zero. The complete proof is in the technical
+supplement, Section~8.
+\end{proof}
+
+The concrete calibration is
+\begin{equation}\label{main:calibration}
+s=16,\quad\vartheta=\frac15,\quad\delta_L=\frac1{40},
+\qquad
+1-\frac1{40}-\left(\frac{59}{75}\right)^{16}
+=0.953489427361\ldots .
+\end{equation}
+Thus coverage is at least $95.3489\%$, but the displayed lower bound is
+strictly below $0.9535$. The earlier
+observable all-pairs construction has the same numerical coverage
+allowance with $\delta_\Delta=1/40$, although its endpoint is different.
+Its conditional version assumes that a history $\mathcal F$ fixes the actions,
+counts and tuning, with an explicitly stipulated conditional iid checking law;
+it is not an automatic extension
+of the new theorem to arbitrary adaptive histories.
+
+Full paid checking products and $AQ_x$ caches are sufficient for the
+reconstruction route \eqref{main:cached-check}, with no extra oracle calls
+for the norms. They are not universally necessary endpoint inputs:
+other valid acquisition routes require their own paid accounting.
+Scalar quadratic forms alone do not generally recover the required norms;
+projection, arithmetic and storage still cost resources.
+
+Accept when $U_{\rm sep}<0$. Coverage bounds the \emph{joint} probability
+of approval and $\Delta\ge0$ by the failure allowance in
+\eqref{main:coverage-prob}. It does not give that probability conditional
+on approval, or show that useful candidates will be accepted often.
+With positive $\widehat\sigma_{0,s}^{\,2}$, acceptance requires
+\[
+\frac{\widehat M_{a,s}^{\,2}}{\widehat\sigma_{0,s}^{\,2}}
+ <\frac{\delta_L\ell_a}{2\ell_0}.
+\]
+This stringent ratio makes the endpoint most useful when the candidate
+residual is very small. A zero baseline sample variance prevents strict
+acceptance.
+
+\subsection{Complete-policy MSE: a separate calculation}
+\label{main:paid-policy}
+Return the candidate on acceptance and the baseline basis otherwise, then
+use a new independent final batch. Let $p=\Pr\{U_{\rm sep}<0\}$.
+Write $\MSE_{\rm policy}$ for the returned estimator's mean squared error,
+averaged over checking and independent final vectors.
+For the common paid count $\ell_{\rm paid}=\ell_a$, the conditional
+unbiasedness and variance calculation in Section~\ref{main:setup} give
+\begin{equation}\label{main:policy}
+\MSE_{\rm policy}
+=\frac{p\sigma_a^2+(1-p)\sigma_0^2}{\ell_{\rm paid}}.
+\end{equation}
+To justify this identity, fix the checking transcript. The selected basis
+then has conditional mean $\tr A$ and conditional MSE
+$\sigma_x^2/\ell_{\rm paid}$ under the independent final law. Average over
+the acceptance and rejection events. In particular,
+\begin{equation}\label{main:repayment}
+\begin{split}
+\MSE_{\rm policy}-\mathcal R_0
+={}&\sigma_0^2\left(\frac1{\ell_{\rm paid}}-\frac1{\ell_0}\right)\\
+&-\frac{p(\sigma_0^2-\sigma_a^2)}{\ell_{\rm paid}}.
+\end{split}
+\end{equation}
+The first term is the final-probe loss, paid even on rejection; the second
+is the variance removed often enough to repay it. Confidence coverage
+alone does not control this balance.
+
+\paragraph{Detection in the explicit three-dimensional example.}
+In \eqref{main:perfect-model}, each baseline
+check is independently zero or two with equal probability. If $n$ of the
+16 observations equal two, then
+\[
+\widehat\sigma_{0,16}^{\,2}=\frac{4n(16-n)}{16\cdot15},
+\qquad U_{\rm sep}=-\frac{\widehat\sigma_{0,16}^{\,2}}{40\cdot158}.
+\]
+Thus strict acceptance fails only for the two constant batches.
+The separate conclusions are
+\begin{equation}\label{main:perfect-results}
+\begin{aligned}
+\Pr\{\Delta\le U_{\rm sep}\}&=1,\\
+p=\Pr\{U_{\rm sep}<0\}&=1-2^{-15}\approx99.997\%,\\
+\MSE_{\rm policy}&=\frac{2^{-15}}{140}=\frac1{4587520},\\
+\frac{\MSE_{\rm policy}}{\mathcal R_0}&=\frac{79}{2293760}.
+\end{aligned}
+\end{equation}
+Coverage one follows also from
+$U_{\rm sep}\ge-1/5925>-1/158=\Delta$ on every transcript.
+Detection is an exact probability under the checking law, rather than an
+empirical success rate. The MSE calculation charges 140 final probes on
+both branches, versus 158 for the original unstarted baseline.
+
+\paragraph{Detection in a restrictive five-dimensional class.}
+A positive-residual extension is also possible, under strong restrictions.
+In five dimensions set
+\begin{equation}\label{main:positive-model}
+\begin{gathered}
+u=(e_1+e_2)/\sqrt2,\quad v=(e_3+e_4)/\sqrt2,\quad w=e_5,\\
+A=uu^\top+t vv^\top+ww^\top,\quad Q_0=w,\quad Q_a=[w,u],
+\qquad 0<t\le1/100 .
+\end{gathered}
+\end{equation}
+Use the same counts, calibration and independent-final policy.
+Here $H_0=uu^\top+t vv^\top$ and $H_a=t vv^\top$, so
+$\sigma_0^2=1+t^2$ and $\sigma_a^2=t^2>0$. The proved bounds are
+\begin{equation}\label{main:positive-results}
+\begin{aligned}
+\Delta&=\frac{t^2}{140}-\frac{1+t^2}{158}<0,\qquad
+p\ge1-2^{-15},\\
+\MSE_{\rm policy}&\le\frac{t^2+2^{-15}}{140},\qquad
+\frac{\MSE_{\rm policy}}{\mathcal R_0}
+\le\frac{211167}{1433743360}.
+\end{aligned}
+\end{equation}
+For the acceptance argument, the candidate certificate is always at most
+$10t^2$. Whenever checking coordinates one and two match on some vectors
+and have opposite signs on others, the baseline
+sample variance is at least $(1-t)^2/4$. Hence
+$U_{\rm sep}\le t^2/7-(1-t)^2/25280<0$. This event has probability
+$1-2^{-15}$; substituting that lower bound into \eqref{main:policy}
+proves the displayed MSE bound. The supplement gives the full sign-law and
+constant calculation. These are inequalities, not asserted equalities.
+Within this specified geometry, the retained variance fraction
+$\sigma_a^2/\sigma_0^2\le1/10001$ is a strong sufficient condition;
+it is not a universal detection threshold or a runtime input.
+Zero Rademacher variance does not generally mean a zero residual matrix,
+as the diagonal example in Section~\ref{main:setup} illustrates.
+These results fix a charged construction outcome; they do not average
+over acquisition success or retries. Broad moderate-improvement detection
+remains open.

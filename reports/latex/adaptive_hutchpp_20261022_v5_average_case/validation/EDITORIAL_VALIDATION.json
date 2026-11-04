@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "compiled": {
+    "main": {
+      "pages": 15,
+      "sha256": "cfdf4cb9455d081e579c1d4594702008ade5e72e30f17379228f8abff27e7910",
+      "labels": 48,
+      "off_page_characters": 0
+    },
+    "supplement": {
+      "pages": 35,
+      "sha256": "a1998f5b6f701af01bee16428d953ed21b89eab524e06f50c11620e7e0551918",
+      "labels": 120,
+      "off_page_characters": 0
+    }
+  },
+  "protected_v4_files": 575,
+  "unchanged_historical_files": {
+    "sections": 20,
+    "figures": 15,
+    "figure_sources": 25,
+    "evidence": 174
+  },
+  "unchanged_supplement_modules": 12,
+  "inherited_claims": 50,
+  "current_claims": 56,
+  "new_original_artifacts": 12,
+  "saved_formal_scope": "Finite weighted scalar theorem/transfer; source receipt checked; no new Lean build",
+  "numerical_status": "PASS_WITH_REPORTED_ROUNDING_CORRECTION",
+  "visual_review": "Every main1\u201315 and supplement1\u201335 page inspected at150dpi; see VISUAL_REVIEW.md",
+  "experiments_run": 0,
+  "bootstrap_draws": 0,
+  "oracle_queries": 0
+}

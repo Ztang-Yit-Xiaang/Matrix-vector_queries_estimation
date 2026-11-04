@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "phase": "post-hoc development-only algebraic audit",
+  "source": "results/observable_confidence_policy_20261021_v1/development/path_risks.csv.gz",
+  "source_sha256": "fd662f9e999581da5eb8c117c312b2180784adcb2c718834df996e60b24da213",
+  "weights": "equal 48 matrices, equal 64 paths within each matrix",
+  "new_matrices": 0,
+  "new_seeds": 0,
+  "oracle_queries": 0,
+  "checking_outcomes_generated": 0,
+  "final_outcomes_generated": 0,
+  "minimum_count_allowed_by_current_norm_proof_95pct": 8,
+  "proved_norm_failure_allowance_infimum_s7": 0.05852766346593505,
+  "warning": "The allowance infimum is not a lower bound on actual failure probability.",
+  "scope": "Four frozen actions on this saved finite cohort, fixed total budget96; no universal impossibility.",
+  "results": [
+    {
+      "qa": 24,
+      "matrices": 48,
+      "paths": 3072,
+      "zero_check_paid_capacity": 48,
+      "strict_checking_ceiling": 1.3992904842851104,
+      "maximum_integer_checks_with_ideal_headroom": 1,
+      "ideal_ratio_s0": 0.9708481149107269,
+      "ideal_ratio_s2": 1.013058902515541,
+      "ideal_ratio_s4": 1.0591070344480658,
+      "ideal_ratio_s7": 1.1366026711149972,
+      "ideal_ratio_s8": 1.1650177378928723
+    },
+    {
+      "qa": 26,
+      "matrices": 48,
+      "paths": 3072,
+      "zero_check_paid_capacity": 44,
+      "strict_checking_ceiling": 2.9540657236641223,
+      "maximum_integer_checks_with_ideal_headroom": 2,
+      "ideal_ratio_s0": 0.9328621426439972,
+      "ideal_ratio_s2": 0.9772841494365685,
+      "ideal_ratio_s4": 1.026148356908397,
+      "ideal_ratio_s7": 1.1093495750361049,
+      "ideal_ratio_s8": 1.14016484100933
+    },
+    {
+      "qa": 28,
+      "matrices": 48,
+      "paths": 3072,
+      "zero_check_paid_capacity": 40,
+      "strict_checking_ceiling": 4.269673826339556,
+      "maximum_integer_checks_with_ideal_headroom": 4,
+      "ideal_ratio_s0": 0.8932581543415111,
+      "ideal_ratio_s2": 0.940271741412117,
+      "ideal_ratio_s4": 0.9925090603794567,
+      "ideal_ratio_s7": 1.0827371567775892,
+      "ideal_ratio_s8": 1.1165726929268889
+    },
+    {
+      "qa": 32,
+      "matrices": 48,
+      "paths": 3072,
+      "zero_check_paid_capacity": 32,
+      "strict_checking_ceiling": 4.355788335073065,
+      "maximum_integer_checks_with_ideal_headroom": 4,
+      "ideal_ratio_s0": 0.8638816145289667,
+      "ideal_ratio_s2": 0.9214737221642312,
+      "ideal_ratio_s4": 0.9872932737473905,
+      "ideal_ratio_s7": 1.1057684665970775,
+      "ideal_ratio_s8": 1.151842152705289
+    }
+  ]
+}

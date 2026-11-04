@@ -1,0 +1,313 @@
+{
+  "task_date": "2026-10-21",
+  "prepared_date": "2026-10-22",
+  "timezone": "America/Chicago",
+  "target": "Prior-free U_sep coverage, separate useful acceptance, and complete selected-final paid-policy MSE",
+  "status": "LEAN-CHECKED",
+  "status_note": "Final pinned build and bundled mathproof skill checker exit0. All250 source-copy declarations and all250 actual imported named declarations pass transitive-axiom inspection; source/olean fingerprints and2608 protected-input hashes verified. See VALIDATION.json and PUBLIC_SIGNATURES.txt.",
+  "pinned_environment": {
+    "project": "lean/",
+    "lean_toolchain": "leanprover/lean4:v4.32.0",
+    "dependencies": "Existing pinned Lake/Mathlib dependency graph, unchanged",
+    "dependency_upgrade_authorized_or_performed": false
+  },
+  "trust_audit": {
+    "status": "PASS",
+    "allowed_standard_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "observed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "forbidden": [
+      "proof holes",
+      "custom axioms",
+      "native_decide",
+      "unsafe or kernel-bypassing shortcuts"
+    ],
+    "evidence_required": [
+      "kernel-checked pinned build",
+      "exact public theorem signatures",
+      "transitive axiom audit",
+      "mathproof-skill lean_check.py exit zero"
+    ],
+    "evidence": [
+      "build.log",
+      "skill-check.json",
+      "signatures-and-axioms.log",
+      "BUILD_ARTIFACTS.json",
+      "VALIDATION.json"
+    ]
+  },
+  "raw_coverage_interface": {
+    "namespace": "RandNLA.NegativeU",
+    "declarations": [
+      "endpointSep_coverage",
+      "endpointSep_joint_safety",
+      "endpointSep_coverage_sixteen"
+    ],
+    "compilation_status": "LEAN-CHECKED: faithful fixed frozen finite model",
+    "typeclass_inputs": [
+      "finite coordinate index type iota",
+      "DecidableEq iota"
+    ],
+    "explicit_mathematical_inputs": [
+      "Ha and H0 are fixed real square matrices on iota",
+      "Ha.transpose = Ha",
+      "La and L0 are fixed real numbers with 0 < La and 0 < L0",
+      "s is a natural number with 2 <= s",
+      "theta is fixed before checking with 0 < theta < 1",
+      "delta_L is fixed before checking with 0 < delta_L"
+    ],
+    "requested_specialization": "The user-requested symmetric residual matrices and 0 < delta_L < 1 are a special case. Baseline symmetry and delta_L < 1 are unnecessary for the actual raw proof and are not hidden premises.",
+    "law": "batchLaw iota s = Measure.pi (fun _ : Fin s => RademacherModel.cubeLaw iota)",
+    "same_probe_actions": "Both actions read the same checking coordinate w i. The two confidence events need not be independent.",
+    "target": "mseDifference Ha H0 La L0 = Var(quadraticForm Ha)/La - Var(quadraticForm H0)/L0",
+    "endpoint": "endpointSep = 2*normEstimateSq Ha s theta w/La - delta_L*sampleVariance s (fun i => quadraticForm H0 (w i))/L0",
+    "statistic_definitions": {
+      "sampleMean": "sum_i x_i / (s : Real)",
+      "sampleVariance": "sum_i (x_i-sampleMean s x)^2 / ((s : Real)-1)",
+      "candidateProductSq": "sum_i (sum_j H_ij*sign(g_j))^2",
+      "normEstimateSq": "Finset.univ.fold max 0 (fun i => candidateProductSq Ha (w i)) / theta; equal to the actual observed maximum for nonempty batches because every product is nonnegative",
+      "normFailureAllowance": "(1-(1-theta)^2/3)^s"
+    },
+    "conclusions": [
+      "P(Delta <= U_sep) >= 1-delta_L-normFailureAllowance",
+      "P(U_sep < 0 AND 0 <= Delta) <= delta_L+normFailureAllowance",
+      "At s=16, theta=1/5, delta_L=1/40: exact lower coverage 1-1/40-(59/75)^16"
+    ],
+    "not_inputs": [
+      "known norm prior",
+      "observed norm supplied as a frozen prior",
+      "matrix moment inequalities",
+      "sample-variance unbiasedness",
+      "coverage",
+      "acceptance",
+      "positivity of variance",
+      "nesting",
+      "independence between the two actions or between the two confidence events"
+    ],
+    "zero_cases": [
+      "zero baseline variance is handled by nonnegative-integral equality and almost-everywhere zero sample variance",
+      "zero candidate Frobenius squared norm gives an empty one-probe miss event",
+      "no variance or Frobenius norm ratio occurs in the runtime endpoint"
+    ],
+    "finite_real_scope": "Empty coordinate types are permitted. Public s>=2 and positive real final counts prevent denominator junk values. All matrix operations are exact real arithmetic."
+  },
+  "prior_free_structural_models": {
+    "RandNLA.NegativeU.StructuralModel": {
+      "source": "lean/RandNLA/NegativeUCoverage.lean",
+      "fields": [
+        "A : Matrix iota iota Real",
+        "R0 : Matrix iota iota Real",
+        "Ra : Matrix iota iota Real",
+        "symmetric : A.transpose = A",
+        "baseline_symmetric : R0.transpose = R0",
+        "candidate_symmetric : Ra.transpose = Ra",
+        "baseline_idempotent : R0*R0 = R0",
+        "candidate_idempotent : Ra*Ra = Ra",
+        "nested : Ra*R0 = Ra"
+      ],
+      "residuals": [
+        "H0=R0*A*R0",
+        "Ha=Ra*A*Ra"
+      ],
+      "public_certificate": "structural_endpointSep_certificate",
+      "known_norm_field": false,
+      "nesting_used_by_endpoint_proof": false
+    },
+    "RandNLA.NegativeU.StructuralActions": {
+      "source": "lean/RandNLA/NegativeUInterface.lean",
+      "fields": [
+        "A : Matrix d d Real",
+        "Q0 : Matrix d r0 Real",
+        "Qa : Matrix d ra Real",
+        "symmetric : A.transpose = A",
+        "baseline_orthonormal : Q0.transpose*Q0 = 1",
+        "candidate_orthonormal : Qa.transpose*Qa = 1",
+        "nested : residualProjector Qa * residualProjector Q0 = residualProjector Qa"
+      ],
+      "typeclass_inputs": [
+        "Fintype and DecidableEq for d, r0, ra"
+      ],
+      "residuals": [
+        "R_b=1-Q_b*Q_b.transpose",
+        "H_b=R_b*A*R_b"
+      ],
+      "public_certificates": [
+        "original_basis_certificate",
+        "originalDelta_eq_actual_fresh_mse"
+      ],
+      "known_norm_field": false,
+      "nesting_used_by_endpoint_proof": false,
+      "orthonormality_role": "Identifies the comparison target with actual fresh-final trace-estimator MSE; coverage itself needs only the resulting candidate residual symmetry."
+    }
+  },
+  "charged_budget": {
+    "structure": "RandNLA.NegativeU.ChargedBudget",
+    "fields": [
+      "budget : Nat",
+      "baselineConstruction : Nat",
+      "committedConstruction : Nat",
+      "checks : Nat",
+      "checks_ge_two : 2 <= checks",
+      "baseline_committed : baselineConstruction <= committedConstruction",
+      "paid_feasible : committedConstruction + checks < budget"
+    ],
+    "derived_counts": {
+      "originalProbes": "budget-baselineConstruction",
+      "paidProbes": "budget-(committedConstruction+checks)"
+    },
+    "derived_in_lean": [
+      "both final counts are positive",
+      "baselineConstruction+originalProbes=budget",
+      "committedConstruction+checks+paidProbes=budget"
+    ],
+    "semantic_input": "committedConstruction denotes the actual union of paid construction/acquisition calls, including cached AQ and any norm information that costs calls, each counted once. The structure's integer ledger does not prove execution-level attribution.",
+    "rejection": "Rejection keeps committedConstruction+checks spent and uses the same paidProbes as acceptance.",
+    "cached_identity": "residualProduct_from_cached proves R A R g = R(Ag-(AQ)(Q.transpose g)) algebraically. Full Ag and cached AQ must actually exist and have been charged; stored scalar summaries alone are not sufficient."
+  },
+  "generic_selected_final_policy": {
+    "source": "lean/RandNLA/NegativeUPolicy.lean",
+    "declarations": [
+      "selectedTraceEstimator_mean",
+      "selectedTraceEstimator_mse"
+    ],
+    "status": "LEAN-CHECKED: actual constructed finite checking/fresh-final product process",
+    "actual_inputs": [
+      "finite checking space Omega with a discrete measurable space",
+      "probability law mu on Omega",
+      "finite coordinate and basis index types d,r0,ra with DecidableEq",
+      "fixed real matrix A",
+      "fixed Q0 and Qa with Q0.transpose*Q0=1 and Qa.transpose*Qa=1",
+      "natural final count ell with 0<ell",
+      "checking event C : Set Omega"
+    ],
+    "law": "selectedFinalLaw mu ell := mu.prod (finalProbeLaw d ell); finalProbeLaw is the actual independent coordinate-sign product law",
+    "selection": "selectedTraceEstimator chooses Qa iff the checking coordinate belongs to C, otherwise Q0. It reads no final coordinate when selecting, and both branches use ell.",
+    "derived_not_assumed": [
+      "actual selected estimator mean equals trace A",
+      "actual joint squared-error integral equals ((1-P(C))*sigma0^2+P(C)*sigmaa^2)/ell"
+    ],
+    "not_inputs": [
+      "known norm",
+      "coverage",
+      "acceptance probability",
+      "conditional unbiasedness conclusion",
+      "conditional MSE conclusion"
+    ],
+    "scope": "A constructed frozen finite checking/final product process. Transport to an arbitrary pre-existing adaptive process or random prechecking history is not asserted."
+  },
+  "exact_removal_example": {
+    "namespace": "RandNLA.NegativeUExample",
+    "status": "LEAN-CHECKED: faithful explicit matrix instance, exact generic-U_sep bridge, exact coverage/acceptance and full selected MSE ratio",
+    "inputs": "No external mathematical hypotheses: all matrices, bases, counts, sign laws and endpoints are explicit constants.",
+    "geometry": "Fin 3 coordinates encode u=(e1+e2)/sqrt(2), A=u*u.transpose+e3*e3.transpose, Q0=e3, Qa=[e3,u], H0=u*u.transpose and Ha=0",
+    "counts": {
+      "total": 160,
+      "baselineConstruction": 2,
+      "committedConstruction": 4,
+      "checks": 16,
+      "originalFinal": 158,
+      "paidFinal": 140
+    },
+    "targets_from_actual_laws": [
+      "sigma0^2=1 and sigmaa^2=0",
+      "Delta=-1/158",
+      "S0^2=4*k*(16-k)/(16*15)",
+      "every transcript is covered",
+      "P(U_sep<0)=1-2^-15",
+      "actual complete selected-policy mean equals trace A",
+      "actual complete selected-policy MSE=1/4587520",
+      "actual MSE ratio to original unchecked baseline=79/2293760"
+    ],
+    "bridge": "endpoint_is_U_sep identifies the specialized endpoint with the general same-batch observable endpoint; U_sep_complete_policy_mse_ratio uses precisely its strict-negativity event.",
+    "scope": "Specific frozen3D instance, not generic power, empirical coverage or a measured practical rescue. Actual residual-projector nesting is separately proved by residual_projectors_nested."
+  },
+  "positive_residual_power_class": {
+    "namespace": "RandNLA.NegativeUPower",
+    "status": "LEAN-CHECKED: faithful explicit Fin5 class; lower power and upper complete-estimator MSE bounds",
+    "sources": [
+      "lean/RandNLA/NegativeUPower.lean",
+      "lean/RandNLA/NegativeUPowerEndpoint.lean"
+    ],
+    "power_class_assumptions": [
+      "explicit Fin 5 disjoint rank-one two-coordinate blocks plus an already removed diagonal direction",
+      "fixed amplitude t satisfying 0<t<=1/100 for the nonzero-residual conclusion"
+    ],
+    "runtime_inputs": "The endpoint is the same actual U_sep. The structural class parameter t and its smallness assumptions specify the power theorem and are not extra inputs to the endpoint.",
+    "source_targets": [
+      "actual baseline variance=1+t^2",
+      "actual candidate variance=t^2>0",
+      "actual Delta=t^2/140-(1+t^2)/158<0",
+      "mixed large-block transcript gives strict endpoint negativity",
+      "actual acceptance probability >=1-2^-15",
+      "actual complete selected-policy MSE <=(t^2+2^-15)/140",
+      "actual complete selected-policy MSE ratio <=211167/1433743360"
+    ],
+    "scope_refinement": "The formal source targets a lower bound on acceptance and an upper bound on paid-policy MSE. Any stronger exact acceptance equality or exact power-class MSE in the prose remains informal unless separately added and checked. This is not a population-wide or arbitrarily-small-improvement detection theorem."
+  },
+  "all_pairs_and_calibration": {
+    "source": "lean/RandNLA/NegativeUAlgebra.lean",
+    "status": "LEAN-CHECKED: algebra, expectations and exact rational calibration; no independent120-pair claim",
+    "targets": [
+      "actual paired kernel expectation equals Delta",
+      "ordinary sample variance equals its ordered-pair U-statistic representation",
+      "paired all-pairs average equals the sample-variance contrast",
+      "sixteen observations give choose(16,2)=120 dependent unordered pairs",
+      "1/40+(59/75)^16<1/20",
+      "95348/100000 < exact coverage < 9535/10000",
+      "observable strict-negativity threshold equals 7/632 for the example",
+      "(2/3)^7>1/20"
+    ],
+    "probability_inputs": "The paired-kernel expectation uses two independent whole observation vectors under mu.prod mu. It imposes no independence between the two actions within a vector.",
+    "not_claimed": [
+      "120 independent observations",
+      "a tight direct degree-four contrast confidence endpoint",
+      "kurtosis 15 for the degree-four statistic",
+      "literal coverage lower bound 95.35 percent"
+    ]
+  },
+  "reused_existing_results": {
+    "used": [
+      "actual finite cubeLaw and coordinate-sign moments",
+      "quadratic-form mean and variance",
+      "Frobenius sum-of-squares inequalities",
+      "generic iid mean moments despite historical pairBatchMean naming",
+      "fixed orthonormal-basis fresh-final estimator unbiasedness/MSE"
+    ],
+    "not_repurposed": [
+      "FrozenModel supplied norm field",
+      "known-prior disjoint-pair confidence endpoint",
+      "old known-prior history certificate as a new U_sep history lift"
+    ],
+    "old_sources_and_dependencies": "Preserved; final validator records fingerprints and regression build status."
+  },
+  "open_obligations": [
+    "Measurable random-prechecking-history/conditional-kernel lift and arbitrary-procedure transport for the new U_sep endpoint and complete selected policy",
+    "Simultaneous or sequential control for multiple candidates, repeated checking or post-check tuning",
+    "Floating-point products, rounding, QR and execution-level oracle ledger refinement",
+    "Useful affordable certification beyond the explicitly declared structural classes",
+    "A practical rescue of the saved 48-matrix/3072-path development action set: 16 new checks do not remove its cost obstruction",
+    "A separately formalized scalar-range alternative and joint accounting before combining endpoints",
+    "A deployable tight direct paired-contrast confidence theorem with justified degree-four/statistical constants",
+    "A dedicated prior-art audit before any novelty claim"
+  ],
+  "experimental_scope": {
+    "new_stochastic_experiments": false,
+    "new_bootstrap_runs": false,
+    "new_matrix_vector_oracle_queries": false,
+    "permitted_work": [
+      "Lean proofs and builds",
+      "deterministic exact arithmetic",
+      "source/literature inspection",
+      "read-only review of preserved development results"
+    ],
+    "reports_presentations_experimental_data_edited": false
+  },
+  "completed_date": "2026-10-22"
+}

@@ -1,0 +1,131 @@
+\section{Checking costs and complete-policy performance}
+\label{sec:checking-development}
+Fixed-allocation gains, heuristic selection and confidence guarantees answer
+different questions. The studies below concern historical heuristics and
+conditional-risk diagnostics; none tested $U_{\rm sep}$. Reused cohorts
+are development evidence.
+
+\subsection{Fixed-allocation gains}
+A 24\% sketch ratio, selected on 19 training groups, reduced mean
+Frobenius-normalized MSE by 19.8\% relative to equal thirds on 186 held-out
+matrices from 16 groups. Four budgets give 744 matrix--budget cases, with
+repeated matrices across budgets. This fixed rule pays no per-instance
+checking cost. The comparison does not establish superiority over all
+published Hutch++ variants.\quad\vcite{E1}
+
+\subsection{Checking can erase a fixed-allocation gain}
+\label{sec:checking24-control}
+A separate $d=500$, $m=160$ step-matrix study used signal ranks $5,15,30$,
+tail $10^{-6}$ and 200 sketch paths per matrix. It compared baseline
+$q_0=38$, nested candidate $q_a=39$ with $s=16$ checks, and equal thirds
+$q=53$. The factor-two sample-variance heuristic accepted none of its
+120,000 checking decisions. Returning to the baseline after paying left
+66 final probes instead of 84, increasing conditional MSE by
+\[
+\frac{84}{66}-1\approx27.3\%.
+\]
+Equal thirds had about 2.100 times the plain24 mean risk in this study.
+These results average fresh-final randomness analytically; they are
+separate from both the held-out allocation gain and the earlier $q=k$
+rare-failure experiment.\quad\vcite{C1}
+
+\subsection{Complete policies evaluated with fresh final estimates}
+The next experiment used 57 matrices and 3,648 sketch paths, with 32
+checking/final repetitions per path. Its main cohort comprised 48 step
+matrices: $d=256$, $m=96$, ranks $8,20,23,24,28,32,40,64$, floors
+$10^{-6},.01$, and three orientations per cell. It compared $q_0=23$
+with candidate $q_a=32$ using eight checks. The original baseline had
+50 final probes; either paid branch had 24. Nine additional $d=500$,
+$m=160$ matrices served as negative controls.
+
+Selection used checking observations only. The heuristic accepted when
+the candidate sample variance was below half the baseline sample
+variance; all other outcomes returned to the baseline. This compares the
+two already-paid actions, so it does not by itself guarantee repayment
+against the original baseline. Independently drawn final estimates supplied
+the sampled squared errors. Exact conditional risks
+were used only for offline evaluation.\quad\vcite{C2}
+
+\begin{table}[htbp]
+\centering\small
+\caption{October~21 main-stratum ratios to the unchecked $q_0=23$
+baseline. Sampled MSE and offline conditional-risk means are different
+estimands. The cohort became development evidence when reused later.}
+\label{tab:checking-repayment}
+\begin{tabular}{@{}lrr@{}}\toprule
+Method & Sampled mean-MSE ratio & Offline mean-risk ratio\\\midrule
+Unchecked plain24 & $1$ & $1$\\
+Equal thirds, $q=32$ & $.874689$ & $.863890$\\
+Sample-variance heuristic & $1.487064$ & $1.459522$\\
+Paid fallback & $2.114030$ & $2.083333$\\
+Ideal paid choice (diagnostic) & $1.170804$ & $1.151842$\\\bottomrule
+\end{tabular}
+\end{table}
+
+The heuristic raised sampled mean MSE by 48.7\% relative to the original
+baseline and harmed 52.3\% of paths; the corresponding conditional-risk
+harm fraction was 53.4\%. Nine of 16 rank/floor cells improved, but all
+rank-40 and rank-64 cells lost. Even ideal paid choice, which knows both
+actions' true risks, had aggregate conditional-risk ratio 1.152.
+Consequently no selector between these same paid actions could beat the
+original baseline on this recorded cohort. This does not exclude gains
+on a subset or a different population.
+
+All negative-control decisions returned to the baseline. Their sampled
+MSE ratio was 1.268, close to the conditional multiplier $84/66$; finite
+final-probe noise makes these summaries differ.\quad\vcite{C2}
+
+\subsection{What the development cohort can afford}
+\label{sec:development-affordability}
+A follow-up comparison on the same 48 matrices and 3,072 paths considered
+candidate widths $24,26,28,32$ with checking counts $8,12,16,24$.
+None of the 16 alternatives had aggregate ideal-paid risk below the
+original baseline. The best ratio was 1.117 at $q_a=28,s=8$; independent
+confidence-policy evaluation was therefore not run.\quad\vcite{C3}
+
+For baseline $q_0=23$, construction costs 46 queries and leaves
+$\ell_0=50$. Every recorded candidate had full accepted rank and cost
+$2q_a$. The ideal paid risk ratio at a hypothetical checking count $s$ is
+\begin{equation}
+\rho_{q_a}(s)=
+\frac{50\,\overline{\min(\sigma_0^2,\sigma_a^2)}}
+ {\overline{\sigma_0^2}\,(96-2q_a-s)}.
+\label{eq:development-frontier}
+\end{equation}
+Bars denote finite-cohort means, weighting matrices equally and paths
+equally within each matrix. These true variances are available to the
+offline diagnostic, not to the selector.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Saved development-cohort affordability frontier. The maximum
+integer count permits strict aggregate improvement even with perfect
+choice; it is not an achieved certificate result.}
+\label{tab:checking-affordability}
+\begin{tabular}{@{}rrr@{}}\toprule
+$q_a$ & Maximum new checks with ideal headroom & $\rho_{q_a}(8)$\\\midrule
+24 & 1 & $1.165018$\\
+26 & 2 & $1.140165$\\
+28 & 4 & $1.116573$\\
+32 & 4 & $1.151842$\\\bottomrule
+\end{tabular}
+\end{table}
+
+The product-norm proof requires at least eight new checks to establish
+95\% coverage: even the infimum of its norm-failure allowance is
+$(2/3)^s$, and $(2/3)^7\approx.0585>.05$. This is a limitation of the
+proved allowance, not a lower bound on actual failure. Eight checks
+already exceed every affordability limit in the table. Thus using 16
+checks does not repay costs for these four actions on this cohort.\quad\vcite{C4}
+
+The earlier all-pairs endpoint $U_{\rm old}$ also never strictly accepted
+under this study's dimensions, calibrations and paid counts. That
+analytical result concerns its particular formula, not $U_{\rm sep}$ or
+empirical confidence coverage. The scalar observations retained by the
+historical study do not contain the full product norms needed to evaluate
+the new certificate.\quad\vcite{C3}
+
+The favorable analytical examples use different matrices and paid ledgers.
+An affordable method for broader cases still needs cheaper valid
+information, different candidate actions or justified structural
+assumptions, followed by an independently frozen evaluation.

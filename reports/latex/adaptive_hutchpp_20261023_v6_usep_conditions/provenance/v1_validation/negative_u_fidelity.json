@@ -1,0 +1,832 @@
+{
+  "prepared": "2026-10-22",
+  "purpose": "Read-only source fidelity and manuscript scope review for the new integrated report",
+  "status": "PASS: recorded source/snapshot/compiled fingerprints and public declarations match",
+  "existing_audit": {
+    "source": "results/negative_u_lean_20261021_v1/VALIDATION.json",
+    "status": "PASS",
+    "modules": 15,
+    "declarations": 250,
+    "allowed_standard_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lean_version": "4.32.0",
+    "new_build_run_for_manuscript": false
+  },
+  "no_lean_source_changes": true,
+  "new_stochastic_experiments": false,
+  "new_oracle_queries": 0,
+  "modules": [
+    {
+      "module": "RandNLA.NegativeUSample",
+      "source": "lean/RandNLA/NegativeUSample.lean",
+      "recorded_source_sha256": "229fff1c8288a9d6955227d231b02822052f09cf5f616c41fadf699f49493e12",
+      "live_source_sha256": "229fff1c8288a9d6955227d231b02822052f09cf5f616c41fadf699f49493e12",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUSample.olean",
+      "recorded_compiled_sha256": "e4772248e57fc1733f426eeb19e1c3b01bd5e536793e00845baba56a3088f3de",
+      "live_compiled_sha256": "e4772248e57fc1733f426eeb19e1c3b01bd5e536793e00845baba56a3088f3de",
+      "compiled_matches": true
+    },
+    {
+      "module": "RandNLA.NegativeUAlgebra",
+      "source": "lean/RandNLA/NegativeUAlgebra.lean",
+      "recorded_source_sha256": "7e050de5f478940d9696f58c5f49d431e967723452df7eda7e05ee83ffd8e821",
+      "live_source_sha256": "7e050de5f478940d9696f58c5f49d431e967723452df7eda7e05ee83ffd8e821",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUAlgebra.olean",
+      "recorded_compiled_sha256": "26cd196950b17409d545aa499eb6d9e793924100f58104d3a28d4cef53e76bf9",
+      "live_compiled_sha256": "26cd196950b17409d545aa499eb6d9e793924100f58104d3a28d4cef53e76bf9",
+      "compiled_matches": true
+    },
+    {
+      "module": "RandNLA.NegativeUNorm",
+      "source": "lean/RandNLA/NegativeUNorm.lean",
+      "recorded_source_sha256": "f4cad7fc1e59796924f55fe82cfb8503537083b4a0f5fa54e889fc3616f1c9d2",
+      "live_source_sha256": "f4cad7fc1e59796924f55fe82cfb8503537083b4a0f5fa54e889fc3616f1c9d2",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUNorm.olean",
+      "recorded_compiled_sha256": "35297fa45874bb053e15a37d50b5bc7a11ff2934e7901ba3c3cd0c9aab73fcbf",
+      "live_compiled_sha256": "35297fa45874bb053e15a37d50b5bc7a11ff2934e7901ba3c3cd0c9aab73fcbf",
+      "compiled_matches": true
+    },
+    {
+      "module": "RandNLA.NegativeUProbability",
+      "source": "lean/RandNLA/NegativeUProbability.lean",
+      "recorded_source_sha256": "85ad00ca38ad73947473247d841ae71add2186550d19a46f36136c86149965ed",
+      "live_source_sha256": "85ad00ca38ad73947473247d841ae71add2186550d19a46f36136c86149965ed",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUProbability.olean",
+      "recorded_compiled_sha256": "ef00d26f4909aea724c2eb12cb36f9d220ae630bf280e5f2d0d846798be432a0",
+      "live_compiled_sha256": "ef00d26f4909aea724c2eb12cb36f9d220ae630bf280e5f2d0d846798be432a0",
+      "compiled_matches": true
+    },
+    {
+      "module": "RandNLA.NegativeUCoverage",
+      "source": "lean/RandNLA/NegativeUCoverage.lean",
+      "recorded_source_sha256": "6eec98a628e6dc835d0b1420440108347c3bc7ed9ebf3af6dd8525961eb92b48",
+      "live_source_sha256": "6eec98a628e6dc835d0b1420440108347c3bc7ed9ebf3af6dd8525961eb92b48",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUCoverage.olean",
+      "recorded_compiled_sha256": "b2972e9b7b68b604bbf2e6732c8a3b774181d9a385227fd74c4ba793ec7d35cb",
+      "live_compiled_sha256": "b2972e9b7b68b604bbf2e6732c8a3b774181d9a385227fd74c4ba793ec7d35cb",
+      "compiled_matches": true
+    },
+    {
+      "module": "RandNLA.NegativeUPolicy",
+      "source": "lean/RandNLA/NegativeUPolicy.lean",
+      "recorded_source_sha256": "b3a5c8bf54b4dcf3602991c7beddb90c9e85bc2ef33881dd6e824deb65e35667",
+      "live_source_sha256": "b3a5c8bf54b4dcf3602991c7beddb90c9e85bc2ef33881dd6e824deb65e35667",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUPolicy.olean",
+      "recorded_compiled_sha256": "d8b987469f842f6525ae07d49eba07be58318aa1bfdda2a665bb47eb5ee7b9b8",
+      "live_compiled_sha256": "d8b987469f842f6525ae07d49eba07be58318aa1bfdda2a665bb47eb5ee7b9b8",
+      "compiled_matches": true
+    },
+    {
+      "module": "RandNLA.NegativeUInterface",
+      "source": "lean/RandNLA/NegativeUInterface.lean",
+      "recorded_source_sha256": "3df0413d1e65bdd602349782e03bd7d13634f4db4b894d3d96de965590c8d0bf",
+      "live_source_sha256": "3df0413d1e65bdd602349782e03bd7d13634f4db4b894d3d96de965590c8d0bf",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUInterface.olean",
+      "recorded_compiled_sha256": "ca97fa5335a27e393b675edbc1bc64d881e9c65b078d3422aa3db32d5330ea0d",
+      "live_compiled_sha256": "ca97fa5335a27e393b675edbc1bc64d881e9c65b078d3422aa3db32d5330ea0d",
+      "compiled_matches": true
+    },
+    {
+      "module": "RandNLA.NegativeUExample",
+      "source": "lean/RandNLA/NegativeUExample.lean",
+      "recorded_source_sha256": "d68900655f4d78ace2330649fb406b226e0e520be9056117fa28652ccbaecee4",
+      "live_source_sha256": "d68900655f4d78ace2330649fb406b226e0e520be9056117fa28652ccbaecee4",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUExample.olean",
+      "recorded_compiled_sha256": "110492ee9de7642e1ebfa2d43bc96ebd8a782984009b40ec638591187e3a2e2a",
+      "live_compiled_sha256": "110492ee9de7642e1ebfa2d43bc96ebd8a782984009b40ec638591187e3a2e2a",
+      "compiled_matches": true
+    },
+    {
+      "module": "RandNLA.NegativeUExampleLaw",
+      "source": "lean/RandNLA/NegativeUExampleLaw.lean",
+      "recorded_source_sha256": "64191996704c702874dc956143808771486a4ddd90127fb30d16b24275a97e80",
+      "live_source_sha256": "64191996704c702874dc956143808771486a4ddd90127fb30d16b24275a97e80",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUExampleLaw.olean",
+      "recorded_compiled_sha256": "853bbedba2e60e4e3ffbc647b57c730d00d913cc6b10792dc3e7d9af444aec23",
+      "live_compiled_sha256": "853bbedba2e60e4e3ffbc647b57c730d00d913cc6b10792dc3e7d9af444aec23",
+      "compiled_matches": true
+    },
+    {
+      "module": "RandNLA.NegativeUExampleStatistics",
+      "source": "lean/RandNLA/NegativeUExampleStatistics.lean",
+      "recorded_source_sha256": "af28aae9f5d3bbc3288f1bda944dba6c0cd3e010c82c41d9f2ba3fbff2df8c30",
+      "live_source_sha256": "af28aae9f5d3bbc3288f1bda944dba6c0cd3e010c82c41d9f2ba3fbff2df8c30",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUExampleStatistics.olean",
+      "recorded_compiled_sha256": "3d9a3832d715d68f6ca3fa244f400dbf71ec2dfbb260572681e48e5b33315f62",
+      "live_compiled_sha256": "3d9a3832d715d68f6ca3fa244f400dbf71ec2dfbb260572681e48e5b33315f62",
+      "compiled_matches": true
+    },
+    {
+      "module": "RandNLA.NegativeUExampleEndpoint",
+      "source": "lean/RandNLA/NegativeUExampleEndpoint.lean",
+      "recorded_source_sha256": "774790781b5fd407eddffbd65ae2446a8b8d502407f8a3aabc1fc8ef3541898b",
+      "live_source_sha256": "774790781b5fd407eddffbd65ae2446a8b8d502407f8a3aabc1fc8ef3541898b",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUExampleEndpoint.olean",
+      "recorded_compiled_sha256": "df7f7cad24390a8d631e205130209415e4a5cc3a78537fd1b8f985d06d4cf061",
+      "live_compiled_sha256": "df7f7cad24390a8d631e205130209415e4a5cc3a78537fd1b8f985d06d4cf061",
+      "compiled_matches": true
+    },
+    {
+      "module": "RandNLA.NegativeUExampleBridge",
+      "source": "lean/RandNLA/NegativeUExampleBridge.lean",
+      "recorded_source_sha256": "63b2c379582b3cb3cd18fa04831b3589ea1020136aa01074fecafe8a0cfc86a3",
+      "live_source_sha256": "63b2c379582b3cb3cd18fa04831b3589ea1020136aa01074fecafe8a0cfc86a3",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUExampleBridge.olean",
+      "recorded_compiled_sha256": "59a52dcbb34055e3af88f22b57a9dde565be6425fd584de531a2ea6e51789257",
+      "live_compiled_sha256": "59a52dcbb34055e3af88f22b57a9dde565be6425fd584de531a2ea6e51789257",
+      "compiled_matches": true
+    },
+    {
+      "module": "RandNLA.NegativeUPower",
+      "source": "lean/RandNLA/NegativeUPower.lean",
+      "recorded_source_sha256": "340744ad834594c3501fc57b843dd175e9ef33d72283f6ea4dc535e57b02a2bb",
+      "live_source_sha256": "340744ad834594c3501fc57b843dd175e9ef33d72283f6ea4dc535e57b02a2bb",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUPower.olean",
+      "recorded_compiled_sha256": "a260fea6b4b70f4e6ac687b2d6bb80c9873bb7098b62ed8aee1458c37b483ef9",
+      "live_compiled_sha256": "a260fea6b4b70f4e6ac687b2d6bb80c9873bb7098b62ed8aee1458c37b483ef9",
+      "compiled_matches": true
+    },
+    {
+      "module": "RandNLA.NegativeUPowerEndpoint",
+      "source": "lean/RandNLA/NegativeUPowerEndpoint.lean",
+      "recorded_source_sha256": "b7c8da10d81ba7e08538bbdb45c45dfef0f9d0cd304ce39a0e22b0185544d8d9",
+      "live_source_sha256": "b7c8da10d81ba7e08538bbdb45c45dfef0f9d0cd304ce39a0e22b0185544d8d9",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUPowerEndpoint.olean",
+      "recorded_compiled_sha256": "cf0fc0c20ea72c6abac2e3121e230f7b69fb4363fa4404e4bdeaf8ca02937219",
+      "live_compiled_sha256": "cf0fc0c20ea72c6abac2e3121e230f7b69fb4363fa4404e4bdeaf8ca02937219",
+      "compiled_matches": true
+    },
+    {
+      "module": "RandNLA.NegativeUConfidence",
+      "source": "lean/RandNLA/NegativeUConfidence.lean",
+      "recorded_source_sha256": "aee1f1c083bad0e3ff565db978b47ebe1e642d335999014609ad284a1d29a2ee",
+      "live_source_sha256": "aee1f1c083bad0e3ff565db978b47ebe1e642d335999014609ad284a1d29a2ee",
+      "source_matches": true,
+      "snapshot_matches": true,
+      "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NegativeUConfidence.olean",
+      "recorded_compiled_sha256": "8d6e2818170a19260d6df7c4c71b0e507c8d670ac553d71d6cd278cc95feccc8",
+      "live_compiled_sha256": "8d6e2818170a19260d6df7c4c71b0e507c8d670ac553d71d6cd278cc95feccc8",
+      "compiled_matches": true
+    }
+  ],
+  "evidence_file_sha256": {
+    "results/negative_u_lean_20261021_v1/VALIDATION.json": "36acc05397ddabea7436bf0e84991e07fb6758abf76c3fde60fd26065a8da496",
+    "results/negative_u_lean_20261021_v1/required-signatures.json": "31d15e9693b315f97c7b77bcf2dfe611001a349381e2ae99e64a9f4cce662452",
+    "results/negative_u_lean_20261021_v1/DECLARATIONS.json": "7c775f4834824612b85b110f10fbe17b59e5ce40068dc4d9800578243dae167f",
+    "results/negative_u_lean_20261021_v1/ASSUMPTION_REGISTER.json": "fff0e66d4082d5fd7e738a3204b3f4b792f67d58c939fc9a6f0bc0ed65737512",
+    "results/negative_u_lean_20261021_v1/DEPENDENCY_REGISTER.json": "da6a1b1e83fddcdfab3a2141ecee0b27dadecd43b0343d484603222127930e7d",
+    "results/negative_u_lean_20261021_v1/AUDIT_SOURCE_MAP.json": "17b82208f3f45b74c5ae406d4bfdd3df8e09528046e4b0457021184f6d41dfa1",
+    "results/negative_u_lean_20261021_v1/BUILD_ARTIFACTS.json": "adef042bb38236d6fa24914f65827d65b20764da59eea3d2158e20b16c313742",
+    "results/negative_u_lean_20261021_v1/AllNewProofsSkillAudit.lean": "3fde3c164ebafd8f24e5c990a990e252d9b991b9e6dcc9da98401f9ab64f75f5",
+    "results/negative_u_lean_20261021_v1/PUBLIC_SIGNATURES.txt": "e5cf2169a746aac1683873c1580ad1bc6258b57a786af4e62735d77fa8872b48",
+    "results/negative_u_lean_20261021_v1/TARGET_FIDELITY.md": "6ebc9898b7d57b2fd9f9c4f8e781230b14407a075686af29d97e892bf351b333",
+    "results/negative_u_lean_20261021_v1/coverage-fidelity.md": "f32fe73b1f3e50553463e8add5702c0b146a7ab6ba7402201a2ceec1fd7ffa73",
+    "results/negative_u_lean_20261021_v1/example-fidelity.md": "964c7f933fe8d2c0719f911d25850127ec82b37f371ef012c6f8aeef9f7a152a",
+    "results/negative_u_lean_20261021_v1/power-fidelity.md": "87578319b1a6089cf3f6de409d05a7cbb21aeaf5e41414f59f492353cb12d61c"
+  },
+  "manuscript_files": {
+    "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/negative_u.tex": "4f35925faf16573f5b8326d9d25dba05517c79be881715121d9f18dcd306d411",
+    "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/formal_status.tex": "ef85040ba4b2256fcae684f4c5692f8895f36eaffb6c2a95b2aa65d699495e45"
+  },
+  "public_declarations_in_status_table": [
+    {
+      "name": "RandNLA.NegativeU.sampleVariance_mean",
+      "public_type": "\u2200 {\u03a9 : Type u_1} [Fintype \u03a9] [inst : MeasurableSpace \u03a9] [DiscreteMeasurableSpace \u03a9] (\u03bc : Measure \u03a9)   [IsProbabilityMeasure \u03bc] (X : \u03a9 \u2192 \u211d) (s : \u2115),   2 \u2264 s \u2192     \u222b (w : Fin s \u2192 \u03a9), RandNLA.NegativeU.sampleVariance s fun i => X (w i) \u2202RandNLA.NegativeU.iidLaw \u03bc s = Var[X; \u03bc]",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.sampleVariance_markov_lower",
+      "public_type": "\u2200 {\u03a9 : Type u_1} [Fintype \u03a9] [inst : MeasurableSpace \u03a9] [DiscreteMeasurableSpace \u03a9] (\u03bc : Measure \u03a9)   [IsProbabilityMeasure \u03bc] (X : \u03a9 \u2192 \u211d) (s : \u2115),   2 \u2264 s \u2192     \u2200 (\u03b4 : \u211d),       0 < \u03b4 \u2192         (RandNLA.NegativeU.iidLaw \u03bc s).real {w | Var[X; \u03bc] < \u03b4 * RandNLA.NegativeU.sampleVariance s fun i => X (w i)} \u2264           \u03b4",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.candidateProductSq_mean",
+      "public_type": "\u2200 {\u03b9 : Type u_1} [inst : Fintype \u03b9] [DecidableEq \u03b9] (H : Matrix \u03b9 \u03b9 \u211d),   \u222b (g : RandNLA.RademacherModel.SignCube \u03b9),       RandNLA.NegativeU.candidateProductSq H g \u2202RandNLA.RademacherModel.cubeLaw \u03b9 =     RandNLA.frobeniusSq H",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.candidateProductSq_second_le",
+      "public_type": "\u2200 {\u03b9 : Type u_1} [inst : Fintype \u03b9] [DecidableEq \u03b9] (H : Matrix \u03b9 \u03b9 \u211d),   \u222b (g : RandNLA.RademacherModel.SignCube \u03b9),       RandNLA.NegativeU.candidateProductSq H g ^ 2 \u2202RandNLA.RademacherModel.cubeLaw \u03b9 \u2264     3 * RandNLA.frobeniusSq H ^ 2",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.product_norm_batch_miss",
+      "public_type": "\u2200 {\u03b9 : Type u_1} [inst : Fintype \u03b9] [DecidableEq \u03b9] (H : Matrix \u03b9 \u03b9 \u211d) (s : \u2115) (\u03b8 : \u211d),   0 < \u03b8 \u2192     \u03b8 < 1 \u2192       (RandNLA.NegativeU.batchLaw \u03b9 s).real {w | RandNLA.NegativeU.normEstimateSq H s \u03b8 w < RandNLA.frobeniusSq H} \u2264         RandNLA.NegativeU.normFailureAllowance s \u03b8",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.endpointSep_coverage",
+      "public_type": "\u2200 {\u03b9 : Type u_1} [inst : Fintype \u03b9] [DecidableEq \u03b9] (Ha H0 : Matrix \u03b9 \u03b9 \u211d),   Ha.transpose = Ha \u2192     \u2200 (La L0 \u03b8 \u03b4 : \u211d) (s : \u2115),       2 \u2264 s \u2192         0 < La \u2192           0 < L0 \u2192             0 < \u03b8 \u2192               \u03b8 < 1 \u2192                 0 < \u03b4 \u2192                   1 - \u03b4 - RandNLA.NegativeU.normFailureAllowance s \u03b8 \u2264                     (RandNLA.NegativeU.batchLaw \u03b9 s).real                       {w |                         RandNLA.NegativeU.mseDifference Ha H0 La L0 \u2264 RandNLA.NegativeU.endpointSep Ha H0 La L0 \u03b8 \u03b4 s w}",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.endpointSep_joint_safety",
+      "public_type": "\u2200 {\u03b9 : Type u_1} [inst : Fintype \u03b9] [DecidableEq \u03b9] (Ha H0 : Matrix \u03b9 \u03b9 \u211d),   Ha.transpose = Ha \u2192     \u2200 (La L0 \u03b8 \u03b4 : \u211d) (s : \u2115),       2 \u2264 s \u2192         0 < La \u2192           0 < L0 \u2192             0 < \u03b8 \u2192               \u03b8 < 1 \u2192                 0 < \u03b4 \u2192                   (RandNLA.NegativeU.batchLaw \u03b9 s).real                       {w |                         RandNLA.NegativeU.endpointSep Ha H0 La L0 \u03b8 \u03b4 s w < 0 \u2227                           0 \u2264 RandNLA.NegativeU.mseDifference Ha H0 La L0} \u2264                     \u03b4 + RandNLA.NegativeU.normFailureAllowance s \u03b8",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.endpointSep_coverage_sixteen",
+      "public_type": "\u2200 {\u03b9 : Type u_1} [inst : Fintype \u03b9] [DecidableEq \u03b9] (Ha H0 : Matrix \u03b9 \u03b9 \u211d),   Ha.transpose = Ha \u2192     \u2200 (La L0 : \u211d),       0 < La \u2192         0 < L0 \u2192           1 - 1 / 40 - (59 / 75) ^ 16 \u2264             (RandNLA.NegativeU.batchLaw \u03b9 16).real               {w |                 RandNLA.NegativeU.mseDifference Ha H0 La L0 \u2264                   RandNLA.NegativeU.endpointSep Ha H0 La L0 (1 / 5) (1 / 40) 16 w}",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.calibration_failure_lt_five_percent",
+      "public_type": "1 / 40 + (59 / 75) ^ 16 < 1 / 20",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.calibration_coverage_interval",
+      "public_type": "95348 / 100000 < 1 - 1 / 40 - (59 / 75) ^ 16 \u2227 1 - 1 / 40 - (59 / 75) ^ 16 < 9535 / 10000",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.original_basis_certificate",
+      "public_type": "\u2200 {d : Type u_1} {r0 : Type u_2} {ra : Type u_3} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype r0]   [inst_3 : DecidableEq r0] [inst_4 : Fintype ra] [inst_5 : DecidableEq ra]   (m : RandNLA.NegativeU.StructuralActions d r0 ra) (b : RandNLA.NegativeU.ChargedBudget) (\u03b8 \u03b4 : \u211d),   0 < \u03b8 \u2192     \u03b8 < 1 \u2192       0 < \u03b4 \u2192         1 - \u03b4 - RandNLA.NegativeU.normFailureAllowance b.checks \u03b8 \u2264             (RandNLA.NegativeU.batchLaw d b.checks).real               {w |                 RandNLA.NegativeU.mseDifference m.Ha m.H0 \u2191b.paidProbes \u2191b.originalProbes \u2264                   RandNLA.NegativeU.endpointSep m.Ha m.H0 (\u2191b.paidProbes) (\u2191b.originalProbes) \u03b8 \u03b4 b.checks w} \u2227           (RandNLA.NegativeU.batchLaw d b.checks).real               {w |                 RandNLA.NegativeU.endpointSep m.Ha m.H0 (\u2191b.paidProbes) (\u2191b.originalProbes) \u03b8 \u03b4 b.checks w < 0 \u2227                   0 \u2264 RandNLA.NegativeU.mseDifference m.Ha m.H0 \u2191b.paidProbes \u2191b.originalProbes} \u2264             \u03b4 + RandNLA.NegativeU.normFailureAllowance b.checks \u03b8",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.originalDelta_eq_actual_fresh_mse",
+      "public_type": "\u2200 {d : Type u_1} {r0 : Type u_2} {ra : Type u_3} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype r0]   [inst_3 : DecidableEq r0] [inst_4 : Fintype ra] [inst_5 : DecidableEq ra]   (m : RandNLA.NegativeU.StructuralActions d r0 ra) (b : RandNLA.NegativeU.ChargedBudget),   RandNLA.NegativeU.mseDifference m.Ha m.H0 \u2191b.paidProbes \u2191b.originalProbes =     \u222b (g : Fin b.paidProbes \u2192 RandNLA.RademacherModel.SignCube d),         (RandNLA.frozenTraceEstimator m.A m.Qa b.paidProbes g - m.A.trace) ^ 2 \u2202RandNLA.finalProbeLaw d b.paidProbes -       \u222b (g : Fin b.originalProbes \u2192 RandNLA.RademacherModel.SignCube d),         (RandNLA.frozenTraceEstimator m.A m.Q0 b.originalProbes g - m.A.trace) ^           2 \u2202RandNLA.finalProbeLaw d b.originalProbes",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.residualProduct_from_cached",
+      "public_type": "\u2200 {d : Type u_1} {ra : Type u_3} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype ra] [DecidableEq ra]   (A : Matrix d d \u211d) (Q : Matrix d ra \u211d) (g : d \u2192 \u211d),   (RandNLA.residualProjector Q * A * RandNLA.residualProjector Q).mulVec g =     (RandNLA.residualProjector Q).mulVec (A.mulVec g - (A * Q).mulVec (Q.transpose.mulVec g))",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.selectedTraceEstimator_mean",
+      "public_type": "\u2200 {\u03a9 : Type u_1} {d : Type u_2} {r0 : Type u_3} {ra : Type u_4} [Fintype \u03a9] [inst : MeasurableSpace \u03a9]   [DiscreteMeasurableSpace \u03a9] [inst_2 : Fintype d] [inst_3 : DecidableEq d] [inst_4 : Fintype r0]   [inst_5 : DecidableEq r0] [inst_6 : Fintype ra] [inst_7 : DecidableEq ra] (\u03bc : Measure \u03a9) [IsProbabilityMeasure \u03bc]   (A : Matrix d d \u211d) (Q0 : Matrix d r0 \u211d) (Qa : Matrix d ra \u211d),   Q0.transpose * Q0 = 1 \u2192     Qa.transpose * Qa = 1 \u2192       \u2200 (ell : \u2115),         0 < ell \u2192           \u2200 (C : Set \u03a9),             \u222b (z : \u03a9 \u00d7 (Fin ell \u2192 RandNLA.RademacherModel.SignCube d)),                 RandNLA.NegativeU.selectedTraceEstimator A Q0 Qa ell C z \u2202RandNLA.NegativeU.selectedFinalLaw \u03bc ell =               A.trace",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.selectedTraceEstimator_mse",
+      "public_type": "\u2200 {\u03a9 : Type u_1} {d : Type u_2} {r0 : Type u_3} {ra : Type u_4} [Fintype \u03a9] [inst : MeasurableSpace \u03a9]   [DiscreteMeasurableSpace \u03a9] [inst_2 : Fintype d] [inst_3 : DecidableEq d] [inst_4 : Fintype r0]   [inst_5 : DecidableEq r0] [inst_6 : Fintype ra] [inst_7 : DecidableEq ra] (\u03bc : Measure \u03a9) [IsProbabilityMeasure \u03bc]   (A : Matrix d d \u211d) (Q0 : Matrix d r0 \u211d) (Qa : Matrix d ra \u211d),   Q0.transpose * Q0 = 1 \u2192     Qa.transpose * Qa = 1 \u2192       \u2200 (ell : \u2115),         0 < ell \u2192           \u2200 (C : Set \u03a9),             \u222b (z : \u03a9 \u00d7 (Fin ell \u2192 RandNLA.RademacherModel.SignCube d)),                 (RandNLA.NegativeU.selectedTraceEstimator A Q0 Qa ell C z - A.trace) ^                   2 \u2202RandNLA.NegativeU.selectedFinalLaw \u03bc ell =               ((1 - \u03bc.real C) *                     Var[RandNLA.RademacherModel.quadraticForm ((1 - Q0 * Q0.transpose) * A * (1 - Q0 * Q0.transpose));                       RandNLA.RademacherModel.cubeLaw d] +                   \u03bc.real C *                     Var[RandNLA.RademacherModel.quadraticForm ((1 - Qa * Qa.transpose) * A * (1 - Qa * Qa.transpose));                       RandNLA.RademacherModel.cubeLaw d]) /                 \u2191ell",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeUExample.residual_projectors_nested",
+      "public_type": "RandNLA.residualProjector RandNLA.NegativeUExample.Qa * RandNLA.residualProjector RandNLA.NegativeUExample.Q0 =   RandNLA.residualProjector RandNLA.NegativeUExample.Qa",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeUExample.sample_variance_count",
+      "public_type": "\u2200 (\u03c9 : RandNLA.NegativeUExample.Transcript),   RandNLA.NegativeUExample.baselineSampleVariance \u03c9 =     4 * \u2191(RandNLA.NegativeUExample.highCount (RandNLA.NegativeUExample.highPredicate \u03c9)) *         (16 - \u2191(RandNLA.NegativeUExample.highCount (RandNLA.NegativeUExample.highPredicate \u03c9))) /       (16 * 15)",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeUExample.endpoint_is_U_sep",
+      "public_type": "\u2200 (\u03c9 : RandNLA.NegativeUExample.Transcript),   RandNLA.NegativeU.endpointSep RandNLA.NegativeUExample.Ha RandNLA.NegativeUExample.H0 140 158 (1 / 5) (1 / 40) 16 \u03c9 =     RandNLA.NegativeUExample.endpoint \u03c9",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeUExample.U_sep_coverage_probability",
+      "public_type": "(RandNLA.NegativeU.batchLaw (Fin 3) 16).real     {\u03c9 |       RandNLA.NegativeU.mseDifference RandNLA.NegativeUExample.Ha RandNLA.NegativeUExample.H0 140 158 \u2264         RandNLA.NegativeU.endpointSep RandNLA.NegativeUExample.Ha RandNLA.NegativeUExample.H0 140 158 (1 / 5) (1 / 40)           16 \u03c9} =   1",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeUExample.U_sep_acceptance_probability",
+      "public_type": "(RandNLA.NegativeU.batchLaw (Fin 3) 16).real     {\u03c9 |       RandNLA.NegativeU.endpointSep RandNLA.NegativeUExample.Ha RandNLA.NegativeUExample.H0 140 158 (1 / 5) (1 / 40) 16           \u03c9 <         0} =   1 - (1 / 2) ^ 15",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeUExample.complete_selected_policy_mean",
+      "public_type": "\u222b (z : RandNLA.NegativeUExample.Transcript \u00d7 (Fin 140 \u2192 RandNLA.RademacherModel.SignCube (Fin 3))),     RandNLA.NegativeU.selectedTraceEstimator RandNLA.NegativeUExample.A RandNLA.NegativeUExample.Q0       RandNLA.NegativeUExample.Qa 140 {\u03c9 | RandNLA.NegativeUExample.endpoint \u03c9 < 0}       z \u2202RandNLA.NegativeU.selectedFinalLaw RandNLA.NegativeUExample.checkingLaw 140 =   RandNLA.NegativeUExample.A.trace",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeUExample.complete_selected_policy_mse",
+      "public_type": "\u222b (z : RandNLA.NegativeUExample.Transcript \u00d7 (Fin 140 \u2192 RandNLA.RademacherModel.SignCube (Fin 3))),     (RandNLA.NegativeU.selectedTraceEstimator RandNLA.NegativeUExample.A RandNLA.NegativeUExample.Q0           RandNLA.NegativeUExample.Qa 140 {\u03c9 | RandNLA.NegativeUExample.endpoint \u03c9 < 0} z -         RandNLA.NegativeUExample.A.trace) ^       2 \u2202RandNLA.NegativeU.selectedFinalLaw RandNLA.NegativeUExample.checkingLaw 140 =   1 / 4587520",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeUExample.U_sep_complete_policy_mse_ratio",
+      "public_type": "(\u222b (z : RandNLA.NegativeUExample.Transcript \u00d7 (Fin 140 \u2192 RandNLA.RademacherModel.SignCube (Fin 3))),       (RandNLA.NegativeU.selectedTraceEstimator RandNLA.NegativeUExample.A RandNLA.NegativeUExample.Q0             RandNLA.NegativeUExample.Qa 140             {\u03c9 |               RandNLA.NegativeU.endpointSep RandNLA.NegativeUExample.Ha RandNLA.NegativeUExample.H0 140 158 (1 / 5)                   (1 / 40) 16 \u03c9 <                 0}             z -           RandNLA.NegativeUExample.A.trace) ^         2 \u2202RandNLA.NegativeU.selectedFinalLaw RandNLA.NegativeUExample.checkingLaw 140) /     \u222b (g : Fin 158 \u2192 RandNLA.RademacherModel.SignCube (Fin 3)),       (RandNLA.frozenTraceEstimator RandNLA.NegativeUExample.A RandNLA.NegativeUExample.Q0 158 g -           RandNLA.NegativeUExample.A.trace) ^         2 \u2202RandNLA.finalProbeLaw (Fin 3) 158 =   79 / 2293760",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeUPower.acceptance_probability_lower",
+      "public_type": "\u2200 (t : \u211d),   0 \u2264 t \u2192     t \u2264 1 / 100 \u2192       1 - (1 / 2) ^ 15 \u2264 RandNLA.NegativeUPower.checkingLaw.real {w | RandNLA.NegativeUPower.endpoint t w < 0}",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeUPower.complete_selected_policy_mse_le",
+      "public_type": "\u2200 (t : \u211d),   0 \u2264 t \u2192     t \u2264 1 / 100 \u2192       \u222b (z : RandNLA.NegativeUPower.Transcript \u00d7 (Fin 140 \u2192 RandNLA.RademacherModel.SignCube (Fin 5))),           (RandNLA.NegativeU.selectedTraceEstimator (RandNLA.NegativeUPower.A t) RandNLA.NegativeUPower.Q0                 RandNLA.NegativeUPower.Qa 140 {w | RandNLA.NegativeUPower.endpoint t w < 0} z -               (RandNLA.NegativeUPower.A t).trace) ^             2 \u2202RandNLA.NegativeU.selectedFinalLaw RandNLA.NegativeUPower.checkingLaw 140 \u2264         (t ^ 2 + (1 / 2) ^ 15) / 140",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeUPower.complete_selected_policy_mse_ratio_le",
+      "public_type": "\u2200 (t : \u211d),   0 \u2264 t \u2192     t \u2264 1 / 100 \u2192       (\u222b (z : RandNLA.NegativeUPower.Transcript \u00d7 (Fin 140 \u2192 RandNLA.RademacherModel.SignCube (Fin 5))),             (RandNLA.NegativeU.selectedTraceEstimator (RandNLA.NegativeUPower.A t) RandNLA.NegativeUPower.Q0                   RandNLA.NegativeUPower.Qa 140 {w | RandNLA.NegativeUPower.endpoint t w < 0} z -                 (RandNLA.NegativeUPower.A t).trace) ^               2 \u2202RandNLA.NegativeU.selectedFinalLaw RandNLA.NegativeUPower.checkingLaw 140) /           \u222b (g : Fin 158 \u2192 RandNLA.RademacherModel.SignCube (Fin 5)),             (RandNLA.frozenTraceEstimator (RandNLA.NegativeUPower.A t) RandNLA.NegativeUPower.Q0 158 g -                 (RandNLA.NegativeUPower.A t).trace) ^               2 \u2202RandNLA.finalProbeLaw (Fin 5) 158 \u2264         211167 / 1433743360",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeUPower.useful_positive_residual_class",
+      "public_type": "\u2200 (t : \u211d),   0 < t \u2192     t \u2264 1 / 100 \u2192       0 <           Var[RandNLA.RademacherModel.quadraticForm (RandNLA.NegativeUPower.Ha t);             RandNLA.RademacherModel.cubeLaw (Fin 5)] \u2227         RandNLA.NegativeU.mseDifference (RandNLA.NegativeUPower.Ha t) (RandNLA.NegativeUPower.H0 t) 140 158 < 0 \u2227           1 - (1 / 2) ^ 15 \u2264 RandNLA.NegativeUPower.checkingLaw.real {w | RandNLA.NegativeUPower.endpoint t w < 0} \u2227             (\u222b (z : RandNLA.NegativeUPower.Transcript \u00d7 (Fin 140 \u2192 RandNLA.RademacherModel.SignCube (Fin 5))),                   (RandNLA.NegativeU.selectedTraceEstimator (RandNLA.NegativeUPower.A t) RandNLA.NegativeUPower.Q0                         RandNLA.NegativeUPower.Qa 140 {w | RandNLA.NegativeUPower.endpoint t w < 0} z -                       (RandNLA.NegativeUPower.A t).trace) ^                     2 \u2202RandNLA.NegativeU.selectedFinalLaw RandNLA.NegativeUPower.checkingLaw 140) /                 \u222b (g : Fin 158 \u2192 RandNLA.RademacherModel.SignCube (Fin 5)),                   (RandNLA.frozenTraceEstimator (RandNLA.NegativeUPower.A t) RandNLA.NegativeUPower.Q0 158 g -                       (RandNLA.NegativeUPower.A t).trace) ^                     2 \u2202RandNLA.finalProbeLaw (Fin 5) 158 \u2264               211167 / 1433743360",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.pairedKernel_mean",
+      "public_type": "\u2200 {\u03a9 : Type u_1} [Fintype \u03a9] [inst : MeasurableSpace \u03a9] [DiscreteMeasurableSpace \u03a9] (\u03bc : Measure \u03a9)   [IsProbabilityMeasure \u03bc] (Xa X0 : \u03a9 \u2192 \u211d) (La L0 : \u211d),   \u222b (p : \u03a9 \u00d7 \u03a9), RandNLA.NegativeU.pairedKernel Xa X0 La L0 p \u2202\u03bc.prod \u03bc = Var[Xa; \u03bc] / La - Var[X0; \u03bc] / L0",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.paired_contrast_identity",
+      "public_type": "\u2200 (s : \u2115),   2 \u2264 s \u2192     \u2200 (xa x0 : Fin s \u2192 \u211d) (La L0 : \u211d),       (\u2211 i, \u2211 j, ((xa i - xa j) ^ 2 / (2 * La) - (x0 i - x0 j) ^ 2 / (2 * L0))) / (\u2191s * (\u2191s - 1)) =         RandNLA.NegativeU.sampleVariance s xa / La - RandNLA.NegativeU.sampleVariance s x0 / L0",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "RandNLA.NegativeU.sampleVariance_contrast_mean",
+      "public_type": "\u2200 {\u03a9 : Type u_1} [Fintype \u03a9] [inst : MeasurableSpace \u03a9] [DiscreteMeasurableSpace \u03a9] (\u03bc : Measure \u03a9)   [IsProbabilityMeasure \u03bc] (Xa X0 : \u03a9 \u2192 \u211d) (s : \u2115),   2 \u2264 s \u2192     \u2200 (La L0 : \u211d),       \u222b (w : Fin s \u2192 \u03a9),           (RandNLA.NegativeU.sampleVariance s fun i => Xa (w i)) / La -             (RandNLA.NegativeU.sampleVariance s fun i => X0 (w i)) / L0 \u2202RandNLA.NegativeU.iidLaw \u03bc s =         Var[Xa; \u03bc] / La - Var[X0; \u03bc] / L0",
+      "audited_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "exact_arithmetic": {
+    "coverage_lower_bound": "7645151271685855039788622578547/8018076606094837188720703125000",
+    "coverage_decimal": 0.9534894273614812,
+    "coverage_ge_95_3489_percent": true,
+    "three_dimensional_policy_mse": "1/4587520",
+    "three_dimensional_policy_ratio": "79/2293760",
+    "five_dimensional_policy_ratio_upper": "211167/1433743360",
+    "seven_check_norm_allowance_infimum": "128/2187",
+    "seven_check_norm_allowance_infimum_gt_005": true
+  },
+  "labels": {
+    "sec:negative-u": "negative_u.tex",
+    "eq:negative-u-counts": "negative_u.tex",
+    "eq:negative-u-target": "negative_u.tex",
+    "eq:negative-u-statistics": "negative_u.tex",
+    "eq:negative-u-cached": "negative_u.tex",
+    "thm:negative-u-coverage": "negative_u.tex",
+    "eq:negative-u-coverage": "negative_u.tex",
+    "eq:negative-u-false-approval": "negative_u.tex",
+    "eq:negative-u-calibration": "negative_u.tex",
+    "eq:negative-u-markov": "negative_u.tex",
+    "eq:negative-u-norm-moments": "negative_u.tex",
+    "eq:negative-u-norm-failure": "negative_u.tex",
+    "eq:negative-u-threshold": "negative_u.tex",
+    "ex:negative-u-perfect": "negative_u.tex",
+    "eq:negative-u-three-dimensional": "negative_u.tex",
+    "eq:negative-u-perfect-probabilities": "negative_u.tex",
+    "eq:negative-u-binary-variance": "negative_u.tex",
+    "eq:negative-u-selected-estimator": "negative_u.tex",
+    "thm:negative-u-paid-policy": "negative_u.tex",
+    "eq:negative-u-policy-mixture": "negative_u.tex",
+    "eq:negative-u-repayment": "negative_u.tex",
+    "eq:negative-u-perfect-policy": "negative_u.tex",
+    "thm:negative-u-positive": "negative_u.tex",
+    "eq:negative-u-five-dimensional": "negative_u.tex",
+    "eq:negative-u-positive-risks": "negative_u.tex",
+    "eq:negative-u-positive-power": "negative_u.tex",
+    "eq:negative-u-positive-mse": "negative_u.tex",
+    "eq:negative-u-positive-ratio": "negative_u.tex",
+    "eq:negative-u-positive-observations": "negative_u.tex",
+    "eq:negative-u-positive-variance-lower": "negative_u.tex",
+    "eq:negative-u-positive-margin": "negative_u.tex",
+    "sec:formal-status": "formal_status.tex",
+    "tab:negative-u-formal-status": "formal_status.tex"
+  },
+  "scope_boundaries": [
+    "Fixed finite actions and actual checking/final product laws, not an arbitrary measurable random-history lift",
+    "Frozen integer construction ledger, not randomized range-construction/retry or executable oracle attribution",
+    "Five-dimensional acceptance lower and selected-MSE upper bounds only, not exact equalities",
+    "No new formalization of manuscript mixed-covariance/all-pairs envelope, U_old, scalar-range endpoints, or literature bounds",
+    "No repeated-check/post-check tuning/multiple-candidate control or floating-point/QR refinement"
+  ],
+  "editorial_checks": {
+    "balanced_braces": true,
+    "unique_owned_labels": true,
+    "public_declarations_exist_in_imported_audit_register": true,
+    "informal_manuscript_review_distinct_from_existing_machine_audit": true,
+    "matching_environment_pairs": true,
+    "checking_vector_coordinates_parenthesized": true
+  },
+  "older_known_prior_history_review": {
+    "new_build_run": false,
+    "packages": [
+      {
+        "package": "results/matrix_certificate_lean_20261021",
+        "source_compiled_fingerprints": [
+          {
+            "source": "lean/RandNLA/ComparisonBudget.lean",
+            "source_sha256": "0a063d4182905d7a3e52330dbece10988aa4a183aae9b307ba5f56c71bd1d0bc",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/ComparisonBudget.olean",
+            "compiled_sha256": "0974d8608e756a6199eaa562a8965cdd1fb8795de1e6b4d56019982d7bf20e9d",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/ResidualGeometry.lean",
+            "source_sha256": "397d9e195c54feb90895023aea1bf9a754e1149d4299af94fffd8d179e1e7610",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/ResidualGeometry.olean",
+            "compiled_sha256": "68e1fa1ee9301faff245973ddab99462a17f793c8aa7debac897debcfe1b9af3",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/NormPrior.lean",
+            "source_sha256": "cf2be722397f5cba87baa87fe1fbb1e4745d32e94bc68b07ea1373853937c258",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/NormPrior.olean",
+            "compiled_sha256": "b975bb36039d91740d8288b6bce6d08686672969e0f0fa105d848279e0e034c1",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/RademacherModel.lean",
+            "source_sha256": "ba6917b815ea001ca70419fc0139af0aa1c63fd6564d6d3dc3b6155a1536d3ae",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/RademacherModel.olean",
+            "compiled_sha256": "4557f71c15fae5f8323ca0b2075d681555ef1b62183db62a19b1a8611c985462",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/PairStatistics.lean",
+            "source_sha256": "668c07e6c853f513f2282f3dc1dbb84c3d8b73d97e5efb0cdf99ecd0ddc85aa0",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/PairStatistics.olean",
+            "compiled_sha256": "8470debe7f018a31003933106c424a6ec83bf4aa991db5bab49788269a29edc4",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/FrozenEstimator.lean",
+            "source_sha256": "fabe393cbe2e90ab59eb7b4b0287b9f43ad624b24123543fd2f05fe625b71eaf",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/FrozenEstimator.olean",
+            "compiled_sha256": "f05d019381ae9876c4ed924ae9cf841e0d0f4c95b71e930f40b81f6b13f88846",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/RademacherFourth.lean",
+            "source_sha256": "13d539cceee1a1ff667a27906156c04fa1b7db4fbef49fd4589772018c197d48",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/RademacherFourth.olean",
+            "compiled_sha256": "5927acb48c8dd7ca1df334329034265b8c0d91a95f3ac8ede5f143e1d24278cd",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/FourthAlgebra.lean",
+            "source_sha256": "99320216dafdab31614dda59686a3a52516bb2bd32381d9ce24643c9bdd311a3",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/FourthAlgebra.olean",
+            "compiled_sha256": "5833416b80d7e91d1c602e9e32ddcf71b2100f5ee1f5339e2285ee42c831d587",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/WalshFourth.lean",
+            "source_sha256": "934d1756da29a1c55bc8315665a5f5311e1ff491e32bfd2d0821af98f937fb3b",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/WalshFourth.olean",
+            "compiled_sha256": "5a5f7023f5c204db8fdea363327ebeb12d8b456d383770607bab9a99a65b95f2",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/SharpFourthReduction.lean",
+            "source_sha256": "fc904c2e9d6a4aaa6607932d29b05dda576f50e04f82b6fa6705e04d7d7d0215",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/SharpFourthReduction.olean",
+            "compiled_sha256": "368b7d11d4b437d601dacf29aac34361ced2bf65ace720c9433451ee2225d391",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/RademacherSharpFourth.lean",
+            "source_sha256": "271f440d99011fd057e45d01d0fc83b6d97e0436a8c464afdc85e529b91b4527",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/RademacherSharpFourth.olean",
+            "compiled_sha256": "5e84e6d1afe357b9e65ef5b907aa542af7279065ea36a8ce2338cad1815398fa",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/QuadraticSquareDecomposition.lean",
+            "source_sha256": "b0016610556b9e9c3052e6c99caf1027fcedace19ee079da97a4c17106938448",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/QuadraticSquareDecomposition.olean",
+            "compiled_sha256": "2b05fc3b9df3253d03892779ef0de53f746b0ebc4a5141a7ccc2f8c78a691a48",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/QuarticCoefficient.lean",
+            "source_sha256": "2603e4ce66485a283a6034fa51b0e92f9610a99e0635eae72c5740921329dc70",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/QuarticCoefficient.olean",
+            "compiled_sha256": "6c24eba2d709f201e899452d74e67d67a9537078956294efa14d6b29082df148",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/RademacherFifteen.lean",
+            "source_sha256": "98bd57fd6fb23822656d2505e5d38c02cf23510a5c4c83de015a05339c3e9865",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/RademacherFifteen.olean",
+            "compiled_sha256": "9b2cd4d45c5547a14e88de2f499afeb37802b1af91077091d17c1df816937210",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/MatrixCertificate.lean",
+            "source_sha256": "0a49ae229dc391f2530e3205457bff88066a3b0d38944ce2240780428d110eee",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/MatrixCertificate.olean",
+            "compiled_sha256": "42892d24d62ca2e581de6d0d28796ed717643425905ce758b688ad174e7d2251",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/BudgetCertificate.lean",
+            "source_sha256": "ad33cce316ccc792fcfdadc39fea49247305cb14af71dc9cb45ade5ca5646ea8",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/BudgetCertificate.olean",
+            "compiled_sha256": "0980ba28f335e16b554fe130762e602d8b9f768807ac55d0e80bc2a6e69a77c1",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/BasisComparison.lean",
+            "source_sha256": "8258f4b30be851d88dda0f1a5e808d889784e8edfb82c81ec76d7cde99e252b9",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/BasisComparison.olean",
+            "compiled_sha256": "c93a170cadd574f6d515022b03e6742738e71a1fda40d639f377d586b2132515",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/MatrixClosure.lean",
+            "source_sha256": "717f89c70c713ea33abfaf82979474fe6a0b8f1bb7539ee2cb2a8456a51aefb2",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/MatrixClosure.olean",
+            "compiled_sha256": "d740ae26529ef6426023ebc17a065bbe46cf5e4f0380a2386f0fbd1026f9b85b",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/KnownNormCertificate.lean",
+            "source_sha256": "652db4add01f3208457413b91fc59d668a3b2e60f0fc9cea395d3eb6e6bd03d3",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/KnownNormCertificate.olean",
+            "compiled_sha256": "c390a435ac4eebc9432bd34aa0ef02bcb7e82b6c82a77f070c486719b0514318",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/MatrixConfidence.lean",
+            "source_sha256": "5bce88cdb09f4244025d88e214c8bfcd5681c0baa3bb430421d6a32ea58101c1",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/MatrixConfidence.olean",
+            "compiled_sha256": "0139a8be9806d578083bf2fe78d88964d00e954b947094d3b114ffb8c26385c8",
+            "compiled_matches": true
+          }
+        ],
+        "register_hashes": {
+          "ASSUMPTION_REGISTER.json": "74c5062c310d086ed038e8e4e8c4887a5d026122caa5fdfee5749555f9984c7f",
+          "BUILD_ARTIFACTS.json": "705cf48ea8cd819eedab15a0973848bf6c851fb0b76841786680b892ba22e994",
+          "DECLARATIONS.json": "59b37291133f743266483e8ce45155e071a6d6e5cb2704c2966bbd5f23214418",
+          "PUBLIC_SIGNATURES.txt": "76cb15d6003275e8dd2d45ff8cea8e03bf03901a2fa407f109e956a37a38fc81",
+          "VALIDATION.json": "6c4fc762697cccc6e67cf73abf49f028cc92b95ded5453a9eaedc1ec0ef955aa"
+        }
+      },
+      {
+        "package": "results/history_lift_lean_20261021",
+        "source_compiled_fingerprints": [
+          {
+            "source": "lean/RandNLA/FreshStream.lean",
+            "source_sha256": "25583d51468812da6938bcaeb16d669e6b9ca0e6be7f2c9f5d97c4edb4f990f2",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/FreshStream.olean",
+            "compiled_sha256": "5e00cec0b0aeae7772abc82c653a0641ed9979cad9afbdf76896f51e75bb24b6",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/HistoryKernel.lean",
+            "source_sha256": "3fab1b2bcc9111c9453051c4b5c36de8a91bccbb47754e9c2653e574069b16c1",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/HistoryKernel.olean",
+            "compiled_sha256": "42b7298e183fa7730968bbb87aa35716969310652629e7077857c5e78b6aa54a",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/HistoryMeasurability.lean",
+            "source_sha256": "4d535a12b6e94c846a4c3634ade5aa42bdcab6c1b26ae5c0ced68fe13e72f042",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/HistoryMeasurability.olean",
+            "compiled_sha256": "36ec1ce52dec038aeeb7cb15443df35ffcd96da693350e6ebe57105e0de3503f",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/HistoryTransfer.lean",
+            "source_sha256": "e0061092369ad9af7a5c4fb8c2b6fc0a4ef12e05ce8a61dfbcfd584c79fcc461",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/HistoryTransfer.olean",
+            "compiled_sha256": "9dacafb2bb64d4015b1878acf244f28e8a26fa4975d62dc19cbbc0330532860b",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/HistoryCertificate.lean",
+            "source_sha256": "c0c91865da39359af528afafea72effebdc92764941d67f41201a7e0ef17ab33",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/HistoryCertificate.olean",
+            "compiled_sha256": "c700818e3785509a258fd224c65896ee2c1d923ca937b8395ac5ea4477c2e04c",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/HistoryProcedure.lean",
+            "source_sha256": "f491cb732adb5f8a0d06db892bfe00bff130bdae9db2cbd31f1dd4caaf68efba",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/HistoryProcedure.olean",
+            "compiled_sha256": "5862e400c56c5f6ed6e519419ca2e40e004e2a403cb88a2a80ef4d534924431a",
+            "compiled_matches": true
+          },
+          {
+            "source": "lean/RandNLA/HistoryConfidence.lean",
+            "source_sha256": "1f45e9820a813759bb9c2ba0bf982e63642b87a2fc66b4d90443c6cfcd4d8852",
+            "source_matches": true,
+            "compiled_file": "lean/.lake/build/lib/lean/RandNLA/HistoryConfidence.olean",
+            "compiled_sha256": "abed5b1091dffbafc3ff7ff9eaadfbb80daa799a7926bba53040e2ea553d30e0",
+            "compiled_matches": true
+          }
+        ],
+        "register_hashes": {
+          "ASSUMPTION_REGISTER.json": "c1ef44f7e469532cd81cedc1ac528ad2a96abf8af9abf8c795aa79683b811e1c",
+          "BUILD_ARTIFACTS.json": "6184a23618693479ed1b5616c16694d54187bb715b0f593bf2826528c34714d6",
+          "DECLARATIONS.json": "f7d8518d2bb1078e2c7db20b138a2da84e554915c63079788bd9b4c8153f04cf",
+          "PUBLIC_SIGNATURES.txt": "b285f246de2b31757a333116116b71b8058c8b834eb8025a53eb6e25028e77f7",
+          "VALIDATION.json": "9792173d6536006defd53cf55d7a1a743f9aa2446f967cbd03fe09eff5587614"
+        }
+      }
+    ],
+    "public_declarations_added_to_status_table": [
+      {
+        "name": "RandNLA.MatrixCertificate.original_known_norm_certificate",
+        "package": "results/matrix_certificate_lean_20261021",
+        "registered": true
+      },
+      {
+        "name": "RandNLA.MatrixCertificate.paid_known_norm_certificate",
+        "package": "results/matrix_certificate_lean_20261021",
+        "registered": true
+      },
+      {
+        "name": "RandNLA.HistoryCertificate.original_history_certificate",
+        "package": "results/history_lift_lean_20261021",
+        "registered": true
+      },
+      {
+        "name": "RandNLA.HistoryCertificate.paid_history_certificate",
+        "package": "results/history_lift_lean_20261021",
+        "registered": true
+      },
+      {
+        "name": "RandNLA.HistoryCertificate.original_procedure_certificate",
+        "package": "results/history_lift_lean_20261021",
+        "registered": true
+      },
+      {
+        "name": "RandNLA.HistoryCertificate.paid_procedure_certificate",
+        "package": "results/history_lift_lean_20261021",
+        "registered": true
+      }
+    ],
+    "scope": "Only the older known-prior disjoint-pair endpoint; original and paid comparisons remain distinct; new U_sep and same-batch U_old history lifts remain open."
+  }
+}

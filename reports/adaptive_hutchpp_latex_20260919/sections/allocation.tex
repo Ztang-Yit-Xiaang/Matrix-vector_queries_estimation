@@ -1,17 +1,17 @@
 % Editorially assembled from the preserved September 17 report.
 \section{Rank-aware allocation analysis}\label{sec:allocation}
-For PSD $A$, order its eigenvalues as $\lambda_1\ge\cdots\ge\lambda_d\ge0$ and write $T(j)=\sum_{i>j}\lambda_i^2$. On a common allocation grid with $0\le r_q\le q\le d$ and strictly positive denominators, compare
+For PSD $A$, order its eigenvalues as $\lambda_1\ge\cdots\ge\lambda_d\ge0$ and write $T(j)=\sum_{i>j}\lambda_i^2$. Use a common allocation grid with $0\le r_q\le q\le d$ and $m-2q>0$, and put $\ell_q=m-q-r_q>0$. For final-probe law $X\in\{G,R\}$, write $\mathcal R_X(q)=\mathcal R_X(Q_q,\ell_q)$ using the risk family in Theorem~\ref{thm:T3}. Compare the four objectives
 
 
 \begin{equation}
 \mathcal R_{\rm full}(q)=\frac{2T(q)}{m-2q},\qquad
-\mathcal R_{\rm rank}(q)=\frac{2T(r_q)}{m-q-r_q},
+\mathcal R_{\rm rank}(q)=\frac{2T(r_q)}{\ell_q},
 \end{equation}
 
 
 \begin{equation}
-\mathcal R_G(q)=\frac{2E_G(Q_q)}{m-q-r_q},\qquad
-\mathcal R_R(q)=\frac{2E_R(Q_q)}{m-q-r_q}.
+\mathcal R_G(q)=\frac{2E_G(Q_q)}{\ell_q},\qquad
+\mathcal R_R(q)=\frac{2E_R(Q_q)}{\ell_q}.
 \end{equation}
 
 
@@ -25,60 +25,58 @@ The first imagines one perfectly targeted direction per sketch query. The second
 \label{fig:models}
 \end{figure}
 \begin{proposition}[Realized successful and failed marginal identities]\label{thm:T4}
-Put $D=m-q-r$. A successful extension adds one attempted sketch and one accepted direction, yielding $(q+1,r+1,Q')$, and $D>2$. Use either $E=E_G$ or $E=E_R$ consistently.
-
-
-Writing $E=E(Q)$ and $E'=E(Q')$,
+Fix the final-probe law: use $(E,\mathcal R)=(E_G,\mathcal R_G)$ for Gaussian probes or $(E_R,\mathcal R_R)$ for Rademacher probes. Put $\ell=m-q-r$. A successful extension adds one attempted sketch and one accepted direction, yielding $(q+1,r+1,Q')$, and requires $\ell>2$. Its risk change is
 
 
 \begin{equation}
-\mathcal R'-\mathcal R
-=-\frac{2\{D(E-E')-2E\}}{D(D-2)}.
+\mathcal R(Q',\ell-2)-\mathcal R(Q,\ell)
+=\frac{2E(Q')}{\ell-2}-\frac{2E(Q)}\ell.
 \end{equation}
 
 
-If $E>0$, the extension is beneficial exactly when
+If $E(Q)>0$, the extension is beneficial exactly when
 
 
 \begin{equation}
-\boxed{\frac{E-E'}E>\frac2D}
-\quad\Longleftrightarrow\quad
-\boxed{\frac{E'}E<\frac{D-2}D.}
+\boxed{\frac{E(Q)-E(Q')}{E(Q)}>\frac2\ell.}
 \end{equation}
 
 
-For a failed-rank extension with \textbf{unchanged basis projector} and $D>1$,
+For a failed-rank extension with \textbf{unchanged basis projector} and $\ell>1$,
 
 
 \begin{equation}
-\mathcal R'-\mathcal R=\frac{2E}{D(D-1)}\ge0.
+\mathcal R(Q',\ell-1)-\mathcal R(Q,\ell)
+=\frac{2E(Q)}{\ell(\ell-1)}\ge0.
 \end{equation}
 
+
+If $E(Q)=0$, no nonnegative risk can strictly improve it. A failed-rank extension remains at zero in this case.
 
 \end{proposition}
 \begin{proof}
-For success, subtract $2E/D$ from $2E'/(D-2)$ and collect the numerator. Its denominator is positive, so the sign is the opposite of $D(E-E')-2E$. Division by $DE$ is permissible when $E>0$ and gives the equivalent inequalities. For failure, the unchanged projector keeps the numerator fixed; subtracting $2E/D$ from $2E/(D-1)$ gives the stated expression.
+By Theorem~\ref{thm:T3}, a successful extension changes the risk from $2E(Q)/\ell$ to $2E(Q')/(\ell-2)$. With $\ell>2$ and $E(Q)>0$, strict improvement is equivalent to $\ell E(Q')<(\ell-2)E(Q)$, which gives the displayed relative-drop condition. For failure, the unchanged projector keeps $E(Q')=E(Q)$ while the final count decreases by one; subtraction gives the stated expression. The zero-energy case follows from nonnegativity of both energies.
 
 \end{proof}
 
 
-\textbf{Interpretation.} A successful direction costs two final samples: one sketch query and one $AQ$ query. Its fractional energy reduction must exceed $2/D$. A rejected direction costs one sample without changing the residual. If $E=0$, no nonnegative risk can strictly improve it; a failed direction remains at zero rather than being strictly harmful. These cases must not be hidden by adding a numerical floor.
+\textbf{Interpretation.} A successful direction costs two final samples: one sketch query and one $AQ$ query. Its fractional energy reduction must exceed $2/\ell$. A rejected direction costs one sample without changing the residual. The zero-energy cases must not be hidden by adding a numerical floor.
 
 
-For $m=160,q=r=k=15$, $D=130$. A successful extra direction pays for itself if $E'/E<128/130\approx0.984615$, or the energy drops by more than $1.53846\%$. The identity applies to each coupled path. A condition using ratios of empirical mean energies addresses a mean-risk comparison, not the fraction of individually improved paths.
+For $m=160,q=r=k=15$, $\ell=130$. A successful extra direction pays for itself if $E(Q')/E(Q)<128/130\approx0.984615$, or the energy drops by more than $1.53846\%$. The identity applies to each coupled path. A condition using ratios of empirical mean energies addresses a mean-risk comparison, not the fraction of individually improved paths.
 
 
-\textbf{A useful caution.} Nested subspaces need not make Rademacher residual energy decrease. Let $A=I_2$, initially $Q$ empty. Then $E_R=0$. Adding $u=(1,1)^\top/\sqrt2$ leaves $H=I-uu^\top$ with two off-diagonal entries $-1/2$, so $E_R'=1/2$. Projection reduced total energy but created off-diagonal energy. Thus Proposition~\ref{thm:T4} does not assume an energy decrease; it tests whether one occurred and was large enough.
+\textbf{A useful caution.} Nested subspaces need not make Rademacher residual energy decrease. Let $A=I_2$, initially $Q$ empty. Then $E_R(Q)=0$. Adding $u=(1,1)^\top/\sqrt2$ gives $Q'=u$ and $H_{Q'}=I-uu^\top$ with two off-diagonal entries $-1/2$, so $E_R(Q')=1/2$. Projection reduced total energy but created off-diagonal energy. Thus Proposition~\ref{thm:T4} does not assume an energy decrease; it tests whether one occurred and was large enough.
 
 \begin{corollary}[Ideal spectral marginal and step knee]\label{cor:ideal}
-Consider the ideal Gaussian/Frobenius risk model, in which accepted directions are leading eigenvectors. A successful extension captures $\lambda_{r+1}$. Then $E=T(r)$ and $E'=T(r)-\lambda_{r+1}^2$.
+Consider the ideal Gaussian/Frobenius risk model, in which accepted directions are leading eigenvectors. A successful extension captures $\lambda_{r+1}$ and leaves $\ell-2>0$ final probes, where $\ell=m-q-r$. Then $E_G(Q)=T(r)$ and $E_G(Q')=T(r)-\lambda_{r+1}^2$.
 
 
 The ideal successful extension is beneficial if and only if
 
 
 \begin{equation}
- (m-q-r)\lambda_{r+1}^2>2T(r). 
+ \ell\lambda_{r+1}^2>2T(r). 
 \end{equation}
 
 
@@ -88,15 +86,7 @@ $2k+2(d-k)\eta^2<m<2d$ makes the feasible knee $k$ the unique minimizer.
 
 \end{corollary}
 \begin{proof}
-Substitution into Proposition~\ref{thm:T4} gives
-
-
-\begin{equation}
-\boxed{(m-q-r)\lambda_{r+1}^2>2T(r).}
-\end{equation}
-
-
-Only when $r=q$ does this reduce to $(m-2q)\lambda_{q+1}^2>2T(q)$. Define $M(q)=(m-2q)\lambda_{q+1}^2-2T(q)$. Direct subtraction gives
+Substitution into the risk difference in Proposition~\ref{thm:T4} gives the stated inequality, including the zero-tail case. Only when $r=q$ does it reduce to $(m-2q)\lambda_{q+1}^2>2T(q)$. Define $M(q)=(m-2q)\lambda_{q+1}^2-2T(q)$. Direct subtraction gives
 
 
 \begin{equation}

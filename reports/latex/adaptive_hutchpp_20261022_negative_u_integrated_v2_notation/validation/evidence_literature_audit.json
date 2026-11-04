@@ -1,0 +1,675 @@
+{
+  "date": "2026-10-22",
+  "task": "Notation-v2 preservation and evidence-correspondence verification",
+  "status": "PASS_V2_FINGERPRINT_RECHECK",
+  "claim_count": 49,
+  "retained_historical_statement_labels": 17,
+  "new_stochastic_experiments": 0,
+  "new_bootstraps": 0,
+  "new_oracle_queries": 0,
+  "new_lean_builds": 0,
+  "new_empirical_confidence_validation": false,
+  "inputs": [
+    {
+      "source": "results/checking_24pct_baseline_20261020_v1/RESULTS.md",
+      "portable": "evidence/checking_24pct_baseline_20261020_v1/RESULTS.md",
+      "sha256": "c1d785e748ecbdc78c82e0d5ef437670342abd5b4234f8b985ab87e0320b65b9",
+      "bytes": 5918
+    },
+    {
+      "source": "results/checking_24pct_baseline_20261020_v1/VALIDATION.json",
+      "portable": "evidence/checking_24pct_baseline_20261020_v1/VALIDATION.json",
+      "sha256": "52e5180c08ae9135200d32a75761db3d4bfd41ffe4b8cdf1cf5bd41c350180de",
+      "bytes": 488
+    },
+    {
+      "source": "results/checking_24pct_baseline_20261020_v1/FROZEN_CONFIG.json",
+      "portable": "evidence/checking_24pct_baseline_20261020_v1/FROZEN_CONFIG.json",
+      "sha256": "b5c4613a123fab31a9e91af683b8b711b111ab4b7f112099b925f92c0ff857ae",
+      "bytes": 2747
+    },
+    {
+      "source": "results/checking_24pct_baseline_20261020_v1/run_verified/method_summary.csv",
+      "portable": "evidence/checking_24pct_baseline_20261020_v1/run_verified/method_summary.csv",
+      "sha256": "dc018cfa13937ad730863c02555b2a2cfb272f31c97ba68ced7eb3bcbabc0fe9",
+      "bytes": 1440
+    },
+    {
+      "source": "results/checking_24pct_baseline_20261020_v1/run_verified/SUMMARY.json",
+      "portable": "evidence/checking_24pct_baseline_20261020_v1/run_verified/SUMMARY.json",
+      "sha256": "114eb801ae8befb6b7178198a85cef206c2888f69fea2979303ad3218203d60f",
+      "bytes": 5207
+    },
+    {
+      "source": "results/checking_repayment_20261021_v1/REPORT.md",
+      "portable": "evidence/checking_repayment_20261021_v1/REPORT.md",
+      "sha256": "0fb3cef000365fc4b72a4892a3abb60244ceaba964692989e010d13beed7c830",
+      "bytes": 16434
+    },
+    {
+      "source": "results/checking_repayment_20261021_v1/REPORT_VALIDATION.json",
+      "portable": "evidence/checking_repayment_20261021_v1/REPORT_VALIDATION.json",
+      "sha256": "632289a206cdeb51cd55c424d072e277712aadc782a8cba188ebf240ce18c759",
+      "bytes": 749
+    },
+    {
+      "source": "results/checking_repayment_20261021_v1/FROZEN_EXPERIMENT.json",
+      "portable": "evidence/checking_repayment_20261021_v1/FROZEN_EXPERIMENT.json",
+      "sha256": "7511c588efa3d1f0b64a4f29c5215331414a66443f5bf0ab95f06dac047af207",
+      "bytes": 3471
+    },
+    {
+      "source": "results/checking_repayment_20261021_v1/FREEZE_RECEIPT.json",
+      "portable": "evidence/checking_repayment_20261021_v1/FREEZE_RECEIPT.json",
+      "sha256": "39700920e031e3ccf80de86d460608608e25dcd02d5079df3d65bd13e9e9b0e2",
+      "bytes": 503
+    },
+    {
+      "source": "results/checking_repayment_20261021_v1/matrix_roster.csv",
+      "portable": "evidence/checking_repayment_20261021_v1/matrix_roster.csv",
+      "sha256": "ee92ebce6a5182e2e003df1f486478325e9db3d5127415ecf1e9a78e316bc3ea",
+      "bytes": 3511
+    },
+    {
+      "source": "results/checking_repayment_20261021_v1/tables/cohort_comparison.csv",
+      "portable": "evidence/checking_repayment_20261021_v1/tables/cohort_comparison.csv",
+      "sha256": "4f93b7c61f3e9073d2cc66475728cf1adcfa975cda4eda33b003dfddb75d9dac",
+      "bytes": 2934
+    },
+    {
+      "source": "results/checking_repayment_20261021_v1/tables/decisions.csv",
+      "portable": "evidence/checking_repayment_20261021_v1/tables/decisions.csv",
+      "sha256": "6abecd4f81fe2d1c8add31775208e945b660b93ae84d378b5a3543faa8d4ab81",
+      "bytes": 235
+    },
+    {
+      "source": "results/checking_repayment_20261021_v1/tables/cost_decomposition.csv",
+      "portable": "evidence/checking_repayment_20261021_v1/tables/cost_decomposition.csv",
+      "sha256": "a4426ec497810b5298e482b17d580427a072ea1660f0d052104f3c7350b4fc3b",
+      "bytes": 540
+    },
+    {
+      "source": "results/checking_repayment_20261021_v1/tables/rank_floor_comparison.csv",
+      "portable": "evidence/checking_repayment_20261021_v1/tables/rank_floor_comparison.csv",
+      "sha256": "c4e77c7563ad05d3f43d9b6dfc007ced5df69e38fe5fd58561e0d57f8d3f5aa3",
+      "bytes": 10716
+    },
+    {
+      "source": "results/checking_repayment_20261021_v1/run/SUMMARY.json",
+      "portable": "evidence/checking_repayment_20261021_v1/run/SUMMARY.json",
+      "sha256": "449341595ce3f20988caaff2355289b8eb18c6526bbd5ad09173663b2c7f577c",
+      "bytes": 37453
+    },
+    {
+      "source": "results/observable_confidence_policy_20261021_v1/REPORT.md",
+      "portable": "evidence/observable_confidence_policy_20261021_v1/REPORT.md",
+      "sha256": "f3b4b61fbfff9fe63f1b3ea6eb648c85e3885c8b526fbe3d72dccb9d63f42fda",
+      "bytes": 15564
+    },
+    {
+      "source": "results/observable_confidence_policy_20261021_v1/BOUND_AUDIT.md",
+      "portable": "evidence/observable_confidence_policy_20261021_v1/BOUND_AUDIT.md",
+      "sha256": "f73ebf09fa8231b967e124e2e804a39abf0069964984526ecdd9e7ef8b1caad4",
+      "bytes": 15331
+    },
+    {
+      "source": "results/observable_confidence_policy_20261021_v1/TRANSCRIPT_AUDIT.md",
+      "portable": "evidence/observable_confidence_policy_20261021_v1/TRANSCRIPT_AUDIT.md",
+      "sha256": "0e0b4084e80ee7a6d5e1a571eba0aca11cdd17b517e27d620e5bd2f849b576f5",
+      "bytes": 12633
+    },
+    {
+      "source": "results/observable_confidence_policy_20261021_v1/GATE_DECISION.json",
+      "portable": "evidence/observable_confidence_policy_20261021_v1/GATE_DECISION.json",
+      "sha256": "cec170b32c586fba772dcdaadd0488c9e96671576c53e74e34d19a38c9cf2f6d",
+      "bytes": 733
+    },
+    {
+      "source": "results/observable_confidence_policy_20261021_v1/SCREEN_CONFIG.json",
+      "portable": "evidence/observable_confidence_policy_20261021_v1/SCREEN_CONFIG.json",
+      "sha256": "231611ba28cb0b5f570bf7db884241e8f7188f100efae5abd7604866b7b93094",
+      "bytes": 2825
+    },
+    {
+      "source": "results/observable_confidence_policy_20261021_v1/DEVELOPMENT_MATRIX_ROSTER.csv",
+      "portable": "evidence/observable_confidence_policy_20261021_v1/DEVELOPMENT_MATRIX_ROSTER.csv",
+      "sha256": "715cce52c1d27fc6c1241d1b6e162bef85a201b9f7d6d03e0cf99d6bc1a956d3",
+      "bytes": 2812
+    },
+    {
+      "source": "results/observable_confidence_policy_20261021_v1/tables/complete_alternative_grid.csv",
+      "portable": "evidence/observable_confidence_policy_20261021_v1/tables/complete_alternative_grid.csv",
+      "sha256": "02ba0ff63815d3f888839cbce1aec00ff869a5757c20e6749ef6ef16b96d6068",
+      "bytes": 3895
+    },
+    {
+      "source": "results/observable_confidence_policy_20261021_v1/tables/confidence_calibration.csv",
+      "portable": "evidence/observable_confidence_policy_20261021_v1/tables/confidence_calibration.csv",
+      "sha256": "1b3e01bd92f1cd243fdce39ac91c0349925241b3207f581ada4a52bdfa4c0f37",
+      "bytes": 372
+    },
+    {
+      "source": "results/observable_confidence_policy_20261021_v1/tables/six_method_anchor_comparison.csv",
+      "portable": "evidence/observable_confidence_policy_20261021_v1/tables/six_method_anchor_comparison.csv",
+      "sha256": "eaa2c596d1cd8353a643c479bf5cc587f182709800cef2db0fce42fd510e4490",
+      "bytes": 1383
+    },
+    {
+      "source": "results/observable_confidence_policy_20261021_v1/development/SUMMARY.json",
+      "portable": "evidence/observable_confidence_policy_20261021_v1/development/SUMMARY.json",
+      "sha256": "b297206ae52ffc5840ce232c858f522222a1ea02d1bfcc95ecd8081bc2bd8c86",
+      "bytes": 4443
+    },
+    {
+      "source": "results/observable_confidence_policy_20261021_v1/development/VALIDATION.json",
+      "portable": "evidence/observable_confidence_policy_20261021_v1/development/VALIDATION.json",
+      "sha256": "3f97b2875dca4ab72ed1806ea6c4e526eb534cad8400d7560e48ee9b5675ff25",
+      "bytes": 610
+    },
+    {
+      "source": "results/observable_confidence_policy_20261021_v1/development/OLD_MAIN_VERIFICATION.json",
+      "portable": "evidence/observable_confidence_policy_20261021_v1/development/OLD_MAIN_VERIFICATION.json",
+      "sha256": "3eddbd42ba0bdecc2cb372aba6842c615b3d3b9905d95e0e670ff39373f904c0",
+      "bytes": 355
+    },
+    {
+      "source": "results/observable_confidence_policy_20261021_v1/development/path_risks.csv.gz",
+      "portable": "evidence/observable_confidence_policy_20261021_v1/development/path_risks.csv.gz",
+      "sha256": "fd662f9e999581da5eb8c117c312b2180784adcb2c718834df996e60b24da213",
+      "bytes": 1512885
+    },
+    {
+      "source": "results/checking_repairability_20261021_v1/REPORT.md",
+      "portable": "evidence/checking_repairability_20261021_v1/REPORT.md",
+      "sha256": "c0c2fd015433ba9b50eb3b053e1c1942b9191c0f9560982227ce7d8385b26c83",
+      "bytes": 3904
+    },
+    {
+      "source": "results/checking_repairability_20261021_v1/BREAK_EVEN.csv",
+      "portable": "evidence/checking_repairability_20261021_v1/BREAK_EVEN.csv",
+      "sha256": "984216ea0545b4a3156ef2c88f4986c104d282b9396c3f1f4e0b189cfed57a44",
+      "bytes": 702
+    },
+    {
+      "source": "results/checking_repairability_20261021_v1/AUDIT.json",
+      "portable": "evidence/checking_repairability_20261021_v1/AUDIT.json",
+      "sha256": "b1aa449b9efbd61737534c23ad5ab72d760becdbb7a8fba31397a856d3a04bda",
+      "bytes": 2547
+    },
+    {
+      "source": "deliverables/Allocation_Literature_Pitch_20261021/main.tex",
+      "portable": "evidence/allocation_literature_pitch_20261021/main.tex",
+      "sha256": "e19a0eadba93f14bfc8a3595c3686945ca9ec0279cd5004bc374d52fcd555d7d",
+      "bytes": 19006
+    },
+    {
+      "source": "deliverables/Allocation_Literature_Pitch_20261021/Allocation_Literature_Pitch_20261021.pdf",
+      "portable": "evidence/allocation_literature_pitch_20261021/Allocation_Literature_Pitch_20261021.pdf",
+      "sha256": "b610a849b19a8d2fff9bbc955af779e03a85eebe59d235dcf579cea382422e5f",
+      "bytes": 281586
+    },
+    {
+      "source": "deliverables/Allocation_Literature_Pitch_20261021/PAPER_REGISTER.json",
+      "portable": "evidence/allocation_literature_pitch_20261021/PAPER_REGISTER.json",
+      "sha256": "89e7db12751b2383da8ca54bd6b9f5c9b7acef45c336878e8cf80ffa2ad5c400",
+      "bytes": 5726
+    },
+    {
+      "source": "deliverables/Allocation_Literature_Pitch_20261021/CITATIONS.md",
+      "portable": "evidence/allocation_literature_pitch_20261021/CITATIONS.md",
+      "sha256": "35df53fb72514120c317b34d2c2b2d98ad8c26b1cb8984f3a699ab4be662868f",
+      "bytes": 199
+    },
+    {
+      "source": "deliverables/Allocation_Literature_Pitch_20261021/CHECKS.json",
+      "portable": "evidence/allocation_literature_pitch_20261021/CHECKS.json",
+      "sha256": "203f6de0175e256cc76d8d386a08d1c886d8a95cac12c4f613e6eb441da6d9c1",
+      "bytes": 938
+    },
+    {
+      "source": "deliverables/Allocation_Literature_Pitch_20261021/REVIEW_AUDIT.txt",
+      "portable": "evidence/allocation_literature_pitch_20261021/REVIEW_AUDIT.txt",
+      "sha256": "fecd0f7df33ea3f3f7d3b4a78ac3a7fda3476d251fa9d795f314b03bda42ccb9",
+      "bytes": 1606
+    },
+    {
+      "source": "deliverables/Delta_Upper_Bound_20261021/main.tex",
+      "portable": "evidence/delta_upper_bound_20261021/main.tex",
+      "sha256": "4b11f2955272b9892089e0435b00b28d75df8edd58510b737c3f3929317d3631",
+      "bytes": 17675
+    },
+    {
+      "source": "deliverables/Delta_Upper_Bound_20261021/Delta_Upper_Bound_20261021.pdf",
+      "portable": "evidence/delta_upper_bound_20261021/Delta_Upper_Bound_20261021.pdf",
+      "sha256": "b64a4fcb98a438f9119c04f0d3387f9a8726a8a47bc7a277fd9abf436771fa35",
+      "bytes": 289226
+    },
+    {
+      "source": "deliverables/Delta_Upper_Bound_20261021/PROOF_STATUS.json",
+      "portable": "evidence/delta_upper_bound_20261021/PROOF_STATUS.json",
+      "sha256": "8103b1a90c0239d59f65db6fedfd6f4d5ce3feb5c15c3236549b70335dbc74a5",
+      "bytes": 4750
+    },
+    {
+      "source": "deliverables/Delta_Upper_Bound_20261021/USEFULNESS_AUDIT.txt",
+      "portable": "evidence/delta_upper_bound_20261021/USEFULNESS_AUDIT.txt",
+      "sha256": "a786d50ff14590b7120c7a26c8e80a6adc8e5b7c1b37ce22817278d9ca563f8b",
+      "bytes": 4982
+    },
+    {
+      "source": "deliverables/Delta_Upper_Bound_20261021/AUDIT.txt",
+      "portable": "evidence/delta_upper_bound_20261021/AUDIT.txt",
+      "sha256": "79e841351fb04919cfb1458ab7eb38ed637af65279ac9c277b081564fe1db015",
+      "bytes": 1362
+    },
+    {
+      "source": "deliverables/Delta_Upper_Bound_20261021/CHECKS.json",
+      "portable": "evidence/delta_upper_bound_20261021/CHECKS.json",
+      "sha256": "531e75b2822a3170b97bfa1e6c9880c9c6ed14a740ed95551cf2cbbbefdaad85",
+      "bytes": 1129
+    },
+    {
+      "source": "deliverables/Mathematical_Chain_20261021/Mathematical_Chain_20261021.pdf",
+      "portable": "evidence/mathematical_chain_20261021/Mathematical_Chain_20261021.pdf",
+      "sha256": "9e9caf558d24f3aea42413c79d9ddfa5c18e5dc88fbcd3eacbf7d58661c9e818",
+      "bytes": 607882
+    },
+    {
+      "source": "deliverables/Mathematical_Chain_20261021/chain_manifest.json",
+      "portable": "evidence/mathematical_chain_20261021/chain_manifest.json",
+      "sha256": "943e4b6e3146c8f820fea9bb631efa80423ffd0de0c472db8af325a7f89249bb",
+      "bytes": 15187
+    },
+    {
+      "source": "deliverables/Mathematical_Chain_20261021/formalization.tex",
+      "portable": "evidence/mathematical_chain_20261021/formalization.tex",
+      "sha256": "769ec845350de0c0135499bd882032c23e2e3807b363fac35b61d075de4687e9",
+      "bytes": 7231
+    },
+    {
+      "source": "deliverables/Mathematical_Chain_20261021/scope.tex",
+      "portable": "evidence/mathematical_chain_20261021/scope.tex",
+      "sha256": "e99eb47568e4e9a2d084b527111cadfee0092616694d04eee82ff9eb94c15afa",
+      "bytes": 2838
+    },
+    {
+      "source": "deliverables/Mathematical_Chain_20261021/policy.tex",
+      "portable": "evidence/mathematical_chain_20261021/policy.tex",
+      "sha256": "fadb426fd4918a4f7b45407dc5cfe2c6dbbc1e126828cbd01debbd794e6c2057",
+      "bytes": 4548
+    },
+    {
+      "source": "deliverables/Mathematical_Chain_20261021/experiments.tex",
+      "portable": "evidence/mathematical_chain_20261021/experiments.tex",
+      "sha256": "34d681d495b420fd916273bf8b4bf99aebc6d8c5a412312de39af890ba52acbe",
+      "bytes": 11963
+    },
+    {
+      "source": "deliverables/Mathematical_Chain_20261021/CHECKS.json",
+      "portable": "evidence/mathematical_chain_20261021/CHECKS.json",
+      "sha256": "8da8ecb713dfd6d6fdcbf43d51e6e98bbcf862589e956962dfeb75a73e9ff878",
+      "bytes": 1504
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/README.txt",
+      "portable": "evidence/negative_u_lean_20261021_v1/README.txt",
+      "sha256": "ddf8c4b59aa495dc12c487fb18ceab55e8c779cc33fdeea756ea151071cc06ba",
+      "bytes": 1820
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/OUTCOME.md",
+      "portable": "evidence/negative_u_lean_20261021_v1/OUTCOME.md",
+      "sha256": "93d3a9f5370216ecc00fc665f2603c57b7472f4285b8db47d1877d31eddb05c6",
+      "bytes": 12086
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/VALIDATION.json",
+      "portable": "evidence/negative_u_lean_20261021_v1/VALIDATION.json",
+      "sha256": "36acc05397ddabea7436bf0e84991e07fb6758abf76c3fde60fd26065a8da496",
+      "bytes": 1402
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/required-signatures.json",
+      "portable": "evidence/negative_u_lean_20261021_v1/required-signatures.json",
+      "sha256": "31d15e9693b315f97c7b77bcf2dfe611001a349381e2ae99e64a9f4cce662452",
+      "bytes": 17295
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/TARGET_FIDELITY.md",
+      "portable": "evidence/negative_u_lean_20261021_v1/TARGET_FIDELITY.md",
+      "sha256": "6ebc9898b7d57b2fd9f9c4f8e781230b14407a075686af29d97e892bf351b333",
+      "bytes": 6327
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/coverage-fidelity.md",
+      "portable": "evidence/negative_u_lean_20261021_v1/coverage-fidelity.md",
+      "sha256": "f32fe73b1f3e50553463e8add5702c0b146a7ab6ba7402201a2ceec1fd7ffa73",
+      "bytes": 5656
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/example-fidelity.md",
+      "portable": "evidence/negative_u_lean_20261021_v1/example-fidelity.md",
+      "sha256": "964c7f933fe8d2c0719f911d25850127ec82b37f371ef012c6f8aeef9f7a152a",
+      "bytes": 2106
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/power-fidelity.md",
+      "portable": "evidence/negative_u_lean_20261021_v1/power-fidelity.md",
+      "sha256": "87578319b1a6089cf3f6de409d05a7cbb21aeaf5e41414f59f492353cb12d61c",
+      "bytes": 5132
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/ASSUMPTION_REGISTER.json",
+      "portable": "evidence/negative_u_lean_20261021_v1/ASSUMPTION_REGISTER.json",
+      "sha256": "fff0e66d4082d5fd7e738a3204b3f4b792f67d58c939fc9a6f0bc0ed65737512",
+      "bytes": 15172
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/DEPENDENCY_REGISTER.json",
+      "portable": "evidence/negative_u_lean_20261021_v1/DEPENDENCY_REGISTER.json",
+      "sha256": "da6a1b1e83fddcdfab3a2141ecee0b27dadecd43b0343d484603222127930e7d",
+      "bytes": 17478
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/OBSERVABLE_INPUT_AND_COST_LEDGER.md",
+      "portable": "evidence/negative_u_lean_20261021_v1/OBSERVABLE_INPUT_AND_COST_LEDGER.md",
+      "sha256": "3aed5ad1f9708d77cd041cb369cd634ba45dcb67d63f3aee6de2dc42639df07d",
+      "bytes": 4848
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/EXACT_ARITHMETIC.json",
+      "portable": "evidence/negative_u_lean_20261021_v1/EXACT_ARITHMETIC.json",
+      "sha256": "4b222b59c0e93072a88932350b2eaa2af6e02d378ebffa67cc2a8c2c64006fe3",
+      "bytes": 7260
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/LITERATURE_AND_POWER.md",
+      "portable": "evidence/negative_u_lean_20261021_v1/LITERATURE_AND_POWER.md",
+      "sha256": "cc66f976e699c141705c0a673730654f1577b4851a3346d21035a4498cb8deb9",
+      "bytes": 14821
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/PUBLIC_SIGNATURES.txt",
+      "portable": "evidence/negative_u_lean_20261021_v1/PUBLIC_SIGNATURES.txt",
+      "sha256": "e5cf2169a746aac1683873c1580ad1bc6258b57a786af4e62735d77fa8872b48",
+      "bytes": 84232
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/MODULES.json",
+      "portable": "evidence/negative_u_lean_20261021_v1/MODULES.json",
+      "sha256": "90d2411788fddfaa7b5e40451746c18b0820d7defdd27f1f68030c9e8823ae7f",
+      "bytes": 489
+    },
+    {
+      "source": "results/negative_u_lean_20261021_v1/BUILD_ARTIFACTS.json",
+      "portable": "evidence/negative_u_lean_20261021_v1/BUILD_ARTIFACTS.json",
+      "sha256": "adef042bb38236d6fa24914f65827d65b20764da59eea3d2158e20b16c313742",
+      "bytes": 5781
+    },
+    {
+      "source": "q_finding/results_20261019_v1/main/policy_heldout_summary.csv",
+      "portable": "evidence/allocation_v1/policy_heldout_summary.csv",
+      "sha256": "ed5f73f4d5ff86cd68719ca7366b88185a4c0fe3636aa36c494e8a529b6a02ee",
+      "bytes": 38376
+    },
+    {
+      "source": "q_finding/results_20261019_v1/main/common_ratio_tuning.csv",
+      "portable": "evidence/allocation_v1/common_ratio_tuning.csv",
+      "sha256": "a13c57ac4dc598fe3f571316411ee964fc8c03e2b02139bd91a3739fb1fb6852",
+      "bytes": 57871
+    },
+    {
+      "source": "q_finding/results_20261019_v1/main/RESULTS_REPORT.md",
+      "portable": "evidence/allocation_v1/RESULTS_REPORT.md",
+      "sha256": "879c1848c3c2f0aa22a435d0573e26b2612312ae8b91b0b9c02d09e2573d3bba",
+      "bytes": 47567
+    },
+    {
+      "source": "deliverables/Negative_U_Report_Revision_Prompt_20261022/LITERATURE_NOTES.md",
+      "portable": "evidence/report_handoff_20261022/LITERATURE_NOTES.md",
+      "sha256": "1890afc734d5a9cb364d04ff0d315d8ec7638f0dea1f6d4d4cdc8dac7f9782b0",
+      "bytes": 6445
+    },
+    {
+      "source": "deliverables/Negative_U_Slide_Revision_Prompt_20261022/CLAIM_REGISTER.json",
+      "portable": "evidence/negative_u_claim_register_20261022.json",
+      "sha256": "43393206e5c13dc292fbb4ce6f69a7a4eee699e284342cb8915a46f966fc10c7",
+      "bytes": 2646
+    },
+    {
+      "source": "deliverables/Negative_U_Slide_Revision_Prompt_20261022/Negative_U_Detailed_Result_Archive_20261022.zip",
+      "portable": "evidence/Negative_U_Detailed_Result_Archive_20261022.zip",
+      "sha256": "fcc39594b4dab8aa3323154ab5831ed4f0f3d661369eee710bbc58d72582dba6",
+      "bytes": 518634
+    }
+  ],
+  "read_checks": {
+    "training": {
+      "mode": "group_holdout",
+      "held_out_family": "ALL",
+      "ratio": "0.24",
+      "training_mean_mse_over_fro2": "0.004425657047200196",
+      "selected": "True",
+      "train_matrix_budget_cases": "988",
+      "test_matrix_budget_cases": "744",
+      "train_groups": "19",
+      "test_groups": "16"
+    },
+    "heldout_selected_row": {
+      "m": "ALL",
+      "family": "ALL",
+      "orientation": "ALL",
+      "split": "ALL",
+      "method": "offline_tuned_group_holdout",
+      "stratum": "ALL",
+      "matrix_budget_cases": "744",
+      "matrix_configurations": "186",
+      "spectral_groups": "16",
+      "mean_actual_mse": "150.9589921605414",
+      "mean_mse_over_fro2": "0.0061364457192184755",
+      "standard_mean_mse_over_fro2": "0.007650736628115952",
+      "mean_difference_over_fro2": "-0.0015142909088974772",
+      "ratio_of_mean_normalized_mses": "0.8020725346455455",
+      "aggregate_ratio_status": "regular",
+      "saving_vs_standard_pct": "19.79274653544545",
+      "fraction_worse_than_standard_5pct": "0.24596774193548387",
+      "per_case_safe_ratio_count": "744"
+    },
+    "matched_control_paid_multiplier": 1.2727272727272727,
+    "later_study_counts": {
+      "matrices": 57,
+      "paths": 3648,
+      "repetitions": 116736
+    },
+    "later_main_heuristic_saved_metrics": {
+      "ratio_of_mean_mses": 1.4870640518906468,
+      "ratio_of_mean_conditional_risks_offline": 1.4595215507581374,
+      "fraction_paths_harmed_sampled": 0.5234375,
+      "fraction_paths_harmed_conditional_offline": 0.5335286458333334
+    },
+    "complete_development_alternatives": 16,
+    "paths_each": 3072,
+    "retained_risk_rows": 49152,
+    "best_development": {
+      "complete": "True",
+      "harmed_ideal_paths": "1554",
+      "headroom_paths": "1518",
+      "ideal_mean_repayable": "False",
+      "ideal_ratio_median": "1.1249145807086534",
+      "ideal_ratio_p10": "3.911850313285532e-11",
+      "ideal_ratio_p90": "1.5625",
+      "matrices": "48",
+      "max_paid_final_probes": "32",
+      "min_paid_final_probes": "32",
+      "paths": "3072",
+      "qa": "28",
+      "ratio_of_mean_candidate": "1.11657727392049",
+      "ratio_of_mean_fallback": "1.5624999999999998",
+      "ratio_of_mean_ideal": "1.1165726929268889",
+      "risk_ideal_paid": "0.3580930966973674",
+      "risk_original": "0.3207073744197456",
+      "risk_paid_candidate": "0.3580945658557975",
+      "risk_paid_fallback": "0.5011052725308526",
+      "s": "8",
+      "zero_original_paths": "0"
+    },
+    "raw_saved_row_reconstruction": [
+      {
+        "qa": 24,
+        "s": 8,
+        "rows": 3072,
+        "reconstructed_ratio": 1.1650177378928723
+      },
+      {
+        "qa": 24,
+        "s": 12,
+        "rows": 3072,
+        "reconstructed_ratio": 1.2944641532143024
+      },
+      {
+        "qa": 24,
+        "s": 16,
+        "rows": 3072,
+        "reconstructed_ratio": 1.4562721723660903
+      },
+      {
+        "qa": 24,
+        "s": 24,
+        "rows": 3072,
+        "reconstructed_ratio": 1.9416962298214537
+      },
+      {
+        "qa": 26,
+        "s": 8,
+        "rows": 3072,
+        "reconstructed_ratio": 1.14016484100933
+      },
+      {
+        "qa": 26,
+        "s": 12,
+        "rows": 3072,
+        "reconstructed_ratio": 1.2826854461354962
+      },
+      {
+        "qa": 26,
+        "s": 16,
+        "rows": 3072,
+        "reconstructed_ratio": 1.4659262241548527
+      },
+      {
+        "qa": 26,
+        "s": 24,
+        "rows": 3072,
+        "reconstructed_ratio": 2.052296713816794
+      },
+      {
+        "qa": 28,
+        "s": 8,
+        "rows": 3072,
+        "reconstructed_ratio": 1.1165726929268889
+      },
+      {
+        "qa": 28,
+        "s": 12,
+        "rows": 3072,
+        "reconstructed_ratio": 1.2760830776307301
+      },
+      {
+        "qa": 28,
+        "s": 16,
+        "rows": 3072,
+        "reconstructed_ratio": 1.4887635905691852
+      },
+      {
+        "qa": 28,
+        "s": 24,
+        "rows": 3072,
+        "reconstructed_ratio": 2.2331453858537778
+      },
+      {
+        "qa": 32,
+        "s": 8,
+        "rows": 3072,
+        "reconstructed_ratio": 1.151842152705289
+      },
+      {
+        "qa": 32,
+        "s": 12,
+        "rows": 3072,
+        "reconstructed_ratio": 1.3822105832463467
+      },
+      {
+        "qa": 32,
+        "s": 16,
+        "rows": 3072,
+        "reconstructed_ratio": 1.7277632290579334
+      },
+      {
+        "qa": 32,
+        "s": 24,
+        "rows": 3072,
+        "reconstructed_ratio": 3.455526458115867
+      }
+    ],
+    "maximum_integer_checks": [
+      1,
+      2,
+      4,
+      4
+    ],
+    "norm_allowance_infimum_s7": 0.05852766346593505,
+    "literature_additive_range_coefficients": {
+      "maurer_pontil": 1.2296264847046454,
+      "peel_equation12": 2.7387666466711758,
+      "nguyen_equation20": 1.1743818696233979
+    }
+  },
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/pdf/2010.09649v5",
+      "locator": "Section5Algorithm3;Theorem10",
+      "claim_id": "L-HUTCHPP"
+    },
+    {
+      "url": "https://arxiv.org/html/2109.10659v3",
+      "locator": "Sections2.1to2.2and3.2",
+      "claim_id": "L-ADAPTIVE"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2301.07825v2",
+      "locator": "Sections1.2.1to1.2.2",
+      "claim_id": "L-XTRACE"
+    },
+    {
+      "url": "https://www.cs.mcgill.ca/~colt2009/papers/012.pdf",
+      "locator": "Theorems4and11;PDFpages2and4",
+      "claim_id": "L-MP"
+    },
+    {
+      "url": "https://papers.neurips.cc/paper/4081-empirical-bernstein-inequalities-for-u-statistics.pdf",
+      "locator": "Theorem3eq12;PDFpages4to5",
+      "claim_id": "L-PEEL"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1903.01679v1",
+      "locator": "Theorem1eq20to21;PDFpages11to12",
+      "claim_id": "L-NGUYEN"
+    }
+  ],
+  "literature_audit": {
+    "maurer_pontil": "Theorems4/11; independent bounded scalar observations; eight disjoint pairs",
+    "peel_anthoine_ralaivola": "Theorem3eq12; bounded symmetric kernel, iidbaseobservations and higherorder variance/symmetrization",
+    "nguyen": "Theorem1eq20/21; bounded symmetric kernel, effectivecounts8/4 and permutation-symmetrized variance kernel",
+    "range": "Certified population widthsW_a,W_0; sample extrema or samebatch conditioning insufficient",
+    "negative_u_proof": "Local Markov/PaleyZygmund/repetition/union; literature inequalities are not this proof or Leanimports",
+    "wording": "No novelty, untested superiority, universal impossibility, or olddata validation of newendpoint asserted"
+  },
+  "limitations": [
+    "Source/table/primarytheorem readback, not a new proof-kernel build",
+    "No raw newtranscript reproduction, stochastic rerun, bootstrap, or oraclecall",
+    "Formal status for individual oldknownprior/history/newnegative endpoints is separate",
+    "Root integration still performs compile/render/portable-source and final preservation checks"
+  ],
+  "historical_review_source": "provenance/v1_validation/evidence_literature_audit.json",
+  "v2_scope": "72 local preserved snapshots rehashed; primary theorem/source interpretations retained from the documented earlier read-only review. No new data analysis or literature claim introduced."
+}

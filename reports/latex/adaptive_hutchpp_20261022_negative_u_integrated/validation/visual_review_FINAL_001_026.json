@@ -1,0 +1,114 @@
+{
+  "date": "2026-10-22",
+  "reviewer": "subagent apply_manuscript_aliases",
+  "pdf_sha256": "1764a3972880fcb52c6939563080b320f7ff6980e5200d5c32915a596d3b2a8b",
+  "render_metadata": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/FINAL_RENDER_SEGMENT_1_26.json",
+  "render_dpi": 150,
+  "pages_viewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "method": "Every final page JPEG1\u201326 reopened using view_image at original detail and visually inspected at readable size. All26 render hashes matched the final segment metadata.",
+  "status": "PASS",
+  "issues": [],
+  "source_edited": false,
+  "image_sha256": {
+    "001": "01a5055e0c1c0b84de3d021d97ce3144334f97430c1d29cb34fece9bb533f231",
+    "002": "a32bc7b3299cff8abdb6249647b7449cb390bcbae6dc0ba7fa8b5caeb029bbbe",
+    "003": "b0c3215ddcf810896e5870429409ef1462fba6274c76c0b8462e272ecb6503d9",
+    "004": "1da97d4cbb0d20b35f83eb04847d9d5314ec2fb24fd101bc3e6d4fbc3f7c035b",
+    "005": "521aae8176193b6080006152e362d0ca57c833097460095b824f39be823581a4",
+    "006": "8fc6b1cfeb1c40b85ad853254daa2b56b6f597286afef934cd16b4cd4dd4bb7f",
+    "007": "3d37f62a2d8841680eed087a7545e503482674b16b9e5b30a21c90b1c7fa2e12",
+    "008": "0ef6230e10471ae019c171185bd66b423e1c607ef4d965af5fe68f550ce27583",
+    "009": "42d1a8b399d5bdb121933b05b13eb1e3ca143e3e611cf0273a0c6fc8e9f55c32",
+    "010": "00c4db4112a0eaccad5e95bf6b71947aa1c85979189bec75c447d00b9f7f265a",
+    "011": "d9e27c46f7c989b34d0894f75fa87cf9d0c2805de92fc178f93c80d939ce53b7",
+    "012": "c7e1911b9dbae8556ee28fc8f73f08519240fb724f78887a9a233c8e7a019ff5",
+    "013": "16cd483fd48cce85a41bb513eee330d5bd1276ac181bfcc653075f00213f46f7",
+    "014": "391445dee6e2c1d727fde781637fc7843e4d8a38ed15ff981b7cc34c2c1e910c",
+    "015": "855e717ad8e29e15cd2c8e4506483db29c75708f275fc1ed19a41a1a49185496",
+    "016": "4fc9ed65e63980f30b493888f96406fccfb2f35ed95c91766faff430c33d55b7",
+    "017": "0b8102e4013b9dd3b2aa7d0c1b228b0c46f3be6cb9ecea9c700cd6de39b5a811",
+    "018": "eb5717a9000562a761979b5805ef4027fc79223c187df9f561aea6f35d776120",
+    "019": "05f9aa5c775d43d4176f1191c878f55b9b470180fe7026520d3538de8a2e9ec9",
+    "020": "c8416c63d7128d280a27bd9604176112386220d739dc4292a5e4c3e2ff9afc6d",
+    "021": "348dceb42563fc9c2a00f63697c192ec27b49e7cd9c7d966bc7cd3217f6e69d7",
+    "022": "42e36079c9ef913ff5bbb929be0d3149de0e075208482143a172e8fe9d37861f",
+    "023": "a95fc3a544cff3f6cac07cb782e3f6b306509e4f6bd20ee357953a55699e1f3e",
+    "024": "a58db58941fd2cb667b8ec92db583c14b7fed636d02e9a840d826896ec35634a",
+    "025": "bad159beb561d4d0a833ca8a1eb2ad0429d4d475fb3fd7677ecbeba3c8130320",
+    "026": "9bcab9433ea43bd49493d36fb6bc6b7ff82467efd2b1e27d6c344a1fbbfa6d12"
+  },
+  "checks": {
+    "clipping": false,
+    "overlap": false,
+    "unreadable_formula_or_table": false,
+    "broken_glyph": false,
+    "new_theorem_or_proof_flow_defect": false,
+    "all_assigned_pages_opened": true,
+    "final_render_fingerprints_match": true
+  },
+  "resolved_prior_findings": [
+    {
+      "id": "notation_register_numeric_reference",
+      "pages": [
+        2,
+        5
+      ],
+      "resolution": "References now use linked canonical notation register by name, retaining the correct mathematical-chain Section3 reference."
+    },
+    {
+      "id": "algorithm1_interrupts_theorem_2_2",
+      "pages": [
+        9,
+        10
+      ],
+      "resolution": "Algorithm1 now precedes Theorem2.2; its heading, assumptions, formulas and proof are contiguous on page10."
+    },
+    {
+      "id": "figure2_between_statement_and_proof",
+      "pages": [
+        13,
+        14,
+        15
+      ],
+      "resolution": "Figure2 now precedes Proposition4.1; no float occurs inside the statement/proof sequence."
+    }
+  ],
+  "special_page_notes": {
+    "1": "Title, author, date and abstract clean.",
+    "2": "Reader guide and linked notation-register reference clean.",
+    "7": "Canonical notation table fully readable.",
+    "10": "Algorithm1 followed by complete Theorem2.2 statement/proof, no interruption.",
+    "14": "Figure2 and caption precede T4 statement; natural page continuation only.",
+    "18": "Algorithm2 and general Hoeffding introduction/formulas have clear order.",
+    "19": "Sample-variance decomposition and full proof readable.",
+    "25": "Radius8, per-pair32, complete-policy and history limitations readable.",
+    "26": "Fixed-model/paid-count definitions and mixed-covariance formula8.4 readable."
+  }
+}

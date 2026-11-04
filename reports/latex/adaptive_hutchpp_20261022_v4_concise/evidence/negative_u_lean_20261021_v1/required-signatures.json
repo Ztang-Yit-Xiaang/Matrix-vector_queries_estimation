@@ -1,0 +1,232 @@
+[
+  {
+    "name": "RandNLA.NegativeU.calibration_coverage_interval",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "95348 / 100000 < 1 - 1 / 40 - (59 / 75) ^ 16 \u2227 1 - 1 / 40 - (59 / 75) ^ 16 < 9535 / 10000"
+  },
+  {
+    "name": "RandNLA.NegativeU.candidateProductSq_mean",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {\u03b9 : Type u_1} [inst : Fintype \u03b9] [DecidableEq \u03b9] (H : Matrix \u03b9 \u03b9 \u211d),   \u222b (g : RandNLA.RademacherModel.SignCube \u03b9),       RandNLA.NegativeU.candidateProductSq H g \u2202RandNLA.RademacherModel.cubeLaw \u03b9 =     RandNLA.frobeniusSq H"
+  },
+  {
+    "name": "RandNLA.NegativeU.candidateProductSq_second_le",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {\u03b9 : Type u_1} [inst : Fintype \u03b9] [DecidableEq \u03b9] (H : Matrix \u03b9 \u03b9 \u211d),   \u222b (g : RandNLA.RademacherModel.SignCube \u03b9),       RandNLA.NegativeU.candidateProductSq H g ^ 2 \u2202RandNLA.RademacherModel.cubeLaw \u03b9 \u2264     3 * RandNLA.frobeniusSq H ^ 2"
+  },
+  {
+    "name": "RandNLA.NegativeU.endpointSep_coverage",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {\u03b9 : Type u_1} [inst : Fintype \u03b9] [DecidableEq \u03b9] (Ha H0 : Matrix \u03b9 \u03b9 \u211d),   Ha.transpose = Ha \u2192     \u2200 (La L0 \u03b8 \u03b4 : \u211d) (s : \u2115),       2 \u2264 s \u2192         0 < La \u2192           0 < L0 \u2192             0 < \u03b8 \u2192               \u03b8 < 1 \u2192                 0 < \u03b4 \u2192                   1 - \u03b4 - RandNLA.NegativeU.normFailureAllowance s \u03b8 \u2264                     (RandNLA.NegativeU.batchLaw \u03b9 s).real                       {w |                         RandNLA.NegativeU.mseDifference Ha H0 La L0 \u2264 RandNLA.NegativeU.endpointSep Ha H0 La L0 \u03b8 \u03b4 s w}"
+  },
+  {
+    "name": "RandNLA.NegativeU.endpointSep_coverage_sixteen",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {\u03b9 : Type u_1} [inst : Fintype \u03b9] [DecidableEq \u03b9] (Ha H0 : Matrix \u03b9 \u03b9 \u211d),   Ha.transpose = Ha \u2192     \u2200 (La L0 : \u211d),       0 < La \u2192         0 < L0 \u2192           1 - 1 / 40 - (59 / 75) ^ 16 \u2264             (RandNLA.NegativeU.batchLaw \u03b9 16).real               {w |                 RandNLA.NegativeU.mseDifference Ha H0 La L0 \u2264                   RandNLA.NegativeU.endpointSep Ha H0 La L0 (1 / 5) (1 / 40) 16 w}"
+  },
+  {
+    "name": "RandNLA.NegativeU.endpointSep_joint_safety",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {\u03b9 : Type u_1} [inst : Fintype \u03b9] [DecidableEq \u03b9] (Ha H0 : Matrix \u03b9 \u03b9 \u211d),   Ha.transpose = Ha \u2192     \u2200 (La L0 \u03b8 \u03b4 : \u211d) (s : \u2115),       2 \u2264 s \u2192         0 < La \u2192           0 < L0 \u2192             0 < \u03b8 \u2192               \u03b8 < 1 \u2192                 0 < \u03b4 \u2192                   (RandNLA.NegativeU.batchLaw \u03b9 s).real                       {w |                         RandNLA.NegativeU.endpointSep Ha H0 La L0 \u03b8 \u03b4 s w < 0 \u2227                           0 \u2264 RandNLA.NegativeU.mseDifference Ha H0 La L0} \u2264                     \u03b4 + RandNLA.NegativeU.normFailureAllowance s \u03b8"
+  },
+  {
+    "name": "RandNLA.NegativeU.originalDelta_eq_actual_fresh_mse",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {d : Type u_1} {r0 : Type u_2} {ra : Type u_3} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype r0]   [inst_3 : DecidableEq r0] [inst_4 : Fintype ra] [inst_5 : DecidableEq ra]   (m : RandNLA.NegativeU.StructuralActions d r0 ra) (b : RandNLA.NegativeU.ChargedBudget),   RandNLA.NegativeU.mseDifference m.Ha m.H0 \u2191b.paidProbes \u2191b.originalProbes =     \u222b (g : Fin b.paidProbes \u2192 RandNLA.RademacherModel.SignCube d),         (RandNLA.frozenTraceEstimator m.A m.Qa b.paidProbes g - m.A.trace) ^ 2 \u2202RandNLA.finalProbeLaw d b.paidProbes -       \u222b (g : Fin b.originalProbes \u2192 RandNLA.RademacherModel.SignCube d),         (RandNLA.frozenTraceEstimator m.A m.Q0 b.originalProbes g - m.A.trace) ^           2 \u2202RandNLA.finalProbeLaw d b.originalProbes"
+  },
+  {
+    "name": "RandNLA.NegativeU.original_basis_certificate",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {d : Type u_1} {r0 : Type u_2} {ra : Type u_3} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype r0]   [inst_3 : DecidableEq r0] [inst_4 : Fintype ra] [inst_5 : DecidableEq ra]   (m : RandNLA.NegativeU.StructuralActions d r0 ra) (b : RandNLA.NegativeU.ChargedBudget) (\u03b8 \u03b4 : \u211d),   0 < \u03b8 \u2192     \u03b8 < 1 \u2192       0 < \u03b4 \u2192         1 - \u03b4 - RandNLA.NegativeU.normFailureAllowance b.checks \u03b8 \u2264             (RandNLA.NegativeU.batchLaw d b.checks).real               {w |                 RandNLA.NegativeU.mseDifference m.Ha m.H0 \u2191b.paidProbes \u2191b.originalProbes \u2264                   RandNLA.NegativeU.endpointSep m.Ha m.H0 (\u2191b.paidProbes) (\u2191b.originalProbes) \u03b8 \u03b4 b.checks w} \u2227           (RandNLA.NegativeU.batchLaw d b.checks).real               {w |                 RandNLA.NegativeU.endpointSep m.Ha m.H0 (\u2191b.paidProbes) (\u2191b.originalProbes) \u03b8 \u03b4 b.checks w < 0 \u2227                   0 \u2264 RandNLA.NegativeU.mseDifference m.Ha m.H0 \u2191b.paidProbes \u2191b.originalProbes} \u2264             \u03b4 + RandNLA.NegativeU.normFailureAllowance b.checks \u03b8"
+  },
+  {
+    "name": "RandNLA.NegativeU.pairedKernel_mean",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {\u03a9 : Type u_1} [Fintype \u03a9] [inst : MeasurableSpace \u03a9] [DiscreteMeasurableSpace \u03a9] (\u03bc : Measure \u03a9)   [IsProbabilityMeasure \u03bc] (Xa X0 : \u03a9 \u2192 \u211d) (La L0 : \u211d),   \u222b (p : \u03a9 \u00d7 \u03a9), RandNLA.NegativeU.pairedKernel Xa X0 La L0 p \u2202\u03bc.prod \u03bc = Var[Xa; \u03bc] / La - Var[X0; \u03bc] / L0"
+  },
+  {
+    "name": "RandNLA.NegativeU.paired_contrast_identity",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 (s : \u2115),   2 \u2264 s \u2192     \u2200 (xa x0 : Fin s \u2192 \u211d) (La L0 : \u211d),       (\u2211 i, \u2211 j, ((xa i - xa j) ^ 2 / (2 * La) - (x0 i - x0 j) ^ 2 / (2 * L0))) / (\u2191s * (\u2191s - 1)) =         RandNLA.NegativeU.sampleVariance s xa / La - RandNLA.NegativeU.sampleVariance s x0 / L0"
+  },
+  {
+    "name": "RandNLA.NegativeU.product_norm_batch_miss",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {\u03b9 : Type u_1} [inst : Fintype \u03b9] [DecidableEq \u03b9] (H : Matrix \u03b9 \u03b9 \u211d) (s : \u2115) (\u03b8 : \u211d),   0 < \u03b8 \u2192     \u03b8 < 1 \u2192       (RandNLA.NegativeU.batchLaw \u03b9 s).real {w | RandNLA.NegativeU.normEstimateSq H s \u03b8 w < RandNLA.frobeniusSq H} \u2264         RandNLA.NegativeU.normFailureAllowance s \u03b8"
+  },
+  {
+    "name": "RandNLA.NegativeU.residualProduct_from_cached",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {d : Type u_1} {ra : Type u_3} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype ra] [DecidableEq ra]   (A : Matrix d d \u211d) (Q : Matrix d ra \u211d) (g : d \u2192 \u211d),   (RandNLA.residualProjector Q * A * RandNLA.residualProjector Q).mulVec g =     (RandNLA.residualProjector Q).mulVec (A.mulVec g - (A * Q).mulVec (Q.transpose.mulVec g))"
+  },
+  {
+    "name": "RandNLA.NegativeU.sampleVariance_contrast_mean",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {\u03a9 : Type u_1} [Fintype \u03a9] [inst : MeasurableSpace \u03a9] [DiscreteMeasurableSpace \u03a9] (\u03bc : Measure \u03a9)   [IsProbabilityMeasure \u03bc] (Xa X0 : \u03a9 \u2192 \u211d) (s : \u2115),   2 \u2264 s \u2192     \u2200 (La L0 : \u211d),       \u222b (w : Fin s \u2192 \u03a9),           (RandNLA.NegativeU.sampleVariance s fun i => Xa (w i)) / La -             (RandNLA.NegativeU.sampleVariance s fun i => X0 (w i)) / L0 \u2202RandNLA.NegativeU.iidLaw \u03bc s =         Var[Xa; \u03bc] / La - Var[X0; \u03bc] / L0"
+  },
+  {
+    "name": "RandNLA.NegativeU.sampleVariance_markov_lower",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {\u03a9 : Type u_1} [Fintype \u03a9] [inst : MeasurableSpace \u03a9] [DiscreteMeasurableSpace \u03a9] (\u03bc : Measure \u03a9)   [IsProbabilityMeasure \u03bc] (X : \u03a9 \u2192 \u211d) (s : \u2115),   2 \u2264 s \u2192     \u2200 (\u03b4 : \u211d),       0 < \u03b4 \u2192         (RandNLA.NegativeU.iidLaw \u03bc s).real {w | Var[X; \u03bc] < \u03b4 * RandNLA.NegativeU.sampleVariance s fun i => X (w i)} \u2264           \u03b4"
+  },
+  {
+    "name": "RandNLA.NegativeU.sampleVariance_mean",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {\u03a9 : Type u_1} [Fintype \u03a9] [inst : MeasurableSpace \u03a9] [DiscreteMeasurableSpace \u03a9] (\u03bc : Measure \u03a9)   [IsProbabilityMeasure \u03bc] (X : \u03a9 \u2192 \u211d) (s : \u2115),   2 \u2264 s \u2192     \u222b (w : Fin s \u2192 \u03a9), RandNLA.NegativeU.sampleVariance s fun i => X (w i) \u2202RandNLA.NegativeU.iidLaw \u03bc s = Var[X; \u03bc]"
+  },
+  {
+    "name": "RandNLA.NegativeU.selectedTraceEstimator_mean",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {\u03a9 : Type u_1} {d : Type u_2} {r0 : Type u_3} {ra : Type u_4} [Fintype \u03a9] [inst : MeasurableSpace \u03a9]   [DiscreteMeasurableSpace \u03a9] [inst_2 : Fintype d] [inst_3 : DecidableEq d] [inst_4 : Fintype r0]   [inst_5 : DecidableEq r0] [inst_6 : Fintype ra] [inst_7 : DecidableEq ra] (\u03bc : Measure \u03a9) [IsProbabilityMeasure \u03bc]   (A : Matrix d d \u211d) (Q0 : Matrix d r0 \u211d) (Qa : Matrix d ra \u211d),   Q0.transpose * Q0 = 1 \u2192     Qa.transpose * Qa = 1 \u2192       \u2200 (ell : \u2115),         0 < ell \u2192           \u2200 (C : Set \u03a9),             \u222b (z : \u03a9 \u00d7 (Fin ell \u2192 RandNLA.RademacherModel.SignCube d)),                 RandNLA.NegativeU.selectedTraceEstimator A Q0 Qa ell C z \u2202RandNLA.NegativeU.selectedFinalLaw \u03bc ell =               A.trace"
+  },
+  {
+    "name": "RandNLA.NegativeU.selectedTraceEstimator_mse",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 {\u03a9 : Type u_1} {d : Type u_2} {r0 : Type u_3} {ra : Type u_4} [Fintype \u03a9] [inst : MeasurableSpace \u03a9]   [DiscreteMeasurableSpace \u03a9] [inst_2 : Fintype d] [inst_3 : DecidableEq d] [inst_4 : Fintype r0]   [inst_5 : DecidableEq r0] [inst_6 : Fintype ra] [inst_7 : DecidableEq ra] (\u03bc : Measure \u03a9) [IsProbabilityMeasure \u03bc]   (A : Matrix d d \u211d) (Q0 : Matrix d r0 \u211d) (Qa : Matrix d ra \u211d),   Q0.transpose * Q0 = 1 \u2192     Qa.transpose * Qa = 1 \u2192       \u2200 (ell : \u2115),         0 < ell \u2192           \u2200 (C : Set \u03a9),             \u222b (z : \u03a9 \u00d7 (Fin ell \u2192 RandNLA.RademacherModel.SignCube d)),                 (RandNLA.NegativeU.selectedTraceEstimator A Q0 Qa ell C z - A.trace) ^                   2 \u2202RandNLA.NegativeU.selectedFinalLaw \u03bc ell =               ((1 - \u03bc.real C) *                     Var[RandNLA.RademacherModel.quadraticForm ((1 - Q0 * Q0.transpose) * A * (1 - Q0 * Q0.transpose));                       RandNLA.RademacherModel.cubeLaw d] +                   \u03bc.real C *                     Var[RandNLA.RademacherModel.quadraticForm ((1 - Qa * Qa.transpose) * A * (1 - Qa * Qa.transpose));                       RandNLA.RademacherModel.cubeLaw d]) /                 \u2191ell"
+  },
+  {
+    "name": "RandNLA.NegativeUExample.U_sep_acceptance_probability",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "(RandNLA.NegativeU.batchLaw (Fin 3) 16).real     {\u03c9 |       RandNLA.NegativeU.endpointSep RandNLA.NegativeUExample.Ha RandNLA.NegativeUExample.H0 140 158 (1 / 5) (1 / 40) 16           \u03c9 <         0} =   1 - (1 / 2) ^ 15"
+  },
+  {
+    "name": "RandNLA.NegativeUExample.U_sep_complete_policy_mse_ratio",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "(\u222b (z : RandNLA.NegativeUExample.Transcript \u00d7 (Fin 140 \u2192 RandNLA.RademacherModel.SignCube (Fin 3))),       (RandNLA.NegativeU.selectedTraceEstimator RandNLA.NegativeUExample.A RandNLA.NegativeUExample.Q0             RandNLA.NegativeUExample.Qa 140             {\u03c9 |               RandNLA.NegativeU.endpointSep RandNLA.NegativeUExample.Ha RandNLA.NegativeUExample.H0 140 158 (1 / 5)                   (1 / 40) 16 \u03c9 <                 0}             z -           RandNLA.NegativeUExample.A.trace) ^         2 \u2202RandNLA.NegativeU.selectedFinalLaw RandNLA.NegativeUExample.checkingLaw 140) /     \u222b (g : Fin 158 \u2192 RandNLA.RademacherModel.SignCube (Fin 3)),       (RandNLA.frozenTraceEstimator RandNLA.NegativeUExample.A RandNLA.NegativeUExample.Q0 158 g -           RandNLA.NegativeUExample.A.trace) ^         2 \u2202RandNLA.finalProbeLaw (Fin 3) 158 =   79 / 2293760"
+  },
+  {
+    "name": "RandNLA.NegativeUExample.U_sep_coverage_probability",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "(RandNLA.NegativeU.batchLaw (Fin 3) 16).real     {\u03c9 |       RandNLA.NegativeU.mseDifference RandNLA.NegativeUExample.Ha RandNLA.NegativeUExample.H0 140 158 \u2264         RandNLA.NegativeU.endpointSep RandNLA.NegativeUExample.Ha RandNLA.NegativeUExample.H0 140 158 (1 / 5) (1 / 40)           16 \u03c9} =   1"
+  },
+  {
+    "name": "RandNLA.NegativeUExample.residual_projectors_nested",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "RandNLA.residualProjector RandNLA.NegativeUExample.Qa * RandNLA.residualProjector RandNLA.NegativeUExample.Q0 =   RandNLA.residualProjector RandNLA.NegativeUExample.Qa"
+  },
+  {
+    "name": "RandNLA.NegativeUExample.sample_variance_count",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 (\u03c9 : RandNLA.NegativeUExample.Transcript),   RandNLA.NegativeUExample.baselineSampleVariance \u03c9 =     4 * \u2191(RandNLA.NegativeUExample.highCount (RandNLA.NegativeUExample.highPredicate \u03c9)) *         (16 - \u2191(RandNLA.NegativeUExample.highCount (RandNLA.NegativeUExample.highPredicate \u03c9))) /       (16 * 15)"
+  },
+  {
+    "name": "RandNLA.NegativeUPower.useful_positive_residual_class",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nonstandard_axioms": [],
+    "type": "\u2200 (t : \u211d),   0 < t \u2192     t \u2264 1 / 100 \u2192       0 <           Var[RandNLA.RademacherModel.quadraticForm (RandNLA.NegativeUPower.Ha t);             RandNLA.RademacherModel.cubeLaw (Fin 5)] \u2227         RandNLA.NegativeU.mseDifference (RandNLA.NegativeUPower.Ha t) (RandNLA.NegativeUPower.H0 t) 140 158 < 0 \u2227           1 - (1 / 2) ^ 15 \u2264 RandNLA.NegativeUPower.checkingLaw.real {w | RandNLA.NegativeUPower.endpoint t w < 0} \u2227             (\u222b (z : RandNLA.NegativeUPower.Transcript \u00d7 (Fin 140 \u2192 RandNLA.RademacherModel.SignCube (Fin 5))),                   (RandNLA.NegativeU.selectedTraceEstimator (RandNLA.NegativeUPower.A t) RandNLA.NegativeUPower.Q0                         RandNLA.NegativeUPower.Qa 140 {w | RandNLA.NegativeUPower.endpoint t w < 0} z -                       (RandNLA.NegativeUPower.A t).trace) ^                     2 \u2202RandNLA.NegativeU.selectedFinalLaw RandNLA.NegativeUPower.checkingLaw 140) /                 \u222b (g : Fin 158 \u2192 RandNLA.RademacherModel.SignCube (Fin 5)),                   (RandNLA.frozenTraceEstimator (RandNLA.NegativeUPower.A t) RandNLA.NegativeUPower.Q0 158 g -                       (RandNLA.NegativeUPower.A t).trace) ^                     2 \u2202RandNLA.finalProbeLaw (Fin 5) 158 \u2264               211167 / 1433743360"
+  }
+]

@@ -1,0 +1,189 @@
+\section{The estimator under a fixed query budget}
+\label{main:setup}
+Let $A\in\mathbb R^{d\times d}$ be a fixed real symmetric matrix,
+accessed through products $v\mapsto Av$. One product with one vector
+costs one query, and $m$ is the total budget. Positive semidefiniteness
+is needed for the spectral models below, but not for the trace and
+variance identities.
+
+\subsection{What the queries buy}
+A range sketch $S\in\mathbb R^{d\times q}$ costs $q$ products to form
+$AS$. Here $q$ is the attempted sketch width. An orthonormal basis $Q$
+for that range has accepted rank $r\le q$. Computing and caching $AQ$
+costs another $r$ products. If $\ell$ products remain for final trace
+estimation, the basic ledger is
+\begin{equation}\label{main:basic-ledger}
+q+r+\ell=m,\qquad \ell=m-q-r>0.
+\end{equation}
+A rejected sketch column still costs a query. A pilot prefix retained
+inside the final sketch is counted once; any additional construction,
+cache or retry products must also be charged. The familiar count
+$\ell=m-2q$ applies only when $r=q$.
+
+We compare actions $x\in\{0,a\}$: the baseline and a candidate. Each
+uses an orthonormal basis $Q_x$. With $I$ the identity, define its
+residual projector and matrix by
+\begin{equation}\label{main:residuals}
+R_x=I-Q_xQ_x^\top,\qquad H_x=R_xAR_x.
+\end{equation}
+The basis may be empty. Projectors are applied implicitly; these
+identities do not require forming a dense residual matrix.
+
+\subsection{Residual trace and conditional MSE}
+Orthonormality and cyclicity of trace give
+\begin{equation}\label{main:trace-identity}
+\tr(A)=\tr(Q_x^\top AQ_x)+\tr(H_x).
+\end{equation}
+Thus the basis contribution is computed exactly from the paid cache,
+and fresh probes estimate the remaining trace. Let $\mathcal G$ denote
+the information fixing the chosen basis and its positive final count
+$\ell_x$ before final estimation. Draw $g_1,\ldots,g_{\ell_x}$ independently
+of that information, with independent fair $-1,+1$ coordinates. The
+coordinate-Rademacher estimator is
+\begin{equation}\label{main:estimator}
+\widehat t_x=\tr(Q_x^\top AQ_x)
+ +\frac1{\ell_x}\sum_{j=1}^{\ell_x}g_j^\top H_xg_j.
+\end{equation}
+One projected query evaluates each summand. Conditional isotropy,
+$\mathbb E[g_jg_j^\top\mid\mathcal G]=I$, makes its expectation
+$\tr(H_x)$, so $\mathbb E[\widehat t_x\mid\mathcal G]=\tr(A)$.
+
+Write $\off(H_x)$ for the matrix with its diagonal removed, and
+$\|\cdot\|_F$ for the Frobenius norm. The single-probe variance is
+\begin{equation}\label{main:single-variance}
+\sigma_x^2=\Var(g_j^\top H_xg_j\mid\mathcal G)
+          =2\|\off(H_x)\|_F^2.
+\end{equation}
+Indeed, the centered quadratic form is
+$2\sum_{u<v}(H_x)_{uv}(g_j)_u(g_j)_v$. Distinct sign-pair products
+have zero cross-expectation, giving the stated variance. Independent
+final probes then yield the exact conditional mean squared error
+\begin{equation}\label{main:conditional-risk}
+\mathcal R_x
+=\mathbb E[(\widehat t_x-\tr A)^2\mid\mathcal G]
+=\frac{\sigma_x^2}{\ell_x}.
+\end{equation}
+Averaging this conditional risk over construction and selection gives
+the complete estimator's MSE. It does not describe each run's realized
+squared error. Gaussian final probes would instead give
+$2\|H_x\|_F^2/\ell_x$; substituting that Frobenius quantity for the
+coordinate-sign risk can be conservative. In particular, a diagonal
+residual has zero Rademacher variance.
+
+\subsection{Checking is a separate paid stage}
+Before comparing actions, freeze both bases, the checking count $s$
+and the final counts. Use new independent coordinate-sign vectors
+$\widetilde g_1,\ldots,\widetilde g_s$, separate from every final vector
+$g_j$. Each checking observation is the residual quadratic form
+$\widetilde g_i^\top H_x\widetilde g_i$. The same checking vector serves
+both actions. With their paid caches,
+\begin{equation}\label{main:cached-check}
+H_x\widetilde g_i
+=R_x\left[A\widetilde g_i-(AQ_x)(Q_x^\top\widetilde g_i)\right].
+\end{equation}
+Consequently one new product $A\widetilde g_i$ supplies both observations
+and their residual-product norms. Projection, norm calculation and
+storage still have costs, but require no further oracle calls when the
+full products and caches are available.
+
+Let $c_0$ be the original baseline's construction cost and $c_{\rm pre}$
+the number of committed construction/cache calls before checking.
+Shared calls are counted once. The original unstarted baseline and paid
+candidate have, respectively,
+\begin{equation}\label{main:paid-ledger}
+\ell_0=m-c_0>0,\qquad
+\ell_a=\ell_{\rm paid}=m-c_{\rm pre}-s>0.
+\end{equation}
+If the candidate is rejected, returning to $Q_0$ also leaves only
+$\ell_{\rm paid}$ final probes. Its risk is then
+$\sigma_0^2/\ell_{\rm paid}$, rather than the original
+$\mathcal R_0=\sigma_0^2/\ell_0$. Rejection does not refund queries.
+These count conventions distinguish improvement over an already-paid
+fallback from improvement over the original baseline. The confidence
+analysis will test the latter comparison after construction and checking
+have been charged.
+
+\section{When additional sketching is worthwhile}
+\label{main:allocation}
+A wider sketch can reduce residual variance while consuming products
+that would otherwise average the final estimate. The question is
+whether the reduction in the numerator repays the smaller denominator.
+This comparison concerns the actual constructed basis, not merely its
+nominal dimension.
+
+\subsection{The marginal trade-off}
+Consider a nested construction path with retained baseline products and
+no checking stage. The baseline uses width $q$, accepted rank $r$ and
+$\ell_0=m-q-r$ final probes. One successful extension adds one sketch
+product and one accepted basis direction. Its cost is two queries, so
+$\ell_a=\ell_0-2$, with $\ell_0>2$. If $\sigma_0^2>0$, then
+\begin{equation}\label{main:marginal-criterion}
+\boxed{\mathcal R_a<\mathcal R_0
+\quad\Longleftrightarrow\quad
+\frac{\sigma_0^2-\sigma_a^2}{\sigma_0^2}>\frac2{\ell_0}.}
+\end{equation}
+To see this, compare $\sigma_a^2/(\ell_0-2)$ with
+$\sigma_0^2/\ell_0$ and multiply by their positive denominators.
+For example, with 130 baseline final probes, the required fractional
+variance reduction exceeds $2/130\approx1.54\%$.
+
+If the extra attempted column gains no rank and leaves the projector
+unchanged, it still consumes one query. For $\ell_0>1$,
+\begin{equation}\label{main:failed-rank-cost}
+\mathcal R_a-\mathcal R_0
+=\frac{\sigma_0^2}{\ell_0-1}-\frac{\sigma_0^2}{\ell_0}
+=\frac{\sigma_0^2}{\ell_0(\ell_0-1)}\ge0.
+\end{equation}
+When baseline variance is zero, no candidate can strictly improve its
+zero risk; ratios should be avoided. The successful-extension criterion
+is an exact comparison, not an observable selection rule. Learning its
+unknown variance reduction requires information whose cost must be
+included separately.
+
+\input{concise/average_allocation}
+
+\subsection{A larger subspace need not reduce sign-probe variance}
+Even nesting does not guarantee the numerator decreases. Take $A=I_2$
+and an empty baseline basis. For $u=(1,1)^\top/\sqrt2$ and candidate
+$Q_a=u$,
+\begin{equation}\label{main:nonmonotone-example}
+H_0=I_2,\qquad H_a=I_2-uu^\top,
+\qquad \sigma_0^2=0,\quad\sigma_a^2=1.
+\end{equation}
+Projection reduces total Frobenius energy but creates two off-diagonal
+entries $-1/2$. The candidate therefore has positive Rademacher risk
+where the unprojected estimator was exact. An ideal leading-eigenspace
+tail model cannot automatically replace the realized off-diagonal risk.
+
+\subsection{Accepted rank does not measure capture quality}
+For a positive-semidefinite step matrix, write
+$A=\eta I+(1-\eta)U_1U_1^\top$, where $U_1$ has $k$ orthonormal
+columns and $0\le\eta<1$. Here $k$ is the signal dimension, distinct
+from accepted rank $r$. For each action,
+\begin{equation}\label{main:step-residual}
+H_x=\eta R_x+(1-\eta)(R_xU_1)(R_xU_1)^\top.
+\end{equation}
+Thus $R_xU_1$ measures missed signal. At a square signal sketch
+($q=k$), an invertible but poorly conditioned signal block can amplify
+the tail and rotate the range away from the signal space. Having full
+rank does not bound this leakage.
+
+There is also an exact failure mechanism. Suppose a unit signal vector
+$w$ satisfies $Aw=w$ and $S^\top w=0$, and $Q_x$ spans $AS$. Symmetry
+gives $(AS)^\top w=S^\top Aw=0$, hence
+\begin{equation}\label{main:missed-direction}
+Q_x^\top w=0,\qquad R_xw=w,\qquad H_xw=w.
+\end{equation}
+The direction is entirely missed. In the step model,
+$A'=A-(1-\eta)ww^\top$ replaces its eigenvalue one by $\eta$, yet
+$A'S=AS$ and $A'Q_x=AQ_x$. The observed pilot products cannot distinguish
+these two matrices on that transcript. With a positive tail, accepted
+directions outside the signal space can still make the basis appear
+full rank; even a sharp Ritz gap can omit a signal direction.
+
+This is a local limitation of the observed products, not an impossibility
+result for fresh checking or probabilistic guarantees. The numerical
+studies below illustrate why rank, capture quality and final-probe count
+must be considered together. Complete allocation and capture proofs,
+including the principal-angle formulas, are retained in the technical
+supplement.

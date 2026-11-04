@@ -1,0 +1,551 @@
+{
+  "task_date": "2026-10-21",
+  "prepared_date": "2026-10-22",
+  "timezone": "America/Chicago",
+  "status": "PASS: actual import DAG acyclic; all new modules built and250 declarations audited",
+  "edge_orientation": "Each module lists the modules it imports directly; topological orders place prerequisites before consumers.",
+  "inventory_method": "Read actual import statements in every lean/RandNLA/NegativeU*.lean and recursively resolve local RandNLA imports; external Mathlib imports are terminal dependencies. No Lean process is invoked.",
+  "new_modules": {
+    "RandNLA.NegativeUAlgebra": {
+      "source": "lean/RandNLA/NegativeUAlgebra.lean",
+      "direct_imports": [
+        "RandNLA.NegativeUSample"
+      ],
+      "new_module_dependencies": [
+        "RandNLA.NegativeUSample"
+      ],
+      "existing_local_dependencies": []
+    },
+    "RandNLA.NegativeUConfidence": {
+      "source": "lean/RandNLA/NegativeUConfidence.lean",
+      "direct_imports": [
+        "RandNLA.NegativeUCoverage",
+        "RandNLA.NegativeUAlgebra",
+        "RandNLA.NegativeUInterface",
+        "RandNLA.NegativeUExampleBridge",
+        "RandNLA.NegativeUPowerEndpoint"
+      ],
+      "new_module_dependencies": [
+        "RandNLA.NegativeUCoverage",
+        "RandNLA.NegativeUAlgebra",
+        "RandNLA.NegativeUInterface",
+        "RandNLA.NegativeUExampleBridge",
+        "RandNLA.NegativeUPowerEndpoint"
+      ],
+      "existing_local_dependencies": []
+    },
+    "RandNLA.NegativeUCoverage": {
+      "source": "lean/RandNLA/NegativeUCoverage.lean",
+      "direct_imports": [
+        "RandNLA.NegativeUProbability",
+        "Mathlib.Data.Finset.Fold"
+      ],
+      "new_module_dependencies": [
+        "RandNLA.NegativeUProbability"
+      ],
+      "existing_local_dependencies": []
+    },
+    "RandNLA.NegativeUExample": {
+      "source": "lean/RandNLA/NegativeUExample.lean",
+      "direct_imports": [
+        "RandNLA.FrozenEstimator",
+        "RandNLA.ResidualGeometry",
+        "Mathlib.MeasureTheory.Constructions.Pi"
+      ],
+      "new_module_dependencies": [],
+      "existing_local_dependencies": [
+        "RandNLA.FrozenEstimator",
+        "RandNLA.ResidualGeometry"
+      ]
+    },
+    "RandNLA.NegativeUExampleBridge": {
+      "source": "lean/RandNLA/NegativeUExampleBridge.lean",
+      "direct_imports": [
+        "RandNLA.NegativeUExampleEndpoint",
+        "RandNLA.NegativeUCoverage"
+      ],
+      "new_module_dependencies": [
+        "RandNLA.NegativeUExampleEndpoint",
+        "RandNLA.NegativeUCoverage"
+      ],
+      "existing_local_dependencies": []
+    },
+    "RandNLA.NegativeUExampleEndpoint": {
+      "source": "lean/RandNLA/NegativeUExampleEndpoint.lean",
+      "direct_imports": [
+        "RandNLA.NegativeUExample",
+        "RandNLA.NegativeUExampleStatistics",
+        "RandNLA.NegativeUPolicy"
+      ],
+      "new_module_dependencies": [
+        "RandNLA.NegativeUExample",
+        "RandNLA.NegativeUExampleStatistics",
+        "RandNLA.NegativeUPolicy"
+      ],
+      "existing_local_dependencies": []
+    },
+    "RandNLA.NegativeUExampleLaw": {
+      "source": "lean/RandNLA/NegativeUExampleLaw.lean",
+      "direct_imports": [
+        "RandNLA.RademacherModel",
+        "Mathlib.MeasureTheory.Constructions.Pi"
+      ],
+      "new_module_dependencies": [],
+      "existing_local_dependencies": [
+        "RandNLA.RademacherModel"
+      ]
+    },
+    "RandNLA.NegativeUExampleStatistics": {
+      "source": "lean/RandNLA/NegativeUExampleStatistics.lean",
+      "direct_imports": [
+        "RandNLA.NegativeUExampleLaw"
+      ],
+      "new_module_dependencies": [
+        "RandNLA.NegativeUExampleLaw"
+      ],
+      "existing_local_dependencies": []
+    },
+    "RandNLA.NegativeUInterface": {
+      "source": "lean/RandNLA/NegativeUInterface.lean",
+      "direct_imports": [
+        "RandNLA.NegativeUCoverage",
+        "RandNLA.NegativeUPolicy"
+      ],
+      "new_module_dependencies": [
+        "RandNLA.NegativeUCoverage",
+        "RandNLA.NegativeUPolicy"
+      ],
+      "existing_local_dependencies": []
+    },
+    "RandNLA.NegativeUNorm": {
+      "source": "lean/RandNLA/NegativeUNorm.lean",
+      "direct_imports": [
+        "RandNLA.MatrixCertificate",
+        "RandNLA.FourthAlgebra"
+      ],
+      "new_module_dependencies": [],
+      "existing_local_dependencies": [
+        "RandNLA.MatrixCertificate",
+        "RandNLA.FourthAlgebra"
+      ]
+    },
+    "RandNLA.NegativeUPolicy": {
+      "source": "lean/RandNLA/NegativeUPolicy.lean",
+      "direct_imports": [
+        "RandNLA.FrozenEstimator",
+        "RandNLA.Chain"
+      ],
+      "new_module_dependencies": [],
+      "existing_local_dependencies": [
+        "RandNLA.FrozenEstimator",
+        "RandNLA.Chain"
+      ]
+    },
+    "RandNLA.NegativeUPower": {
+      "source": "lean/RandNLA/NegativeUPower.lean",
+      "direct_imports": [
+        "RandNLA.NegativeUNorm",
+        "RandNLA.NegativeUSample"
+      ],
+      "new_module_dependencies": [
+        "RandNLA.NegativeUNorm",
+        "RandNLA.NegativeUSample"
+      ],
+      "existing_local_dependencies": []
+    },
+    "RandNLA.NegativeUPowerEndpoint": {
+      "source": "lean/RandNLA/NegativeUPowerEndpoint.lean",
+      "direct_imports": [
+        "RandNLA.NegativeUPower",
+        "RandNLA.NegativeUAlgebra",
+        "RandNLA.NegativeUCoverage",
+        "RandNLA.NegativeUExampleStatistics",
+        "RandNLA.NegativeUPolicy"
+      ],
+      "new_module_dependencies": [
+        "RandNLA.NegativeUPower",
+        "RandNLA.NegativeUAlgebra",
+        "RandNLA.NegativeUCoverage",
+        "RandNLA.NegativeUExampleStatistics",
+        "RandNLA.NegativeUPolicy"
+      ],
+      "existing_local_dependencies": []
+    },
+    "RandNLA.NegativeUProbability": {
+      "source": "lean/RandNLA/NegativeUProbability.lean",
+      "direct_imports": [
+        "RandNLA.NegativeUSample",
+        "RandNLA.NegativeUNorm"
+      ],
+      "new_module_dependencies": [
+        "RandNLA.NegativeUSample",
+        "RandNLA.NegativeUNorm"
+      ],
+      "existing_local_dependencies": []
+    },
+    "RandNLA.NegativeUSample": {
+      "source": "lean/RandNLA/NegativeUSample.lean",
+      "direct_imports": [
+        "RandNLA.PairStatistics",
+        "RandNLA.RademacherModel"
+      ],
+      "new_module_dependencies": [],
+      "existing_local_dependencies": [
+        "RandNLA.PairStatistics",
+        "RandNLA.RademacherModel"
+      ]
+    }
+  },
+  "existing_local_import_closure": {
+    "RandNLA.Accounting": {
+      "source": "lean/RandNLA/Accounting.lean",
+      "direct_imports": [
+        "Mathlib.Tactic"
+      ]
+    },
+    "RandNLA.CantelliCertificate": {
+      "source": "lean/RandNLA/CantelliCertificate.lean",
+      "direct_imports": [
+        "Mathlib.Probability.Moments.Variance",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Positivity"
+      ]
+    },
+    "RandNLA.Chain": {
+      "source": "lean/RandNLA/Chain.lean",
+      "direct_imports": [
+        "Mathlib.Tactic"
+      ]
+    },
+    "RandNLA.ComparisonBudget": {
+      "source": "lean/RandNLA/ComparisonBudget.lean",
+      "direct_imports": [
+        "RandNLA.Accounting",
+        "RandNLA.CantelliCertificate",
+        "Mathlib.Tactic"
+      ]
+    },
+    "RandNLA.FourthAlgebra": {
+      "source": "lean/RandNLA/FourthAlgebra.lean",
+      "direct_imports": [
+        "RandNLA.ResidualGeometry"
+      ]
+    },
+    "RandNLA.FrozenEstimator": {
+      "source": "lean/RandNLA/FrozenEstimator.lean",
+      "direct_imports": [
+        "RandNLA.PairStatistics",
+        "RandNLA.RademacherModel",
+        "RandNLA.Projection"
+      ]
+    },
+    "RandNLA.MatrixCertificate": {
+      "source": "lean/RandNLA/MatrixCertificate.lean",
+      "direct_imports": [
+        "RandNLA.RademacherModel",
+        "RandNLA.ResidualGeometry",
+        "RandNLA.PairStatistics",
+        "RandNLA.ComparisonBudget"
+      ]
+    },
+    "RandNLA.PairStatistics": {
+      "source": "lean/RandNLA/PairStatistics.lean",
+      "direct_imports": [
+        "Mathlib.Probability.Moments.Variance",
+        "Mathlib.MeasureTheory.Integral.Pi",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.Tactic",
+        "RandNLA.CantelliCertificate"
+      ]
+    },
+    "RandNLA.Projection": {
+      "source": "lean/RandNLA/Projection.lean",
+      "direct_imports": [
+        "Mathlib.LinearAlgebra.Matrix.Trace",
+        "Mathlib.Tactic"
+      ]
+    },
+    "RandNLA.RademacherModel": {
+      "source": "lean/RandNLA/RademacherModel.lean",
+      "direct_imports": [
+        "Mathlib.Probability.Distributions.Uniform",
+        "Mathlib.Probability.ProbabilityMassFunction.Integrals",
+        "Mathlib.MeasureTheory.Integral.Pi",
+        "Mathlib.Probability.Independence.Integration",
+        "Mathlib.Probability.Moments.Variance",
+        "Mathlib.Tactic"
+      ]
+    },
+    "RandNLA.ResidualGeometry": {
+      "source": "lean/RandNLA/ResidualGeometry.lean",
+      "direct_imports": [
+        "RandNLA.Projection"
+      ]
+    }
+  },
+  "new_module_topological_order": [
+    "RandNLA.NegativeUSample",
+    "RandNLA.NegativeUAlgebra",
+    "RandNLA.NegativeUNorm",
+    "RandNLA.NegativeUProbability",
+    "RandNLA.NegativeUCoverage",
+    "RandNLA.NegativeUPolicy",
+    "RandNLA.NegativeUInterface",
+    "RandNLA.NegativeUExample",
+    "RandNLA.NegativeUExampleLaw",
+    "RandNLA.NegativeUExampleStatistics",
+    "RandNLA.NegativeUExampleEndpoint",
+    "RandNLA.NegativeUExampleBridge",
+    "RandNLA.NegativeUPower",
+    "RandNLA.NegativeUPowerEndpoint",
+    "RandNLA.NegativeUConfidence"
+  ],
+  "complete_local_topological_order": [
+    "RandNLA.CantelliCertificate",
+    "RandNLA.PairStatistics",
+    "RandNLA.RademacherModel",
+    "RandNLA.NegativeUSample",
+    "RandNLA.NegativeUAlgebra",
+    "RandNLA.Projection",
+    "RandNLA.ResidualGeometry",
+    "RandNLA.Accounting",
+    "RandNLA.ComparisonBudget",
+    "RandNLA.MatrixCertificate",
+    "RandNLA.FourthAlgebra",
+    "RandNLA.NegativeUNorm",
+    "RandNLA.NegativeUProbability",
+    "RandNLA.NegativeUCoverage",
+    "RandNLA.FrozenEstimator",
+    "RandNLA.Chain",
+    "RandNLA.NegativeUPolicy",
+    "RandNLA.NegativeUInterface",
+    "RandNLA.NegativeUExample",
+    "RandNLA.NegativeUExampleLaw",
+    "RandNLA.NegativeUExampleStatistics",
+    "RandNLA.NegativeUExampleEndpoint",
+    "RandNLA.NegativeUExampleBridge",
+    "RandNLA.NegativeUPower",
+    "RandNLA.NegativeUPowerEndpoint",
+    "RandNLA.NegativeUConfidence"
+  ],
+  "local_import_graph_acyclic": true,
+  "mathematical_components_in_topological_order": [
+    {
+      "id": "finite_sign_law",
+      "depends_on": [],
+      "source": [
+        "RandNLA.RademacherModel"
+      ],
+      "statement": "Actual finite product of equiprobable coordinate signs, moments, and quadratic mean/variance."
+    },
+    {
+      "id": "frobenius_algebra",
+      "depends_on": [],
+      "source": [
+        "RandNLA.ResidualGeometry",
+        "RandNLA.FourthAlgebra"
+      ],
+      "statement": "Entrywise squared Frobenius quantities, off-diagonal comparison and multiplication bound."
+    },
+    {
+      "id": "sample_statistics",
+      "depends_on": [
+        "finite_sign_law"
+      ],
+      "source": [
+        "RandNLA.NegativeUSample",
+        "RandNLA.PairStatistics"
+      ],
+      "statement": "Ordinary s-observation sample variance; actual iid-law unbiasedness and nonnegativity."
+    },
+    {
+      "id": "product_norm_moments",
+      "depends_on": [
+        "finite_sign_law",
+        "frobenius_algebra"
+      ],
+      "source": [
+        "RandNLA.NegativeUNorm"
+      ],
+      "statement": "T(g)=g^T H^T H g, E T=FrobeniusSq H and E T^2<=3(FrobeniusSq H)^2."
+    },
+    {
+      "id": "markov_lower_event",
+      "depends_on": [
+        "sample_statistics"
+      ],
+      "source": [
+        "RandNLA.NegativeUProbability"
+      ],
+      "statement": "Actual baseline sample-variance Markov lower bound, including the zero-variance branch."
+    },
+    {
+      "id": "paley_zygmund",
+      "depends_on": [
+        "product_norm_moments"
+      ],
+      "source": [
+        "RandNLA.NegativeUProbability"
+      ],
+      "statement": "Nonnegative-square integral proof of the one-observation product-norm detection bound."
+    },
+    {
+      "id": "repeated_norm_event",
+      "depends_on": [
+        "paley_zygmund",
+        "finite_sign_law"
+      ],
+      "source": [
+        "RandNLA.NegativeUCoverage"
+      ],
+      "statement": "Independent checking coordinates give the actual rectangular-event miss probability and power-s failure allowance, with zero norm handled."
+    },
+    {
+      "id": "raw_coverage_and_joint_safety",
+      "depends_on": [
+        "markov_lower_event",
+        "repeated_norm_event",
+        "frobenius_algebra"
+      ],
+      "source": [
+        "RandNLA.NegativeUCoverage"
+      ],
+      "statement": "Good-event deterministic domination plus a union bound; separate strict-acceptance/nonnegative-Delta joint event."
+    },
+    {
+      "id": "all_pairs_algebra",
+      "depends_on": [
+        "sample_statistics"
+      ],
+      "source": [
+        "RandNLA.NegativeUAlgebra"
+      ],
+      "statement": "Ordinary sample variance as the dependent all-pairs average, paired contrast identity and actual paired-kernel expectation; exact calibration arithmetic."
+    },
+    {
+      "id": "fixed_fresh_estimator",
+      "depends_on": [
+        "finite_sign_law"
+      ],
+      "source": [
+        "RandNLA.FrozenEstimator"
+      ],
+      "statement": "Actual fresh-final product law, unbiased fixed-basis trace estimator and squared-error integral."
+    },
+    {
+      "id": "structural_budget_interface",
+      "depends_on": [
+        "raw_coverage_and_joint_safety",
+        "fixed_fresh_estimator"
+      ],
+      "source": [
+        "RandNLA.NegativeUInterface"
+      ],
+      "statement": "Prior-free orthonormal nested actions, fully charged positive counts, actual fresh-MSE interpretation and cached-product identity."
+    },
+    {
+      "id": "selected_fresh_policy",
+      "depends_on": [
+        "fixed_fresh_estimator"
+      ],
+      "source": [
+        "RandNLA.NegativeUPolicy"
+      ],
+      "statement": "Checking/final product law; selection reads checking only; actual joint selected expectation and paid-count MSE mixture."
+    },
+    {
+      "id": "exact_example_geometry",
+      "depends_on": [
+        "finite_sign_law",
+        "fixed_fresh_estimator"
+      ],
+      "source": [
+        "RandNLA.NegativeUExample"
+      ],
+      "statement": "Explicit Fin3 matrix/bases, actual residuals, fair scalar law and variances1/0."
+    },
+    {
+      "id": "fair_sixteen_law",
+      "depends_on": [
+        "finite_sign_law"
+      ],
+      "source": [
+        "RandNLA.NegativeUExampleLaw"
+      ],
+      "statement": "Exact probability1-2^-15 that sixteen iid fair finite predicates mix both values."
+    },
+    {
+      "id": "binary_sample_statistics",
+      "depends_on": [
+        "fair_sixteen_law"
+      ],
+      "source": [
+        "RandNLA.NegativeUExampleStatistics"
+      ],
+      "statement": "Binary ordinary sample variance4k(16-k)/(16*15), bounds and strict-positivity event."
+    },
+    {
+      "id": "exact_example_endpoint_and_policy",
+      "depends_on": [
+        "exact_example_geometry",
+        "fair_sixteen_law",
+        "binary_sample_statistics",
+        "selected_fresh_policy"
+      ],
+      "source": [
+        "RandNLA.NegativeUExampleEndpoint"
+      ],
+      "statement": "Every-transcript coverage separately from exact acceptance, then actual selected policy MSE and original-baseline ratio."
+    },
+    {
+      "id": "exact_example_general_endpoint_bridge",
+      "depends_on": [
+        "exact_example_endpoint_and_policy",
+        "raw_coverage_and_joint_safety"
+      ],
+      "source": [
+        "RandNLA.NegativeUExampleBridge"
+      ],
+      "statement": "Identifies the specialized endpoint with the actual same-batch U_sep and transfers coverage/acceptance/paid-policy statements."
+    },
+    {
+      "id": "positive_residual_geometry",
+      "depends_on": [
+        "product_norm_moments",
+        "sample_statistics"
+      ],
+      "source": [
+        "RandNLA.NegativeUPower"
+      ],
+      "statement": "Explicit Fin5 block class; actual residuals, variances1+t^2/t^2, product bound and beneficial small residuals."
+    },
+    {
+      "id": "positive_residual_power_and_policy_target",
+      "depends_on": [
+        "positive_residual_geometry",
+        "all_pairs_algebra",
+        "raw_coverage_and_joint_safety",
+        "binary_sample_statistics",
+        "fair_sixteen_law",
+        "selected_fresh_policy"
+      ],
+      "source": [
+        "RandNLA.NegativeUPowerEndpoint"
+      ],
+      "statement": "LEAN-CHECKED: for0<t<=1/100 in the explicit Fin5 class, actual acceptance>=1-2^-15 and actual complete paid-policy MSE ratio<=211167/1433743360."
+    }
+  ],
+  "mathematical_component_graph_acyclic": true,
+  "not_a_claim": "The declared mathematical dependency map does not replace the actual kernel proof terms or transitive axiom audit. Final exact signatures and axiom sets are separate evidence.",
+  "scope_boundaries": [
+    "new conditional-history lift OPEN",
+    "procedure transport OPEN",
+    "execution-level oracle/QR/floating-point refinement OPEN",
+    "multiple/repeated-check control OPEN",
+    "no stochastic experiment or new oracle query"
+  ],
+  "refresh_command": "/tmp/hutchpp-lean-audit-venv/bin/python results/negative_u_lean_20261021_v1/refresh-dependency-register.py"
+}

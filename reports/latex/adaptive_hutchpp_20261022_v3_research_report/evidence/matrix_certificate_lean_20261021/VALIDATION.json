@@ -1,0 +1,975 @@
+{
+  "commands": [
+    {
+      "command": [
+        "/Users/chenyixin/.elan/bin/lake",
+        "build",
+        "RandNLA.MatrixConfidence",
+        "RandNLA"
+      ],
+      "cwd": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/lean",
+      "exit_code": 0,
+      "log": "build.log"
+    },
+    {
+      "command": [
+        "/Users/chenyixin/.elan/bin/lake",
+        "env",
+        "lean",
+        "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/results/matrix_certificate_lean_20261021/AxiomAudit.lean"
+      ],
+      "cwd": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/lean",
+      "exit_code": 0,
+      "log": "signatures-and-axioms.log"
+    },
+    {
+      "command": [
+        "/Users/chenyixin/.elan/bin/lake",
+        "env",
+        "lean",
+        "Audit.lean"
+      ],
+      "cwd": "/Users/chenyixin/Documents/Independent Study/Swati's Summer Research/lean",
+      "exit_code": 0,
+      "log": "legacy-axioms.log"
+    }
+  ],
+  "public_declarations_audited": 195,
+  "public_declarations_registered": 195,
+  "axioms": {
+    "RandNLA.OriginalComparison.checkingQueries_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RandNLA.OriginalComparison.checkingQueries_at_least_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RandNLA.OriginalComparison.originalProbes_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RandNLA.OriginalComparison.original_ledger": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RandNLA.OriginalComparison.candidateProbes_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RandNLA.OriginalComparison.candidate_ledger": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RandNLA.OriginalComparison.candidateProbes_lt_original": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RandNLA.OriginalComparison.delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.PaidComparison.checkingQueries_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RandNLA.PaidComparison.checkingQueries_at_least_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RandNLA.PaidComparison.finalProbes_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RandNLA.PaidComparison.ledger": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RandNLA.PaidComparison.delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.original_minus_paid_delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.accept_and_harm_of_coverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.residualProjector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frobeniusSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frobeniusSq_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frobeniusSq_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.trace_transpose_mul_eq_frobeniusSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.offDiagonalSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.offDiagonalSq_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.offDiagonalSq_le_frobeniusSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.offDiagonal_sum_le_frobeniusSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frobeniusSq_projection_pythagoras": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frobeniusSq_left_projection_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frobeniusSq_right_projection_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frobeniusSq_sandwich_projection_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.nested_projectors_reverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.nested_residual_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.nested_residual_frobeniusSq_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.nested_residual_known_norm_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.basis_residual_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.basis_residual_idempotent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.residual_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frobeniusNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frobeniusNorm_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frobeniusNorm_le_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frobeniusNorm_sandwich_projection_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.nested_residual_frobeniusNorm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.signLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.cubeLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.sign_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.sign_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.sign_power_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.independent_signs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.integrable_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.monomial_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.sign_product_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.four_sign_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.offEntry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.centeredForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.centeredForm_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.centeredForm_second_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.fourth_central_moment_eq_zero_of_variance_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairStatistic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.fourthCentralMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairStatistic_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairStatistic_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.fourthCentralMoment_eq_zero_of_variance_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairStatistic_ae_zero_of_variance_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairStatistic_variance_le_eight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.variance_sub_le_eight_of_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairContrast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairContrast_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairContrast_variance_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairContrast_variance_le_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairBatchMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairBatchMean_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairBatchMean_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairBatchMean_independent_coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairContrastBatch_variance_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairContrastBatch_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.pairContrastBatch_confidence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.finalProbeLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frozenTraceEstimator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frozenTraceEstimator_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frozenTraceEstimator_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frozenTraceEstimator_mse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.incidenceCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.sign_product_eq_incidence_monomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.indexed_sign_product_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.evenEdgeIncidence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.edge_sign_product_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.edge_sign_product_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.evenEdgeFourthSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm_fourth_power_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm_fourth_moment_eq_evenEdgeSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.zeroDiagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm_zeroDiagonal_eq_centered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm_fourth_central_moment_eq_evenEdgeSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.frobeniusSq_mul_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.three_matching_square_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.distinctMatchingSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.distinctMatchingSq_le_nine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.walshFourthExpression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.walshFourthExpression_le_fifteen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.zeroDiagonal_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.zeroDiagonal_diag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.zeroDiagonal_frobeniusSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm_fourth_central_moment_le_fifteen_of_walsh_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.MatrixFourthWalshIdentity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm_fourth_central_moment_le_fifteen_of_coefficient_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.walshCharacter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.walshCharacter_eq_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.walshCharacter_empty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.walshCharacter_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.walshCharacter_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.walshCharacter_orthogonality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.walshCharacter_orthogonal_of_card_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.walshCharacter_mean_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm_walsh_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm_four_sign_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.four_sign_product_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.four_distinct_sign_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.distinctQuarticForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.distinctQuarticForm_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm_distinctQuarticForm_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quarticFiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.four_sign_distinctQuarticForm_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.distinctQuarticForm_second_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.walsh_polynomial_second_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.rawDistinctQuartic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.rawDistinctQuartic_eq_distinctQuarticForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm_square_decomposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.fourSet": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RandNLA.quarticFiberCoefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.quarticFiberCoefficient_restrict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.quarticFiberCoefficient_fourSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.matchingSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.weightedMatchingSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.three_mul_weightedMatchingSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.weightedMatchingSum_eq_third_distinctMatchingSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.rawDistinctQuartic_second_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm_fourth_moment_eq_walsh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.matrixFourthWalshIdentity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.RademacherModel.quadraticForm_fourth_central_moment_le_fifteen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.checkingLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.average": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.average_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.average_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.average_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.quadratic_variance_eq_offDiagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.quadratic_variance_le_known_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.nested_variance_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.average_variance_of_action_fourth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.known_norm_coverage_of_action_fourth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.FrozenModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.FrozenModel.Ha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.FrozenModel.H0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.actionFourthBounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.actionFourthBounds_of_zero_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.actionFourthBounds_of_zero_prior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.originalAverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.originalDelta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.originalRadius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.paidAverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.paidDelta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.paidRadius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.original_coverage_and_joint_harm_of_action_fourth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.paid_coverage_and_joint_harm_of_action_fourth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.original_coverage_and_joint_harm_zero_prior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.paid_coverage_and_joint_harm_zero_prior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.modelOfBases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.originalDelta_eq_fresh_mse_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.paidDelta_eq_fresh_mse_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.actionFourthBounds_of_coefficient_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.original_coverage_and_joint_harm_of_coefficient_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.paid_coverage_and_joint_harm_of_coefficient_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.actionFourthBounds_proved": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.known_norm_average_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.original_known_norm_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.MatrixCertificate.paid_known_norm_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.cantelli_centered_of_second_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.upper_confidence_of_variance_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.norm_prior_confidence_of_variance_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RandNLA.OriginalComparison": [],
+    "RandNLA.OriginalComparison.checkingQueries": [],
+    "RandNLA.OriginalComparison.originalProbes": [],
+    "RandNLA.OriginalComparison.candidateProbes": [],
+    "RandNLA.PaidComparison": [],
+    "RandNLA.PaidComparison.checkingQueries": [],
+    "RandNLA.PaidComparison.finalProbes": [],
+    "RandNLA.OriginalComparison.asPaid": [],
+    "RandNLA.original_and_paid_count": [],
+    "RandNLA.RademacherModel.SignCube": [],
+    "RandNLA.RademacherModel.FourEdges": [],
+    "RandNLA.RademacherModel.edgeEndpoint": [],
+    "RandNLA.RademacherModel.fourDistinct": [],
+    "RandNLA.fourDistinct": []
+  },
+  "unexpected_axioms": {},
+  "prohibited_source_tokens": {},
+  "protected_files_checked": 5818,
+  "protected_files_changed": [
+    "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v27_20261021/REVISION_VALIDATION.json",
+    "presentations/Adaptive_Hutchpp_Presentation_20261015/output/SLIDE_CHANGELOG.md"
+  ],
+  "all_protected_files_byte_identical": false,
+  "concurrent_metadata_updates_retained": [
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/Beamer_v27_20261021/REVISION_VALIDATION.json",
+      "before_sha256": "7712da6926f57d54b4e3807de0ae71b8a670275536a7790bbda8baccdfaaa07b",
+      "after_sha256": "8df6738188f01329851756603dd36e3043150b279a8b57d53c2947c8c846537b",
+      "note": "Concurrent metadata update outside this proof task; retained without modification."
+    },
+    {
+      "path": "presentations/Adaptive_Hutchpp_Presentation_20261015/output/SLIDE_CHANGELOG.md",
+      "before_sha256": "6a9eaf32ca666d19e299936cc6c350bf56728812a81a36cef3c797b368033773",
+      "after_sha256": "fee531b8a63ff9dd6b85cbd5716047bdbbe52c54c6b489985f5292bf839164a0",
+      "note": "Concurrent metadata update outside this proof task; retained without modification."
+    }
+  ],
+  "unexpected_content_changes": [],
+  "all_registered_declarations_audited": true,
+  "experiments_or_oracle_queries_run": false,
+  "proof_checks_passed": true,
+  "fixed_matrix_model_target_complete": true,
+  "preservation_status": "All protected content unchanged; two concurrent metadata updates retained and separately recorded."
+}

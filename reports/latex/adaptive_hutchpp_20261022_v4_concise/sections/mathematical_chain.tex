@@ -1,0 +1,100 @@
+\section{From the query ledger to the complete policy}\label{sec:mathematical-chain}
+This section makes the logical chain explicit. The subsequent sections prove
+the allocation, capture and confidence ingredients. No confidence endpoint
+changes the underlying estimator or makes its checking queries free.
+
+\paragraph{1. Query accounting.}
+With $q$ attempted sketch products and an accepted rank-$r$ basis, the basic
+construction costs $q+r$ and leaves $\ell=m-q-r>0$ final probes
+(Proposition~\ref{thm:T1}). When checking is used, the original baseline has
+$\ell_0=m-c_0>0$; both the selected candidate and paid fallback have
+$\ell_{\rm paid}=m-c_{\rm pre}-s>0$. The cost $c_{\rm pre}$ counts the
+union of all committed construction and cached-basis products. Shared
+products are counted once; products from rejected attempts remain charged.
+
+\paragraph{2. Residual trace identity.}
+Orthonormality of the action basis gives the residual trace identity
+\[
+\tr(A)=\tr(Q_x^\top A Q_x)+\tr(H_x).
+\]
+Hence the estimator with independent fresh final vectors $g_j$ is
+\[
+\widehat t_x=\tr(Q_x^\top A Q_x)
+ +\frac1{\ell_x}\sum_{j=1}^{\ell_x}g_j^\top H_x g_j.
+\]
+Conditional isotropy makes it unbiased after the action is fixed
+(Theorem~\ref{thm:T2}).
+
+\paragraph{3. Conditional Rademacher variance.}
+For independent coordinate signs $g$, symmetry yields
+\[
+g^\top H_xg-\tr(H_x)=2\sum_{u<v}(H_x)_{uv}(g)_u(g)_v,
+\qquad \sigma_x^2=2\|\off(H_x)\|_F^2.
+\]
+The sign products for distinct unordered pairs are orthogonal in expectation
+(Theorem~\ref{thm:T3}). Frobenius residual energy is an upper bound on this off-diagonal
+energy; replacing one by the other can be conservative.
+
+\paragraph{4. Conditional final MSE.}
+Let $\mathcal G$ fix the selected action and its positive count before drawing
+the final batch. Independence within that batch divides variance by its count:
+\[
+\E[(\widehat t_x-\tr A)^2\mid\mathcal G]
+=\mathcal R_x=\frac{\sigma_x^2}{\ell_x}.
+\]
+This identity is an expected squared error. It does not order each run's
+realized error and is not an RMSE comparison.
+
+\paragraph{5. Estimating the risk difference.}
+Use a separate iid checking batch $\widetilde g_1,\ldots,\widetilde g_s$,
+shared across actions and independent of final vectors. Using the checking observations and mean in the register, for $s\ge2$,
+\[
+\widehat\sigma_{x,s}^{\,2}
+=\frac1{s-1}\sum_i(X_{x,i}-\overline X_x)^2
+=\frac1{s(s-1)}\sum_{i<j}(X_{x,i}-X_{x,j})^2.
+\]
+With actions and positive denominators frozen before checking,
+\[
+\widehat\Delta=\frac{\widehat\sigma_{a,s}^{\,2}}{\ell_a}
+-\frac{\widehat\sigma_{0,s}^{\,2}}{\ell_0},
+\qquad \E[\widehat\Delta]=\Delta.
+\]
+The equivalent order-two kernel is defined in Section~\ref{sec:paired-literature}.
+All-pairs terms are dependent. A mean $\overline D$ made from disjoint pairs
+has a different variance and uses only $\lfloor s/2\rfloor$ independent
+terms. Neither unbiasedness statement alone supplies a confidence guarantee.
+
+\paragraph{6. Confidence endpoint and its scope.}
+A calibrated endpoint $U$ aims to satisfy $\Pr(\Delta\le U)\ge1-\delta$,
+where $\delta$ is its declared error allowance. Conditional coverage requires
+the stated checking law given the prechecking information.
+Section~\ref{sec:negative-u} proves the $U_{\rm sep}$ result for each fixed
+finite model; extending it to arbitrary random prechecking histories requires
+an additional measurability and conditional-law argument. Same-batch
+favorable events can be combined by a union bound without being independent.
+
+\paragraph{7. Acceptance decision.}
+Accept the candidate only when $U<0$. On the coverage event,
+$\Delta\le U<0$ certifies smaller fresh-final conditional MSE relative to
+the declared comparator. The guarantee controls
+$\Pr(U<0,\Delta\ge0)$; it is not a lower bound for
+$\Pr(\Delta<0\mid U<0)$. Repeated stages or multiple candidate comparisons
+need additional joint error control.
+
+\paragraph{8. Complete paid-policy MSE.}
+For fixed frozen actions, common paid count $\ell_{\rm paid}$, and independent
+fresh final estimation, let $p=\Pr(U<0)$ under the checking law. Acceptance
+uses $Q_a$ and rejection uses $Q_0$. Conditioning on the decision gives
+\begin{align*}
+\MSE_{\rm policy}
+&=\frac{p\sigma_a^2+(1-p)\sigma_0^2}{\ell_{\rm paid}},\\
+\MSE_{\rm policy}-\frac{\sigma_0^2}{\ell_0}
+&=\sigma_0^2\left(\frac1{\ell_{\rm paid}}-\frac1{\ell_0}\right)
+-\frac{p(\sigma_0^2-\sigma_a^2)}{\ell_{\rm paid}}.
+\end{align*}
+The first term is the cost of using fewer final probes; the second is the
+average gain from accepted variance reduction. Relative to an \emph{already-paid
+fallback}, the first term disappears because its count is also
+$\ell_{\rm paid}$. Relative to the original unstarted baseline it remains.
+Section~\ref{sec:negative-u} separately proves repayment for actual selected
+estimators in its declared examples. Coverage alone does not establish it.

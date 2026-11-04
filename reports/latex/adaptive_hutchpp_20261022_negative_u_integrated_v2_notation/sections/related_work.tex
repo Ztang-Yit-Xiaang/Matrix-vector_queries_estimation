@@ -1,0 +1,126 @@
+\section{Related allocation and confidence bounds}
+\label{sec:related-work}
+\subsection{Allocation and information reuse are established directions}
+The original Hutch++ paper already includes a variance-tuned Gaussian-sketch
+variant with sketch width $(m+2)/4$ and $(m-2)/2$ Rademacher residual probes
+\cite[Section~5, Algorithm~3]{meyer2021}. Its sketch law differs from the
+coordinate-sign sketches used in our allocation experiments. Consequently,
+the held-out 24\% result against equal thirds in
+Section~\ref{sec:policy-reliability} does not demonstrate improvement over
+that published variant. Integer rounding and actual accepted rank must also
+be specified before comparing implementations.
+
+Persson, Cortinovis and Kressner optimize the division between low-rank
+construction and residual estimation for a prescribed tolerance
+\cite[Sections~2.1--2.2]{persson2022}. Their prototype charges residual-norm
+estimation separately; their practical A-Hutch++ reuses those products,
+introducing dependencies beyond the prototype guarantee. Adaptive
+Nystr\"om diagnostics also have an information cost. Thus adaptive splitting,
+norm estimation and reuse themselves are prior art. A tolerance formulation
+and a fixed-budget formulation can describe the same cost--accuracy
+frontier; the fixed budget alone is not a novelty distinction.
+
+XTrace and XNysTrace instead use exchangeable, leave-one-out constructions
+\cite[Sections~1.2.1--1.2.2]{epperly2024xtrace}. Their estimates share
+information across bases, so the present frozen-basis/fresh-final analysis
+does not transfer without another dependence argument. A comparative
+performance claim would require matched operator-call accounting and these
+architectural alternatives, together with the published quarter-sketch
+variant. No such comparative superiority is established here. Our specific
+question concerns a named paid candidate versus the original unchecked
+baseline, with acceptance reliability and complete-policy repayment treated
+separately.
+
+\subsection{Paired comparisons as bounded U-statistics}
+\label{sec:paired-literature}
+For fixed actions and positive final counts, let
+$z_i=(X_{a,i},X_{0,i})$ retain the shared checking observations and define
+\begin{equation}
+h(z_i,z_j)=\frac{(X_{a,i}-X_{a,j})^2}{2\ell_a}
+           -\frac{(X_{0,i}-X_{0,j})^2}{2\ell_0}.
+\label{eq:literature-kernel}
+\end{equation}
+The ordinary sample variances $\widehat\sigma_{x,s}^{\,2}$, $x\in\{0,a\}$,
+were defined in Section~\ref{sec:certification}. The elementary identity
+$\sum_{i<j}(x_i-x_j)^2=s\sum_i(x_i-\bar x)^2$ gives
+\begin{equation}
+\frac{2}{s(s-1)}\sum_{i<j}h(z_i,z_j)
+ =\widehat\Delta,
+ \qquad \E h(z_1,z_2)=\Delta.
+\label{eq:literature-u-identity}
+\end{equation}
+This is an order-two U-statistic in the iid base observations. At $s=16$
+there are 120 dependent pair terms, or eight independent disjoint contrasts.
+The kernel is generally degree four in the underlying Rademacher signs.
+The degree-two fourth-moment bound of Lemma~\ref{thm:T14} cannot simply be
+assigned to this squared-difference kernel.
+
+Suppose the population scalar observations have certified range widths
+$W_a,W_0$, fixed before checking. These are scalar widths, distinct from
+the residual projectors $R_x$. Then the kernel belongs to
+\begin{equation}
+ [L_h,U_h]=\left[-\frac{W_0^2}{2\ell_0},
+                  \frac{W_a^2}{2\ell_a}\right],
+ \qquad W_h=U_h-L_h.
+\label{eq:literature-range}
+\end{equation}
+For $W_h>0$, $(h-L_h)/W_h$ lies in $[0,1]$; when $W_h=0$ the contrast is
+deterministic. Observed extrema do not certify a population range. In
+particular, conditioning on a favorable same-batch random norm bound does
+not by itself turn it into the fixed range required by an imported theorem.
+A valid simultaneous argument, independent range information, or another
+justified construction is needed.
+
+Maurer--Pontil's Theorems~4 and~11 give empirical Bernstein bounds for
+bounded independent scalar observations, using their specified unbiased
+sample variance \cite{maurer2009}. They can be considered for the eight
+disjoint contrasts after a justified range normalization. Peel--Anthoine--
+Ralaivola's Theorem~3 addresses bounded symmetric U-statistic kernels and
+uses a higher-order empirical variance construction and its symmetrization
+\cite{peel2010}. Nguyen's Theorem~1, inequalities~(20)--(21), gives
+one-sided alternatives; for an order-two kernel at $s=16$, the relevant
+effective counts are $\lfloor16/2\rfloor=8$ and
+$\lfloor16/4\rfloor=4$, with the symmetrized variance kernel when needed
+\cite{nguyen2019}. None permits treating the 120 overlapping values as
+independent observations. Confidence allocation must also match the
+one-sided, two-sided or simultaneous claim being made.
+
+The printed additive terms already expose a small-sample limitation of
+these direct substitutions. With $s=16$ and failure allowance $.05$, the
+coefficient multiplying the certified range $W_h$ is as follows; each formula
+also adds a nonnegative empirical-scale term.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Additive range coefficients for three direct literature
+substitutions. These are deterministic evaluations, not empirical coverage
+or an impossibility result for the methods in general.}
+\label{tab:literature-small-n}
+\begin{tabular}{@{}lrr@{}}\toprule
+Source & Coefficient & Value\\\midrule
+Maurer--Pontil, eight disjoint contrasts
+ & $7\log(40)/21$ & $1.229626$\\
+Peel et al., equation~(12), order two
+ & $5\log(80)/8$ & $2.738767$\\
+Nguyen, equation~(20), order two
+ & $\frac{(\log40)^{3/4}}{\sqrt8\,8^{1/4}}+
+       \frac{\log40}{6}$ & $1.174382$\\\bottomrule
+\end{tabular}
+\end{table}
+
+Indeed, $\widehat\Delta\ge L_h$ and every displayed coefficient $c$ exceeds one.
+Thus an unmodified endpoint $\widehat\Delta+W_hc+$ a nonnegative scale term is
+at least $L_h+W_h=U_h\ge0$ for the declared range. This diagnoses these formulas
+at this count; it does not rule out tighter geometry-sensitive, paired or
+empirical Bernstein constructions. Their complete hypotheses and variance
+normalizations must be instantiated before use. No literature inequality
+in this subsection is imported into the current Lean development.
+
+These sources motivate future tightening for moderate partial improvements.
+They are not the proof of $U_{\rm sep}$: that endpoint uses the local
+sample-variance Markov argument, product-norm Paley--Zygmund bound,
+independent repetition and union bound
+\cite{negativeu2026,deltanote2026}. Nor do the historical experiments test
+these proposed literature substitutions. The next useful comparison must
+retain its population, fixed-action scope, available transcript and complete
+query ledger.

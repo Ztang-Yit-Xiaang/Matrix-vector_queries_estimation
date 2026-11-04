@@ -1,0 +1,149 @@
+COMPLETE U_SEP CONDITION CHECK — 2026-10-23, America/Chicago
+
+Verdict: no omitted or contradictory mathematical condition was found in the
+stated fixed-model coverage, explicit power classes or constructed fresh-final
+paid policy. Their conditions are mutually consistent. This is NOT approval
+of arbitrary adaptive/numerical implementations or a general benefit claim.
+
+Three independent read-only audits covered coverage/interface, example/power/
+policy, and the ACTUALLY COMPILED report and latest presentation sources.
+Root additionally inspected the pilot runner/frozen config and reaggregated
+all600 decisions/9600 stored checks without new random draws or oracle calls.
+All15 proof sources AND built olean files match the saved passing250-declaration
+receipt, and the dependency manifest matches. No new Lean build was required.
+
+A. COVERAGE CONDITIONS — CHECKED AGAINST ACTUAL PUBLIC SIGNATURES
+
+1. Fixed finite real matrices Ha,H0, with Ha symmetric. VERIFIED exact scope.
+   Raw endpointSep_coverage: NegativeUCoverage.lean142–147.
+   H0 symmetry is unnecessary for raw variance coverage, though application
+   residuals are symmetric. PSD and nesting are also NOT raw prerequisites.
+2. Fixed positive La,L0; s is a natural integer >=2. VERIFIED. The structural
+   application supplies natural final counts; the broader raw theorem permits
+   positive real counts. There is no division by a zero final count or s-1.
+3. Fixed0<theta<1,deltaL>0. VERIFIED. deltaL<1 is a harmless stronger report
+   assumption; meaningful95% calibration needs total failure allowance<=.05.
+4. iid checking vectors, mutually independent fair UNNORMALIZED +/-1
+   coordinates. VERIFIED actual cube/product-law definition, not assumed
+   moments or supplied coverage. Same check may feed both actions.
+5. Ordinary sample variance with denominator s-1. VERIFIED nonnegative and
+   unbiased under that law.120pairs from16checks are dependent, not120samples.
+6. E||Hg||²=||H||F² and E||Hg||⁴<=3||H||F⁴. DERIVED in Lean, not hypotheses.
+   Baseline variance zero and candidate norm zero have explicit valid branches.
+7. No independence between the norm and variance confidence EVENTS is needed.
+   VERIFIED deterministic intersection implication plus union bound.
+8. s16,theta1/5,deltaL1/40 calibration exactly1-1/40-(59/75)^16=.953489427...
+   VERIFIED exact rational arithmetic; not literal>=.9535.
+9. Strict approval U<0. VERIFIED. Replacing this by U<=0 changes the rule and
+   the exact example acceptance claim. Coverage is not deterministic Delta<=U.
+
+B. MSE INTERPRETATION AND COST CONDITIONS
+
+10. Application A symmetric, Q0/Qa orthonormal, residuals PAP. VERIFIED in
+    example geometry; bundled as premises in StructuralActions. Its nesting
+    field remains present although the raw coverage proof does not use it.
+11. Actual target Delta=sigma_a²/Lpaid−sigma_0²/Loriginal. VERIFIED bridge to
+    independent fresh-final MSE. Not realized squared error or selected-policy
+    MSE. Original baseline final estimation is a counterfactual unchecked action.
+12. c0<=cpre, Loriginal=m-c0>0, Lpaid=m-cpre-s>0. VERIFIED integer ledger.
+    Count all incurred attempts, cached basis products, retries and extra
+    acquisition once; r is ACTUAL rank, not assumed q. Generic execution-level
+    attribution remains an APPLICATION OBLIGATION.
+13. Rejection keeps every paid construction/checking call and both selected
+    branches use Lpaid. VERIFIED. No refund to Loriginal.
+14. For the stated cached reconstruction route, full paid Ag_i and required
+    paid AQ caches SUFFICE. The endpoint needs product norms and scalar values;
+    other fully charged ways to obtain them can also suffice. Prior audit's
+    universally 'needed' wording is corrected, with its original copy preserved.
+15. True variance/norm/gap/t are NOT runtime U inputs. VERIFIED endpoint and
+    pilot decision source. True risk is used separately for offline evaluation.
+
+C. COMPLETE POLICY CONDITIONS
+
+16. Checking probability space finite/discrete, fixed probability law and event,
+    fixed orthonormal bases, positive natural final count. VERIFIED generic
+    selectedTraceEstimator_mean/mse signatures in NegativeUPolicy.lean52/74.
+17. Final law is a product independent of ALL checking/selection information;
+    selection reads checking coordinate only. VERIFIED by actual construction.
+18. Complete-policy MSE is separately integrated squared error, not inferred
+    from coverage. VERIFIED. Generic coverage does not establish policy benefit.
+19. Joint false approval P(U<0 AND Delta>=0)<=allowance. VERIFIED. It is NOT
+    a bound on harmfulness conditional on acceptance. Rejection costs can harm.
+
+D. POWER CLASSES — SATISFIED IN THEIR EXPLICIT MODELS, NOT GENERALIZED
+
+20. Exact3D A=uu^T+e3e3^T,Q0=e3,Qa=[e3,u],u=(e1+e2)/sqrt2. VERIFIED geometry,
+    nesting,residuals and variances. Here Ha=0, a stronger fact than merely
+    zero scalar variance. A nonzero diagonal residual can have zero sign
+    variance while retaining a nonzero norm penalty; do not conflate these.
+21. Explicit counts m160,c0=2,cpre=4,s16,Loriginal158,Lpaid140. CONSISTENT.
+    Original2+158=160; paid4+16+140=160 after either selection branch.
+22. Exact acceptance1-2^-15 and exact complete MSE1/4587520 with ratio
+    79/2293760. VERIFIED concrete general-U bridge and actual product estimator.
+23. Fin5 A=uu^T+t vv^T+ww^T with the specified disjoint two-coordinate u/v
+    and w=e5; Q0=w,Qa=[w,u],0<t<=.01. VERIFIED explicit class. Its retained
+    scalar variance fraction<=1/10001 is a STRONG sufficient power condition.
+    A small variance fraction alone, without the geometry, is not this theorem.
+24. Fin5 acceptance is formally >=1-2^-15 and full MSE ratio formally
+    <=211167/1433743360. VERIFIED LOWER/UPPER bounds; stronger equalities in
+    companion prose remain explicitly informal. t is not an endpoint input.
+25. These examples condition on a declared construction outcome. Their
+    acquisition is attainable: signs(1,-1,1),(1,1,1) in3D give As0=e3,
+    As1=(1,1,1). Fin5 signs(1,-1,1,-1,1),(1,1,1,-1,1) give As0=w,
+    As1=(1,1,0,0,1), for every t. With paid Aw=w and Au=u, four calls supply
+    bases and caches. This is an ANALYTICAL successful-history witness, not a
+    new formal rangefinder program, guaranteed success or free-retry theorem.
+
+E. REMAINING OBLIGATIONS — NOT VERIFIED IN GENERAL
+
+26. Generic measurable random-history / arbitrary existing-procedure transport
+    for this NEW endpoint: OPEN. Older known-prior/disjoint-pair history results
+    are distinct. Fresh checking must retain its conditional product law.
+27. Post-check tuning, multiple candidates/endpoints, taking minima, repeated
+    checks or optional stopping: OPEN without extra valid error control.
+28. Reusing construction checks or checks as final probes: NOT COVERED without
+    a separate dependence/selection proof.
+29. Floating-point products, approximate QR/rank, conservative endpoint rounding
+    and executable ledger semantics: NOT Lean-certified by exact-real proofs.
+30. Broad moderate-improvement detection and general affordable complete-policy
+    benefit: OPEN. On the separate fixed48-matrix development action set only
+    1/2/4/4checks retain even ideal aggregate headroom, while this proof needs
+    at least8for ANY95% calibration. This is a cost/proof-allowance obstruction
+    for those saved choices, not a universal impossibility or measured failure.
+31. Gaussian CONSTRUCTION allocation envelope is a DIFFERENT bound. It does
+    not alter U's checking law or establish candidate selection. Fixed-basis U
+    does not require construction columns themselves to be signs.
+
+F. IMPLEMENTATION/PRESENTATION CHECK
+
+32. Stored pilot:600paths,9600checks,600distinctcheckseeds; all q/r/c0/cpre/
+    original/paid counts positive and consistent, all strict decisions and
+    selected conditional risks reaggregate. The code constructs actions/caches
+    before a new fixed16-sign batch and has no truth-based decision tuning.
+    Seed separation is source-checked, not a mathematical PRNG independence
+    proof. Orthogonality and energies are numerical diagnostics, not formal
+    exact-real execution refinement. No measured coverage or final-probe draw.
+33. Current reportv5 compiled sources: concise/risk_bounds.tex, setup_allocation
+    and context_conclusion. Deckv46 actual main.tex slides11–13 and backups.
+    Independent audit finds NO material U assumption mismatch. Concise visible
+    slides are supplemented by explicit technical notes/backups.
+34. One minor pilot documentation inconsistency remains recorded: FIDELITY.md
+    calls the equal-rank aggregation primary; frozen FROZEN_CONFIG.json defines
+    pooled ratio as primary. The frozen config is authoritative. Both numerical
+    summaries are separately labelled in the current slide; neither is a
+    coverage estimate. This label discrepancy does NOT affect U's theorem,
+    its assumptions, actual decisions or stored values. Prior pilot unchanged.
+35. All15 current proof sources,15built artifacts and pinned manifest match
+    the saved PASS receipt. The existing250-declaration audit permits only
+    propext,Classical.choice,Quot.sound. No mathematical premise or result was
+    silently strengthened by this follow-up audit.
+
+FILES AND LOCATIONS
+Raw coverage: lean/RandNLA/NegativeUCoverage.lean142–147,199–205.
+Structural costs/MSE: NegativeUInterface.lean15–32,35–60,79–120.
+Selected policy: NegativeUPolicy.lean24–34,52–105.
+3D bridge: NegativeUExampleBridge.lean26–67.
+Fin5: NegativeUPowerEndpoint.lean139–220.
+Reportv5 concise/risk_bounds.tex3–6,147–219,229–310.
+Deckv46 main.tex282–393,402–519,570–612.
+CHECKS.json contains exact hash/calibration and stored-pilot reaggregation.

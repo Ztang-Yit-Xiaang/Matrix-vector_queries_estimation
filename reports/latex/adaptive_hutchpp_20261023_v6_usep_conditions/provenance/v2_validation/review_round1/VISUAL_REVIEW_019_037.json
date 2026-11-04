@@ -1,0 +1,234 @@
+{
+  "date": "2026-10-22",
+  "pdf_sha256": "f233abb194c43e984f0aefcbb0fdb547c7c64f2eedb3da633d698422bb8ccab6",
+  "page_count": 74,
+  "render_dpi": 150,
+  "assigned_pages": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "all_assigned_images_directly_inspected": true,
+  "status": "READABLE_WITH_PASSAGE_ISSUES_REPORTED",
+  "scope": "Fresh rendered-image and passage review; no new mathematical theorem, stochastic test or Lean audit.",
+  "pages": [
+    {
+      "page": 19,
+      "image": "validation/rendered_pages/page-019.jpg",
+      "image_sha256": "beead197ba27a74b5258b3623dedbdbff2113b299895d6c02864232f916e4ebd",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Simultaneous-risk proposition and directed variance inversion are fully legible; full action/batch sample-variance indices retained.",
+      "findings": [
+        {
+          "severity": "minor_layout",
+          "issue": "Paid-fallback proposition begins late on this page and its ratio display follows on page20. The prose is complete and no content is clipped.",
+          "recommendation": "Optional keep-with-next spacing before its ratio introduction."
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "image": "validation/rendered_pages/page-020.jpg",
+      "image_sha256": "1224ba1cbad731805d82e215373830fec07f89a09f0a03e28fa690a255e92196",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Paid-fallback conclusion and confidence-section transition readable; canonical sample-variance and actual-kurtosis indices consistent.",
+      "findings": []
+    },
+    {
+      "page": 21,
+      "image": "validation/rendered_pages/page-021.jpg",
+      "image_sha256": "dff12c63f52ee63e61a896e789104084064890877758ff76cbdc89e442112cf9",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Simultaneous radius and Cantelli displays fit the margins; local theta denotes a generic scalar target and is distinguished from norm fraction vartheta.",
+      "findings": []
+    },
+    {
+      "page": 22,
+      "image": "validation/rendered_pages/page-022.jpg",
+      "image_sha256": "f916ce3c883e69dd3c6ec6cc38ea9e1aabc3c2cf23f5ea1986fc10d06e531a68",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Normalized squared deviations, mean correction and disjoint-pair definition are legible; all-pairs/disjoint-pair objects remain distinct.",
+      "findings": [
+        {
+          "severity": "minor_layout",
+          "issue": "Theorem7.3 begins with only its first two statement lines at the bottom and continues on page23.",
+          "recommendation": "Keep the theorem heading and complete premise/radius together where feasible."
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "image": "validation/rendered_pages/page-023.jpg",
+      "image_sha256": "a27fe5e281e8f7698d89522bbfffddcc5b4745bc52589c0a79f621a8d53e233b",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Known-prior paired radius, proof and confidence-scope distinctions are readable; section8 heading has several following lines.",
+      "findings": []
+    },
+    {
+      "page": 24,
+      "image": "validation/rendered_pages/page-024.jpg",
+      "image_sha256": "38aa239e00b71820d9f589fe05f84932aa97d78987062fcb20d16e008b8a7ffa",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Fixed-model assumptions and mixed covariance lemma are legible; action/sample indices are consistent.",
+      "findings": [
+        {
+          "severity": "passage_revision",
+          "issue": "Eq8.1 repeats the full observations, means, variances and risk contrasts even though the preceding sentence says they are already defined in Section3.",
+          "recommendation": "Remove the repeated display and use the existing definition cross-reference, retaining the fixed-model assumptions."
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "image": "validation/rendered_pages/page-025.jpg",
+      "image_sha256": "e198c650ef61383b8735bec043ef8bf513c91843fb19667ed9c76f48ea6a62d3",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "All-pairs variance envelope and supplied-norm proof readable; beta_s, M0 and baseline norm certificate are introduced before use.",
+      "findings": []
+    },
+    {
+      "page": 26,
+      "image": "validation/rendered_pages/page-026.jpg",
+      "image_sha256": "493b8368bab73714245e300f75b7316cfc97d7d4dcfa34672b3ca83ec733c873",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Observable norm lemma, split two-line capped endpoint and union-event proof fit clearly; baseline norm hat includes action and checking count.",
+      "findings": []
+    },
+    {
+      "page": 27,
+      "image": "validation/rendered_pages/page-027.jpg",
+      "image_sha256": "4d1577fb84b4a28978ec139228544d74b8b800768fffb1e85dde892d97e6292d",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Conditional coverage qualification, cached-product formula and old conservatism example readable; original158 versus paid140 counts and separate calibrations explicit.",
+      "findings": []
+    },
+    {
+      "page": 28,
+      "image": "validation/rendered_pages/page-028.jpg",
+      "image_sha256": "9d080c6b7ec09f892ab9c7dbf9dc0cd518772b4e1796401d5e0063451d77502c",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Known-envelope radius and scalar-range proposition readable; candidate/baseline coefficient families now explicitly use c_{x,jk}.",
+      "findings": []
+    },
+    {
+      "page": 29,
+      "image": "validation/rendered_pages/page-029.jpg",
+      "image_sha256": "5c028c66e9ea9124138792c2e95573ea2d2653f0abc867a2fd8f0bfde3fd1533",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Scalar dimension penalty and scope limitations readable; observed widths remain distinct from certified population widths; new endpoint introduction follows coherently.",
+      "findings": []
+    },
+    {
+      "page": 30,
+      "image": "validation/rendered_pages/page-030.jpg",
+      "image_sha256": "b6627b063a926edf222602dc358df6e17cdb3ec79a318e732b1179b6f6478829",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Fixed-model scope, paid counts and observable candidate endpoint readable; norm hat and sample-variance indices aligned. Two final coverage displays continue calibration on page31.",
+      "findings": []
+    },
+    {
+      "page": 31,
+      "image": "validation/rendered_pages/page-031.jpg",
+      "image_sha256": "982a9b823c625535380a845c849810a2dbdeb05a76ccf98824e720d1cc8644b0",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Exact calibration, baseline Markov and candidate product-norm proof legible; generic proof-local Z,Y,G and event B are introduced explicitly before use.",
+      "findings": []
+    },
+    {
+      "page": 32,
+      "image": "validation/rendered_pages/page-032.jpg",
+      "image_sha256": "977568c01d527919273f3b5cd6f8b757854c9ee8c5fc9a11f5aa1eba46797a6c",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Coverage conclusion and approval threshold legible; exact-removal projector displays readable.",
+      "findings": [
+        {
+          "severity": "passage_revision",
+          "issue": "Proposition9.2 repeats the full matrix, bases and paid ledger already displayed in Proposition8.5 on page27.",
+          "recommendation": "Refer to the existing model/counts, then state only the new endpoint calibration and separate coverage/detection conclusion."
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "image": "validation/rendered_pages/page-033.jpg",
+      "image_sha256": "864fc3350dae2306379b9abb819aba5bed24943a60969f70aaf444110e227f7e",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Binary sample variance and exact detection calculations readable; selected-policy estimator and paid-MSE identities fit.",
+      "findings": [
+        {
+          "severity": "definition_clarity",
+          "issue": "The estimator is written t_sel(omega,g), but g has not explicitly been defined as the tuple of final vectors; only g1,...,g_ellpaid have been introduced.",
+          "recommendation": "Define g=(g1,...,g_ellpaid), or omit the redundant argument list from t_sel."
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "image": "validation/rendered_pages/page-034.jpg",
+      "image_sha256": "8919c3a749bf845e8de196071c59479f538d42d9ade48f135da684329a6ea035",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Selected-estimator proof and five-dimensional theorem readable; matrix, positive-residual restrictions and upper/lower inequalities clearly separated.",
+      "findings": []
+    },
+    {
+      "page": 35,
+      "image": "validation/rendered_pages/page-035.jpg",
+      "image_sha256": "bdd9c52fef9e796b6240c1198a9590c57d4d503b1c22341a0232943bcf9d9315",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Five-dimensional acceptance and MSE proof fits; action-indexed norm and baseline variance consistent; reported bound remains an inequality.",
+      "findings": []
+    },
+    {
+      "page": 36,
+      "image": "validation/rendered_pages/page-036.jpg",
+      "image_sha256": "cca29026eeda9ab417b93f17b752644208c547b619d4eba74735114345353d80",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Cost/coverage limitation and formal-status discussion legible; finite-model versus random-history and executable-accounting scope are explicit.",
+      "findings": []
+    },
+    {
+      "page": 37,
+      "image": "validation/rendered_pages/page-037.jpg",
+      "image_sha256": "bac305aa14a906d7b76abc127083bf95ef34f104268af43161941eaf0dd6f1a1",
+      "inspection": "Direct full-page view_image at150dpi",
+      "layout": "no_clipping_or_overlap",
+      "notation_and_passage": "Formal-status longtable has legible columns with no collision; exact public names remain source identifiers, and old notation is limited to an explicit historical translation.",
+      "findings": []
+    }
+  ],
+  "required_followup": "Root to resolve passage issues or record decisions; any rebuilt affected pages require a new hash-linked render review."
+}

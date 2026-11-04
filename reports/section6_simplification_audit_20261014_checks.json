@@ -1,0 +1,97 @@
+{
+  "date": "2026-10-14",
+  "scope": "Section 6 read-only mathematical/notation audit with separate replacement draft",
+  "checks": {
+    "exact_active_domain_envelope_cases": 20,
+    "tail_bias_reparameterization_cases": 16,
+    "exact_Cantelli_finite_law_checks": 240,
+    "exact_clipping_variance_cases": 20,
+    "exact_sample_mean_correction_identities": 360,
+    "exact_action_moment_and_two_sample_variance_cases": 12,
+    "exact_common_probe_paired_envelope_cases": 18,
+    "query_count_radius_equivalence_cases": 108
+  },
+  "finite_Rademacher_cases": [
+    {
+      "case": "deterministic_baseline_variable_candidate",
+      "dimension": 2,
+      "probes_enumerated": 4,
+      "baseline_variance": "0",
+      "candidate_variance": "576/625"
+    },
+    {
+      "case": "diagonal_matrix_rotated_candidate",
+      "dimension": 2,
+      "probes_enumerated": 4,
+      "baseline_variance": "0",
+      "candidate_variance": "1871424/390625"
+    },
+    {
+      "case": "dense_matrix_nontrivial_candidate",
+      "dimension": 3,
+      "probes_enumerated": 8,
+      "baseline_variance": "8",
+      "candidate_variance": "8768/2187"
+    },
+    {
+      "case": "two_nested_nontrivial_projectors",
+      "dimension": 3,
+      "probes_enumerated": 8,
+      "baseline_variance": "4",
+      "candidate_variance": "389376/390625"
+    },
+    {
+      "case": "rank_one_dense_matrix",
+      "dimension": 4,
+      "probes_enumerated": 16,
+      "baseline_variance": "24",
+      "candidate_variance": "0"
+    },
+    {
+      "case": "zero_prior",
+      "dimension": 2,
+      "probes_enumerated": 4,
+      "baseline_variance": "0",
+      "candidate_variance": "0"
+    }
+  ],
+  "computed_values": {
+    "Cantelli_14_s32_epsilon_limit1": 0.30434782608695654,
+    "Bernstein_14_s32_epsilon_limit1": 0.3274961205036278,
+    "joint_Chebyshev_15_s32_delta005": 4.192927993811761,
+    "joint_Chebyshev_81_s32_delta005": 10.004031445436901
+  },
+  "document_checks": {
+    "section6_simplification_audit_20261014.md": {
+      "display_math_blocks": 13,
+      "dollar_delimiters": 142,
+      "sha256": "dec631bcb456259b96ae3b5f8d0e540f1185ddae2847c5aba859c38ddc64bb84"
+    },
+    "section6_simplified_draft_20261014.md": {
+      "display_math_blocks": 13,
+      "dollar_delimiters": 122,
+      "sha256": "a0769b337e2688219a8605a3ca0e3cf26c307d919e9eb3922dbd26fee6b1f285"
+    }
+  },
+  "manuscript_and_pdf_hashes": {
+    "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/main.tex": "7a5ec0e896dbfa3caa791429b92adecc4f68d50d5bc3f2860cae565e6cf78538",
+    "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/main.pdf": "5d437670a14756eca056210d8bd87461d68e229ac0e87b2548bd65c844a6d86a",
+    "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/allocation.tex": "22d909cb8b8036e0a68a6d34f57e29d0173c1eafb8070187f086c9c0cc8372b5",
+    "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/capture.tex": "a6fc7559b030cbeaf99cdf306364ece4172527ce7e2e8f91a494d4ad289a2cb3",
+    "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/certification.tex": "c006b1aa8696fdf3c0237be1b5e8cfac906ea25a5cf8993440e4d3153adbad79",
+    "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/confidence.tex": "4f835cf72ae3cda13a1d0380b57654aa5effaeec8474512b1d05564a8df9a779",
+    "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/discussion.tex": "2ac69084c941e419c4a0c43976fb9b46703d836cb64588d65406f7205e765c21",
+    "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/experiments.tex": "5d5e7d2e8561557db85e3ff92cea992c6a950b43e66a974f73e45ae8a2df143e",
+    "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/introduction.tex": "af941a4bef40b6332d3dac2a10a3b728dd4e245a9a11a304c846d469381bedc8",
+    "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/preliminaries.tex": "64d88251b7d0c1dc55920917929294e7b0a48df2cba816833c6fce7f59a2a37c",
+    "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/provenance.tex": "c70375d119e8c582fb0c8079941ac87270b5cb74d6b5be22c1bef629261a5fa4",
+    "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/sections/technical.tex": "e7fc20fcdcd5935614db0b826e530cb528f4f25d37f9c20f51ec60ea885affd4",
+    "UROP_Final_Deliverables_20260924/report_v5/Final_Detailed_Report.pdf": "5d437670a14756eca056210d8bd87461d68e229ac0e87b2548bd65c844a6d86a"
+  },
+  "manuscript_and_PDFs_match_previous_audit": true,
+  "independent_read_only_reviewers": 3,
+  "review_corrections": "Restored degree-four scale caveat; fixed integer s>=2; explicit paid-count bridge.",
+  "new_oracle_queries": 0,
+  "new_empirical_experiments": 0,
+  "limitations": "Finite exact checks supplement the algebraic proofs; they do not prove universal inequalities, practical acceptance, full-sample-variance concentration, or paid-policy safety."
+}

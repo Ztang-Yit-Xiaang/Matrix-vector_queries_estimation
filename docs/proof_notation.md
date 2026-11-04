@@ -1,6 +1,15 @@
 # Common Notation for the Adaptive Hutch++ Proofs
 
-This file is the notation ledger for all formal proof notes in this directory. A symbol should not be reused for a different mathematical object without an explicit local warning.
+## Current research report — 2026-10-22 (v5, average-case addition)
+
+The [concise report](../../../deliverables/UROP_Final_Deliverables_20261022_v5_Average_Case/Adaptive_Hutchpp_Concise_Report_20261022_v5.pdf) and [technical supplement](../../../deliverables/UROP_Final_Deliverables_20261022_v5_Average_Case/Adaptive_Hutchpp_Technical_Supplement_20261022_v5.pdf) add the conditional average-allocation result with minimal expansion. The [editable source](../reports/latex/adaptive_hutchpp_20261022_v5_average_case/README.md) and [evidence companion](../reports/latex/adaptive_hutchpp_20261022_v5_average_case/AVERAGE_CASE_EVIDENCE.md) distinguish mean-shape assumptions, recorded averages, missing population uncertainty and the existing finite-scalar Lean scope.
+
+Earlier editions, data, figures and proof interfaces remain preserved. No new experiment, bootstrap, oracle query or Lean build was run. Earlier current-version pointers below are historical where superseded. The [tracker](../../../UROP_TRACKER.md) remains the scientific source of truth.
+
+The ledger below is the preserved October 15 proof-note vocabulary. In new integrated prose use generic R,H or the action/width-indexed forms; checking sample variance has the single hatted sigma form. Historical S0-squared, R_Q/H_Q and count aliases are translated by the current correspondence, not introduced as extra report symbols.
+
+
+This file is the notation ledger for all formal proof notes in this directory. Updated October 15, 2026. A symbol should not be reused for a different mathematical object without an explicit local warning.
 
 | Symbol | Meaning |
 |---|---|
@@ -16,17 +25,26 @@ This file is the notation ledger for all formal proof notes in this directory. A
 | $Y=A S$ | range-finding sample matrix |
 | $Q\in\mathbb R^{d\times r}$ | final orthonormal basis |
 | $r=r_{\mathrm{actual}}$ | realized basis rank in the allocation and risk proofs |
-| $r_\star$ | true signal/knee rank in the ideal step-spectrum proofs |
-| $p=b-r_\star$ | number of post-knee oversampling columns in the step-spectrum proofs |
+| $k$ | true signal/knee rank in the ideal step-spectrum proofs |
+| $p=b-k$ | number of post-knee oversampling columns in the step-spectrum proofs |
 | $r_Y=\operatorname{rank}(Y)$ | sample-matrix rank in the step-spectrum proof |
-| $p_Y=r_Y-r_\star$ | realized number of post-knee Ritz positions; $p_Y=p$ when $S$ has full column rank and $A\succ0$ |
+| $p_Y=r_Y-k$ | realized number of post-knee Ritz positions; $p_Y=p$ when $S$ has full column rank and $A\succ0$ |
 | $s_i$ | singular values of $U^T Q$ in the principal-angle proof; lowercase $s_i$ is not the sketch matrix |
 | $\ell=m-q-r$ | residual probe count |
 | $P=QQ^T$ and $R=I-P$ | captured-subspace and residual orthogonal projectors |
-| $\mathcal G$ | full pre-residual sigma-algebra |
+| $\mathcal F$ | information fixing actions, counts and costs before certification |
+| $\mathcal G$ | information fixing the selected action before separate fresh final estimation |
+| $s$ | fixed number of certification queries; even s gives s/2 disjoint pairs |
+| $R_x=R_{Q_x}$ and $H_x=R_xAR_x$ | action-indexed residual projector and matrix |
+| $\Delta=\sigma_a^2/\ell_a-\sigma_0^2/\ell_0$ | conditional candidate-minus-original-baseline risk |
+| $\ell_a=\ell_{\rm paid}=m-c_{\rm pre}-s$ | paid candidate final count |
+| $K=\mu_4/\sigma^4$ | actual positive-variance kurtosis; action index suppressed when fixed |
+| $\mathcal E$ | simultaneous coverage event, distinct from residual energy |
 | $g_1,\ldots,g_\ell$ | fresh residual probes |
 | $\delta$ | probability-of-failure level |
-| $\mathcal R(q)$ | target allocation risk; its exact meaning must be stated locally |
+| $\mathcal R_G(Q,\ell),\mathcal R_R(Q,\ell)$ | basis-and-count risks $2E_G(Q)/\ell,2E_R(Q)/\ell$ |
+| $\mathcal R(q)=\mathcal R(Q_q,\ell_q)$ | allocation specialization after fixing probe law; $\ell_q=m-q-r_q$ before extra checking |
+| $\mathcal R_x=\mathcal R_R(Q_x,\ell_x)$ | action specialization for fresh coordinate-Rademacher final probes |
 | $\widehat{\mathcal R}_b(q)$ | pilot-stage estimate of $\mathcal R(q)$ |
 | $T(q)=\sum_{i=q+1}^d\lambda_i^2$ | exact squared spectral-tail energy in the full-rank oracle model |
 | $M(q)=(m-2q)\lambda_{q+1}^2-2T(q)$ | full-rank marginal risk quantity; $M(q)>0$ means the move $q\to q+1$ lowers oracle risk |
@@ -34,10 +52,9 @@ This file is the notation ledger for all formal proof notes in this directory. A
 | $e_b(q)$ | simultaneous confidence radius for $\widehat{\mathcal R}_b(q)$ |
 | $U_b^R(q),L_b^R(q)$ | upper and lower confidence bounds for $\mathcal R(q)$ |
 | $a=(q,r)$ and $a_0=(q_0,r_0)$ | rank-aware candidate and baseline actions |
-| $D=m-q-r$ | residual-query denominator at a rank-aware state |
 | $E_G(Q)=\|RAR\|_F^2$ | exact Gaussian residual energy for the realized basis |
 | $E_R(Q)=\sum_{i\ne j}(RAR)_{ij}^2$ | exact Rademacher off-diagonal residual energy in the sampling coordinates |
-| $M_X=D[E_X(Q)-E_X(Q')]-2E_X(Q)$ | realized successful-direction marginal for $X\in\{G,R\}$ |
+| $M_X=\ell[E_X(Q)-E_X(Q')]-2E_X(Q)$ | realized successful-direction marginal for $X\in\{G,R\}$ |
 | $(q,r,Q)\to(q+1,r+1,Q')$ | successful rank-aware transition; it consumes two residual-query slots |
 | $(q,r,Q)\to(q+1,r,Q)$ | failed-rank transition; it consumes one residual-query slot |
 | $\Delta_\alpha$ | exponential-slope estimation error; this is not a failure probability |

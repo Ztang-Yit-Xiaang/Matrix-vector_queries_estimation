@@ -17,6 +17,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.colors import ListedColormap
+from matplotlib.lines import Line2D
 from matplotlib.patches import Rectangle
 import numpy as np
 import pandas as pd
@@ -126,6 +127,11 @@ def save(fig,out,name):
     labels = list(fig.texts)
     for axis in fig.axes:
         labels.extend([axis.title, axis._left_title, axis.xaxis.label, axis.yaxis.label])
+    for legend in fig.legends:
+        box = legend.get_window_extent(renderer)
+        assert (box.x0 >= 0 and box.y0 >= 0 and box.x1 <= fig.bbox.width
+                and box.y1 <= fig.bbox.height), 'Clipped figure legend'
+        labels.extend(legend.get_texts())
     for label in labels:
         if label.get_visible() and label.get_text():
             box = label.get_window_extent(renderer)
@@ -142,7 +148,7 @@ def figure1(data,out):
                             wspace=.55,width_ratios=[1.25,1,.9])
     ax,bx,cx = [fig.add_subplot(grid[0,i]) for i in range(3)]
     header(fig,'Coordinate pilot capture and residual risk',
-           'Rank-five step matrix • d = 100, m = 60, tail = 0.001 • original 10 coordinate paths')
+           'Five dominant eigenvalues • d = 100, m = 60, tail = 0.001 • original 10 coordinate paths')
     for method,color,marker,label in [('hpp',BLUE,'o','Standard'),('gated',ORANGE,'D','Gated')]:
         group=data['coords'].query('method == @method')
         ax.scatter(group.trial,group.risk_rademacher,s=20,edgecolors=color,marker=marker,
@@ -185,11 +191,21 @@ def figure1(data,out):
 
 
 def figure2(data,out):
-    fig,(ax,bx)=plt.subplots(1,2,figsize=(7.2,3.4),sharey=True)
-    fig.subplots_adjust(left=.19,right=.97,bottom=.23,top=.74,wspace=.27)
+    fig,(ax,bx)=plt.subplots(1,2,figsize=(8.0,5.2),sharey=True)
+    fig.subplots_adjust(left=.30,right=.97,bottom=.36,top=.72,wspace=.27)
     header(fig,'Empirical selective-risk metrics',
-           'Phase 1A • s = 16, m = 160, tail = 10⁻⁶ • candidate q = r* + 1 versus baseline q = r*')
-    names=['Sample variance','MoM: 1 pair/block','MoM: 2 pairs/block']
+           'Same comparison in every row: candidate q = k + 1; baseline q = k')
+    fig.text(.035,.852,'Both actions use the same 16 checking probes • m = 160 • tail = 10⁻⁶',
+             fontsize=7.5,color=GREY,ha='left',va='top')
+    names=['Sample variance\n(all 16 observations)',
+           'MoM 1: median of pairs\n(8 blocks, 1 pair each)',
+           'MoM 2: median of averages\n(4 blocks, 2 pairs each)']
+    interval_key = Line2D([],[],color=INK,marker='|',markersize=5,lw=1)
+    threshold_key = Line2D([],[],color=GREY,ls='--',lw=.8)
+    fig.legend([interval_key,threshold_key],
+               ['95% bootstrap interval','Evaluation threshold'],
+               loc='upper left',bbox_to_anchor=(.30,.805),ncol=2,numpoints=2,
+               frameon=False,borderaxespad=0,handlelength=2.2,columnspacing=2)
     for i,est in enumerate(ESTIMATORS):
         color=BLUE if i==0 else ORANGE
         marker=['o','s','D'][i]
@@ -198,18 +214,36 @@ def figure2(data,out):
             axis.errorbar(100*row.point,2-i,xerr=[[100*(row.point-row.ci_low)],
                 [100*(row.ci_high-row.point)]],fmt=marker,color=color,ms=5,capsize=2,lw=1,
                 mfc='white' if i==1 else color)
+            digits=4 if metric=='false_safe' else 2
+            axis.text(100*row.point,2-i+.17,f'{100*row.point:.{digits}f}%',
+                      ha='center',fontsize=7,color=color,
+                      bbox=dict(facecolor='white',edgecolor='none',pad=.4),zorder=5)
     ax.set(xscale='log',xlim=(.001,12),xticks=[.001,.01,.1,1,10],
            xticklabels=['0.001','0.01','0.1','1','10'],yticks=[2,1,0],yticklabels=names,
-           ylim=(-.5,2.8),xlabel='Accepted among truly worse paths (%)')
-    bx.set(xlim=(0,100),xticks=[0,25,50,75,100],xlabel='Eligible catastrophic paths accepted (%)')
-    ax.set_title('a  False-safe acceptance',loc='left',weight='bold')
-    bx.set_title('b  Catastrophic detection',loc='left',weight='bold')
-    for axis,threshold,label in [(ax,.5,'0.5% ceiling'),(bx,75,'75% target')]:
+           ylim=(-.5,2.8),xlabel='Wrong selection rate (%)\nLower is better')
+    bx.set(xlim=(0,100),xticks=[0,25,50,75,100],
+           xlabel='Improvement detection rate (%)\nHigh-risk cases; higher is better')
+    ax.set_title('a  Selecting a worse candidate',loc='left',weight='bold',fontsize=8.5)
+    bx.set_title('b  Finding an improvement',loc='left',weight='bold',fontsize=8.5)
+    for axis,threshold,label in [(ax,.5,'Ceiling: 0.5%\n(maximum desired)'),
+                                 (bx,75,'Target: 75%\n(minimum desired)')]:
         axis.axvline(threshold,color=GREY,ls='--',lw=.8,zorder=0)
         axis.text(threshold,2.58,label,fontsize=7,color=GREY,ha='center')
         axis.grid(axis='y',color='#ECEEEF',lw=.5)
-    fig.text(.035,.09,'Points: equal-rank path-averaged rates. Bars: original conditional 95% percentile intervals.',fontsize=7.2)
-    fig.text(.035,.04,'Two selected gate criteria, not the full gate. The empirical guard is not a confidence certificate.',fontsize=7,color=GREY)
+    fig.text(.035,.222,'Variance-estimation methods',fontsize=7.5,weight='bold',va='top')
+    fig.text(.535,.222,'Reading the results',fontsize=7.5,weight='bold',va='top')
+    fig.text(.035,.185,'Sample variance: squared spread of all 16 observations\n'
+             'around their mean, using denominator 15.',fontsize=7.3,va='top')
+    fig.text(.035,.122,'Pair estimate: half the squared difference of two\n'
+             'observations from the same action.',fontsize=7.3,va='top')
+    fig.text(.035,.059,'MoM (median of means): median of 8 one-pair estimates\n'
+             '(MoM 1) or 4 averages of two pair estimates (MoM 2).',fontsize=7.3,va='top')
+    fig.text(.535,.185,'Points: selection rates (%), averaged within each path,\n'
+             'then within rank, and finally equally across ranks.',fontsize=7.3,va='top')
+    fig.text(.535,.122,'Bars: conditional 95% percentile bootstrap intervals.\n'
+             'Each method is applied separately to both actions.',fontsize=7.3,va='top')
+    fig.text(.535,.059,'Only two evaluation criteria are shown. The empirical\n'
+             'guard is not a confidence certificate.',fontsize=7.3,color=GREY,va='top')
     data['cert'].to_csv(out/'figure2_bootstrap_source.csv',index=False)
     data['rates'].to_csv(out/'figure2_eligibility_source.csv',index=False)
     data['cat'].to_csv(out/'figure2_catastrophic_source.csv',index=False)
@@ -217,18 +251,32 @@ def figure2(data,out):
 
 
 def figure3(data,out):
-    fig,(ax,bx)=plt.subplots(1,2,figsize=(7.2,3.5))
-    fig.subplots_adjust(left=.19,right=.97,bottom=.24,top=.74,wspace=.36)
+    fig,(ax,bx)=plt.subplots(1,2,figsize=(8.0,5.5))
+    fig.subplots_adjust(left=.26,right=.97,bottom=.35,top=.68,wspace=.43)
     header(fig,'Certification cost and pathwise net effects',
-           'Phase 1B • sample variance, s = 16, m = 160, tail = 10⁻⁶ • 600 frozen paths')
+           'sample variance, s = 16, m = 160, tail = 10⁻⁶ • 600 frozen paths')
+    method_keys = [Line2D([],[],marker=marker,linestyle='none',color=color,markersize=5)
+                   for marker,color in [('s',GREY),('o',BLUE),('D',ORANGE)]]
+    fig.legend(method_keys,['Paid fallback','Ideal selection (true risks)','Empirical selection'],
+               loc='upper left',bbox_to_anchor=(.26,.825),ncol=3,
+               frameon=False,borderaxespad=0,columnspacing=1.6)
+    interval_key = Line2D([],[],color=INK,marker='|',markersize=5,lw=1)
+    cdf_key = Line2D([],[],color=ORANGE,lw=1.2,drawstyle='steps-post')
+    baseline_key = Line2D([],[],color=GREY,ls='--',lw=.8)
+    fig.legend([interval_key,cdf_key,baseline_key],
+               ['95% interval (a)','Empirical CDF (b)','Original baseline (ratio = 1)'],
+               loc='upper left',bbox_to_anchor=(.26,.773),ncol=3,numpoints=2,
+               frameon=False,borderaxespad=0,handlelength=2,columnspacing=1.2,
+               fontsize=6.7)
     for y,metric,color,marker in [(2,'paid_baseline_mean_ratio',GREY,'s'),
         (1,'paid_oracle_mean_ratio',BLUE,'o'),(0,'selected_mean_ratio',ORANGE,'D')]:
         row=data['budget'].query('metric == @metric').iloc[0]
         ax.errorbar(row.point,y,xerr=[[row.point-row.ci_low],[row.ci_high-row.point]],
                      fmt=marker,color=color,ms=5,capsize=2,lw=1)
-        ax.text(row.point,y+.20,f'{row.point:.4f}',ha='center',fontsize=7)
+        ax.text(row.point,y+.20,f'{row.point:.4f}',ha='center',fontsize=7,
+                bbox=dict(facecolor='white',edgecolor='none',pad=.5),zorder=5)
     ax.set(xscale='log',xlim=(.008,2.8),xticks=[.01,.1,1],xticklabels=['0.01','0.1','1'],
-           yticks=[2,1,0],yticklabels=['Paid fallback','Paid oracle','Empirical selection'],
+           yticks=[2,1,0],yticklabels=['Paid fallback','Ideal selection\n(true risks)','Empirical selection'],
            ylim=(-.5,2.7),xlabel='Equal-rank mean of mean-risk ratios')
     ax.set_title('a  Aggregate risk comparison',loc='left',weight='bold')
     ax.axvline(1,color=GREY,lw=.8,ls='--')
@@ -238,12 +286,23 @@ def figure3(data,out):
             where='post',color=ORANGE,lw=1.2)
     bx.axvline(1,color=GREY,lw=.8,ls='--')
     bx.set(xscale='log',xlim=(5e-8,4),ylim=(0,103),xticks=[1e-7,1e-5,1e-3,.1,1],
-           xlabel='Pathwise selected/original risk ratio (log)',ylabel='Cumulative fraction of paths (%)')
-    bx.set_title('b  All pathwise net effects',loc='left',weight='bold')
+           xlabel='Average paid-selection risk\n/ original baseline risk\n'
+                  r'$\rho_i=\overline{\mathcal{R}}_{\mathrm{paid},i}/\mathcal{R}_{0,i}$ (log scale)',
+           ylabel='Paths with risk ratio ≤ x (%)')
+    bx.set_title('b  Empirical cumulative\ndistribution function',loc='left',weight='bold',fontsize=8.5)
     bx.text(.04,.78,f'{100*data["harmed"]:.2f}% of paths harmed',transform=bx.transAxes,fontsize=8)
     bx.grid(axis='y',color='#ECEEEF',lw=.5)
-    fig.text(.035,.095,'Ratio 1: the unstarted adjacent baseline. The two panels show different estimands.',fontsize=7.5)
-    fig.text(.035,.042,'a: original shared-bootstrap 95% intervals. b: empirical distribution; no confidence band. Costs are charged.',fontsize=7,color=GREY)
+    fig.text(.035,.218,'Ideal selection: an offline benchmark',fontsize=7.5,weight='bold',va='top')
+    fig.text(.535,.218,'Reading the cumulative distribution',fontsize=7.5,weight='bold',va='top')
+    fig.text(.035,.180,'Knows both exact risks and chooses the lower-risk option.\n'
+             'The same construction and checking costs are charged.',fontsize=7.3,va='top')
+    fig.text(.035,.116,'It chooses only between the candidate and baseline.\n'
+             'It does not know an individual estimate\'s realized error.',fontsize=7.3,va='top')
+    fig.text(.535,.180,'Per path: mean paid risk over 200 checking repetitions.\n'
+             'The curve shows the percentage of 600 paths at or below x.',fontsize=7.3,va='top')
+    fig.text(.535,.116,'Ratio 1: original baseline; below 1 helps, above 1 harms.\n'
+             'Panel b is empirical; it has no confidence band.',fontsize=7.3,va='top')
+    fig.text(.035,.042,'a: original shared-bootstrap 95% intervals. Costs are charged. The panels show different risk summaries.',fontsize=7,color=GREY)
     data['budget'].to_csv(out/'figure3_bootstrap_source.csv',index=False)
     data['paths'].to_csv(out/'figure3_path_source.csv',index=False)
     save(fig,out,'figure3_certification_cost')

@@ -1,0 +1,145 @@
+{
+  "lean": "4.32.0",
+  "modules": [
+    {
+      "source": "lean/RandNLA/ComparisonBudget.lean",
+      "source_sha256": "0a063d4182905d7a3e52330dbece10988aa4a183aae9b307ba5f56c71bd1d0bc",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/ComparisonBudget.olean",
+      "compiled_sha256": "0974d8608e756a6199eaa562a8965cdd1fb8795de1e6b4d56019982d7bf20e9d",
+      "compiled_bytes": 429792
+    },
+    {
+      "source": "lean/RandNLA/ResidualGeometry.lean",
+      "source_sha256": "397d9e195c54feb90895023aea1bf9a754e1149d4299af94fffd8d179e1e7610",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/ResidualGeometry.olean",
+      "compiled_sha256": "68e1fa1ee9301faff245973ddab99462a17f793c8aa7debac897debcfe1b9af3",
+      "compiled_bytes": 280368
+    },
+    {
+      "source": "lean/RandNLA/NormPrior.lean",
+      "source_sha256": "cf2be722397f5cba87baa87fe1fbb1e4745d32e94bc68b07ea1373853937c258",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/NormPrior.olean",
+      "compiled_sha256": "b975bb36039d91740d8288b6bce6d08686672969e0f0fa105d848279e0e034c1",
+      "compiled_bytes": 26856
+    },
+    {
+      "source": "lean/RandNLA/RademacherModel.lean",
+      "source_sha256": "ba6917b815ea001ca70419fc0139af0aa1c63fd6564d6d3dc3b6155a1536d3ae",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/RademacherModel.olean",
+      "compiled_sha256": "4557f71c15fae5f8323ca0b2075d681555ef1b62183db62a19b1a8611c985462",
+      "compiled_bytes": 626680
+    },
+    {
+      "source": "lean/RandNLA/PairStatistics.lean",
+      "source_sha256": "668c07e6c853f513f2282f3dc1dbb84c3d8b73d97e5efb0cdf99ecd0ddc85aa0",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/PairStatistics.olean",
+      "compiled_sha256": "8470debe7f018a31003933106c424a6ec83bf4aa991db5bab49788269a29edc4",
+      "compiled_bytes": 1047424
+    },
+    {
+      "source": "lean/RandNLA/FrozenEstimator.lean",
+      "source_sha256": "fabe393cbe2e90ab59eb7b4b0287b9f43ad624b24123543fd2f05fe625b71eaf",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/FrozenEstimator.olean",
+      "compiled_sha256": "f05d019381ae9876c4ed924ae9cf841e0d0f4c95b71e930f40b81f6b13f88846",
+      "compiled_bytes": 93440
+    },
+    {
+      "source": "lean/RandNLA/RademacherFourth.lean",
+      "source_sha256": "13d539cceee1a1ff667a27906156c04fa1b7db4fbef49fd4589772018c197d48",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/RademacherFourth.olean",
+      "compiled_sha256": "5927acb48c8dd7ca1df334329034265b8c0d91a95f3ac8ede5f143e1d24278cd",
+      "compiled_bytes": 253504
+    },
+    {
+      "source": "lean/RandNLA/FourthAlgebra.lean",
+      "source_sha256": "99320216dafdab31614dda59686a3a52516bb2bd32381d9ce24643c9bdd311a3",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/FourthAlgebra.olean",
+      "compiled_sha256": "5833416b80d7e91d1c602e9e32ddcf71b2100f5ee1f5339e2285ee42c831d587",
+      "compiled_bytes": 150288
+    },
+    {
+      "source": "lean/RandNLA/WalshFourth.lean",
+      "source_sha256": "934d1756da29a1c55bc8315665a5f5311e1ff491e32bfd2d0821af98f937fb3b",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/WalshFourth.olean",
+      "compiled_sha256": "5a5f7023f5c204db8fdea363327ebeb12d8b456d383770607bab9a99a65b95f2",
+      "compiled_bytes": 329568
+    },
+    {
+      "source": "lean/RandNLA/SharpFourthReduction.lean",
+      "source_sha256": "fc904c2e9d6a4aaa6607932d29b05dda576f50e04f82b6fa6705e04d7d7d0215",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/SharpFourthReduction.olean",
+      "compiled_sha256": "368b7d11d4b437d601dacf29aac34361ced2bf65ace720c9433451ee2225d391",
+      "compiled_bytes": 61032
+    },
+    {
+      "source": "lean/RandNLA/RademacherSharpFourth.lean",
+      "source_sha256": "271f440d99011fd057e45d01d0fc83b6d97e0436a8c464afdc85e529b91b4527",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/RademacherSharpFourth.olean",
+      "compiled_sha256": "5e84e6d1afe357b9e65ef5b907aa542af7279065ea36a8ce2338cad1815398fa",
+      "compiled_bytes": 633328
+    },
+    {
+      "source": "lean/RandNLA/QuadraticSquareDecomposition.lean",
+      "source_sha256": "b0016610556b9e9c3052e6c99caf1027fcedace19ee079da97a4c17106938448",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/QuadraticSquareDecomposition.olean",
+      "compiled_sha256": "2b05fc3b9df3253d03892779ef0de53f746b0ebc4a5141a7ccc2f8c78a691a48",
+      "compiled_bytes": 628304
+    },
+    {
+      "source": "lean/RandNLA/QuarticCoefficient.lean",
+      "source_sha256": "2603e4ce66485a283a6034fa51b0e92f9610a99e0635eae72c5740921329dc70",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/QuarticCoefficient.olean",
+      "compiled_sha256": "6c24eba2d709f201e899452d74e67d67a9537078956294efa14d6b29082df148",
+      "compiled_bytes": 1192544
+    },
+    {
+      "source": "lean/RandNLA/RademacherFifteen.lean",
+      "source_sha256": "98bd57fd6fb23822656d2505e5d38c02cf23510a5c4c83de015a05339c3e9865",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/RademacherFifteen.olean",
+      "compiled_sha256": "9b2cd4d45c5547a14e88de2f499afeb37802b1af91077091d17c1df816937210",
+      "compiled_bytes": 352896
+    },
+    {
+      "source": "lean/RandNLA/MatrixCertificate.lean",
+      "source_sha256": "0a49ae229dc391f2530e3205457bff88066a3b0d38944ce2240780428d110eee",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/MatrixCertificate.olean",
+      "compiled_sha256": "42892d24d62ca2e581de6d0d28796ed717643425905ce758b688ad174e7d2251",
+      "compiled_bytes": 153512
+    },
+    {
+      "source": "lean/RandNLA/BudgetCertificate.lean",
+      "source_sha256": "ad33cce316ccc792fcfdadc39fea49247305cb14af71dc9cb45ade5ca5646ea8",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/BudgetCertificate.olean",
+      "compiled_sha256": "0980ba28f335e16b554fe130762e602d8b9f768807ac55d0e80bc2a6e69a77c1",
+      "compiled_bytes": 261480
+    },
+    {
+      "source": "lean/RandNLA/BasisComparison.lean",
+      "source_sha256": "8258f4b30be851d88dda0f1a5e808d889784e8edfb82c81ec76d7cde99e252b9",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/BasisComparison.olean",
+      "compiled_sha256": "c93a170cadd574f6d515022b03e6742738e71a1fda40d639f377d586b2132515",
+      "compiled_bytes": 73536
+    },
+    {
+      "source": "lean/RandNLA/MatrixClosure.lean",
+      "source_sha256": "717f89c70c713ea33abfaf82979474fe6a0b8f1bb7539ee2cb2a8456a51aefb2",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/MatrixClosure.olean",
+      "compiled_sha256": "d740ae26529ef6426023ebc17a065bbe46cf5e4f0380a2386f0fbd1026f9b85b",
+      "compiled_bytes": 53880
+    },
+    {
+      "source": "lean/RandNLA/KnownNormCertificate.lean",
+      "source_sha256": "652db4add01f3208457413b91fc59d668a3b2e60f0fc9cea395d3eb6e6bd03d3",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/KnownNormCertificate.olean",
+      "compiled_sha256": "c390a435ac4eebc9432bd34aa0ef02bcb7e82b6c82a77f070c486719b0514318",
+      "compiled_bytes": 42192
+    },
+    {
+      "source": "lean/RandNLA/MatrixConfidence.lean",
+      "source_sha256": "5bce88cdb09f4244025d88e214c8bfcd5681c0baa3bb430421d6a32ea58101c1",
+      "compiled": "lean/.lake/build/lib/lean/RandNLA/MatrixConfidence.olean",
+      "compiled_sha256": "0139a8be9806d578083bf2fe78d88964d00e954b947094d3b114ffb8c26385c8",
+      "compiled_bytes": 2560
+    }
+  ]
+}

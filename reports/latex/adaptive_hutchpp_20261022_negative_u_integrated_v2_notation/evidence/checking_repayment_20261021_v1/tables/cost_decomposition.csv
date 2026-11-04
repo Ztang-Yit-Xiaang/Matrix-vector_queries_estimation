@@ -1,0 +1,11 @@
+cohort,method,sketch_queries,basis_queries,check_queries,final_queries,norm_information_queries,total_queries
+main,plain24,23,23,0,50,0,96
+main,standard_m3,32,32,0,32,0,96
+main,observable_checking,32,32,8,24,0,96
+main,paid_fallback,32,32,8,24,0,96
+main,ideal_paid_diagnostic,32,32,8,24,0,96
+negative_control,plain24,38,38,0,84,0,160
+negative_control,standard_m3,53,53,0,54,0,160
+negative_control,observable_checking,39,39,16,66,0,160
+negative_control,paid_fallback,39,39,16,66,0,160
+negative_control,ideal_paid_diagnostic,39,39,16,66,0,160

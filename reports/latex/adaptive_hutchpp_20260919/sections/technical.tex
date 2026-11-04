@@ -34,7 +34,7 @@ Now $\sum_{ij}C_{ij}^4\le\sum_i(\sum_jC_{ij}^2)^2=\sum_i[(C^2)_{ii}]^2$, so the 
 The same identity gives a lower bound $3-24\kappa^2$ on the normalized fourth moment, since $\sum_i[(C^2)_{ii}]^2\le\|C\|_2^2\|C\|_F^2$. Thus small $\kappa$ squeezes this quadratic-chaos kurtosis toward three. It does not make three a universal lower bound, and it says nothing directly about the kurtosis of the signed degree-four $D_j-\Delta$.
 
 \begin{proposition}[The exact scale-estimation boundary]\label{thm:T15}
-A scalar observation has variance $v>0$ and fourth central moment at most $Kv^2$, with $K\ge1$. Estimate its variance with $n\ge2$ iid observations and use the Lemma~\ref{thm:T7}--Chebyshev relative radius at failure probability $0<\delta_{\rm scale}<1$.
+A scalar observation has variance $v>0$ and finite fourth central moment $\mu_4$. Define its actual kurtosis by $K=\mu_4/v^2\ge1$. Estimate its variance with $n\ge2$ iid observations and use the exact-$K$ Lemma~\ref{thm:T7}--Chebyshev relative radius at failure probability $0<\delta_{\rm scale}<1$.
 
 
 That radius is below one exactly when
@@ -50,10 +50,17 @@ At $K=3$ and $\delta_{\rm scale}=0.05$, the first feasible integer is $n=42$. If
 
 \end{proposition}
 \begin{proof}
-Lemma~\ref{thm:T7} bounds the relative sample-variance variance by $[(K-1)+2/(n-1)]/n$. Chebyshev's relative radius squared divides this by $\delta_{\rm scale}$. Requiring it below one and multiplying by the positive $n(n-1)\delta_{\rm scale}$ gives the inequality. At $n=41$, both sides equal 82; strict feasibility fails. At 42, the left side is 86.1 and the right side 84. The expression decreases with $n$, proving first feasibility at 42.
+Lemma~\ref{thm:T7} gives relative sample-variance variance exactly $[(K-1)+2/(n-1)]/n$. Chebyshev's relative radius squared divides this by $\delta_{\rm scale}$. Requiring it below one and multiplying by the positive $n(n-1)\delta_{\rm scale}$ gives the inequality. At $n=41$, both sides equal 82; strict feasibility fails. At 42, the left side is 86.1 and the right side 84. The expression decreases with $n$, proving first feasibility at 42.
 
 \end{proof}
 
 
-This boundary neither proves that a norm prior is necessary for every certificate nor licenses assuming $K=3$ for an arbitrary signed-pair observation. It diagnoses one explicit scale-estimation route. Sources for Theorem~\ref{thm:T13}--Proposition~\ref{thm:T15}: structural proof note~\cite{project2026} and the recovery correction~\cite{project2026}.
+For an implementable conservative radius, a known numerical upper bound for
+$K$ can be substituted into the same formula; its threshold then describes
+that chosen bound rather than the exact kurtosis of every observation.
+Neither form proves that a norm prior is necessary for every certificate or
+licenses assuming $K=3$ for an arbitrary signed-pair observation. It diagnoses
+one explicit scale-estimation route. Sources for
+Theorem~\ref{thm:T13}--Proposition~\ref{thm:T15}: structural proof
+note~\cite{project2026} and the recovery correction~\cite{project2026}.
 

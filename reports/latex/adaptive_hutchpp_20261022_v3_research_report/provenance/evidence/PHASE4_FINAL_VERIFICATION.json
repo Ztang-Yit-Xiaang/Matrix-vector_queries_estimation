@@ -1,0 +1,135 @@
+{
+  "status": "complete",
+  "verified_utc": "2026-10-19T23:31:43.369328+00:00",
+  "phases": {
+    "controlled": "complete",
+    "validation": "complete",
+    "boundary_validation_m60": "complete",
+    "validation_refinement_2048": "complete"
+  },
+  "figures": [
+    {
+      "name": "figure1_energy_decomposition",
+      "pdf_pages": 1,
+      "extractable_text_characters": 643,
+      "svg_text_elements": 89,
+      "png_pixels": [
+        2926,
+        2006
+      ],
+      "png_dpi": [
+        399.9992,
+        399.9992
+      ],
+      "source_csvs": 1
+    },
+    {
+      "name": "figure2_actual_and_fixed_basis",
+      "pdf_pages": 1,
+      "extractable_text_characters": 618,
+      "svg_text_elements": 69,
+      "png_pixels": [
+        2926,
+        2246
+      ],
+      "png_dpi": [
+        399.9992,
+        399.9992
+      ],
+      "source_csvs": 4
+    },
+    {
+      "name": "figure3_spectral_indicators",
+      "pdf_pages": 1,
+      "extractable_text_characters": 293,
+      "svg_text_elements": 28,
+      "png_pixels": [
+        2926,
+        1306
+      ],
+      "png_dpi": [
+        399.9992,
+        399.9992
+      ],
+      "source_csvs": 1
+    },
+    {
+      "name": "figure4_frozen_validation",
+      "pdf_pages": 1,
+      "extractable_text_characters": 449,
+      "svg_text_elements": 51,
+      "png_pixels": [
+        2926,
+        1306
+      ],
+      "png_dpi": [
+        399.9992,
+        399.9992
+      ],
+      "source_csvs": 3
+    },
+    {
+      "name": "figure5_query_budget_tradeoff",
+      "pdf_pages": 1,
+      "extractable_text_characters": 498,
+      "svg_text_elements": 68,
+      "png_pixels": [
+        2926,
+        1346
+      ],
+      "png_dpi": [
+        399.9992,
+        399.9992
+      ],
+      "source_csvs": 3
+    }
+  ],
+  "test_suites": [
+    {
+      "file": "predictor_tests.xml",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "analysis_tests.xml",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "mechanism_tables_tests.xml",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "audit/independent_identity_tests.xml",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "validation/engine_tests.xml",
+      "tests": 27,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "file": "validation/preserved_tests.xml",
+      "tests": 54,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "recorded_passing_tests": 122,
+  "protected_historical_files_unchanged": 2191,
+  "visual_qa": "All five final PNG previews were inspected; independent quantitative/source audit is recorded under audit/.",
+  "scope": "Export/completion verification does not certify population MSE convergence, universal cap validity or journal-submission compliance."
+}

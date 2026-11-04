@@ -1,0 +1,70 @@
+{
+  "acyclic": true,
+  "nodes": {
+    "law": [],
+    "quad_mean": [
+      "law"
+    ],
+    "quad_var": [
+      "law"
+    ],
+    "geometry": [],
+    "fourth_parity": [
+      "law"
+    ],
+    "square_decomposition": [],
+    "walsh_orthogonality": [
+      "law"
+    ],
+    "quartic_coefficient": [],
+    "actual_fourth_walsh": [
+      "square_decomposition",
+      "walsh_orthogonality",
+      "quartic_coefficient"
+    ],
+    "fourth_15": [
+      "actual_fourth_walsh"
+    ],
+    "pair_moments": [
+      "law"
+    ],
+    "shared_contrast": [
+      "pair_moments",
+      "fourth_15"
+    ],
+    "norm_variance": [
+      "quad_var",
+      "geometry"
+    ],
+    "independent_average": [
+      "shared_contrast",
+      "norm_variance",
+      "law"
+    ],
+    "fresh_final_mse": [
+      "quad_mean",
+      "quad_var",
+      "law",
+      "geometry"
+    ],
+    "budgets": [],
+    "coverage": [
+      "independent_average",
+      "budgets"
+    ],
+    "joint_harm": [
+      "coverage"
+    ],
+    "original_comparison": [
+      "joint_harm",
+      "fresh_final_mse",
+      "budgets"
+    ],
+    "paid_comparison": [
+      "joint_harm",
+      "fresh_final_mse",
+      "budgets"
+    ]
+  },
+  "kernel_source_imports": "MODULES.json and individual Lean imports"
+}

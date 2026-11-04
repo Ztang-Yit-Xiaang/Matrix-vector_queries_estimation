@@ -1,0 +1,57 @@
+\section{Implications and remaining questions}\label{sec:discussion}
+\paragraph{What the mathematical chain establishes.}
+An additional subspace direction is worthwhile only when the reduction in
+the realized residual variance compensates for fewer final probes. Accepted
+rank does not establish capture, and a spectral tail does not determine
+coordinate-Rademacher residual risk. The exact trace and variance identities
+make these distinctions explicit before any confidence calculation is used.
+
+The new result changes the earlier conclusion that finding any useful
+observable endpoint was still the next task. A candidate-sensitive endpoint
+now has proved fixed-model coverage, with separate detection and complete
+paid-policy MSE results in explicit favorable cases. The historical
+norm-based and componentwise formulas remain valid and often conservative.
+Their limitations neither invalidate their proofs nor exclude other methods.
+
+\paragraph{Why coverage, acceptance and policy MSE remain separate.}
+Coverage bounds a joint false-approval event. It does not imply a $95\%$
+probability of improvement conditional on acceptance. It also does not imply
+that a beneficial candidate will be accepted often enough to repay checking.
+In the three-dimensional example the complete selected estimator does repay
+all declared costs, by a separate independent-final MSE calculation. The
+positive-residual class extends this conclusion to nonzero variance but
+retains at most $1/10001$ of baseline single-probe variance. Such strong
+removal is far from an ordinary moderate improvement.
+
+\paragraph{Practical affordability.}
+The norm certificate reuses full paid products but still requires projection
+arithmetic and storage; scalar-only records may be insufficient.
+New checks consume final-probe capacity on rejection as well as acceptance.
+For the saved 48-matrix, 3072-path development cohort, the ideal aggregate
+headroom supports at most $1/2/4/4$ additional checks at sketch widths
+$24/26/28/32$. The proved norm-miss allowance needs at least eight checks
+for any feasible $95\%$ calibration. This is a limitation of the proved
+allowance, not a lower bound on true noncoverage. Sixteen \emph{new} checks
+cannot erase that information cost. Reuse or different actions requires a
+new freshness, dependence and cost argument.
+
+\paragraph{What remains open.}
+Useful acceptance for moderate partial improvements is unresolved.
+The fixed-model $U_{\rm sep}$ theorem needs a measurable random-history
+extension before use as a general adaptive-procedure theorem. The older
+known-prior history result concerns a different endpoint. Multiple candidates,
+adaptive tuning, stopping stages and combined endpoints need joint error
+control; separately calibrated bounds do not provide it automatically.
+
+Floating-point products, QR/rank decisions, executable oracle counts and
+randomized construction/retry distributions are outside the formal package.
+An implementation must justify the stipulated ledger. Empirical Bernstein
+and U-statistic methods suggest tightening, but need certified population
+ranges, correct pair dependence and confidence allocation.
+
+\paragraph{Evidence boundaries and the offline continuation.}
+Historical heuristic checks and fixed-allocation studies did not test the
+new endpoint. The offline continuation asks whether a good width exists
+inside a cap when expected-risk curves are available. Its findings remain
+unchanged; favorable analytical examples do not supply an affordable online
+selector.

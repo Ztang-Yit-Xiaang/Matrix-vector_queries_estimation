@@ -1,0 +1,60 @@
+\section{Relation to earlier work and remaining questions}
+\label{main:discussion}
+The original Hutch++ paper already gives a Gaussian-sketch variant with
+sketch width $(m+2)/4$ and $(m-2)/2$ residual sign probes
+\cite[Section~5, Algorithm~3]{meyer2021}. Our fixed-allocation experiments
+use coordinate-sign sketches and compare with equal thirds. They do not
+establish superiority over that published quarter-sketch variant.
+Persson, Cortinovis and Kressner optimize the construction--estimation
+split for a target tolerance and discuss residual-norm estimation and reuse
+\cite{persson2022}. Adaptive allocation and information reuse are therefore
+established directions. XTrace and XNysTrace use exchangeable leave-one-out
+constructions \cite{epperly2024xtrace}; their dependence structure requires
+a different argument from a frozen basis followed by fresh final probes.
+
+Variance-sensitive paired bounds may improve moderate-improvement detection.
+Maurer--Pontil's empirical Bernstein bounds apply to bounded independent
+scalar observations \cite[Theorems~4 and~11]{maurer2009}, such as the disjoint
+contrasts after a justified population-range normalization.
+Peel--Anthoine--Ralaivola \cite[Theorem~3]{peel2010} and
+Nguyen \cite[Theorem~1]{nguyen2019} instead handle bounded symmetric
+U-statistic kernels with their specified higher-order variance and
+symmetrization constructions. They do not make the 120 pair values from
+16 observations independent.
+
+These are possible tightening routes, rather than the proof of
+$U_{\rm sep}$. A population kernel range must be certified; observed
+extrema alone are insufficient. At 16 base observations and failure
+allowance $.05$, the direct substitutions considered in the earlier
+analysis have additive range coefficients $1.229626$, $2.738767$ and
+$1.174382$, respectively, before nonnegative scale terms. For their
+declared range these particular endpoints remain nonnegative. The
+supplementary source discussion records the formulas and assumptions;
+this small-sample calculation is not an impossibility result for
+empirical Bernstein methods.
+
+The results support a precise distinction: allocation gains can exist,
+an observable bound can have valid coverage, and a checked selection
+policy can still lose after paying for information. The fixed-model
+examples establish all three desirable conclusions only under the
+specified strong-removal geometry and charged construction outcome.
+They do not average over a range finder's success, rejected directions
+or retries.
+
+Further work should first establish useful power for moderate improvements
+and verify that it fits a complete paid query ledger on a declared action
+class. The new endpoint's extension to general measurable random
+prechecking histories is also open. Several candidates, repeated checks,
+stopping stages or post-check tuning need joint error control; pointwise
+coverage cannot simply be reused after selection. Execution-level
+rounding, QR decisions and cache availability require their own analysis.
+Independent final estimation remains essential to the MSE argument.
+Neither the older known-prior history theorem nor the separate Gaussian
+construction-allocation bound extends $U_{\rm sep}$ beyond its fixed-model
+scope.
+
+\paragraph{Supporting material.}
+The separate \emph{Technical Supplement} contains the complete technical
+derivations, legacy result identifiers and detailed allocation analysis.
+The source archive retains all earlier figures, numerical tables, proof
+records and claim-to-source mappings.

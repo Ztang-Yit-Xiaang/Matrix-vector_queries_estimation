@@ -1,0 +1,42 @@
+\section{Why the spectrum and numerical rank are insufficient}
+\subsection{C5: ideal eigenvector capture is a separate model}
+For PSD $A$ with ordered eigenvalues, write $T(r)=\sum_{i>r}\lambda_i^2$. If $Q$ contains the leading eigenvectors and the final probes are Gaussian, then $E_G(Q)=T(r)$. The criterion in \eqref{eq:drop} becomes
+\[
+(m-q-r)\lambda_{r+1}^2>2T(r).
+\]
+Under full accepted rank, the ideal marginal numerator $\mathcal M(q)=(m-2q)\lambda_{q+1}^2-2T(q)$ satisfies
+\[
+\mathcal M(q+1)-\mathcal M(q)=(m-2q-2)(\lambda_{q+2}^2-\lambda_{q+1}^2)\le0
+\]
+on feasible adjacent widths. For the step spectrum $1$ repeated $k$ times and $\eta$ thereafter, $0<\eta<1$, the signs before and after the knee are determined by
+\[
+m-2k-2(d-k)\eta^2\quad\text{and}\quad \eta^2(m-2d).
+\]
+Thus $2k+2(d-k)\eta^2<m<2d$ makes the feasible knee the unique ideal full-rank minimizer. At $\eta=0$, zero-risk plateaus prevent that uniqueness claim.
+\source{Report Corollary 3.2, PDF p.\ 9. This is neither a randomized capture theorem nor an identity for Rademacher off-diagonal energy.}
+
+\subsection{C6: leakage quantifies the gap between ideal and realized risk}
+In the step model $A=\eta I+(1-\eta)U_1U_1^\top$, with orthonormal $U_1$, put $Z_Q=R_QU_1$. Then
+\begin{align}\label{eq:leakage}
+H_Q&=\eta R_Q+(1-\eta)Z_QZ_Q^\top,\\
+E_G(Q)&=\eta^2(d-r)+2\eta(1-\eta)\|Z_Q\|_F^2
+ +(1-\eta)^2\|Z_Q^\top Z_Q\|_F^2.\nonumber
+\end{align}
+The terms are nonnegative because $0\le\eta<1$. The last two measure missed signal. To verify the expansion use $R_QZ_Q=Z_Q$, $\|R_Q\|_F^2=d-r$, and $\|Z_QZ_Q^\top\|_F^2=\|Z_Q^\top Z_Q\|_F^2$. Rademacher risk still requires its own diagonal subtraction.
+
+With $[U_1,U_2]$ orthogonal, $S_1=U_1^\top S$ and $S_2=U_2^\top S$, the square invertible case $q=k$ gives graph factor $F_{\rm graph}=\eta S_2S_1^{-1}$ and
+\begin{equation}\label{eq:graph}
+\|R_QU_1\|_2=\frac{\|F_{\rm graph}\|_2}{\sqrt{1+\|F_{\rm graph}\|_2^2}}.
+\end{equation}
+Indeed $AS$ has the same range as $[I,F_{\rm graph}^\top]^\top$, whose orthonormalization gives cosine singular values $(1+\operatorname{sv}_i(F_{\rm graph})^2)^{-1/2}$. Here $\operatorname{sv}_i$ denotes the $i$th singular value. Full signal rank does not control the spectral norm $\|S_2S_1^{-1}\|_2$. Oversampling with full row rank gives a contained graph and a bound, rather than the same whole-range equality. Rotating coordinate signs does not produce iid sign coordinates.
+\source{Report Lemmas 4.1--4.2, PDF pp.\ 9--10. These explain one capture mechanism behind E1, without fixing a universal oversampling amount.}
+
+\subsection{C7: a sharp observed knee can be incomplete}
+Suppose $Aw=w$, $\|w\|_2=1$, and $S^\top w=0$. Symmetry gives $(AS)^\top w=0$, so a basis spanning $AS$ satisfies $Q^\top w=0$, $R_Qw=w$, and $H_Qw=w$. Define $A'=A-(1-\eta)ww^\top$. Then
+\begin{equation}\label{eq:transcript}
+A'S=AS,\qquad A'Q=AQ.
+\end{equation}
+In the step model the changed eigenvalue is $\eta$ and PSD is preserved. Any deterministic rule using only this realized transcript gives the same answer for both matrices. The alternative depends on the realized sketch, so this is a local identifiability result, not a minimax failure probability or impossibility theorem for fresh checking.
+
+The report's coordinate replay has $q=r=8$ but signal rank four for a five-direction signal: $w=(e_3+e_4)/\sqrt2$ is missed exactly. This is distinct from an invertible but poorly conditioned square sketch. Both show that accepted rank and signal capture must be different nodes in the mathematical chain.
+\source{Report Proposition 4.3 and experiment 7.2, PDF pp.\ 10--11 and 20--21.}

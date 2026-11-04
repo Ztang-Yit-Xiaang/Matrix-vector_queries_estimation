@@ -1,0 +1,155 @@
+\section{Existing checking studies and the saved affordability frontier}
+\label{sec:checking-development}
+The favorable fixed-model examples for $U_{\rm sep}$ and the saved
+experiments answer different questions. No historical experiment tested
+$U_{\rm sep}$. The evidence below preserves each study's comparator,
+replication unit and status when it was run; later reuse makes the
+previously inspected cohort development evidence. This report reads the
+saved tables without generating any new checking or final observations.
+
+\subsection{Fixed-allocation savings do not pay a checking bill}
+The 24\% ratio was selected on 19 training groups and evaluated on 186
+held-out matrices from 16 groups, at four budgets: 744 matrix--budget
+cases. Its ratio of mean Frobenius-normalized MSEs to equal thirds is
+$0.8020725346$, a $19.7927465\%$ reduction
+(Section~\ref{sec:policy-reliability}). This is an aggregate comparison of
+fixed allocations, with no per-instance checking stage. The held-out
+budgets reuse matrices; they are not 744 independent matrix draws.
+Nor is this a comparison with every published Hutch++ variant
+(Section~\ref{sec:related-work}).\quad\vcite{E1}
+
+\subsection{A matched 24\% control: every checking decision fell back}
+\label{sec:checking24-control}
+The separate October~20 study retained three fixed $d=500$ step matrices,
+signal ranks $5,15,30$ and tail $10^{-6}$, with 200 ordered sketch paths
+per matrix. At $m=160$, it compared the original $q_0=38$ allocation,
+a nested $q_a=39$ candidate with $s=16$ checks, and equal-thirds $q=53$.
+The unchanged factor-two sample-variance heuristic made 120,000 checking
+decisions: 119,991 abstentions, nine rejections and no acceptance.
+Every path retained the original basis after paying, leaving 66 final
+probes instead of 84. Its conditional-MSE multiplier is therefore
+\[
+ \frac{84}{66}=1.272727\ldots,
+\]
+or $27.3\%$ higher risk. The saved pooled ratio of standard to plain24
+mean risks is $2.0998834158$. These ratios describe the matched 600-path
+study and analytically average the fresh-final randomness. They are
+separate from the normalized held-out allocation gain and from the
+earlier $q=k$ rare-failure study. This heuristic was not a Cantelli or
+$U_{\rm sep}$ certificate.\quad\vcite{C1}
+
+\subsection{A later frozen study used actual fresh-final squared errors}
+The October~21 repayment experiment froze 57 matrices, 3,648 sketch paths
+and 116,736 checking/fresh-final repetitions before its production
+outcomes. The main stratum has 48 designed step matrices: $d=256$,
+$m=96$, ranks $8,20,23,24,28,32,40,64$, floors $10^{-6},.01$, and
+three orientations per rank/floor cell. Each matrix has 64 sketch paths
+and 32 checking/final repetitions per path. Nine additional $d=500$,
+$m=160$ matrices are negative controls. The sample-variance heuristic
+uses checking data only; actual fresh-final squared errors supply the
+sampled MSE, while exact conditional risks remain offline diagnostics.
+All frozen cases were retained.\quad\vcite{C2}
+
+\begin{table}[htbp]
+\centering\small
+\caption{October~21 main-stratum ratios to the unchecked $q_0=23$
+baseline. Sampled MSE and offline conditional-risk means are different
+estimands. The cohort became development evidence when reused later.}
+\label{tab:checking-repayment}
+\begin{tabular}{@{}lrr@{}}\toprule
+Method & Sampled mean-MSE ratio & Offline mean-risk ratio\\\midrule
+Unchecked plain24 & $1$ & $1$\\
+Equal thirds, $q=32$ & $.874689$ & $.863890$\\
+Sample-variance heuristic & $1.487064$ & $1.459522$\\
+Paid fallback & $2.114030$ & $2.083333$\\
+Ideal paid choice (diagnostic) & $1.170804$ & $1.151842$\\\bottomrule
+\end{tabular}
+\end{table}
+
+The heuristic's sampled path-harm fraction is $52.34375\%$; its offline
+conditional counterpart is $53.3528646\%$. Nine of 16 main rank/floor
+cells improve, but all rank-40 and rank-64 cells lose. The ideal paid
+choice has access to exact risks solely for evaluation. Its offline
+aggregate ratio above one prevents any selector between these same two
+paid actions from beating the original baseline on this finite recorded
+cohort. It does not exclude subset gains or another matrix population.
+In the nine negative controls all 18,432 decisions fall back; the exact
+conditional multiplier is again $84/66$, while the sampled ratio is
+$1.267758$. Finite final-probe noise explains why these two summaries
+need not agree exactly.\quad\vcite{C2}
+
+\subsection{Observable-confidence development stopped before production}
+The subsequent development gate reused the complete 48-matrix,
+3,072-path main cohort with equal matrix weights and all 64 paths per
+matrix. It declared four candidate widths $24,26,28,32$ and four checking
+counts $8,12,16,24$ before replay. All 49,152 alternative risk/ledger rows
+are present. The best ideal paid mean-risk ratio was $1.1165726929$ at
+$q_a=28,s=8$; none of the 16 alternatives had aggregate headroom.
+Independent confidence-policy production was therefore not run.
+The development construction replay and the reserved hypothetical
+checking/final costs are separately recorded; no new cohort checking or
+fresh-final samples were drawn in that continuation.\quad\vcite{C3}
+
+That study analyzed the earlier observable baseline-norm/all-pairs
+endpoint $U_{\rm old}$ from the separate $\Delta$ note
+\cite{deltanote2026}. An exact PSD inequality shows strict nonacceptance
+for its declared dimensions, calibrations and actual paid counts.
+This is an analytical looseness result for that formula, not a measured
+coverage failure and not a result about $U_{\rm sep}$. The saved scalar
+variance summaries omit individual $A\widetilde g_i$, full cached $AQ_x$ and residual
+product norms; they cannot reconstruct a numerical norm certificate.
+No missing transcript or empirical confidence rate was fabricated.
+The same-batch norm event and comparison event require a union argument;
+the observed norm estimate is not a pre-checking prior.\quad\vcite{C3}
+
+\subsection{The complete saved cohort cannot afford this proof's checks}
+\label{sec:development-affordability}
+A final post-hoc algebraic audit freezes those four actions and all
+3,072 saved paths. Use the offline single-probe variances
+$\sigma_0^2,\sigma_a^2$ on each recorded path. Here $q_0=23$ costs 46 construction queries and leaves
+$\ell_0=50$. Every recorded candidate has full accepted rank and costs
+$2q_a$. The exact finite-cohort ideal paid ratio at a hypothetical
+checking count $s$ is
+\begin{equation}
+ \rho_{q_a}(s)=
+ \frac{50\,\overline{\min(\sigma_0^2,\sigma_a^2)}}
+      {\overline{\sigma_0^2}\,(96-2q_a-s)}.
+\label{eq:development-frontier}
+\end{equation}
+Bars denote finite-cohort means with equal matrix weights and equal path
+weights within each matrix. Exact variances
+are permitted in this diagnostic, never as selector inputs.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Saved development-cohort affordability frontier. The maximum
+integer count permits strict aggregate improvement even with perfect
+choice; it is not an achieved certificate result.}
+\label{tab:checking-affordability}
+\begin{tabular}{@{}rrr@{}}\toprule
+$q_a$ & Maximum new checks with ideal headroom & $\rho_{q_a}(8)$\\\midrule
+24 & 1 & $1.165018$\\
+26 & 2 & $1.140165$\\
+28 & 4 & $1.116573$\\
+32 & 4 & $1.151842$\\\bottomrule
+\end{tabular}
+\end{table}
+
+The current product-norm proof allowance has infimum $(2/3)^s$ over
+the detection tuning $0<\vartheta<1$. Since
+$(2/3)^7\approx .0585277>.05$ before any other failure allowance,
+at least eight new checks are needed for this argument to establish
+95\% coverage. This is a lower limit on the \emph{proved allowance},
+not a lower bound on actual noncoverage. Its feasible counts do not
+overlap the $1/2/4/4$-check affordability frontier for these four actions
+on this saved cohort. A negative-capable endpoint using 16 new checks
+does not remove that particular cost obstruction.\quad\vcite{C4}
+
+The analytical $3$D and restrictive positive-residual $5$D examples use
+different matrices, frozen construction ledgers and $m=160$ counts.
+Their proved coverage, detection and selected-policy MSE remain valid
+without claiming rescue of the development cohort. Useful reuse of
+already paid information, other candidate actions, a different declared
+population or affordable structural assumptions require their own
+argument and subsequently frozen evaluation. No historical checking
+frequency validates the new endpoint's theorem or its wider power.

@@ -1,0 +1,133 @@
+\begingroup\raggedright
+\section*{Evidence sources and integration provenance}
+\phantomsection\addcontentsline{toc}{section}{Evidence sources and integration provenance}
+The labels below identify local research artifacts separately from external
+bibliographic references. The portable package includes the original V1--V4
+reports under \path{provenance/evidence/}, their numerical figure sources under
+\path{figure_sources/}, and dated continuation snapshots under \path{evidence/}.
+The accompanying \path{CLAIM_TO_SOURCE.csv} records claim, source, status and
+scope; \path{validation/evidence_literature_audit.json} fingerprints the inputs
+read for this revision. Full experiment checkpoints remain in the preserved
+versioned studies, rather than being silently represented by summary tables.
+No new stochastic experiment, bootstrap, oracle query or Lean build was
+performed while integrating the manuscript.
+
+\begin{description}
+\item[\vcite{M0}] Active October~15 manuscript source:
+\path{Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/}.
+Its October~15 PDF is identical to the uploaded \path{original_30pp.pdf}.
+The immediate integration base is the separately preserved October~19 source
+edition. All 17 historical formal statements retain their semantic labels and
+proof bodies; dated scope bridges distinguish the new continuation.
+\item[\vcite{E1}] \emph{Hutch++ MSE-optimal allocation: completed numerical results}:
+\path{q_finding/results_20261019_v1/main/RESULTS_REPORT.md}, per-$q$ curves,
+\path{policy_heldout_summary.csv}, convergence and rare-prefix records.
+\item[\vcite{E2}] \emph{Empirical upper bounds for Hutch++ sketch allocation}:
+\path{q_finding/empirical_q_bound_investigation_20261019_v2/EMPIRICAL_Q_BOUND_REPORT.md};
+\path{final_analysis/}, exact-integer cap statistics, targeted transition and
+independent-seed validation records.
+\item[\vcite{E3}] \emph{Where does the power-law quarter-budget cap work?}:
+\path{q_finding/power_quarter_cap_stress_20261019_v3/POWER_QUARTER_CAP_REPORT.md};
+\path{final_analysis/}, stage-separated checkpoints and source-backed floor map.
+\item[\vcite{E4}] \emph{Why the spectral floor changes MSE-optimal Hutch++ allocation}:
+\path{results/spectral_floor_mechanism_20261019_v4/SPECTRAL_FLOOR_MECHANISM_REPORT.md};
+\path{mechanism_analysis/}, \path{validation_analysis/}, frozen prediction and
+refinement ledgers, deterministic same-$U$ controls, independent boundary checks,
+and \path{audit/FINAL_INDEPENDENT_AUDIT.md}.
+\item[\vcite{C1}] Matched 24\% checking control, October~20:
+\path{evidence/checking_24pct_baseline_20261020_v1/RESULTS.md},
+its frozen configuration and \path{run_verified/method_summary.csv}.
+The 600 paths and 120,000 decisions belong to three fixed historical matrices;
+the $84/66$ penalty is separate from the held-out allocation result.
+\item[\vcite{C2}] Frozen repayment experiment, October~21:
+\path{evidence/checking_repayment_20261021_v1/REPORT.md},
+frozen experiment/roster and the cohort, decision and cost source tables.
+Its 57 matrices include 48 main and nine control matrices. Sampled fresh-final
+MSE and offline conditional-risk columns are retained separately.
+\item[\vcite{C3}] Observable-confidence development gate:
+\path{evidence/observable_confidence_policy_20261021_v1/REPORT.md},
+\path{BOUND_AUDIT.md}, \path{TRANSCRIPT_AUDIT.md}, the complete alternative
+grid and calibration tables. This reuses the 48-matrix/3,072-path main cohort
+as development evidence, with no independent confidence-policy production.
+Its analyzed endpoint is the old observable baseline-norm formula.
+\item[\vcite{C4}] Saved affordability audit:
+\path{evidence/checking_repairability_20261021_v1/REPORT.md},
+\path{BREAK_EVEN.csv} and \path{AUDIT.json}. The $1/2/4/4$-check frontier
+holds for the four frozen actions and the complete saved cohort.
+\item[\vcite{D1}] Earlier observable $\Delta$ note:
+\path{evidence/delta_upper_bound_20261021/main.tex},
+its PDF, \path{PROOF_STATUS.json} and \path{USEFULNESS_AUDIT.txt}.
+The old baseline-norm all-pairs endpoint and scalar-range alternative are
+distinct from historical T13 and the new $U_{\rm sep}$.
+\item[\vcite{N1}] Checked negative-endpoint continuation:
+\path{evidence/negative_u_lean_20261021_v1/OUTCOME.md},
+\path{required-signatures.json}, fidelity/assumption/dependency registers,
+exact arithmetic, source snapshots and the recorded validation receipt.
+The preserved complete archive accompanies the source delivery. Its 15-module,
+250-declaration audit is an existing audit, not a new build by this revision.
+\item[\vcite{F1}] Separately dated mathematical-chain companion:
+\path{evidence/mathematical_chain_20261021/Mathematical_Chain_20261021.pdf}
+and its source/scope ledger. Its historical formal-status table is preserved;
+Section~\ref{sec:formal-status} and \vcite{N1} describe the later continuation.
+\item[\vcite{L1}] Allocation-literature/pitch audit:
+\path{evidence/allocation_literature_pitch_20261021/PAPER_REGISTER.json}
+and the separate review. The focused confidence-paper recheck is recorded in
+\path{validation/evidence_literature_audit.json}; primary URLs and theorem
+locators are retained. Literature suggestions are not Lean-imported results.
+\end{description}
+
+Figures~\ref{fig:floor-map}--\ref{fig:mech-validation} are completed
+research figures with canonical vector files copied unchanged. Each is
+mapped to exact source CSVs in the accompanying \path{SOURCE_MAP.md}.
+Original theory/certification quantitative figures are retained; inherited
+recovery limitations are stated in Appendix~\ref{sec:record}. New $U_{\rm sep}$
+examples are analytical models, with a separate actual selected-estimator
+argument, and receive no empirical validation claim from \vcite{E1--E4,C1--C4}.
+Table~\ref{tab:claim-source-scope} summarizes the main evidence boundaries.
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.25\linewidth}
+ >{\raggedright\arraybackslash}p{.25\linewidth}
+ >{\raggedright\arraybackslash}p{.42\linewidth}@{}}
+\caption{Claim-to-source and scope crosswalk. The full machine-readable
+ledger also maps every one of the 17 retained historical statement labels.}
+\label{tab:claim-source-scope}\\
+\toprule Claim & Main source & Scope\\\midrule\endfirsthead
+\toprule Claim & Main source & Scope\\\midrule\endhead
+Historical T1--T15, including split results &
+Retained section sources; \vcite{M0,F1} &
+The original statements/proofs, with their individual assumptions; no claim
+that all historical results are newly Lean checked.\\
+Fixed-model coverage and joint safety, Theorem~\ref{thm:negative-u-coverage} &
+\vcite{N1}; actual public signatures &
+Fixed finite sign-check law; no general random-history lift for this endpoint.\\
+Exact $3$D detection and policy MSE, Example~\ref{ex:negative-u-perfect} and
+Theorem~\ref{thm:negative-u-paid-policy} &
+\vcite{N1}; exact register and actual selected estimator &
+All stipulated costs paid; checking/fresh-final law averaged after frozen
+construction, without a randomized construction/retry guarantee.\\
+Positive-residual class, Theorem~\ref{thm:negative-u-positive} &
+\vcite{N1}; positive-class fidelity register &
+$0<t\le1/100$ and explicit geometry; detection lower and MSE upper bounds,
+with stronger exact equalities remaining informal.\\
+19.8\% held-out allocation gain &
+\vcite{E1}; held-out/tuning CSVs &
+Mean Frobenius-normalized risks; training-selected fixed ratio, 186 held-out
+matrices, four dependent budgets each.\\
+27.3\% matched checking penalty &
+\vcite{C1}; verified summary &
+Three fixed matrices/600 paths; sample-variance heuristic; no new endpoint tested.\\
+Repayment and saved affordability &
+\vcite{C2--C4}; separate source tables &
+Actual sampled MSE separated from offline risk; later 48-matrix development
+cohort and four fixed actions; no universal impossibility.\\
+Variance-sensitive future comparisons &
+Primary papers in Section~\ref{sec:paired-literature}; \vcite{L1} &
+Certified population range, iid base observations and correct U-statistic
+variance/symmetrization; not proofs of $U_{\rm sep}$ or Lean-imported results.\\
+\bottomrule
+\end{longtable}
+The final delivery records compilation, cross-references, preserved inputs and
+rendered-page review separately. Compilation and source hashing do not repeat
+the recorded proof check or establish empirical power on an unseen cohort.
+
+\endgroup

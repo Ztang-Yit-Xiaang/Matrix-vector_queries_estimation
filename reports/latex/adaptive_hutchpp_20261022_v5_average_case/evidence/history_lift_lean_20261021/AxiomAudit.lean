@@ -1,0 +1,163 @@
+import RandNLA.HistoryConfidence
+
+set_option pp.universes true
+set_option pp.explicit true
+set_option pp.fullNames true
+
+#check @RandNLA.HistoryCertificate.PairStream
+#print axioms RandNLA.HistoryCertificate.PairStream
+#check @RandNLA.HistoryCertificate.streamLaw
+#print axioms RandNLA.HistoryCertificate.streamLaw
+#check @RandNLA.HistoryCertificate.«prefix»
+#print axioms RandNLA.HistoryCertificate.«prefix»
+#check @RandNLA.HistoryCertificate.measurable_prefix
+#print axioms RandNLA.HistoryCertificate.measurable_prefix
+#check @RandNLA.HistoryCertificate.finRangeEquiv
+#print axioms RandNLA.HistoryCertificate.finRangeEquiv
+#check @RandNLA.HistoryCertificate.prefix_measurePreserving
+#print axioms RandNLA.HistoryCertificate.prefix_measurePreserving
+#check @RandNLA.HistoryCertificate.prefix_map
+#print axioms RandNLA.HistoryCertificate.prefix_map
+#check @RandNLA.HistoryCertificate.prefix_real_preimage
+#print axioms RandNLA.HistoryCertificate.prefix_real_preimage
+#check @RandNLA.HistoryCertificate.original_stream_certificate
+#print axioms RandNLA.HistoryCertificate.original_stream_certificate
+#check @RandNLA.HistoryCertificate.paid_stream_certificate
+#print axioms RandNLA.HistoryCertificate.paid_stream_certificate
+#check @RandNLA.HistoryCertificate.historySigma
+#print axioms RandNLA.HistoryCertificate.historySigma
+#check @RandNLA.HistoryCertificate.eventSection
+#print axioms RandNLA.HistoryCertificate.eventSection
+#check @RandNLA.HistoryCertificate.history_stream_independent
+#print axioms RandNLA.HistoryCertificate.history_stream_independent
+#check @RandNLA.HistoryCertificate.measurable_eventSection
+#print axioms RandNLA.HistoryCertificate.measurable_eventSection
+#check @RandNLA.HistoryCertificate.event_probability_integral
+#print axioms RandNLA.HistoryCertificate.event_probability_integral
+#check @RandNLA.HistoryCertificate.integrable_section_probability
+#print axioms RandNLA.HistoryCertificate.integrable_section_probability
+#check @RandNLA.HistoryCertificate.event_probability_le_of_sections
+#print axioms RandNLA.HistoryCertificate.event_probability_le_of_sections
+#check @RandNLA.HistoryCertificate.le_event_probability_of_sections
+#print axioms RandNLA.HistoryCertificate.le_event_probability_of_sections
+#check @RandNLA.HistoryCertificate.event_probability_le_integral_of_sections
+#print axioms RandNLA.HistoryCertificate.event_probability_le_integral_of_sections
+#check @RandNLA.HistoryCertificate.integral_le_event_probability_of_sections
+#print axioms RandNLA.HistoryCertificate.integral_le_event_probability_of_sections
+#check @RandNLA.HistoryCertificate.fresh_stream_condDistrib
+#print axioms RandNLA.HistoryCertificate.fresh_stream_condDistrib
+#check @RandNLA.HistoryCertificate.conditional_event_probability
+#print axioms RandNLA.HistoryCertificate.conditional_event_probability
+#check @RandNLA.HistoryCertificate.conditional_event_probability_le
+#print axioms RandNLA.HistoryCertificate.conditional_event_probability_le
+#check @RandNLA.HistoryCertificate.le_conditional_event_probability
+#print axioms RandNLA.HistoryCertificate.le_conditional_event_probability
+#check @RandNLA.HistoryCertificate.conditional_event_probability_le_of_sections
+#print axioms RandNLA.HistoryCertificate.conditional_event_probability_le_of_sections
+#check @RandNLA.HistoryCertificate.le_conditional_event_probability_of_sections
+#print axioms RandNLA.HistoryCertificate.le_conditional_event_probability_of_sections
+#check @RandNLA.HistoryCertificate.ModelHistoryMeasurable
+#print axioms RandNLA.HistoryCertificate.ModelHistoryMeasurable
+#check @RandNLA.HistoryCertificate.ModelHistoryMeasurable.mk
+#check @RandNLA.HistoryCertificate.OriginalHistoryMeasurable
+#print axioms RandNLA.HistoryCertificate.OriginalHistoryMeasurable
+#check @RandNLA.HistoryCertificate.OriginalHistoryMeasurable.mk
+#check @RandNLA.HistoryCertificate.PaidHistoryMeasurable
+#print axioms RandNLA.HistoryCertificate.PaidHistoryMeasurable
+#check @RandNLA.HistoryCertificate.PaidHistoryMeasurable.mk
+#check @RandNLA.HistoryCertificate.ModelHistoryMeasurable.Ha
+#print axioms RandNLA.HistoryCertificate.ModelHistoryMeasurable.Ha
+#check @RandNLA.HistoryCertificate.ModelHistoryMeasurable.H0
+#print axioms RandNLA.HistoryCertificate.ModelHistoryMeasurable.H0
+#check @RandNLA.HistoryCertificate.OriginalHistoryMeasurable.originalProbes
+#print axioms RandNLA.HistoryCertificate.OriginalHistoryMeasurable.originalProbes
+#check @RandNLA.HistoryCertificate.OriginalHistoryMeasurable.candidateProbes
+#print axioms RandNLA.HistoryCertificate.OriginalHistoryMeasurable.candidateProbes
+#check @RandNLA.HistoryCertificate.PaidHistoryMeasurable.finalProbes
+#print axioms RandNLA.HistoryCertificate.PaidHistoryMeasurable.finalProbes
+#check @RandNLA.HistoryCertificate.measurable_history_quadraticForm
+#print axioms RandNLA.HistoryCertificate.measurable_history_quadraticForm
+#check @RandNLA.HistoryCertificate.ModelHistoryMeasurable.candidateVariance
+#print axioms RandNLA.HistoryCertificate.ModelHistoryMeasurable.candidateVariance
+#check @RandNLA.HistoryCertificate.ModelHistoryMeasurable.baselineVariance
+#print axioms RandNLA.HistoryCertificate.ModelHistoryMeasurable.baselineVariance
+#check @RandNLA.HistoryCertificate.measurable_nat_dispatch
+#print axioms RandNLA.HistoryCertificate.measurable_nat_dispatch
+#check @RandNLA.HistoryCertificate.originalHistoryAverage
+#print axioms RandNLA.HistoryCertificate.originalHistoryAverage
+#check @RandNLA.HistoryCertificate.originalHistoryDelta
+#print axioms RandNLA.HistoryCertificate.originalHistoryDelta
+#check @RandNLA.HistoryCertificate.originalHistoryRadius
+#print axioms RandNLA.HistoryCertificate.originalHistoryRadius
+#check @RandNLA.HistoryCertificate.paidHistoryAverage
+#print axioms RandNLA.HistoryCertificate.paidHistoryAverage
+#check @RandNLA.HistoryCertificate.paidHistoryDelta
+#print axioms RandNLA.HistoryCertificate.paidHistoryDelta
+#check @RandNLA.HistoryCertificate.paidHistoryRadius
+#print axioms RandNLA.HistoryCertificate.paidHistoryRadius
+#check @RandNLA.HistoryCertificate.original_history_average_measurable
+#print axioms RandNLA.HistoryCertificate.original_history_average_measurable
+#check @RandNLA.HistoryCertificate.paid_history_average_measurable
+#print axioms RandNLA.HistoryCertificate.paid_history_average_measurable
+#check @RandNLA.HistoryCertificate.original_history_delta_measurable
+#print axioms RandNLA.HistoryCertificate.original_history_delta_measurable
+#check @RandNLA.HistoryCertificate.paid_history_delta_measurable
+#print axioms RandNLA.HistoryCertificate.paid_history_delta_measurable
+#check @RandNLA.HistoryCertificate.original_history_radius_measurable
+#print axioms RandNLA.HistoryCertificate.original_history_radius_measurable
+#check @RandNLA.HistoryCertificate.paid_history_radius_measurable
+#print axioms RandNLA.HistoryCertificate.paid_history_radius_measurable
+#check @RandNLA.HistoryCertificate.original_coverage_event_measurable
+#print axioms RandNLA.HistoryCertificate.original_coverage_event_measurable
+#check @RandNLA.HistoryCertificate.paid_coverage_event_measurable
+#print axioms RandNLA.HistoryCertificate.paid_coverage_event_measurable
+#check @RandNLA.HistoryCertificate.original_joint_harm_event_measurable
+#print axioms RandNLA.HistoryCertificate.original_joint_harm_event_measurable
+#check @RandNLA.HistoryCertificate.paid_joint_harm_event_measurable
+#print axioms RandNLA.HistoryCertificate.paid_joint_harm_event_measurable
+#check @RandNLA.HistoryCertificate.fresh_joint_map
+#print axioms RandNLA.HistoryCertificate.fresh_joint_map
+#check @RandNLA.HistoryCertificate.fresh_joint_measurePreserving
+#print axioms RandNLA.HistoryCertificate.fresh_joint_measurePreserving
+#check @RandNLA.HistoryCertificate.fresh_event_probability
+#print axioms RandNLA.HistoryCertificate.fresh_event_probability
+#check @RandNLA.HistoryCertificate.fresh_event_probability_integral
+#print axioms RandNLA.HistoryCertificate.fresh_event_probability_integral
+#check @RandNLA.HistoryCertificate.fresh_event_probability_le_of_sections
+#print axioms RandNLA.HistoryCertificate.fresh_event_probability_le_of_sections
+#check @RandNLA.HistoryCertificate.le_fresh_event_probability_of_sections
+#print axioms RandNLA.HistoryCertificate.le_fresh_event_probability_of_sections
+#check @RandNLA.HistoryCertificate.fresh_condDistrib
+#print axioms RandNLA.HistoryCertificate.fresh_condDistrib
+#check @RandNLA.HistoryCertificate.fresh_conditional_event_probability
+#print axioms RandNLA.HistoryCertificate.fresh_conditional_event_probability
+#check @RandNLA.HistoryCertificate.fresh_conditional_event_probability_le
+#print axioms RandNLA.HistoryCertificate.fresh_conditional_event_probability_le
+#check @RandNLA.HistoryCertificate.le_fresh_conditional_event_probability
+#print axioms RandNLA.HistoryCertificate.le_fresh_conditional_event_probability
+#check @RandNLA.HistoryCertificate.originalHistoryCoverage
+#print axioms RandNLA.HistoryCertificate.originalHistoryCoverage
+#check @RandNLA.HistoryCertificate.originalHistoryJointHarm
+#print axioms RandNLA.HistoryCertificate.originalHistoryJointHarm
+#check @RandNLA.HistoryCertificate.paidHistoryCoverage
+#print axioms RandNLA.HistoryCertificate.paidHistoryCoverage
+#check @RandNLA.HistoryCertificate.paidHistoryJointHarm
+#print axioms RandNLA.HistoryCertificate.paidHistoryJointHarm
+#check @RandNLA.HistoryCertificate.original_history_section_certificate
+#print axioms RandNLA.HistoryCertificate.original_history_section_certificate
+#check @RandNLA.HistoryCertificate.paid_history_section_certificate
+#print axioms RandNLA.HistoryCertificate.paid_history_section_certificate
+#check @RandNLA.HistoryCertificate.integrable_history_confidence
+#print axioms RandNLA.HistoryCertificate.integrable_history_confidence
+#check @RandNLA.HistoryCertificate.original_history_certificate
+#print axioms RandNLA.HistoryCertificate.original_history_certificate
+#check @RandNLA.HistoryCertificate.paid_history_certificate
+#print axioms RandNLA.HistoryCertificate.paid_history_certificate
+#check @RandNLA.HistoryCertificate.original_history_fixed_confidence
+#print axioms RandNLA.HistoryCertificate.original_history_fixed_confidence
+#check @RandNLA.HistoryCertificate.paid_history_fixed_confidence
+#print axioms RandNLA.HistoryCertificate.paid_history_fixed_confidence
+#check @RandNLA.HistoryCertificate.original_procedure_certificate
+#print axioms RandNLA.HistoryCertificate.original_procedure_certificate
+#check @RandNLA.HistoryCertificate.paid_procedure_certificate
+#print axioms RandNLA.HistoryCertificate.paid_procedure_certificate

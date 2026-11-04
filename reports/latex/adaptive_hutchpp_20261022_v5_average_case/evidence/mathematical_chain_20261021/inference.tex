@@ -1,0 +1,137 @@
+\section{From empirical risk information to a valid acceptance event}
+\subsection{C8: sample variance estimates the relevant numerator}
+Throughout this section, moments and probabilities are conditional on $\F$ unless another conditioning field is displayed. The actions and comparison counts are frozen by $\F$. Checking probes $\widetilde g_i$ are iid coordinate-Rademacher vectors drawn independently of $\F$. Define $R_x=R_{Q_x}$ and $H_x=H_{Q_x}(A)$ for each action $x\in\{a,0\}$, and set
+\[
+X_{x,i}=\widetilde g_i^\top H_x\widetilde g_i,\quad \mu_x=\tr H_x,\quad
+\sigma_x^2=\Var(X_{x,i}\mid\F)=2E_R(Q_x).
+\]
+Here $\sigma_x^2$ is the single-probe variance, not the estimator MSE. Cached $AQ_x$ lets one new product $A\widetilde g_i$ serve every action:
+\[
+h_{x,i}=\widetilde g_i-Q_xQ_x^\top \widetilde g_i,\qquad
+Ah_{x,i}=A\widetilde g_i-(AQ_x)Q_x^\top \widetilde g_i,\qquad X_{x,i}=h_{x,i}^\top Ah_{x,i}.
+\]
+For $s\ge2$ iid observations of one action, set $Y_i=X_i-\mu$, $\sigma^2=\E Y_i^2$, and $\mu_4=\E Y_i^4$. Then
+\begin{align}\label{eq:samplevariance}
+\widehat\sigma_s^{\,2}&=\frac1{s-1}\sum_i(X_i-\overline X)^2
+ =\frac1{s(s-1)}\sum_{i<j}(X_i-X_j)^2,\\
+\widehat\sigma_s^{\,2}-\sigma^2&=\frac1s\sum_i(Y_i^2-\sigma^2)
+ -\frac2{s(s-1)}\sum_{i<j}Y_iY_j.\label{eq:hoeffding}
+\end{align}
+Both components are centered and uncorrelated. Different pair products are uncorrelated for the same centering reason used in the quadratic-form variance proof. Thus
+\begin{equation}\label{eq:samplevarmom}
+\E\widehat\sigma_s^{\,2}=\sigma^2,\qquad
+\Var(\widehat\sigma_s^{\,2})=\frac{\mu_4-\sigma^4}{s}+\frac{2\sigma^4}{s(s-1)}.
+\end{equation}
+For $\sigma^2>0$, actual kurtosis $K=\mu_4/\sigma^4\ge1$ gives relative variance $[K-1+2/(s-1)]/s$. When $\sigma^2=0$, observations and their sample variance are deterministic. A theorem for the degenerate pair component alone does not control the first component or the whole sample variance.
+\source{Report Lemma 5.1, PDF pp.\ 12--13. The deterministic pair identity, iid fourth moments, orthogonality, and variance calculation are separate Lean prerequisites.}
+
+\subsection{C9: pairing requires a mixed-moment analysis}
+For fixed positive comparison counts $\ell_a,\ell_0$, define $\RR_x=\RR_R(Q_x,\ell_x)=\sigma_x^2/\ell_x$ for $x\in\{a,0\}$ and put
+\[
+\Delta=\frac{\sigma_a^2}{\ell_a}-\frac{\sigma_0^2}{\ell_0},\qquad
+\widehat\Delta=\frac{\widehat\sigma_{a,s}^{\,2}}{\ell_a}-\frac{\widehat\sigma_{0,s}^{\,2}}{\ell_0}.
+\]
+Linearity gives $\E\widehat\Delta=\Delta$ without between-action independence, while
+\begin{equation}\label{eq:pairedvariance}
+\Var(\widehat\Delta)=\frac{\Var(\widehat\sigma_{a,s}^{\,2})}{\ell_a^2}
+ +\frac{\Var(\widehat\sigma_{0,s}^{\,2})}{\ell_0^2}
+ -\frac{2\Cov(\widehat\sigma_{a,s}^{\,2},\widehat\sigma_{0,s}^{\,2})}{\ell_a\ell_0}.
+\end{equation}
+The covariance sign determines whether sharing observations helps relative to independent observations with identical marginals.
+
+\begin{proposition}[An explicit pairing bridge]\label{prop:covariance}
+For iid paired vectors $(Y_{a,i},Y_{0,i})$ with centered marginals and finite fourth moments, let $\gamma_{a0}=\E[Y_aY_0]$ and $\mu_{22}=\E[Y_a^2Y_0^2]$. Then
+\begin{equation}\label{eq:covariance}
+\Cov(\widehat\sigma_{a,s}^{\,2},\widehat\sigma_{0,s}^{\,2})
+ =\frac{\mu_{22}-\sigma_a^2\sigma_0^2}{s}+\frac{2\gamma_{a0}^2}{s(s-1)}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Use \eqref{eq:hoeffding} for each action. Covariance of the linear components is $(\mu_{22}-\sigma_a^2\sigma_0^2)/s$. Linear--pair cross terms vanish because the unpaired observation has mean zero. In the pair--pair terms, only identical unordered pairs survive. Each contributes $\gamma_{a0}^2$, and $[2/(s(s-1))]^2\binom{s}{2}\gamma_{a0}^2=2\gamma_{a0}^2/[s(s-1)]$.
+\end{proof}
+For common Rademacher probes, sign-pair orthogonality also gives
+$\gamma_{a0}=2\langle\off(H_a),\off(H_0)\rangle_F$.
+Formula \eqref{eq:covariance} explains why marginal variance or spectral rank alone does not predict the benefit of pairing: mixed fourth moments matter too. It is an exact mathematical identity, not an observable high-confidence bound for those mixed moments.
+\source{Equation \eqref{eq:pairedvariance} is Report Proposition 5.2, PDF pp.\ 13--14. Proposition \ref{prop:covariance} is a connecting derivation in this companion from Lemma 5.1, not an additional theorem claimed by the report or a completed Lean probability proof.}
+
+\subsection{C10: the fourth moment must precede numerical confidence bounds}
+For one fixed action, write $C=\off(H_Q)$, which is symmetric and zero diagonal, and $Y=\widetilde g^\top C\widetilde g$ for a fresh checking probe $\widetilde g$. For $C\ne0$, $\sigma^2=2\|C\|_F^2$ and $\kappa=\|C\|_2/\|C\|_F$. The report proves
+\begin{align}\label{eq:fourth}
+\E Y^4={}&3\sigma^4+48\tr(C^4)-96\sum_i[(C^2)_{ii}]^2
+ +32\sum_{i,j}C_{ij}^4,\\
+K=\frac{\E Y^4}{\sigma^4}&\le3+12\kappa^2\le15.\label{eq:kurtosis}
+\end{align}
+Only edge multisets with even degree survive the sign expansion: four copies of one edge, two pairs of edges, or a four-cycle. Their multiplicities are $1,6,24$. The combined correction in \eqref{eq:fourth} is nonpositive because $\sum_{ij}C_{ij}^4\le\sum_i[(C^2)_{ii}]^2$. Use $\tr(C^4)\le\|C\|_2^2\|C\|_F^2$ and $\sigma^4=4\|C\|_F^4$ for \eqref{eq:kurtosis}.
+
+The bound 15 applies to a degree-two residual observation. A centered signed difference of pair-squared observations has degree at most four; it does not inherit kurtosis 15. The report separately records the degree-four hypercontractive envelope 6561. The actual $K$ is a distributional quantity, not a sample kurtosis one may insert into a confidence formula without further justification.
+\source{Report Lemma A.1, PDF p.\ 29. This lemma is logically earlier than the numerical bounds in Section 6, despite appearing in an appendix.}
+
+\subsection{C11: two specific confidence routes are budget-vacuous}
+For one positive-variance action, Chebyshev and \eqref{eq:samplevarmom} give
+\[
+\PP\left(\left|\widehat\sigma_s^{\,2}/\sigma^2-1\right|\ge t\right)
+ \le\frac{K-1+2/(s-1)}{s t^2}.
+\]
+For two actions, allocate $\delta_{\rm joint}/2$ each and use the known bound 15:
+\begin{equation}\label{eq:cheb}
+\varepsilon_{\rm Ch}=\sqrt{\frac{2[14+2/(s-1)]}{s\delta_{\rm joint}}}.
+\end{equation}
+On one joint event, $\sigma_x^2\ge\widehat\sigma_{x,s}^{\,2}/(1+\varepsilon_{\rm Ch})$ and, if $\varepsilon_{\rm Ch}<1$, $\sigma_x^2\le\widehat\sigma_{x,s}^{\,2}/(1-\varepsilon_{\rm Ch})$. At total failure $0.05$ and $2\le s\le32$, the smallest radius is $4.192928\ldots>1$, so this candidate-upper-bound inversion is vacuous.
+
+Cantelli gives a simpler component calculation. For $V_i=Y_i^2/\sigma^2$, $\E V_i=1$, $\Var(V_i)=K-1$, and
+\begin{equation}\label{eq:component}
+\PP(\overline V\le1-t)\le\frac{K-1}{K-1+s t^2}
+ \le\frac{14}{14+s t^2}>\frac7{23},\quad 0<t<1,\ s\le32.
+\end{equation}
+This exceeds a target $0.05$, but is a floor on the \emph{computed upper bound}, not on failure probability. Moreover
+\[
+\frac{\widehat\sigma_s^{\,2}}{\sigma^2}=\frac{s}{s-1}
+ \left[\overline V-\frac{(\overline X-\mu)^2}{\sigma^2}\right],
+\]
+so controlling $\overline V$ alone does not control the complete sample variance. For $K=1$, $V_i=1$ almost surely and the exact-$K$ component bound is zero; that does not remove the sample-mean correction.
+
+For the separate scale-estimation problem, let $n_{\rm scale}\ge2$ be its observation count and $K_{\rm scale}$ its actual kurtosis. If the scalar variance is $\sigma_{\rm scale}^2>0$, then $K_{\rm scale}=\mu_{4,\rm scale}/\sigma_{\rm scale}^4$. At failure allowance $0<\delta_{\rm scale}<1$, define
+\[
+\varepsilon_{\rm scale}=\sqrt{\frac{K_{\rm scale}-1+2/(n_{\rm scale}-1)}{n_{\rm scale}\delta_{\rm scale}}}.
+\]
+Its exact-kurtosis relative-radius boundary is
+\begin{equation}\label{eq:scale}
+\varepsilon_{\rm scale}<1\quad\Longleftrightarrow\quad
+\delta_{\rm scale}n_{\rm scale}(n_{\rm scale}-1)
+ >(K_{\rm scale}-1)(n_{\rm scale}-1)+2.
+\end{equation}
+At input $K_{\rm scale}=3$ and $\delta_{\rm scale}=0.05$, $n_{\rm scale}=41$ is equality and $n_{\rm scale}=42$ is the first strict success. Only if each such observation uses two probes does its query count become $s_{\rm scale}=2n_{\rm scale}=84$. This conditional arithmetic does not assert $K_{\rm scale}=3$ for the actual paired statistic.
+\source{Report Propositions 6.1--6.2, PDF pp.\ 16--18, and Proposition A.2, pp.\ 29--30. The old 81-based radius and truncation route are historical, rather than the main current chain.}
+
+\subsection{C12: a valid norm prior yields a positive confidence theorem}
+Assume nested residual projectors $R_aR_0=R_a$, a pre-checking bound $\|H_0\|_F\le M_0$, an even checking count $s\ge2$, and $0<\delta<1$. Then $H_a=R_aH_0R_a$, so both actions have $\sigma_x^2\le2M_0^2$. Use $n_{\rm pair}=s/2$ independent pairs and
+\[
+W_{x,j}=\frac{(X_{x,2j-1}-X_{x,2j})^2}{2},\quad
+D_j=\frac{W_{a,j}}{\ell_a}-\frac{W_{0,j}}{\ell_0},\quad
+\overline D=\frac1{n_{\rm pair}}\sum_{j=1}^{n_{\rm pair}}D_j.
+\]
+The moment identity at sample size two gives
+\[
+\Var(W_x)=\frac{\mu_{4,x}+\sigma_x^4}{2}\le8\sigma_x^4.
+\]
+The centered $L^2$ triangle inequality allows arbitrary within-pair dependence:
+\begin{align}\label{eq:prior}
+\Var(D_j)&\le8\left(\frac{\sigma_a^2}{\ell_a}+\frac{\sigma_0^2}{\ell_0}\right)^2
+ \le32M_0^4\left(\frac1{\ell_a}+\frac1{\ell_0}\right)^2,\\
+\Var(\overline D)&\le\frac{64M_0^4}{s}
+ \left(\frac1{\ell_a}+\frac1{\ell_0}\right)^2.\nonumber
+\end{align}
+Cantelli therefore establishes
+\begin{equation}\label{eq:ucb}
+\boxed{\PP\left(\Delta\le\overline D+
+ 8M_0^2\left(\frac1{\ell_a}+\frac1{\ell_0}\right)
+ \sqrt{\frac{1-\delta}{s\delta}}\ \middle|\ \F\right)\ge1-\delta.}
+\end{equation}
+When $M_0=0$, both actions have zero residual risk and the conclusion is deterministic. A probabilistic prior needs a failure allowance. The statistic uses disjoint pairs; it is not the all-pairs statistic $\widehat\Delta$.
+\source{Report Theorem 6.3, PDF pp.\ 18--19. The improved constants form the dependency chain $15\ \Rightarrow\ 8\ \Rightarrow\ 32\ \Rightarrow\ 64/s\ \Rightarrow\ 8$ in the radius. None proves that obtaining $M_0$ is cheap or that the bound accepts usefully.}
+
+\subsection{C13: selection safety needs simultaneous coverage}
+Assume one event $\mathcal E$ has $\PP(\mathcal E\mid\F)\ge1-\delta_{\rm joint}$ and covers every eligible frozen action: $\operatorname{LCB}_x\le\RR_x\le\operatorname{UCB}_x$ on $\mathcal E$. Then measurable selection with $\operatorname{UCB}_a\le\operatorname{LCB}_0$ gives $\RR_a\le\RR_0$ on $\mathcal E$. A joint risk-difference UCB such as \eqref{eq:ucb} supplies an alternative: accept only when its right-hand bound is nonpositive. For multiple candidates or checking stages, establish simultaneous coverage or allocate failure probabilities whose sum is controlled.
+
+The conclusion is $\PP(\text{accept and harmful})\le\delta_{\rm joint}$. It does not imply the same bound on harm conditional on acceptance, and it does not repay the costs of abstention. A selected baseline is safe by equality only relative to the same feasible baseline risk in the coverage statement.
+\source{Report Proposition 5.3, PDF pp.\ 14--15. It is the logical consumer of a valid confidence event, not a construction of one.}

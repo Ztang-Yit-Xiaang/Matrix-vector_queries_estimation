@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "core_statement_proof_blocks": 17,
+  "additional_offline_identity_blocks": 1,
+  "all_statement_proof_blocks": [
+    {
+      "label": "thm:T4",
+      "kind": "proposition",
+      "title": "Realized successful and failed marginal identities",
+      "file": "allocation.tex",
+      "statement_and_proof_sha256": "f8c029fa7592c0041ca8b2d70d9cc35e31f9f14f79788b105417e79a71706a11",
+      "byte_identical": true
+    },
+    {
+      "label": "cor:ideal",
+      "kind": "corollary",
+      "title": "Ideal spectral marginal and step knee",
+      "file": "allocation.tex",
+      "statement_and_proof_sha256": "40bfa60c4aee5d084406cbf34d9fdd724e5570091ee408b3feb283251fa0d578",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T5",
+      "kind": "lemma",
+      "title": "Structured residual energy",
+      "file": "capture.tex",
+      "statement_and_proof_sha256": "8d5c72e8a6e7d08bd5c6bf09ddbbc0e856962db72c775b01969c449a9285a10c",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T5b",
+      "kind": "lemma",
+      "title": "Square-sketch graph and principal angles",
+      "file": "capture.tex",
+      "statement_and_proof_sha256": "6e3c8b95847ae1148555a5b595d30144458dacac9d86f2999326cb506a374116",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T6",
+      "kind": "proposition",
+      "title": "A missing signal direction can be invisible to the pilot",
+      "file": "capture.tex",
+      "statement_and_proof_sha256": "613c2aaa7d3a2721a63dc340bca44fe8016cb47ec154739713843de565428dcf",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T7",
+      "kind": "lemma",
+      "title": "Exact sample-variance moments and Hoeffding decomposition",
+      "file": "certification.tex",
+      "statement_and_proof_sha256": "9f5c883da74257d849d31cf4f2d012fa15ce314208e2ea1c1a65d8e1eedfe93d",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T8",
+      "kind": "proposition",
+      "title": "Direct common-probe risk differences",
+      "file": "certification.tex",
+      "statement_and_proof_sha256": "2280cf6e2de9ac739b0d8f9e937b37ef333c97dec86693b3cecef73f627b2301",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T9",
+      "kind": "proposition",
+      "title": "Simultaneous bounds imply safe acceptance",
+      "file": "certification.tex",
+      "statement_and_proof_sha256": "5c377ddac02f0f744136f94fd8b61722aebdcc61e4b00700f6d84870102b2c43",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T10",
+      "kind": "proposition",
+      "title": "Paid fallback is not the original baseline",
+      "file": "certification.tex",
+      "statement_and_proof_sha256": "d822a7682246fa509d6bb560015ef275dade60a1bd599b303ab33abaa2eaa9bf",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T11",
+      "kind": "proposition",
+      "title": "The conservative simultaneous variance bound is budget-vacuous",
+      "file": "confidence.tex",
+      "statement_and_proof_sha256": "679079a2b76508b1e2185fe109dd44edfd039b29b153b05241914298c12c7457",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T12",
+      "kind": "proposition",
+      "title": "The conservative one-sided component bound remains too loose",
+      "file": "confidence.tex",
+      "statement_and_proof_sha256": "e19c192679bb409de2a68e3d89353693bbbd92ff51b440e337174989a81759b8",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T13",
+      "kind": "theorem",
+      "title": "A valid norm prior supplies a finite paired radius",
+      "file": "confidence.tex",
+      "statement_and_proof_sha256": "39ed4bdb68ac2063e7a5825fef4d878736a926dbe7ec3367079574c4bb8dcd3c",
+      "byte_identical": true
+    },
+    {
+      "label": "eq:decomposition",
+      "kind": "identity",
+      "title": "Fixed-projector Rademacher energy, with normalized PSD power component",
+      "file": "offline_allocation.tex",
+      "statement_and_proof_sha256": "7c04916b4bd41ce5e0d5a8219fe316d01237fc0d00cb314afd14e8f24f587d2a",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T1",
+      "kind": "proposition",
+      "title": "Exact construction accounting",
+      "file": "preliminaries.tex",
+      "statement_and_proof_sha256": "601e92d74e2af9d23871c7c6da2e2df3d49203704f2b8d173d438eb0ced3f90f",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T2",
+      "kind": "theorem",
+      "title": "Conditional unbiasedness, including sequential decisions",
+      "file": "preliminaries.tex",
+      "statement_and_proof_sha256": "6c2eb3440fd6bde2b3fc08c0577bc66d65da5874c32fd0a4a85dc8be449d3f52",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T3",
+      "kind": "theorem",
+      "title": "Exact conditional Gaussian and Rademacher risk",
+      "file": "preliminaries.tex",
+      "statement_and_proof_sha256": "334202a676ad763785b589d135c3277548f086df4199a41f8652b8605c5cff3e",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T14",
+      "kind": "lemma",
+      "title": "A corrected degree-two fourth moment",
+      "file": "technical.tex",
+      "statement_and_proof_sha256": "74cbf7e06d42bf9b86dd69fbe3829a8f2fc24a4333bcf0e89b377db519c94740",
+      "byte_identical": true
+    },
+    {
+      "label": "thm:T15",
+      "kind": "proposition",
+      "title": "The exact scale-estimation boundary",
+      "file": "technical.tex",
+      "statement_and_proof_sha256": "7154fa0b2b8679e96b56b7d792e98be57e1a7a7c636d65bcf57e679a188d4357",
+      "byte_identical": true
+    }
+  ],
+  "empirical_assets_and_source_files": 40,
+  "historical_assets_identical": true
+}

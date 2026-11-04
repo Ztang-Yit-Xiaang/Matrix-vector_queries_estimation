@@ -1,0 +1,93 @@
+% Compile from this directory. The local PDF is built from these sources.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx,booktabs,longtable,array,float,tabularx}
+\usepackage{lmodern}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\MSE}{\operatorname{MSE}}
+\newcommand{\off}{\operatorname{off}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Exp}{\mathbb E}
+\newcommand{\pcap}{\widehat\Delta_{25}}
+\newcommand{\vcite}[1]{\textup{\textsf{[#1]}}}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{bookmark}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{identity}[theorem]{Identity}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+\DeclareMathOperator{\rank}{rank}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\hutchpp}{Hutch\raisebox{.35ex}{\scriptsize++}}
+\newfloat{algorithm}{tbp}{loa}
+\floatname{algorithm}{Algorithm}
+\floatstyle{ruled}
+\restylefloat{algorithm}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{.2em}
+\setcounter{topnumber}{2}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\textfraction}{.08}
+\hypersetup{pdftitle={Adaptive Hutch++: Query Allocation, Observable Risk Bounds, and Paid-Policy MSE},
+ pdfauthor={Yit Xiaang Ztang},
+ pdfsubject={October 22 integrated edition: fixed-model negative-U results and preserved empirical evidence}}
+\title{Adaptive \hutchpp: Query Allocation,\\Observable Risk Bounds,\\and Paid-Policy MSE}
+% Author name confirmed on September 30, 2026.
+\author{Yit Xiaang Ztang\\
+ \small Faculty advisor: Prof.\ Swati Padmanabhan}
+\date{October 22, 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Under a fixed matrix--vector query budget, Hutch++ trades queries used to learn a subspace against queries left to estimate its residual trace. This report connects that ledger to exact conditional Rademacher variance, fresh-final mean squared error (MSE), an observable upper bound on a candidate's MSE difference, and the MSE of the complete paid selection policy. A valid bound can be too conservative to recognize an actual improvement. A new candidate-sensitive endpoint has fixed-model coverage of at least 95.3489\% under an explicit 16-check calibration. Separate proofs establish approximately 99.997\% strict acceptance and a complete-policy MSE ratio of $79/2293760$ in a perfect-removal example; a restrictive positive-residual class also has proved acceptance and paid-MSE bounds. These favorable results do not establish useful power for moderate improvements or an affordable adaptive algorithm. The preserved offline allocation studies show that a quarter-budget sketch can be effective on a restricted grid but fails at smaller spectral floors. Historical heuristic checks, fixed-allocation gains, and confidence theorems remain separate evidence. The new finite matrix/sign results have an existing Lean audit; general random-history lifting, executable query accounting, and practical affordability remain open.
+\end{abstract}
+\clearpage
+\input{sections/readers_guide}
+\tableofcontents
+\clearpage
+
+\input{sections/introduction}
+\input{sections/notation_register}
+\input{sections/preliminaries}
+\input{sections/mathematical_chain}
+\input{sections/allocation}
+\input{sections/capture}
+\input{sections/certification}
+\input{sections/confidence}
+\input{sections/delta_bounds}
+\input{sections/negative_u}
+\input{sections/formal_status}
+\input{sections/related_work}
+\input{sections/checking_development}
+\input{sections/experiments}
+\clearpage
+\input{sections/discussion}
+
+\clearpage
+\input{sections/offline_allocation}
+\clearpage
+\input{sections/evidence_source_map}
+\clearpage
+\phantomsection\addcontentsline{toc}{section}{References}
+\bibliographystyle{plain}
+\bibliography{references}
+\clearpage
+\appendix
+\input{sections/technical}
+\input{sections/provenance}
+\end{document}

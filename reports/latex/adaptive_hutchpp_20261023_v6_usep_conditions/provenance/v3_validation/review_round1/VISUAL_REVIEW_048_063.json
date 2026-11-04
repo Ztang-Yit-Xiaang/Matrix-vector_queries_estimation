@@ -1,0 +1,283 @@
+{
+  "date": "2026-10-22",
+  "reviewer": "notation_records_audit",
+  "edition": "v3 research report",
+  "status": "VISUAL_PASS_WITH_MINOR_READER_CLARIFICATIONS",
+  "pdf_sha256": "6eab6132613c82f5ce754596aa5b0af36a33fbf6322c9a5da59d717e4b48ca02",
+  "render_manifest": "validation/PAGE_RENDER_MANIFEST.json",
+  "page_count": 63,
+  "dpi": 150,
+  "page_range": [
+    48,
+    63
+  ],
+  "every_assigned_image_directly_opened": true,
+  "method": "Opened every assigned150dpi page JPEG using view_image at readable full-page size; read source only to locate concrete prose/notation findings. Not a thumbnail-only or extraction-only layout check.",
+  "pages": [
+    {
+      "page": 48,
+      "image": "validation/rendered_pages/page-048.jpg",
+      "image_sha256": "9e3d93c5aa0778de89b9342f6430413ca7a301258b66e02cbafdf7393594a78d",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "Table9 distinguishes observed95%matrix coverage from a confidence event. Hatted empirical widths, exact rank-one counterexample and restricted quarter-cap finding readable; no clipping.",
+      "issue_ids": []
+    },
+    {
+      "page": 49,
+      "image": "validation/rendered_pages/page-049.jpg",
+      "image_sha256": "f26a9f0871678527c50093aa4ca4cb669488eebd6c52328cf1146588410b9d8e",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "Training/held-out fixed-allocation setup, mean-risk estimand,19.8%gain and rare-capture example clear. Floor-study generator, case count and Table10 readable; dependence and finite-grid scope stated.",
+      "issue_ids": []
+    },
+    {
+      "page": 50,
+      "image": "validation/rendered_pages/page-050.jpg",
+      "image_sha256": "8a90066592d24c176f7a8f9d9eab72bd23e9db0b9289c72dd08b67723cea8e7e",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "Small-floor failures and exact fixed-projector decomposition/derivation readable. D(Q),T0(Q),C0(Q) defined separately; no risk/projector or count alias confusion.",
+      "issue_ids": []
+    },
+    {
+      "page": 51,
+      "image": "validation/rendered_pages/page-051.jpg",
+      "image_sha256": "962288e91eb35dda4ae8eb55321903defb6dce49215955b2ea2d8f85e8fbb4a6",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "All seven floor-map panels, legends and caption legible. Observed excess, finite-sample uncertainty, unequal precision and capped-oracle versus fixed-width distinction clear.",
+      "issue_ids": []
+    },
+    {
+      "page": 52,
+      "image": "validation/rendered_pages/page-052.jpg",
+      "image_sha256": "e32aec7140ba9aae947c0c40845ae8a0e8c52932ef6f105f0c7cb9a273711f11",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "Figure7 panels and caption readable; actual/fixed-basis roles and energy components separated. Minor editorial phrase historical-artwork notation crosswalk can be shortened. Qref/Qtar comparison begins clearly.",
+      "issue_ids": [
+        "historical_artwork_caption_phrase"
+      ]
+    },
+    {
+      "page": 53,
+      "image": "validation/rendered_pages/page-053.jpg",
+      "image_sha256": "ce55b4ed8055ebd3bfb8c804444fc67a5f1d6c209d81a996975af39c156895d1",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "Fixed-basis versus population risk distinction, equation16.4, Table11 and energy/probe decomposition readable. Matched study setup/result/scope concise; empirical mean energy carries a hat.",
+      "issue_ids": []
+    },
+    {
+      "page": 54,
+      "image": "validation/rendered_pages/page-054.jpg",
+      "image_sha256": "f5f6d67c295725f0dcdd037b28514811318910c430b078b149d763f1b217b3bf",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "Figure8 and Table12 readable, including actual/fixed bases, descriptive ratios, positive counts and best outside candidate versus global optimum. No overlap with footer.",
+      "issue_ids": []
+    },
+    {
+      "page": 55,
+      "image": "validation/rendered_pages/page-055.jpg",
+      "image_sha256": "fa4e0737b7bf4f109ec0fa0e9dcf03478612be54c05f102941f2ef8d82b945f4",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "Figure9 and boundary-case study identify budget/dimension/floor, extra-path comparison, estimated cap excess and one-matrix scope. New ideal spectral model clearly introduced.",
+      "issue_ids": []
+    },
+    {
+      "page": 56,
+      "image": "validation/rendered_pages/page-056.jpg",
+      "image_sha256": "6a0af9a543d1bcfa51a0e35dedaf21abedb83c14fcd2e502715a350ed752cb11",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "Ideal-Haar formula and spectral surrogate are distinguished from actual randomized risk. Table13 and classification scope readable. Minor issues: row-vector u not explicitly introduced before spherical moments; float interrupts balanced accuracy phrase.",
+      "issue_ids": [
+        "undefined_spherical_row",
+        "classification_sentence_split_by_float"
+      ]
+    },
+    {
+      "page": 57,
+      "image": "validation/rendered_pages/page-057.jpg",
+      "image_sha256": "2187f585e02ee1793ecd7ad8eee7b29b4af11d52879e0e0d380855911dfc177a",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "Figure10 and Table14 readable with discovery/held-out cohorts, dependence, empirical cap losses and ideal-feature versus confidence-bound distinction. No clipping or internal process narrative.",
+      "issue_ids": []
+    },
+    {
+      "page": 58,
+      "image": "validation/rendered_pages/page-058.jpg",
+      "image_sha256": "15702e389a1634acf975344f90615c44ff755fd56ca8356dab3bc0c611b13215",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "Figure11 and risk-distortion example legible. Hatted empirical ratios and ideal/actual distinction retained; explanations do not promote classification accuracy to safety coverage.",
+      "issue_ids": []
+    },
+    {
+      "page": 59,
+      "image": "validation/rendered_pages/page-059.jpg",
+      "image_sha256": "820c2b0cdc749e0e19e54fdbfeefcff72b3f5c1e97fd4eab966cab2b3c7f6640",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "Allocation conclusions, positive true population curves, extra distortion assumption and Excess_b functional consistent. No J_b duplicate alias; empirical counterexamples not misidentified as exact population counterexamples.",
+      "issue_ids": []
+    },
+    {
+      "page": 60,
+      "image": "validation/rendered_pages/page-060.jpg",
+      "image_sha256": "a463457e9d059f9b3ec9e63bdfb7b475b4b8d522df423bfd3fe8e89d0521eebe",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "Remaining offline-information and paid-policy limitations are legible and scientifically scoped. Two short bullets occupy a near-empty continuation page; optional pagination improvement.",
+      "issue_ids": [
+        "short_limitations_continuation"
+      ]
+    },
+    {
+      "page": 61,
+      "image": "validation/rendered_pages/page-061.jpg",
+      "image_sha256": "ccfdc2cccf146415264d1c998c9bd48eb5ea8f492928512e06b3d0b86c074d05",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "References identify research sources and theorem locations; no build/audit/Lean narratives. All entries within margins with no unresolved tokens.",
+      "issue_ids": []
+    },
+    {
+      "page": 62,
+      "image": "validation/rendered_pages/page-062.jpg",
+      "image_sha256": "f77503e7319643c3062d09d54e39e4aa8b000fc570ad5052aa24dafc001aeb4b",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "Supporting moment and scale results/proofs readable. Generic scalar observation count n and checking count s are explicitly related only in the separate two-probe case. Degree-two versus degree-four distinctions retained.",
+      "issue_ids": []
+    },
+    {
+      "page": 63,
+      "image": "validation/rendered_pages/page-063.jpg",
+      "image_sha256": "8c32b5768942d972e71802d6d174038aa0ab424c7624b628a5cf8e36d53d6a9d",
+      "matches_manifest": true,
+      "directly_opened_with_view_image": true,
+      "physical_overlap": false,
+      "clipping": false,
+      "unreadable_formula_or_table": false,
+      "dangling_reference_observed": false,
+      "internal_verification_process_material_observed": false,
+      "findings": "Scale-radius limitations and links to covariance/candidate-sensitive proofs readable. Actual kurtosis versus supplied bound and separate assumptions remain clear; no internal verification-process content.",
+      "issue_ids": []
+    }
+  ],
+  "issues": [
+    {
+      "id": "undefined_spherical_row",
+      "page": 56,
+      "severity": "minor_notation",
+      "file": "sections/offline_allocation.tex",
+      "requested_fix": "Introduce u as a row of the Haar orthogonal matrix U before the spherical fourth-moment formulas."
+    },
+    {
+      "id": "classification_sentence_split_by_float",
+      "page": 56,
+      "severity": "minor_readability",
+      "file": "sections/offline_allocation.tex",
+      "requested_fix": "End the setup paragraph with a complete table reference and separate the result sentence from the float so balanced accuracy is not split across it."
+    },
+    {
+      "id": "historical_artwork_caption_phrase",
+      "page": 52,
+      "severity": "minor_editorial",
+      "file": "sections/offline_allocation.tex",
+      "requested_fix": "Change historical-artwork notation crosswalk to a plain figure-notation reference."
+    },
+    {
+      "id": "short_limitations_continuation",
+      "page": 60,
+      "severity": "optional_layout",
+      "file": "sections/offline_allocation.tex",
+      "requested_fix": "If possible, pack the two remaining bullets with the preceding page to avoid a near-empty continuation."
+    }
+  ],
+  "scientific_numerical_evidence_kept_distinct_from_internal_validation": true,
+  "new_math_proof_or_empirical_validation_claimed": false,
+  "source_edited": false,
+  "note": "Minor reader clarifications do not indicate mathematical failure or physical clipping. Any changed final images need reinspection or verified image equality before this receipt is carried forward."
+}

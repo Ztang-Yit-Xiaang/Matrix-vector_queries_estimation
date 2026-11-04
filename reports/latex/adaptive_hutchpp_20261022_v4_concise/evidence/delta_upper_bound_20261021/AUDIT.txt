@@ -1,0 +1,7 @@
+Independent informal proof audit — 2026-10-21
+
+Reviewed: frozen-action conditioning; positive counts; zero-variance/norm cases; exact sample-variance and mixed covariance; degree-two fourth-moment use; all-pairs variance envelope and Cantelli; Gram norm moments and the nonnegative small-ball argument; same-batch union bound without conditioning on the random norm certificate; matrix-free cached-product identity; scalar-only range proof; PSD contrast-only obstruction and its restricted information model.
+
+Outcome: no coefficient, sign, denominator or probability-direction defects found. Added explicit d>=1 and zero-variance branches. Reserved q for sketch width by using u_+/u_- for the counterexample's basis vectors. The scale family uses Delta_t for its risk difference. Numerical constants were recomputed. Exhaustive enumeration of all64 three-sign probe pairs gives56 zero and8 nonzero normalized contrasts, with exact rational arithmetic.
+
+Limits: informal audit does not constitute Lean verification. No algorithm was tested, no empirical checking data were replayed, and no affordable useful-acceptance or complete paid-policy improvement theorem was established. The contrast-only impossibility excludes marginal means/ranges and cached/full oracle products, and is not asserted to be a reachable transcript of a prescribed sign range-finder.

@@ -1,0 +1,123 @@
+{
+  "method": "Exact source copies, only top-level imports removed; all external imports hoisted unchanged",
+  "external_imports": [
+    "Mathlib.Data.Finset.Fold",
+    "Mathlib.MeasureTheory.Constructions.Pi",
+    "RandNLA.Chain",
+    "RandNLA.FourthAlgebra",
+    "RandNLA.FrozenEstimator",
+    "RandNLA.MatrixCertificate",
+    "RandNLA.PairStatistics",
+    "RandNLA.RademacherModel",
+    "RandNLA.ResidualGeometry"
+  ],
+  "topological_order": [
+    "RandNLA.NegativeUSample",
+    "RandNLA.NegativeUAlgebra",
+    "RandNLA.NegativeUNorm",
+    "RandNLA.NegativeUProbability",
+    "RandNLA.NegativeUCoverage",
+    "RandNLA.NegativeUPolicy",
+    "RandNLA.NegativeUInterface",
+    "RandNLA.NegativeUExample",
+    "RandNLA.NegativeUExampleLaw",
+    "RandNLA.NegativeUExampleStatistics",
+    "RandNLA.NegativeUExampleEndpoint",
+    "RandNLA.NegativeUExampleBridge",
+    "RandNLA.NegativeUPower",
+    "RandNLA.NegativeUPowerEndpoint",
+    "RandNLA.NegativeUConfidence"
+  ],
+  "segments": [
+    {
+      "module": "RandNLA.NegativeUSample",
+      "source": "lean/RandNLA/NegativeUSample.lean",
+      "source_sha256": "229fff1c8288a9d6955227d231b02822052f09cf5f616c41fadf699f49493e12",
+      "body_sha256": "b5e712e89b6d4bca37472217546ad1fdef870751e88b70693eb10f4474ab2840"
+    },
+    {
+      "module": "RandNLA.NegativeUAlgebra",
+      "source": "lean/RandNLA/NegativeUAlgebra.lean",
+      "source_sha256": "7e050de5f478940d9696f58c5f49d431e967723452df7eda7e05ee83ffd8e821",
+      "body_sha256": "5f9afcf44f8cd3c618f7f12d8d36a196c26f27d0447d54bbafeecc93b018d5cc"
+    },
+    {
+      "module": "RandNLA.NegativeUNorm",
+      "source": "lean/RandNLA/NegativeUNorm.lean",
+      "source_sha256": "f4cad7fc1e59796924f55fe82cfb8503537083b4a0f5fa54e889fc3616f1c9d2",
+      "body_sha256": "6de28d6407de6d34a3f4a80b7799d2e4fbfbb1d44c75b341d64f99d5f9451a80"
+    },
+    {
+      "module": "RandNLA.NegativeUProbability",
+      "source": "lean/RandNLA/NegativeUProbability.lean",
+      "source_sha256": "85ad00ca38ad73947473247d841ae71add2186550d19a46f36136c86149965ed",
+      "body_sha256": "1a6c82e7bedbe3bbca7f84288cf29035c2ff8e38fc54db35b06d65fe7e9058ae"
+    },
+    {
+      "module": "RandNLA.NegativeUCoverage",
+      "source": "lean/RandNLA/NegativeUCoverage.lean",
+      "source_sha256": "6eec98a628e6dc835d0b1420440108347c3bc7ed9ebf3af6dd8525961eb92b48",
+      "body_sha256": "bb416baab0302565c100969d1b4051891cb5952c6ef441c859039668a0f5151f"
+    },
+    {
+      "module": "RandNLA.NegativeUPolicy",
+      "source": "lean/RandNLA/NegativeUPolicy.lean",
+      "source_sha256": "b3a5c8bf54b4dcf3602991c7beddb90c9e85bc2ef33881dd6e824deb65e35667",
+      "body_sha256": "e2486d61793dcacebbe47c48b1468f07241aea5985753b5f6102344fcfbe83a2"
+    },
+    {
+      "module": "RandNLA.NegativeUInterface",
+      "source": "lean/RandNLA/NegativeUInterface.lean",
+      "source_sha256": "3df0413d1e65bdd602349782e03bd7d13634f4db4b894d3d96de965590c8d0bf",
+      "body_sha256": "f22d8c1e2dc83c9eab4dd36c6668045a442f3dd084c20aa5f18b4d264f5c604b"
+    },
+    {
+      "module": "RandNLA.NegativeUExample",
+      "source": "lean/RandNLA/NegativeUExample.lean",
+      "source_sha256": "d68900655f4d78ace2330649fb406b226e0e520be9056117fa28652ccbaecee4",
+      "body_sha256": "e678a68561a3c98a5562a6d83a0f9c568b41e26c7243f5b77617dd4ad92983e6"
+    },
+    {
+      "module": "RandNLA.NegativeUExampleLaw",
+      "source": "lean/RandNLA/NegativeUExampleLaw.lean",
+      "source_sha256": "64191996704c702874dc956143808771486a4ddd90127fb30d16b24275a97e80",
+      "body_sha256": "5dc351ca2c0a8722c4891652b4c1396b708a4b8d0a250289832923a14570b931"
+    },
+    {
+      "module": "RandNLA.NegativeUExampleStatistics",
+      "source": "lean/RandNLA/NegativeUExampleStatistics.lean",
+      "source_sha256": "af28aae9f5d3bbc3288f1bda944dba6c0cd3e010c82c41d9f2ba3fbff2df8c30",
+      "body_sha256": "0a8e080edec31394b7738d13aa1b18000cfa7cfec17d5bad7ee0186a8cbe1e76"
+    },
+    {
+      "module": "RandNLA.NegativeUExampleEndpoint",
+      "source": "lean/RandNLA/NegativeUExampleEndpoint.lean",
+      "source_sha256": "774790781b5fd407eddffbd65ae2446a8b8d502407f8a3aabc1fc8ef3541898b",
+      "body_sha256": "5908126b5173a2773d103da7cd456428e5fcfed84a493790250626b73b1e2972"
+    },
+    {
+      "module": "RandNLA.NegativeUExampleBridge",
+      "source": "lean/RandNLA/NegativeUExampleBridge.lean",
+      "source_sha256": "63b2c379582b3cb3cd18fa04831b3589ea1020136aa01074fecafe8a0cfc86a3",
+      "body_sha256": "acd9d2b10725fc3d3bb718ce7c9ee85101f10bbbb82f2b1c136c0ad2deb13f15"
+    },
+    {
+      "module": "RandNLA.NegativeUPower",
+      "source": "lean/RandNLA/NegativeUPower.lean",
+      "source_sha256": "340744ad834594c3501fc57b843dd175e9ef33d72283f6ea4dc535e57b02a2bb",
+      "body_sha256": "9c5c66f6cfe308fcd91917a51351e5a5a35cf6d341da4dbc09fafcd77ca8be35"
+    },
+    {
+      "module": "RandNLA.NegativeUPowerEndpoint",
+      "source": "lean/RandNLA/NegativeUPowerEndpoint.lean",
+      "source_sha256": "b7c8da10d81ba7e08538bbdb45c45dfef0f9d0cd304ce39a0e22b0185544d8d9",
+      "body_sha256": "cb8c3451f030932e14ece559f1abc7a6925cbd661f15ab061eee0c99b625c0a5"
+    },
+    {
+      "module": "RandNLA.NegativeUConfidence",
+      "source": "lean/RandNLA/NegativeUConfidence.lean",
+      "source_sha256": "aee1f1c083bad0e3ff565db978b47ebe1e642d335999014609ad284a1d29a2ee",
+      "body_sha256": "f858c8125a65173b02e3883f751a981ce7f63d9fb0114a361bc094131e0f386b"
+    }
+  ]
+}

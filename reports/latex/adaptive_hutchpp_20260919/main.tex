@@ -1,4 +1,4 @@
-% Compile from this directory. Source-only deliverable; no PDF is bundled.
+% Compile from this directory. The local PDF is built from these sources.
 \documentclass[11pt,letterpaper]{article}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
@@ -33,12 +33,13 @@
 \renewcommand{\topfraction}{.9}
 \renewcommand{\textfraction}{.08}
 \hypersetup{pdftitle={Adaptive Hutch++: Query Allocation, Subspace Capture, and Risk Certification},
+ pdfauthor={Yit Xiaang Ztang},
  pdfsubject={Theory-led UROP research manuscript; source draft}}
 \title{Adaptive \hutchpp: Query Allocation,\\Subspace Capture, and Risk Certification}
-% Deliberately neutral until the author confirms the submission byline.
-\author{UROP research manuscript\\
+% Author name confirmed on September 30, 2026.
+\author{Yit Xiaang Ztang\\
  \small Faculty advisor: Prof.\ Swati Padmanabhan}
-\date{September 20, 2026}
+\date{October 15, 2026}
 
 \begin{document}
 \maketitle
@@ -56,7 +57,8 @@ full numerical rank. Direct sample-variance estimates provide useful
 empirical discrimination between realized Rademacher risks, but charging for
 this information can worsen most individual paths while improving aggregate
 mean risk. We prove conditional safe-acceptance statements and identify
-small-budget vacuity in two explicit confidence constructions. A paired
+small-budget limitations of a simultaneous variance bound and a one-sided
+component bound. A paired
 common-probe formulation and a structural-prior bound clarify what remains
 unresolved. These results characterize limitations of adaptive allocation
 and certification; they do not establish a uniformly superior allocator or
@@ -70,6 +72,7 @@ an impossibility theorem for all small-budget certificates.
 \input{sections/certification}
 \input{sections/confidence}
 \input{sections/experiments}
+\clearpage
 \input{sections/discussion}
 
 \bibliographystyle{plain}

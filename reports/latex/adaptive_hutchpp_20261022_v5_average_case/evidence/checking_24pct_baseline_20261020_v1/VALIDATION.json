@@ -1,0 +1,15 @@
+{
+  "primary_run": "run_verified",
+  "all_600_path_records_bitwise_equal_to_initial_run": true,
+  "all_120000_repetition_records_bitwise_equal": true,
+  "strict_invalid_overflow_divide_checks": "pass without warnings",
+  "zero_initialized_unused_basis_buffers": true,
+  "decision_counts": {
+    "0": 119991,
+    "-1": 9
+  },
+  "independent_paid_risk_reconstruction": "all600 pass",
+  "query_ledgers": "all600 pass",
+  "all_numeric_outputs_finite": true,
+  "acceptance_probability": 0.0
+}

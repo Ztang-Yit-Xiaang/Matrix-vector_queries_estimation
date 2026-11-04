@@ -1,0 +1,79 @@
+# Read-only audit of the requested report's mathematical chain
+
+Audit date: 2026-10-21. Source: the exact requested `report_v5/Final_Detailed_Report.pdf`, 30 pages; active LaTeX under `Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/`. The preserved `adaptive_hutchpp_20260917/` source has earlier 81/truncation/164 arguments and must not be mistaken for this PDF. No report, proof, or experiment was changed. This is an informal mathematical audit, not Lean verification.
+
+## Verdict and assumption ledger
+
+The supplied central arguments are VALID under their explicitly stated hypotheses. I found no false step in the revised exact-kurtosis, direct-component Cantelli, or constant-32 norm-prior arguments. They do not complete an observable, useful, budget-feasible adaptive policy.
+
+- A is a fixed finite real symmetric matrix. PSD is additional and local to ordered positive spectra/step models; it is not required for trace unbiasedness or risk identities.
+- Q has orthonormal columns, possibly no columns. R=I−QQᵀ is an orthogonal projector and H=RAR is symmetric.
+- Attempted sketch width q, accepted rank r, dominant spectral rank k, final count ell, and checking count s are different objects. All denominators used below are positive.
+- Candidate actions and denominators are fixed by pre-checking information F. The selected action is fixed by later information G. Checking probes are fresh after F; final probes are fresh after G. A random allocation is allowed only with these conditional-law requirements.
+- Sample-variance formulas need iid observations and finite fourth central moments; coordinate Rademacher observations here are finite bounded polynomials after conditioning.
+- Actual kurtosis K=mu4/sigma4 is defined only on positive variance. A numerical envelope for K is additional information. Zero variance must be handled directly.
+- The norm-prior result additionally needs nested subspaces and an F-measurable valid finite envelope M0 for the baseline Frobenius residual norm. Any random-envelope failure and acquisition cost must be included.
+
+## Exact 17-result register and dependencies
+
+| PDF result | Stable source label | Pages | Main dependency and output |
+|---|---|---:|---|
+| Proposition 2.1 | T1 | 4 | Architectural disjoint cost ledger: q+r+ell=m; pilot reuse costs q rather than B+q |
+| Theorem 2.2 | T2 | 4, 6 | Projector algebra, cyclic trace, conditional isotropy, integrability; conditional/unconditional unbiasedness |
+| Theorem 2.3 | T3 | 6 | T2, Gaussian/sign moments, conditional independence; exact risks 2EG/ell and 2ER/ell |
+| Proposition 3.1 | T4 | 7 | T1+T3; successful relative drop >2/ell, failed-rank cost, zero-energy branch |
+| Corollary 3.2 | T4.1 | 9 | T4 plus exact leading-eigenspace capture; spectral single crossing and step-knee conditions |
+| Lemma 4.1 | T5 split A | 9–10 | Structured step matrix and projector algebra; nonnegative Frobenius leakage expansion |
+| Lemma 4.2 | T5 split B | 10 | Square invertible signal sketch, graph representation/principal angles; capture error formula |
+| Proposition 4.3 | T6 | 10–11 | Symmetry, unit eigenvector w, Sᵀw=0, Q spans AS; missed direction and transcript-identical alternative |
+| Lemma 5.1 | T7 | 12–13 | iid finite fourth moment, pair identity and Hoeffding decomposition; exact sample-variance moments |
+| Proposition 5.2 | T8 | 13–14 | T7 for each paired action; unbiased all-pairs risk difference and covariance identity |
+| Proposition 5.3 | T9 | 14–15 | A simultaneous confidence event over fixed pre-checking candidates; selected-action safe acceptance |
+| Proposition 5.4 | T10 | 15 | T3 with original versus paid final counts; fallback tax and exact net-improvement threshold |
+| Proposition 6.1 | T11 | 16–17 | T7+T14+Chebyshev+union bound; valid K≤15 radius is >1 for s≤32 at joint delta=.05 |
+| Proposition 6.2 | T12 | 17–18 | Actual K, iid normalized squared deviations, Cantelli; bound on one Hoeffding component only |
+| Theorem 6.3 | T13 | 18–19 | T7 at size2+T14+nesting+M0+centered L2 triangle+Cantelli; paired finite radius |
+| Lemma A.1 | T14 | 29 | Even-edge Rademacher expansion; corrected fourth moment and K≤3+12kappa²≤15 |
+| Proposition A.2 | T15 | 29–30 | Exact T7+Chebyshev; exact-K inversion boundary; n=42/s=84 at K3, delta .05 |
+
+For an acyclic proof order, move appendix T14 ahead of T11/T12/T13, and T15 after T7. Printed order is expository, not dependency order. T12 needs the K≤15 consequence of T14, while the first exact-K Cantelli inequality needs only finite fourth moment.
+
+## Revised calculations checked independently
+
+1. **Fourth moment, p29.** With a=sum unordered edge fourth powers, b=sum unordered pairs of distinct edges of squared products, b_adj restricting to incident edges, and c=sum undirected 4-cycle products, E Z4=16a+96b+384c. Substitution of sigma4=16a+32b, tr C4=2a+4b_adj+8c, sum(C²ii)²=2a+2b_adj and sum Cij4=2a gives exactly 3sigma4+48tr C4−96sum(C²ii)²+32sum Cij4. The negative correction and spectral norm estimate give the claimed 15 envelope. The lower bound 3−24kappa² is also valid, possibly negative and hence weak.
+2. **Sample variance, pp12–13.** Centered decomposition is s⁻¹ sum(Zi²−sigma²)−2/[s(s−1)]sum_{i<j}ZiZj. The terms are uncorrelated; their variances are (mu4−sigma4)/s and 2sigma4/[s(s−1)]. Thus the exact-K formula is an equality, not an upper bound involving an unspecified envelope.
+3. **Direct component, pp17–18.** V=Z²/sigma² has E V=1 and Var V=K−1. Cantelli gives (K−1)/(K−1+s t²), including K=1 as zero for t>0. Replacing K−1 by14 is valid. For t<1 and s≤32 the conservative value is strictly above14/(14+32)=7/23. It bounds only Vbar; the subtracted sample-mean correction prevents treating it as a full sample-variance bound.
+4. **Constant32, pp18–19.** W=(X1−X2)²/2 has Var W=(K+1)sigma4/2≤8sigma4. Hence Var Dj≤8(sigma_a²/ell_a+sigma_0²/ell_0)²≤32M0⁴(1/ell_a+1/ell_0)². Averaging s/2 independent pairs gives64M0⁴/s times that squared reciprocal sum. Its Cantelli radius is exactly8M0²(1/ell_a+1/ell_0)sqrt((1−delta)/(s delta)). No extra factor2 is missing.
+5. **Boundary, p29.** Radius²=[K−1+2/(n−1)]/(n delta). Below1 is exactly delta n(n−1)>(K−1)(n−1)+2. For K3/delta .05, n41 is equality (82=82); n42 is strict (86.1>84). Thus84 two-probe queries, not82. The decreasing expression is the relative radius squared.
+
+## Boundary/adversarial checks and non-implications
+
+- Empty Q recovers ordinary Hutchinson; full Q gives zero residual but still needs a positive final count in these definitions.
+- Diagonal H yields ER=0 even with EG>0. Nested projection can increase ER: A=I2, empty Q has ER0; adding (1,1)/sqrt2 gives ER1/2. Never import Gaussian monotonicity to Rademacher energy.
+- Successful extension needs ell>2 and positive E to divide by E; failed extension needs ell>1. Zero energy cannot be strictly improved.
+- The step-knee unique-minimum claim needs BOTH 2k+2(d−k)eta²<m and m<2d, eta in(0,1), and a feasible grid containing k. eta0 permits a post-knee zero plateau.
+- The square-sketch graph formula is an equality only for q=k with invertible signal block. For q>k, pseudoinverse-based graph inclusion gives a bound for the full sampled range. Conditioning improvement alone is not a probability guarantee.
+- The missed-direction alternative may depend on the realized sketch; it is a local transcript limitation, not a minimax impossibility theorem or a universal failure frequency.
+- Shared probes do not force positive covariance of sample variances. The report correctly states pairing helps exactly when covariance is positive.
+- Safe acceptance yields P(accept and harmful)≤delta, not P(harmful|accept)≤delta. Multiple data-selected candidates/stages need simultaneous coverage.
+- Original-baseline risk sigma0²/(m−c0) differs from paid fallback sigma0²/(m−cpre−s); zero baseline risk prohibits strict improvement and ratios are undefined.
+- The degree-two bound15 does not control the kurtosis of centered signed pair difference D−Delta, whose degree can be4. General degree4 hypercontractivity factor6561 remains distinct.
+- K≤15-radius vacuity says nothing about every residual's actual K, nor all possible small-budget certificates. M0 availability is assumed, not established affordable by the report.
+
+## Optional new bridge, not supplied as an exact theorem in the report
+
+For iid paired observations, let Za=Xa−mu_a, Z0=X0−mu_0, c=E(Za Z0), and mu22=E(Za² Z0²). The same two-component decomposition yields
+
+Cov(sampleVar_a,sampleVar_0)=(mu22−sigma_a²sigma_0²)/s+2c²/[s(s−1)].
+
+For common coordinate signs c=2<off(Ha),off(H0)>F. This is a useful explicitly labeled derivation for explaining covariance cancellation and the mixed moment left to control. It makes no claim that the covariance is nonnegative.
+
+## Empirical connections already in the requested PDF
+
+- Capture/rank distinction: pp19–21. Nine eta1e−6 rank/budget cases had finite mean-risk minimizers k+1 versus ideal k; this is not a universal one-column theorem. Coordinate pilot failure supplies an exact w and full accepted rank despite a missed signal direction.
+- Useful empirical diagnostic: pp21–24. A factor-two heuristic with no confidence event; sample-variance operating rates are finite-population descriptive quantities.
+- Paid policy: pp22,25. Aggregate ratio-of-means summaries can improve while575/600 paths worsen. This is compatible with T10 and rare-path domination, not contradictory.
+- Pairing: p22. Empirical covariance cancellation is much weaker on catastrophic paths, so a theorem exploiting it must retain assumptions that cover those paths.
+- Hessian: pp22,26. Symmetric indefinite case allows T2/T3; PSD spectral interpretations do not automatically transfer. Historical leverage/TurboQuant studies are supporting preparation in this report, not developed theorem claims here.
+
+New October19–20 experiments should be added as separately dated evidence after checking their actual records. They are absent from this October15/16 PDF and should not be silently attributed to it.

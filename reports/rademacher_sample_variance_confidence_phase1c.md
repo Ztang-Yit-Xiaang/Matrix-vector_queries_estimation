@@ -1,10 +1,15 @@
 # Phase 1C: Sample-Variance Confidence Theorem and Usefulness Audit
 
+**Current-exposition notice — October 15, 2026:** This is the preserved Phase 1C report; its original 81-based grid and decision rule are unchanged. Current manuscript T7 uses a general pair lemma followed by the explicit squared-deviation/centered-product decomposition and shorter variance proof. Current T11 substitutes the already proved $K\le15$, giving joint-Chebyshev radius 4.192928 at $s=32$, total failure 0.05; that conservative radius remains above one. Current T12 applies Cantelli directly to $\bar V$, avoiding truncation, but does not control the full sample variance. See [the active proof](../docs/proof_rademacher_sample_variance_confidence.md). Historical $\mathcal G$ before certification is current $\mathcal F$; sample-variance symbols in this record denote the same statistic.
+
+
 ## Executive verdict
 
 **THEOREM ONLY / BUDGET-VACUOUS**
 
-Phase 1C proves a valid, scale-free, simultaneous confidence theorem for the ordinary sample variances of one fixed candidate--baseline pair. The theorem is not useful at the available certification budgets: at the primary joint failure probability $0.05$, its relative radius decreases from $28.40$ at $s=4$ to only $10.00$ at $s=32$. A multiplicative lower confidence bound requires a radius below one.
+Phase 1C proves a valid, scale-free, simultaneous confidence theorem for the ordinary sample variances of one fixed candidate--baseline pair. Its frozen $81$-based radius is not useful at the available certification budgets: at the primary joint failure probability $0.05$, it decreases from $28.40$ at $s=4$ to only $10.00$ at $s=32$. The finite multiplicative variance upper bound needed for the candidate requires a radius below one. The baseline variance lower bound does not have this restriction.
+
+**Interpretation update, 2026-10-14:** $K=\mu_4/\sigma^4$ denotes actual conditional kurtosis for positive variance. The exact identity below and the known bound $K\le81$ play distinct roles without separate true/bound kurtosis symbols. Numerical results and the frozen decision rule are unchanged.
 
 The sharper Hoeffding-decomposition route is classified `INCOMPLETE`. The decomposition is exact, but no explicit numerical tail radius was closed for both the nondegenerate linear projection and the canonical remainder. No universal constant was fitted from frozen data.
 
@@ -30,13 +35,24 @@ and
 \right].
 \]
 
+For $\sigma^2>0$, define $K=\mu_4/\sigma^4$. Equivalently,
+\[
+\boxed{\operatorname{Var}(S_s^2\mid\mathcal G)
+=\frac{\sigma^4}{s}\left(K-1+\frac{2}{s-1}\right).}
+\]
+The exact-$K$ one-action relative Chebyshev radius is
+$\sqrt{[K-1+2/(s-1)]/(s\delta)}$. The unknown scale cancels, but an
+implementable radius needs known or rigorously controlled $K$. For zero
+variance the sample variance is identically zero and no kurtosis ratio is
+defined.
+
 The centered Rademacher quadratic form is a degree-two chaos. Retaining the audited hypercontractive bound
 
 \[
 \mu_4\le81\sigma^4
 \]
 
-gives
+gives $K\le81$ and hence
 
 \[
 \frac{\operatorname{Var}(S_s^2\mid\mathcal G)}{\sigma^4}
@@ -62,7 +78,7 @@ This statement is conditional on the pre-certification sigma-algebra and does no
 
 At the primary failure probability, the proved radii are:
 
-| $s$ | $\varepsilon_{\mathrm{Ch}}(s,0.05)$ | Multiplicative lower bound available? |
+| $s$ | $\varepsilon_{\mathrm{Ch}}(s,0.05)$ | Finite candidate variance upper bound from this inversion? |
 |---:|---:|:---|
 | 4 | 28.401878 | No |
 | 8 | 20.035682 | No |
@@ -89,7 +105,10 @@ If $0\le\varepsilon<1$, the simultaneous event implies
 \frac{S_x^2}{1-\varepsilon}.
 \]
 
-The lower endpoint depends on $1-\varepsilon$. Once $\varepsilon\ge1$, that multiplicative lower bound is no longer positive and cannot support an upper-versus-lower comparison.
+The upper endpoint depends on $1-\varepsilon$ and requires $\varepsilon<1$.
+Once $\varepsilon\ge1$, this inversion supplies no finite candidate variance
+upper bound. The baseline lower bound $S_0^2/(1+\varepsilon)$ remains valid,
+and is positive when $S_0^2>0$.
 
 The implemented accepted-candidate rule would be
 
@@ -101,7 +120,7 @@ S_a^2
 S_0^2.
 \]
 
-The factor $\ell_{\mathrm{paid}}/\ell_0$ is essential: it charges the candidate's sunk construction and certification cost when comparing it with the original baseline. Because the proved radius is at least one throughout the grid, the implementation abstains everywhere rather than pretending that a one-sided lower bound exists.
+The factor $\ell_{\mathrm{paid}}/\ell_0$ is essential: it charges the candidate's sunk construction and certification cost when comparing it with the original baseline. Because the frozen $81$-based radius is at least one throughout the grid, the implementation abstains everywhere rather than using an unjustified finite candidate upper bound. This does not establish that every exact-$K$ radius must exceed one: at $s=32$, one-action $\delta=0.05$, and $K=1$, the theoretical radius is about $0.200805$.
 
 ## Hoeffding audit
 

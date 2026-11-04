@@ -1,0 +1,7 @@
+method,evidence,mean_complete_policy_conditional_MSE,ratio_of_mean_MSE,fraction_paths_harmed_offline,acceptance,net_headroom_realized,paid_selection_benefit_realized
+plain24,previously inspected development study,0.32070737441974567,1.0,0.0,not a checking policy,undefined: aggregate ideal paid risk exceeds original,not a selector benefit metric
+standard_m3,previously inspected development study,0.27705583668506567,0.8638898222603751,0.380859375,not a checking policy,undefined: aggregate ideal paid risk exceeds original,not a selector benefit metric
+paid_fallback,previously inspected development study,0.6681403633744701,2.0833333333333335,1.0,not a checking policy,undefined: aggregate ideal paid risk exceeds original,not a selector benefit metric
+ideal_paid_diagnostic,previously inspected development study,0.36940427254010083,1.1518421527052884,0.5149739583333334,not a checking policy,undefined: aggregate ideal paid risk exceeds original,not a selector benefit metric
+observable_certificate_analytic,analytic constant fallback; no norm transcript simulated,0.6681403633744701,2.0833333333333335,1.0,0.0,undefined: aggregate ideal paid risk exceeds original,0.0
+historical_heuristic,previously inspected development study,0.4680793244526779,1.4595215507581378,0.5335286458333334,0.5609944661458334,undefined: aggregate ideal paid risk exceeds original,0.6696915607452121

@@ -1,0 +1,84 @@
+{
+  "date": "2026-10-22",
+  "source": "results/negative_u_lean_20261021_v1",
+  "validation_status": "PASS",
+  "general_coverage_lower": {
+    "fraction": "7645151271685855039788622578547/8018076606094837188720703125000",
+    "decimal": "0.953489427361481208455137405464244192923312324"
+  },
+  "general_joint_false_approval_allowance": {
+    "fraction": "372925334408982148932080546453/8018076606094837188720703125000",
+    "decimal": "0.0465105726385187915448625945357558070766876762"
+  },
+  "general_scope": "fixed frozen finite matrix/sign model; new measurable random-history lift remains open",
+  "perfect_example": {
+    "coverage": {
+      "fraction": "1",
+      "decimal": "1"
+    },
+    "acceptance": {
+      "fraction": "32767/32768",
+      "decimal": "0.999969482421875"
+    },
+    "acceptance_percent": {
+      "fraction": "819175/8192",
+      "decimal": "99.9969482421875"
+    },
+    "delta": {
+      "fraction": "-1/158",
+      "decimal": "-0.00632911392405063291139240506329113924050632911"
+    },
+    "policy_mse": {
+      "fraction": "1/4587520",
+      "decimal": "2.17982700892857142857142857142857142857142857E-7"
+    },
+    "policy_ratio": {
+      "fraction": "79/2293760",
+      "decimal": "0.0000344412667410714285714285714285714285714285714"
+    },
+    "policy_percent_of_original": {
+      "fraction": "395/114688",
+      "decimal": "0.00344412667410714285714285714285714285714285714"
+    },
+    "budget": {
+      "total": 160,
+      "original_construction": 2,
+      "committed_construction": 4,
+      "checking": 16,
+      "original_final": 158,
+      "accepted_final": 140,
+      "rejected_final": 140
+    }
+  },
+  "positive_residual_class": {
+    "dimension": 5,
+    "structural_assumption": "A=uu^T+t vv^T+ww^T; u=(e1+e2)/sqrt2, v=(e3+e4)/sqrt2, w=e5; Q0=w, Qa=[w,u]; 0<t<=1/100",
+    "candidate_variance": "t^2>0",
+    "baseline_variance": "1+t^2",
+    "acceptance_lower": {
+      "fraction": "32767/32768",
+      "decimal": "0.999969482421875"
+    },
+    "policy_ratio_upper": {
+      "fraction": "211167/1433743360",
+      "decimal": "0.000147283681230091276586627051580556230091276587"
+    },
+    "policy_percent_of_original_upper": {
+      "fraction": "1055835/71687168",
+      "decimal": "0.0147283681230091276586627051580556230091276587"
+    },
+    "formal_scope": "lower acceptance and upper actual MSE bounds; stronger equalities informal"
+  },
+  "audit": {
+    "modules": 15,
+    "declarations": 250,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "protected_files_unchanged": 2608
+  },
+  "not_empirical": true,
+  "no_new_experiment_or_oracle_query": true
+}

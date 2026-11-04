@@ -1,0 +1,33 @@
+{
+  "specification_date": "2026-10-21",
+  "completion_date": "2026-10-22",
+  "status": "PASS",
+  "build_exit": 0,
+  "skill_checker_exit": 0,
+  "skill_checker_status": "PASS",
+  "skill_checker": "/Users/chenyixin/.agents/skills/mathproof-skill/scripts/lean_check.py",
+  "skill_checker_sha256": "dc6e0084492c2895b6d3f43e0df38abb816ccf5c56eb69c3da0ce350a3eced5b",
+  "audit_source": "results/negative_u_lean_20261021_v1/AllNewProofsSkillAudit.lean",
+  "declaration_count": 250,
+  "explicit_imported_axiom_audit_exit": 0,
+  "explicit_named_declarations_checked": 250,
+  "explicit_nonempty_axiom_sets": 231,
+  "nonstandard_axioms": [],
+  "forbidden_source_constructs": [],
+  "protected_files_checked": 2608,
+  "protected_changes": [],
+  "new_modules": 15,
+  "all_compiled_artifacts_present": true,
+  "lean_toolchain": "leanprover/lean4:v4.32.0",
+  "manifest_sha256": "cc3fd4588f096f78b994c684b98ae36465036595991481917eb9237fbe4e6867",
+  "no_stochastic_experiment": true,
+  "new_oracle_queries": 0,
+  "remaining": [
+    "new endpoint measurable random-history lift and transport",
+    "general useful power outside the declared structural class",
+    "floating-point/QR/oracle program refinement",
+    "multiple candidates/repeated or adaptive checks",
+    "affordable valid rescue of saved development cohort actions",
+    "scalar-range alternative and imported literature inequalities not formalized"
+  ]
+}

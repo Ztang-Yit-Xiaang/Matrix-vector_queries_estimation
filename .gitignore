@@ -5,3 +5,15 @@ bench.log
 .build/
 .teaching-build/
 ~$*.pptx
+
+# Local LaTeX build intermediates; retain PDFs and validation evidence.
+*.aux
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.toc
+*.synctex.gz
+main.log
+supplement.log
+missfont.log

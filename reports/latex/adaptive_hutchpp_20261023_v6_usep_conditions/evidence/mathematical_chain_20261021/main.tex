@@ -1,0 +1,46 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.82in]{geometry}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage{booktabs,longtable,array,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\newtheorem{proposition}{Chain result}
+\newtheorem{lemma}[proposition]{Supporting lemma}
+\newtheorem{remark}[proposition]{Scope note}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+\DeclareMathOperator{\off}{off}
+\DeclareMathOperator{\rank}{rank}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathcal F}
+\newcommand{\G}{\mathcal G}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\source}[1]{\par\smallskip\noindent{\footnotesize\color{blue!45!black}\textbf{Source / role:} #1}\par\smallskip}
+\newcommand{\status}[1]{\noindent\textbf{Status.} #1\par\smallskip}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\hypersetup{pdftitle={Mathematical Chain for Adaptive Hutch++},pdfauthor={Research companion prepared for Yit Xiaang Ztang},pdfsubject={Dependencies, experimental evidence, and Lean translation targets}}
+\title{The Mathematical Chain for Adaptive Hutch++\\\large From query accounting to an affordable allocation decision}
+\author{Research companion for Yit Xiaang Ztang}
+\date{October 21, 2026}
+\begin{document}
+\maketitle
+\input{scope}
+\tableofcontents
+\clearpage
+\input{notation}
+\clearpage
+\input{foundations}
+\input{capture}
+\input{inference}
+\input{policy}
+\input{experiments}
+\input{formalization}
+\input{references}
+\end{document}

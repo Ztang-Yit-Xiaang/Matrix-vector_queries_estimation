@@ -1,0 +1,22 @@
+Notation alignment audit — 2026-10-21
+Scope: mathematical-chain companion and Lean documentation.
+Canonical register: notation.tex (after the table of contents).
+
+Reviewed corrections:
+1. Final counts ell, ell_x, ell_paid and ell_0 replace redundant D/L/L0 aliases.
+2. One-probe variance is sigma_x^2; its square is sigma_x^4. Sample variance carries a hat and observation count s.
+3. Projectors and residual use P_Q, R_Q, H_Q(A); action abbreviations R_x and H_x are explicitly defined.
+4. Conditional risk uses calligraphic R_nu(A;Q,ell); population curve uses overline R_A,m(q); empirical curve uses hat R_A,m(q). Suppress A only when fixed.
+5. Checking probes tilde g_i are separate from final probes g_j. Centered scalar Y is separate from leakage matrix Z_Q.
+6. Checking count s, disjoint pair count n_pair=s/2 and scale-observation count n_scale are distinct. No general identity n_scale=s/2 is assumed.
+7. Mixed covariance gamma_a0 is separate from construction costs and transfer scale chi.
+8. D_j is only the disjoint-pair contrast. B remains pilot width; the floor base matrix is A_base.
+9. Candidate a is separate from power exponent alpha_pow. Singular values use sv_i, separate from variances sigma_x^2.
+10. Signed MSE difference Delta is separate from relative cap loss Gamma_b. Empirical optimizers carry hats.
+11. Confidence bounds use LCB/UCB; the coverage event uses calligraphic E. Radii and failure allowances have role-specific qualifiers.
+12. Graph factor F_graph, marginal numerator calligraphic M(q), norm bound M_0, and ideal Haar curve have distinct names.
+13. Lean correspondence preserves public parameter names: priorSq=M_0^2, variance=sigma^2, and samples has module-specific meaning.
+
+Assumption clarifications: checking probes are fresh iid coordinate-Rademacher vectors; C12 specifies even s>=2 and 0<delta<1; C13 states simultaneous-event probability; Q has orthonormal columns; Haar residual sums run over i>q; common actual/ideal widths satisfy q<=d and 2q<m. The separate scale radius is explicitly defined.
+
+Two independent read-only reviews found no accidental coefficient, sign, or denominator changes. Mathematical conclusions and numerical findings are retained. Original report, manuscript, evidence inputs, Lean declarations and proof bodies are unchanged. Existing Lean compilation and axiom-audit results are carried forward, not claimed as rerun.

@@ -1,0 +1,20 @@
+# Source map — unified edition
+
+Workspace: /Users/chenyixin/Documents/Independent Study/Swati's Summer Research
+
+- E1: q_finding/results_20261019_v1/main/RESULTS_REPORT.md; SHA256 879c1848c3c2f0aa22a435d0573e26b2612312ae8b91b0b9c02d09e2573d3bba
+- E2: q_finding/empirical_q_bound_investigation_20261019_v2/EMPIRICAL_Q_BOUND_REPORT.md; SHA256 5b4471b7cef83d4b106d91dc8811a028f43a3a32b0f75733da718aaf78c68825
+- E3: q_finding/power_quarter_cap_stress_20261019_v3/POWER_QUARTER_CAP_REPORT.md; SHA256 0d373f7da5f601bdca578ead1b02d3de09ba66dee758ab7f6254d5b76cc398e4
+- E4: results/spectral_floor_mechanism_20261019_v4/SPECTRAL_FLOOR_MECHANISM_REPORT.md; SHA256 c698e21df3fb978567537056a4456208c3e0b4ec4cabba2c29486da273997028
+
+Original sections retained byte-for-byte: preliminaries, allocation, capture, certification, confidence, experiments, technical.
+
+Figure mapping:
+- figures/floor_budget_map_v3.pdf → figure_sources/floor_budget_map_v3_source.csv
+- figures/figure1_energy_decomposition.pdf → figure_sources/phase4/figure1_energy_decomposition_curves.csv
+- figures/figure2_actual_and_fixed_basis.pdf → figure_sources/phase4/figure2_actual_and_fixed_basis_counterfactual_cap_optima.csv, figure_sources/phase4/figure2_actual_and_fixed_basis_fixed_basis.csv, figure_sources/phase4/figure2_actual_and_fixed_basis_fixed_q_effects.csv, figure_sources/phase4/figure2_actual_and_fixed_basis_risk_curves.csv
+- figures/figure3_spectral_indicators.pdf → figure_sources/phase4/figure3_spectral_indicators_all_cases.csv
+- figures/figure4_frozen_validation.pdf → figure_sources/phase4/figure4_frozen_validation_cases.csv, figure_sources/phase4/figure4_frozen_validation_confusion.csv, figure_sources/phase4/figure4_frozen_validation_proxy_excess_errors.csv
+- figures/figure5_query_budget_tradeoff.pdf → figure_sources/phase4/figure5_query_budget_tradeoff_budget_trajectory.csv, figure_sources/phase4/figure5_query_budget_tradeoff_display_pairs.csv, figure_sources/phase4/figure5_query_budget_tradeoff_outside_pairs.csv
+
+Full experiment checkpoints remain in original versioned directories, not duplicated. File hashes: provenance/INTEGRATED_SOURCE_MANIFEST.json.

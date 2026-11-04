@@ -1,0 +1,400 @@
+\section{Observable risk-difference bounds and a conservatism example}
+\label{sec:delta-bounds}
+\subsection{The fixed comparison and its observations}
+Use the matrix, bases and residuals from the notation register, with fixed
+orthonormal actions, positive final counts $\ell_a,\ell_0$, and $s\ge2$
+fresh iid checking vectors shared across the two actions. The checking observations and risk difference are defined in the notation
+register and Proposition~\ref{thm:T8}.
+The sample variances have divisor $s-1$, as in Lemma~\ref{thm:T7}.
+Theorem~\ref{thm:T3} identifies each action risk as
+$\mathcal R_x=\sigma_x^2/\ell_x$.
+Thus $\Delta$ is a signed difference of expected squared errors under fresh
+final estimation; it is neither a realized squared error nor its estimate
+$\widehat\Delta$.
+
+The probability statements below are for each \emph{fixed frozen model}.
+Conditional versions require the assumed iid checking law given
+$\mathcal F$. An extension to arbitrary adaptively generated prechecking
+histories does not follow from these fixed-model calculations.
+In the original-baseline comparison,
+\begin{equation}\label{eq:delta-paid-counts}
+\ell_0=m-c_0>0,\qquad
+\ell_a=\ell_{\rm paid}=m-c_{\rm pre}-s>0.
+\end{equation}
+The committed cost $c_{\rm pre}$ includes the union of all construction and
+cache queries. Rejection does not restore them. The final vectors $g_j$
+are a separate fresh independent batch.
+
+\subsection{Mixed moments yield a sharper all-pairs envelope}
+The two sample variances are dependent because they use common probes.
+Their covariance need not be nonnegative. The exact mixed calculation
+connects the decomposition in Lemma~\ref{thm:T7} to the variance identity
+in Proposition~\ref{thm:T8}.
+
+\begin{lemma}[Mixed sample-variance covariance]
+\label{lem:delta-mixed-covariance}
+For iid paired observations with finite fourth moments, put
+\begin{equation}
+\gamma_{a0}=\mathbb E[(X_a-\mu_a)(X_0-\mu_0)],\qquad
+\mu_{22}=\mathbb E[(X_a-\mu_a)^2(X_0-\mu_0)^2].
+\end{equation}
+For $s\ge2$,
+\begin{equation}\label{eq:delta-mixed-covariance}
+\operatorname{Cov}(\widehat\sigma_{a,s}^{\,2},
+                    \widehat\sigma_{0,s}^{\,2})
+=\frac{\mu_{22}-\sigma_a^2\sigma_0^2}{s}
+ +\frac{2\gamma_{a0}^2}{s(s-1)}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Use the explicit two-component decomposition of Lemma~\ref{thm:T7} for each action.
+The covariance of the individual squared-deviation averages is
+$(\mu_{22}-\sigma_a^2\sigma_0^2)/s$.
+Every cross term between such an average and a pair component contains
+an independent centered observation to its first power, and hence vanishes.
+In the pair--pair cross moment only identical unordered pairs survive.
+There are $s(s-1)/2$ such pairs, each contributing $\gamma_{a0}^2$.
+Multiplication by the two coefficients $2/[s(s-1)]$ gives the second term.
+Finite fourth moments imply integrability of the mixed products by
+Cauchy--Schwarz. No between-action independence or covariance sign is used.
+\end{proof}
+
+Let $\beta_s=14+2/(s-1)$. Lemma~\ref{thm:T14} bounds the actual fourth
+moment of each centered residual quadratic form by $15\sigma_x^4$.
+Together with $\mu_{22}\ge0$, the mixed identity gives
+\begin{equation}\label{eq:delta-allpairs-variance}
+\operatorname{Var}(\widehat\Delta)
+\le\frac1s\left[
+\beta_s\left(\frac{\sigma_a^4}{\ell_a^2}
+             +\frac{\sigma_0^4}{\ell_0^2}\right)
++\frac{2\sigma_a^2\sigma_0^2}{\ell_a\ell_0}\right].
+\end{equation}
+Indeed, Lemma~\ref{thm:T7} bounds the two marginal sample-variance
+variances by $\beta_s\sigma_x^4/s$, and
+\eqref{eq:delta-mixed-covariance} bounds their covariance below by
+$-\sigma_a^2\sigma_0^2/s$. Substitute into
+Proposition~\ref{thm:T8}. This uses all $s$ observations and also permits
+odd $s$. A zero-variance action satisfies the same identities directly.
+
+\begin{theorem}[All-pairs bound with a supplied norm envelope]
+\label{thm:delta-allpairs-envelope}
+Suppose $R_aR_0=R_a$ and $\|H_0\|_F\le M_0$ for a finite nonnegative
+envelope fixed before checking. For $0<\delta_\Delta<1$, with probability
+at least $1-\delta_\Delta$,
+\begin{equation}\label{eq:delta-allpairs-envelope}
+\Delta\le\widehat\Delta+
+2M_0^2\sqrt{\frac{1-\delta_\Delta}{s\delta_\Delta}
+\left[\beta_s\left(\frac1{\ell_a^2}+\frac1{\ell_0^2}\right)
+ +\frac2{\ell_a\ell_0}\right]}.
+\end{equation}
+\end{theorem}
+\begin{proof}
+Transposing the nesting identity gives $R_0R_a=R_a$, so
+$H_a=R_aH_0R_a$ and $\|H_a\|_F\le\|H_0\|_F\le M_0$.
+The single-probe variance obeys $\sigma_x^2\le2\|H_x\|_F^2\le2M_0^2$.
+Consequently \eqref{eq:delta-allpairs-variance} gives
+\begin{equation}
+\operatorname{Var}(\widehat\Delta)
+\le\frac{4M_0^4}{s}
+\left[\beta_s\left(\frac1{\ell_a^2}+\frac1{\ell_0^2}\right)
+ +\frac2{\ell_a\ell_0}\right].
+\end{equation}
+Proposition~\ref{thm:T8} supplies unbiasedness. Apply the one-sided
+variance radius \eqref{eq:one-sided-radius} to
+$\Delta-\widehat\Delta$ and substitute this variance bound.
+If the variance is zero, the conclusion is deterministic.
+\end{proof}
+
+This theorem uses the \emph{all-pairs} estimator $\widehat\Delta$.
+Theorem~\ref{thm:T13} uses the \emph{disjoint-pair} average $\overline D$ and,
+for even $s$, the different valid radius
+\begin{equation}
+8M_0^2\left(\frac1{\ell_a}+\frac1{\ell_0}\right)
+\sqrt{\frac{1-\delta_\Delta}{s\delta_\Delta}}.
+\end{equation}
+For the same envelope and positive counts, the all-pairs radius is no
+larger: $\beta_s\le16$, so the bracket in
+\eqref{eq:delta-allpairs-envelope} is at most
+$16(1/\ell_a+1/\ell_0)^2$.
+This comparison does not identify the two estimators or guarantee useful
+acceptance.
+
+\subsection{A norm certificate from the same checking products}
+Fix $0<\vartheta<1$ before checking and define the baseline certificate
+\begin{equation}\label{eq:delta-observable-norm}
+\widehat M_{0,s}^{\,2}
+=\frac1\vartheta\max_{1\le i\le s}\|H_0\widetilde g_i\|_2^2,
+\qquad
+\varepsilon_{\rm norm}
+=\left[1-\frac{(1-\vartheta)^2}{3}\right]^s.
+\end{equation}
+This is a random upper-norm certificate, not pre-checking information.
+
+\begin{lemma}[Observable baseline-norm certificate]
+\label{lem:delta-norm-certificate}
+For any fixed residual $H_0$,
+\begin{equation}
+\Pr\{\|H_0\|_F^2\le\widehat M_{0,s}^{\,2}\}
+\ge1-\varepsilon_{\rm norm}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+For one sign probe, expand the quadratic form in the Gram matrix
+$H_0^\top H_0$. Sign-pair orthogonality gives
+\begin{equation}\label{eq:delta-product-moments}
+\begin{aligned}
+\mathbb E\|H_0\widetilde g\|_2^2&=\|H_0\|_F^2,\\
+\mathbb E\|H_0\widetilde g\|_2^4
+&=\|H_0\|_F^4
+ +2\sum_{j\ne k}[(H_0^\top H_0)_{jk}]^2
+ \le3\|H_0\|_F^4.
+\end{aligned}
+\end{equation}
+For the last inequality, the Gram matrix is positive semidefinite and
+the sum of its squared eigenvalues is at most the square of their sum.
+For a nonnegative random variable $V$ of positive mean,
+\begin{equation}
+(1-\vartheta)\mathbb EV
+\le\mathbb E[V\mathbf1_{\{V\ge\vartheta\mathbb EV\}}]
+\le\sqrt{\mathbb EV^2}\sqrt{\Pr(V\ge\vartheta\mathbb EV)}.
+\end{equation}
+The first step removes a contribution at most $\vartheta\mathbb EV$
+from the complementary event; the second is Cauchy--Schwarz.
+Apply this Paley--Zygmund argument to
+$V=\|H_0\widetilde g\|_2^2$ and use
+\eqref{eq:delta-product-moments}. A probe reaches
+$\vartheta\|H_0\|_F^2$ with probability at least
+$(1-\vartheta)^2/3$. Independence of the $s$ probes bounds the probability
+that all miss this level by $\varepsilon_{\rm norm}$.
+If $H_0=0$, the certificate is exact and division by its zero mean is
+unnecessary.
+\end{proof}
+
+\begin{theorem}[Observable all-pairs endpoint]
+\label{thm:delta-observable}
+Under the fixed-action and nesting assumptions, define
+\begin{equation}\label{eq:delta-old-endpoint}
+\begin{aligned}
+U_{\rm old}=\min\Bigg\{&\frac{2\widehat M_{0,s}^{\,2}}{\ell_a},
+\quad\widehat\Delta+2\widehat M_{0,s}^{\,2}\\
+&\quad\times\sqrt{\frac{1-\delta_\Delta}{s\delta_\Delta}
+\left[\beta_s\left(\frac1{\ell_a^2}+\frac1{\ell_0^2}\right)
++\frac2{\ell_a\ell_0}\right]}\Bigg\}.
+\end{aligned}
+\end{equation}
+For $0<\delta_\Delta<1$,
+\begin{equation}\label{eq:delta-old-coverage}
+\Pr\{\Delta\le U_{\rm old}\}
+\ge1-\delta_\Delta-\varepsilon_{\rm norm}.
+\end{equation}
+\end{theorem}
+\begin{proof}
+First apply Theorem~\ref{thm:delta-allpairs-envelope} with the actual
+\emph{fixed} norm $M_0=\|H_0\|_F$. This constructs an event whose
+failure is at most $\delta_\Delta$ before making any substitution of a
+random certificate. On its intersection with the event in
+Lemma~\ref{lem:delta-norm-certificate}, increase $M_0^2$ to
+$\widehat M_{0,s}^{\,2}$ in the nonnegative radius. On the same intersection,
+\begin{equation}
+\Delta\le\frac{\sigma_a^2}{\ell_a}
+\le\frac{2\|H_0\|_F^2}{\ell_a}
+\le\frac{2\widehat M_{0,s}^{\,2}}{\ell_a}.
+\end{equation}
+Both entries in the minimum are upper bounds on that single intersection.
+A union bound gives \eqref{eq:delta-old-coverage}. The two favorable
+events need not be independent. In particular, the Cantelli calculation
+is \emph{not} conditioned on the observed value of
+$\widehat M_{0,s}^{\,2}$.
+\end{proof}
+
+For $s=16$, $\vartheta=1/5$ and $\delta_\Delta=1/40$,
+\begin{equation}\label{eq:delta-old-calibration}
+1-\delta_\Delta-\varepsilon_{\rm norm}
+=1-\frac1{40}-\left(\frac{59}{75}\right)^{16}
+\approx0.953489427361.
+\end{equation}
+Thus the coverage is at least $95.3489\%$. This nominal numerical
+allowance is shared by a later differently constructed endpoint; it does
+not identify the endpoints or their power.
+
+If $\mathcal F$ fixes the actions, counts and tuning, and the conditional
+checking law given $\mathcal F$ is explicitly stipulated to be the iid
+coordinate-sign product law used above, the same conditional argument
+gives, at this calibration,
+\begin{equation}\label{eq:delta-old-conditional-calibration}
+\Pr\{\Delta\le U_{\rm old}\mid\mathcal F\}
+\ge1-\frac1{40}-\left(\frac{59}{75}\right)^{16}
+\quad\text{almost surely}.
+\end{equation}
+This statement assumes that conditional model. Extending $U_{\rm sep}$
+to arbitrary random prechecking histories remains a separate question.
+
+\paragraph{Observability and charged inputs.}
+The residual vector is reconstructed as
+\begin{equation}\label{eq:delta-cached-product}
+H_0\widetilde g_i
+=R_0\left[A\widetilde g_i-(AQ_0)(Q_0^\top\widetilde g_i)\right].
+\end{equation}
+The full product $A\widetilde g_i$ is the same shared query used in
+Algorithm~\ref{alg:diagnostic}. Full cached $AQ_0$ products must already
+have been retained and paid. Projection and norm calculation require
+arithmetic and storage, but no additional matrix--vector oracle calls or
+dense residual matrix. A scalar-only transcript may not retain these
+products; reacquiring them would incur additional queries.
+
+\subsection{A genuine improvement missed by the common norm envelope}
+\label{sec:delta-conservatism}
+The supplied-envelope and observable calibrations must be distinguished.
+The following closed-form example makes both
+comparisons on every checking transcript.
+
+\begin{proposition}[A perfect-removal case missed by the common envelope]
+\label{ex:delta-conservative}
+Let $d=3$, $u=(e_1+e_2)/\sqrt2$, and
+\begin{equation}\label{eq:delta-three-dimensional-model}
+A=uu^\top+e_3e_3^\top
+=\begin{pmatrix}1/2&1/2&0\\1/2&1/2&0\\0&0&1\end{pmatrix},
+\qquad Q_0=e_3,\qquad Q_a=[e_3,u].
+\end{equation}
+Use $m=160$, $c_0=2$, $c_{\rm pre}=4$, $s=16$, so
+$\ell_0=158$ and $\ell_a=\ell_{\rm paid}=140$.
+Then $H_0=uu^\top$, $H_a=0$,
+$\sigma_0^2=1$, $\sigma_a^2=0$, and $\Delta=-1/158$.
+Nevertheless the supplied-envelope endpoint in
+Theorem~\ref{thm:delta-allpairs-envelope}, with $M_0^2=1$ and
+$\delta_\Delta=0.05$, is positive for every checking transcript.
+For the separate observable calibration
+$\vartheta=1/5$, $\delta_\Delta=1/40$,
+\begin{equation}\label{eq:delta-old-values}
+U_{\rm old}\in\{0,1/7\}.
+\end{equation}
+It therefore never certifies strict improvement through $U_{\rm old}<0$.
+\end{proposition}
+\begin{proof}
+The vectors $e_3,u$ are orthonormal, so the subspaces are nested.
+Projecting removes $e_3$ under the baseline and both summands under the
+candidate. For a sign vector,
+\begin{equation}
+X_0=(u^\top\widetilde g)^2
+=1+(\widetilde g)_1(\widetilde g)_2\in\{0,2\},\qquad X_a=0.
+\end{equation}
+The two baseline values have equal probability, giving the stated
+variances and risk difference. If $k_{\rm obs}$ of the $s=16$ baseline
+observations equal $2$, then
+\begin{equation}\label{eq:delta-example-sample-variance}
+\widehat\sigma_{0,16}^{\,2}
+=\frac{4k_{\rm obs}(16-k_{\rm obs})}{16\cdot15}
+\le\frac{16}{15},\qquad
+\widehat\Delta\ge-\frac{16}{15\cdot158}.
+\end{equation}
+Here $k_{\rm obs}$ is an observation count, distinct from the synthetic
+dominant rank $k$. The norm is exactly $\|H_0\|_F^2=1$.
+With the supplied-envelope calibration, the radius is
+\begin{equation}
+2\sqrt{\frac{0.95}{16(0.05)}
+\left[\left(14+\frac2{15}\right)
+\left(\frac1{140^2}+\frac1{158^2}\right)
++\frac2{140\cdot158}\right]}
+\approx0.08089408.
+\end{equation}
+Subtracting the largest possible estimated gain shows that every such
+endpoint is at least $0.07414302>0$; the true improvement is only
+$1/158\approx0.00632911$.
+
+For the observable calibration, each squared product norm
+$\|H_0\widetilde g_i\|_2^2$ is $0$ or $2$.
+Thus $\widehat M_{0,16}^{\,2}=0$ when all probes miss $u$, and is $10$
+otherwise. In the first case both entries of
+\eqref{eq:delta-old-endpoint} are zero. In the second case the cap is
+$20/140=1/7$, while the raw radius is approximately $1.15897006539$.
+Even after subtracting $16/(15\cdot158)$ the raw endpoint exceeds $1/7$.
+The minimum is therefore exactly $1/7$, proving
+\eqref{eq:delta-old-values}. The all-miss event has probability $2^{-16}$.
+\end{proof}
+
+This fixed construction does not establish how often a randomized range
+finder produces these actions or what retries cost. If rejection returns to
+the baseline basis with 140 final probes, its risk is $79/70$ times the
+original unchecked baseline risk.
+
+\subsection{A scalar-range alternative and its dimension penalty}
+Full product vectors are not required for every possible bound.
+For $d\ge2$, let $N_{\rm off}=d(d-1)/2$ and define the observed widths
+\begin{equation}
+\widehat W_{x,s}=\max_{1\le i\le s}X_{x,i}
+                -\min_{1\le i\le s}X_{x,i},\qquad x\in\{a,0\}.
+\end{equation}
+A hat emphasizes that these are sample ranges, not certified population
+widths for a bounded-kernel concentration theorem.
+
+\begin{proposition}[A scalar-only range endpoint]
+\label{prop:delta-scalar-range}
+In the fixed finite sign-quadratic-form model, $s\ge2$ and positive
+comparison counts,
+\begin{equation}\label{eq:delta-scalar-range}
+\Pr\left\{\Delta\le
+\frac{N_{\rm off}\widehat W_{a,s}^2}{\ell_a}
+-\frac{\widehat W_{0,s}^2}{4N_{\rm off}\ell_0}\right\}
+\ge1-\left(\frac34\right)^{s-1}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+For action $x\in\{a,0\}$ write
+$X_x=\mu_x+\sum_{j<k}c_{x,jk}(\widetilde g)_j(\widetilde g)_k$,
+where $c_{x,jk}=2(H_x)_{jk}$ and
+$(\widetilde g)_j$ denotes coordinate $j$ of this one probe. Then
+$\sigma_x^2=\sum_{j<k}c_{x,jk}^2$ by sign orthogonality.
+If $\sigma_a^2=0$, the candidate's upper variance bound is deterministic.
+Otherwise a largest candidate coefficient has magnitude at least
+$\sigma_a/\sqrt{N_{\rm off}}$. For any fixed real center $t$, condition
+on all signs except the two indexing that coefficient. Averaging
+$(X_a-t)(\widetilde g)_j(\widetilde g)_k$ over the four assignments of these
+signs gives $c_{a,jk}$. At least one assignment must therefore satisfy
+$|X_a-t|\ge|c_{a,jk}|$.
+
+Condition on the first candidate observation and take $t=X_{a,1}$.
+Each of the remaining $s-1$ independent probes has probability at least
+$1/4$ of a deviation this large. The observed candidate range is at least
+$|c_{a,jk}|$ except with probability $(3/4)^{s-1}$. Hence on that event
+$\sigma_a^2\le N_{\rm off}\widehat W_{a,s}^2$.
+For the baseline, every transcript deterministically satisfies
+\begin{equation}
+\widehat W_{0,s}\le2\sum_{j<k}|c_{0,jk}|
+\le2\sqrt{N_{\rm off}}\,\sigma_0.
+\end{equation}
+Thus $\sigma_0^2\ge\widehat W_{0,s}^2/(4N_{\rm off})$ with no second
+failure allowance. Subtract the two bounds after dividing by their
+positive final counts. The two actions' shared probes do not invalidate
+the deterministic baseline step. At $d=1$ both sign-probe variances are
+zero; that branch is deterministic and uses no division by $N_{\rm off}$.
+\end{proof}
+
+The displayed nominal confidence exceeds $95\%$ already at $s=12$;
+at $s=16$ it is approximately $0.986636538990$.
+In Proposition~\ref{ex:delta-conservative}, the candidate width is always
+zero. When both baseline values occur, $\widehat W_{0,16}=2$, so the
+scalar-range endpoint is
+\begin{equation}
+-\frac1{N_{\rm off}\,158}<0.
+\end{equation}
+This happens with probability $1-2^{1-16}=1-2^{-15}$.
+For $d=3$ the endpoint is $-1/474\approx-0.002109704641$; embedding the
+same example in $d=500$ gives approximately $-5.0734380\times10^{-8}$.
+Thus the limitation of the common norm envelope does not exclude useful
+scalar-only endpoints.
+
+The dimension cost remains severe for partial improvements. If the
+observed baseline width is positive, strict negativity is equivalent to
+\begin{equation}
+\frac{\widehat W_{a,s}}{\widehat W_{0,s}}
+<\frac1{2N_{\rm off}}\sqrt{\frac{\ell_a}{\ell_0}}.
+\end{equation}
+At $d=500$ with the example's counts, the right side is about
+$3.77281\times10^{-6}$. Observing zero candidate range does not generally
+prove zero population variance; the general safety statement remains
+\eqref{eq:delta-scalar-range}, which uses the specific quadratic sign
+structure. This guarantee does not establish useful power for ordinary
+moderate improvements or complete-policy benefit. Taking the
+minimum of this endpoint and a separately calibrated endpoint would
+require a joint coverage argument and combined failure accounting.
+

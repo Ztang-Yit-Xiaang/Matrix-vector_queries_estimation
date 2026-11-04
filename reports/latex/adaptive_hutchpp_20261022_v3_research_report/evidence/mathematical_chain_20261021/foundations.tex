@@ -1,0 +1,79 @@
+\section{Specify the probability model before proving the estimator}
+\label{sec:foundations}
+Fix a finite real symmetric matrix $A\in\R^{d\times d}$. Symmetry is sufficient for the trace and variance formulas; PSD is an additional assumption for the nonnegative ordered-spectrum models. The matrix is fixed within each experiment. A distribution over matrix orientations is a different level of randomness from a distribution over sketches for one fixed matrix.
+
+\begin{center}\small
+\begin{tabular}{@{}p{.19\linewidth}p{.73\linewidth}@{}}\toprule
+Object & Meaning and required condition\\\midrule
+$m,q,r,\ell,s$ & Total budget, attempted sketch width, accepted rank, final count, checking count; natural numbers. Feasibility is explicit.\\
+$S,Q$ & Range sketch and orthonormal basis of $AS$; $Q^\top Q=I_r$, $r\le q$. Empty $Q$ is allowed.\\
+$\F$ & Information fixing all candidate bases, cached products, comparison denominators, and checking count before checks.\\
+$\G$ & Later information including the selected action and checks, before final probes are drawn.\\
+Final probes & Conditionally isotropic given $\G$ for expectation; conditionally independent with the specified law for exact variance.\\
+Checking probes & Fresh after $\F$, iid across observations, shared between actions. Independence between actions is neither available nor needed.\\
+$M_0$ & Valid finite pre-checking bound for $\|H_0\|_F$; any acquisition cost and prior-failure probability must be included.\\\bottomrule
+\end{tabular}\end{center}
+
+Finite-dimensional fixed $A$ and Gaussian/Rademacher probes give the needed moments for fixed actions. Adaptive statements additionally require measurability and integrability. In a fixed-budget Lean model, represent at most $m$ final probes and use indicators of $j\le\ell$; this makes the random-count sum a bounded finite sum.
+
+\subsection{C1: query accounting fixes the denominator}
+The retained pilot uses $B$ queries and later acquisition uses $q-B$, giving $q$ total sketch queries. Computing and caching $AQ$ costs $r$ calls. Hence
+\begin{equation}\label{eq:ledger}
+q+r+\ell=m,\qquad \ell=m-q-r>0.
+\end{equation}
+A successful extension costs two queries; a rejected sketch column costs one even when it contributes no rank. For preconstructed actions and $s$ common checks, use the actual committed construction count $c_{\rm pre}$:
+\begin{equation}\label{eq:paidledger}
+\ell_{\rm paid}=m-c_{\rm pre}-s>0,\qquad \ell_0=m-c_0>0.
+\end{equation}
+For a nested shared construction, $c_{\rm pre}$ can equal the largest $q_x+r_x$ only when every required product is genuinely reused. Otherwise charge the actual union of calls.
+\source{Report Proposition 2.1, PDF pp.\ 3--4; cached checking identity on p.\ 11. The ledger is the input to every later risk comparison.}
+
+\subsection{C2: projectors split the trace exactly}
+Set $P_Q=QQ^\top$, $R_Q=I-P_Q$, and $H_Q=R_QAR_Q$. Orthonormality gives $P_Q^2=P_Q$ and $R_Q^2=R_Q$. Cyclic trace identities imply
+\begin{equation}\label{eq:trace}
+\tr(H_Q)=\tr(AR_Q)=\tr(A)-\tr(Q^\top AQ).
+\end{equation}
+For $\G$-conditionally isotropic $g$, expanding the finite quadratic form gives
+\[
+\E[g^\top H_Qg\mid\G]=\sum_{i,j}(H_Q)_{ij}\E[g_i g_j\mid\G]=\tr(H_Q).
+\]
+Consequently the estimator
+\begin{equation}\label{eq:est}
+\widehat t=\tr(Q^\top AQ)+\frac1\ell\sum_{j=1}^{\ell}g_j^\top H_Qg_j
+\end{equation}
+satisfies $\E[\widehat t\mid\G]=\tr(A)$ and $\E\widehat t=\tr(A)$. Here $Q$ and positive $\ell$ are already $\G$-measurable. Decisions may be sequential; their final probes must retain conditional isotropy. This argument uses conditioning and the tower property, with no optional-stopping step.
+\source{Report Theorem 2.2, PDF pp.\ 4--6. The deterministic trace split is already checked in \texttt{RandNLA.Projection}; the full conditional-expectation theorem remains a Lean target.}
+
+\subsection{C3: exact risk depends on the final-probe law}
+For a varying input matrix, define $H_Q(A)=R_QAR_Q$ and
+\[
+E_G(A;Q)=\|H_Q(A)\|_F^2,\qquad
+E_R(A;Q)=\|\off(H_Q(A))\|_F^2.
+\]
+Suppress $A$ in $H_Q$ and $E_\nu(Q)$ only while it is fixed. For coordinate Rademacher signs,
+\[
+g^\top H_Qg-\tr(H_Q)=2\sum_{i<j}(H_Q)_{ij}g_i g_j.
+\]
+Different unordered pairs are orthogonal in $L^2$: in their product at least one independent sign occurs once. Therefore the variance is $4\sum_{i<j}(H_Q)_{ij}^2=2E_R(Q)$. For standard Gaussian probes, diagonalize symmetric $H_Q$ and use rotational invariance, independence, and $\Var(z_i^2)=2$ to obtain $2E_G(Q)$. Averaging independent final probes yields
+\begin{equation}\label{eq:risk}
+\boxed{\RR_\nu(A;Q,\ell)=\E[(\widehat t-\tr A)^2\mid\G]
+ =\frac{2E_\nu(A;Q)}\ell,\qquad \nu\in\{\mathrm G,\mathrm R\}.}
+\end{equation}
+For fixed $A$, write $\RR_\nu(Q,\ell)$ for this same conditional risk. Unconditional MSE is its expectation. The range-sketch law is specified separately from the final-probe law; scalar checking observations remain denoted by $X_{x,i}$.
+
+For the same $Q,\ell$, $E_R\le E_G$. This does not order different allocations or bases. In particular a diagonal residual has zero Rademacher variance, whereas projection of a diagonal input can create off-diagonal residual entries.
+\source{Report Theorem 2.3, PDF p.\ 6. This is the central bridge from geometric mechanisms to the experiments' analytically integrated final-probe MSE.}
+
+\subsection{C4: the exact local economic criterion}
+Fix $\nu\in\{\mathrm G,\mathrm R\}$ and put $E=E_\nu(Q)$, $E'=E_\nu(Q')$. The current final count is $\ell=m-q-r$; a successful extension leaves $\ell-2$. Then
+\begin{equation}\label{eq:marginal}
+\frac{2E'}{\ell-2}-\frac{2E}{\ell}
+ =-\frac{2[\ell(E-E')-2E]}{\ell(\ell-2)}.
+\end{equation}
+For $\ell>2$ and $E>0$, strict improvement is equivalent to
+\begin{equation}\label{eq:drop}
+\frac{E-E'}E>\frac2\ell\quad\Longleftrightarrow\quad
+\frac{E'}E<\frac{\ell-2}{\ell}.
+\end{equation}
+For a failed extension with the same projector and $\ell>1$, the increase is $2E/[\ell(\ell-1)]\ge0$. If $E=0$, use nonnegative risks directly; a strict benefit is impossible. The energy decrease is something to establish, not an assumption licensed by nested subspaces. For example, $A=I_2$, $Q$ empty has $E_R(Q)=0$, but adding $(1,1)^\top/\sqrt2$ gives $E_R(Q')=1/2$.
+\source{Report Proposition 3.1, PDF pp.\ 7--9. At $m=160,q=r=15$, success must remove more than $2/130$ of the relevant energy. This compares already specified actions; it does not certify the decrease from data.}

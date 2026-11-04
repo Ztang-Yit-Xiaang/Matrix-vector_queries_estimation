@@ -1,0 +1,73 @@
+\begin{thebibliography}{10}
+
+\bibitem{project2026}
+{Adaptive Hutch++ UROP project}.
+\newblock Adaptive {Hutch++} numerical experiments and allocation studies.
+\newblock Unpublished local research records, 2026.
+\newblock Experimental designs, numerical tables and source mappings accompany the report.
+
+\bibitem{cortinovis2022}
+Alice Cortinovis and Daniel Kressner.
+\newblock On randomized trace estimates for indefinite matrices with an application to determinants.
+\newblock {\em Foundations of Computational Mathematics}, 22:875--903, 2022.
+\newblock Published online 9 July 2021; Theorem 2, equation (8).
+
+\bibitem{epperly2024xtrace}
+Ethan~N. Epperly, Joel~A. Tropp, and Robert~J. Webber.
+\newblock {XTrace}: Making the most of every sample in stochastic trace estimation.
+\newblock {\em SIAM Journal on Matrix Analysis and Applications}, 45(1):1--23, 2024.
+
+\bibitem{maurer2009}
+Andreas Maurer and Massimiliano Pontil.
+\newblock Empirical {Bernstein} bounds and sample variance penalization.
+\newblock In {\em Proceedings of the 22nd Annual Conference on Learning Theory}, 2009.
+\newblock Theorems 4 and 11.
+
+\bibitem{meyer2021}
+Raphael~A. Meyer, Cameron Musco, Christopher Musco, and David~P. Woodruff.
+\newblock {Hutch++}: Optimal stochastic trace estimation.
+\newblock arXiv:2010.09649v5, 2021.
+\newblock Version dated 11 June 2021; SOSA 2021.
+
+\bibitem{nguyen2019}
+Hien~D. Nguyen.
+\newblock Concentration-based confidence intervals for {U}-statistics.
+\newblock arXiv:1903.01679v1, 2019.
+\newblock Theorem 1, equations (20)--(21).
+
+\bibitem{odonnell2007}
+Ryan O'Donnell.
+\newblock Analysis of boolean functions: Lecture 16, hypercontractivity.
+\newblock Carnegie Mellon University lecture notes.
+\newblock Corollary 1.3; accessed 17 September 2026.
+
+\bibitem{peel2010}
+Thomas Peel, Sandrine Anthoine, and Liva Ralaivola.
+\newblock Empirical {Bernstein} inequalities for {U}-statistics.
+\newblock In {\em Advances in Neural Information Processing Systems}, volume~23, 2010.
+\newblock Theorem 3, equations (10)--(13).
+
+\bibitem{persson2022}
+David Persson, Alice Cortinovis, and Daniel Kressner.
+\newblock Improved variants of the {Hutch++} algorithm for trace estimation.
+\newblock {\em SIAM Journal on Matrix Analysis and Applications}, 43(3):1162--1185, 2022.
+
+\bibitem{deltanote2026}
+Yit~Xiaang Ztang.
+\newblock Can we upper-bound the risk difference {$\Delta$}? observable bounds, their assumptions, and a limit of paired contrasts.
+\newblock Unpublished mathematical note, 21 October 2026, 2026.
+\newblock All-pairs and scalar-range bounds, with their assumptions and practical limitations.
+
+\bibitem{mathematicalchain2026}
+Yit~Xiaang Ztang.
+\newblock The mathematical chain for adaptive {Hutch++}: From query accounting to an affordable allocation decision.
+\newblock Unpublished mathematical companion, 21 October 2026, 2026.
+\newblock Query accounting, conditional risk and the cost of an allocation decision.
+
+\bibitem{negativeu2026}
+Yit~Xiaang Ztang.
+\newblock Prior-free negative upper endpoints: Fixed-model coverage, detection, and complete paid-policy {MSE}.
+\newblock Unpublished technical note, 22 October 2026, 2026.
+\newblock Fixed-action matrix models, coverage proofs, and complete-policy MSE calculations.
+
+\end{thebibliography}

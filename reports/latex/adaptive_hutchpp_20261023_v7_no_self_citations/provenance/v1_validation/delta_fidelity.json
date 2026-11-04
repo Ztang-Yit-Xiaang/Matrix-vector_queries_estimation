@@ -1,0 +1,397 @@
+{
+  "date": "2026-10-22",
+  "scope": "Informal report integration and deterministic source/algebra fidelity; no new Lean or TeX build, stochastic experiment, bootstrap, or oracle query.",
+  "source_fingerprints": [
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/main.tex",
+      "sha256": "4b11f2955272b9892089e0435b00b28d75df8edd58510b737c3f3929317d3631"
+    },
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/USEFULNESS_AUDIT.txt",
+      "sha256": "a786d50ff14590b7120c7a26c8e80a6adc8e5b7c1b37ce22817278d9ca563f8b"
+    },
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/PROOF_STATUS.json",
+      "sha256": "8103b1a90c0239d59f65db6fedfd6f4d5ce3feb5c15c3236549b70335dbc74a5"
+    },
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/AUDIT.txt",
+      "sha256": "79e841351fb04919cfb1458ab7eb38ed637af65279ac9c277b081564fe1db015"
+    },
+    {
+      "path": "deliverables/Delta_Upper_Bound_20261021/CHECKS.json",
+      "sha256": "531e75b2822a3170b97bfa1e6c9880c9c6ed14a740ed95551cf2cbbbefdaad85"
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/notation.tex",
+      "sha256": "5736e41a86425e79f6a80556314cf0a207ddf5530c8df334d324f54c721663a9"
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/foundations.tex",
+      "sha256": "9a7444919f252b7348d76cb1683bbf1be953c7e8cf99a222cca2b8312ae72b81"
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/inference.tex",
+      "sha256": "05fd52d6423daf920760a03e6b97290052c390cec2c0ab19887ffe43c976c16d"
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/policy.tex",
+      "sha256": "fadb426fd4918a4f7b45407dc5cfe2c6dbbc1e126828cbd01debbd794e6c2057"
+    },
+    {
+      "path": "deliverables/Mathematical_Chain_20261021/scope.tex",
+      "sha256": "e99eb47568e4e9a2d084b527111cadfee0092616694d04eee82ff9eb94c15afa"
+    }
+  ],
+  "Delta_source_tex_matches_preserved_CHECKS_hash": true,
+  "inherited_statement_proof_blocks": [
+    {
+      "label": "thm:T11",
+      "file": "confidence.tex",
+      "sha256": "679079a2b76508b1e2185fe109dd44edfd039b29b153b05241914298c12c7457",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T12",
+      "file": "confidence.tex",
+      "sha256": "e19c192679bb409de2a68e3d89353693bbbd92ff51b440e337174989a81759b8",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T13",
+      "file": "confidence.tex",
+      "sha256": "39ed4bdb68ac2063e7a5825fef4d878736a926dbe7ec3367079574c4bb8dcd3c",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T14",
+      "file": "technical.tex",
+      "sha256": "74cbf7e06d42bf9b86dd69fbe3829a8f2fc24a4333bcf0e89b377db519c94740",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T15",
+      "file": "technical.tex",
+      "sha256": "7154fa0b2b8679e96b56b7d792e98be57e1a7a7c636d65bcf57e679a188d4357",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T5",
+      "file": "capture.tex",
+      "sha256": "8d5c72e8a6e7d08bd5c6bf09ddbbc0e856962db72c775b01969c449a9285a10c",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T5b",
+      "file": "capture.tex",
+      "sha256": "6e3c8b95847ae1148555a5b595d30144458dacac9d86f2999326cb506a374116",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T6",
+      "file": "capture.tex",
+      "sha256": "613c2aaa7d3a2721a63dc340bca44fe8016cb47ec154739713843de565428dcf",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T7",
+      "file": "certification.tex",
+      "sha256": "9f5c883da74257d849d31cf4f2d012fa15ce314208e2ea1c1a65d8e1eedfe93d",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T8",
+      "file": "certification.tex",
+      "sha256": "2280cf6e2de9ac739b0d8f9e937b37ef333c97dec86693b3cecef73f627b2301",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T9",
+      "file": "certification.tex",
+      "sha256": "5c377ddac02f0f744136f94fd8b61722aebdcc61e4b00700f6d84870102b2c43",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T10",
+      "file": "certification.tex",
+      "sha256": "d822a7682246fa509d6bb560015ef275dade60a1bd599b303ab33abaa2eaa9bf",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T4",
+      "file": "allocation.tex",
+      "sha256": "f8c029fa7592c0041ca8b2d70d9cc35e31f9f14f79788b105417e79a71706a11",
+      "byte_unchanged": true
+    },
+    {
+      "label": "cor:ideal",
+      "file": "allocation.tex",
+      "sha256": "40bfa60c4aee5d084406cbf34d9fdd724e5570091ee408b3feb283251fa0d578",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T1",
+      "file": "preliminaries.tex",
+      "sha256": "601e92d74e2af9d23871c7c6da2e2df3d49203704f2b8d173d438eb0ced3f90f",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T2",
+      "file": "preliminaries.tex",
+      "sha256": "6c2eb3440fd6bde2b3fc08c0577bc66d65da5874c32fd0a4a85dc8be449d3f52",
+      "byte_unchanged": true
+    },
+    {
+      "label": "thm:T3",
+      "file": "preliminaries.tex",
+      "sha256": "334202a676ad763785b589d135c3277548f086df4199a41f8652b8605c5cff3e",
+      "byte_unchanged": true
+    }
+  ],
+  "inherited_result_count": 17,
+  "narrow_bridge_edits": [
+    "preliminaries: checking/final probe row and action/count/fixed-history-scope bridge outside old results",
+    "certification: checking-vector notation and Algorithm2 indices, plus endpoint/policy bridge outside old results",
+    "confidence: distinct endpoints and fixed/history-scope bridge outside old results",
+    "technical: moment dependency bridge outside old results"
+  ],
+  "new_section": {
+    "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/sections/delta_bounds.tex",
+    "sha256": "ce8b730bc3ec60d77c3b84466b3ef867465a7c354876551d2d2dfb75435e9d81",
+    "labels": [
+      "sec:delta-bounds",
+      "eq:delta-paid-counts",
+      "lem:delta-mixed-covariance",
+      "eq:delta-mixed-covariance",
+      "eq:delta-allpairs-variance",
+      "thm:delta-allpairs-envelope",
+      "eq:delta-allpairs-envelope",
+      "eq:delta-observable-norm",
+      "lem:delta-norm-certificate",
+      "eq:delta-product-moments",
+      "thm:delta-observable",
+      "eq:delta-old-endpoint",
+      "eq:delta-old-coverage",
+      "eq:delta-old-calibration",
+      "eq:delta-old-conditional-calibration",
+      "eq:delta-cached-product",
+      "sec:delta-conservatism",
+      "ex:delta-conservative",
+      "eq:delta-three-dimensional-model",
+      "eq:delta-old-values",
+      "eq:delta-example-sample-variance",
+      "prop:delta-scalar-range",
+      "eq:delta-scalar-range"
+    ],
+    "balanced_environments_and_braces": true
+  },
+  "notation_mapping": {
+    "source_Mhat_s_squared": "Mhat_{0,s}\u00b2, baseline certificate",
+    "source_UCB_Delta_s": "U_old, specific observable all-pairs endpoint",
+    "source_range_x_s": "What_{x,s}, observed width distinct from population W_x",
+    "generic_probe_coordinates": "(gtilde)_j, distinct from vector observations gtilde_i",
+    "k_obs": "observation count, distinct from dominant synthetic rank k"
+  },
+  "example": {
+    "exact_geometry_checks": "rational residual projectors and all8 sign vectors passed",
+    "m": 160,
+    "c0": 2,
+    "c_pre": 4,
+    "s": 16,
+    "ell0": 158,
+    "ell_a": 140,
+    "Delta": "-1/158",
+    "known_M0_squared": 1,
+    "known_delta_Delta": "1/20",
+    "known_radius_squared": "3001753/458713500",
+    "known_radius": 0.08089407546539552,
+    "known_endpoint_minimum": 0.07414302061307484,
+    "rigorous_known_endpoint_lower_bound": "0.07414302",
+    "observable_vartheta": "1/5",
+    "observable_delta_Delta": "1/40",
+    "observable_nonzero_raw_radius": 1.1589700653930062,
+    "observable_general_coverage_exact": "7645151271685855039788622578547/8018076606094837188720703125000",
+    "observable_general_coverage_decimal": 0.9534894273614812,
+    "coverage_is_below_0_9535": true,
+    "old_strict_acceptance_probability": "0",
+    "old_nonstrict_acceptance_probability": "1/65536",
+    "scalar_range_strict_acceptance_probability": "32767/32768",
+    "scalar_range_general_confidence_s16": 0.9866365389898419,
+    "scalar_endpoint_d3": "-1/474",
+    "scalar_endpoint_d500": "-1/19710500",
+    "scalar_d500_ratio_threshold": 3.7728099119917216e-06,
+    "paid_fallback_to_original_ratio": "79/70",
+    "all17_transcript_count_cases": [
+      {
+        "k_obs": 0,
+        "probability": "1/65536",
+        "sample_variance": "0",
+        "delta_hat": "0",
+        "Mhat_0_squared": "0",
+        "U_old": "0",
+        "scalar_endpoint_d3": "0"
+      },
+      {
+        "k_obs": 1,
+        "probability": "1/4096",
+        "sample_variance": "1/4",
+        "delta_hat": "-1/632",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 2,
+        "probability": "15/8192",
+        "sample_variance": "7/15",
+        "delta_hat": "-7/2370",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 3,
+        "probability": "35/4096",
+        "sample_variance": "13/20",
+        "delta_hat": "-13/3160",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 4,
+        "probability": "455/16384",
+        "sample_variance": "4/5",
+        "delta_hat": "-2/395",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 5,
+        "probability": "273/4096",
+        "sample_variance": "11/12",
+        "delta_hat": "-11/1896",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 6,
+        "probability": "1001/8192",
+        "sample_variance": "1",
+        "delta_hat": "-1/158",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 7,
+        "probability": "715/4096",
+        "sample_variance": "21/20",
+        "delta_hat": "-21/3160",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 8,
+        "probability": "6435/32768",
+        "sample_variance": "16/15",
+        "delta_hat": "-8/1185",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 9,
+        "probability": "715/4096",
+        "sample_variance": "21/20",
+        "delta_hat": "-21/3160",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 10,
+        "probability": "1001/8192",
+        "sample_variance": "1",
+        "delta_hat": "-1/158",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 11,
+        "probability": "273/4096",
+        "sample_variance": "11/12",
+        "delta_hat": "-11/1896",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 12,
+        "probability": "455/16384",
+        "sample_variance": "4/5",
+        "delta_hat": "-2/395",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 13,
+        "probability": "35/4096",
+        "sample_variance": "13/20",
+        "delta_hat": "-13/3160",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 14,
+        "probability": "15/8192",
+        "sample_variance": "7/15",
+        "delta_hat": "-7/2370",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 15,
+        "probability": "1/4096",
+        "sample_variance": "1/4",
+        "delta_hat": "-1/632",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "-1/474"
+      },
+      {
+        "k_obs": 16,
+        "probability": "1/65536",
+        "sample_variance": "0",
+        "delta_hat": "0",
+        "Mhat_0_squared": "10",
+        "U_old": "1/7",
+        "scalar_endpoint_d3": "0"
+      }
+    ]
+  },
+  "formal_scope": {
+    "allpairs_envelope": "informal full proof; not identified with disjoint-pair T13 or older history theorem",
+    "observable_samebatch": "informal full union-event proof; no conditioning on random certificate",
+    "scalar_range": "informal full sign-structure proof; not Lean checked",
+    "U_sep": "different endpoint, separate section; coverage/detection/policy not inferred from these formulas",
+    "conditional_restatement": "U_old conditional inequality at s16/vartheta1/5/deltaDelta1/40 added under an explicitly stipulated F-conditional iid fixed-action model; informal only, not a new U_sep history lift."
+  },
+  "unresolved_mathematical_issues": [],
+  "layout_status": "PASS: final root compilation and every-page150dpi review completed; see ALL_PAGE_VISUAL_REVIEW.json.",
+  "mixed_covariance_exact_checks": {
+    "joint_laws": 5,
+    "iid_batch_cases": 20,
+    "enumerated_tuples": 3200,
+    "negative_covariance_cases": 6,
+    "formula_and_lower_bound": "passed",
+    "scope": "Deterministic finite-law algebra checks, not stochastic experiments or new Lean verification."
+  }
+}

@@ -1,0 +1,247 @@
+@RandNLA.MatrixCertificate.original_known_norm_certificate.{u_1} : ∀ {ι : Type u_1} [inst : Fintype.{u_1} ι]
+  [DecidableEq.{u_1 + 1} ι] (m : @RandNLA.MatrixCertificate.FrozenModel.{u_1} ι inst) (b : RandNLA.OriginalComparison)
+  (δ : Real),
+  @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) δ →
+    @LT.lt.{0} Real Real.instLT δ (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) →
+      And
+        (@LE.le.{0} Real Real.instLE
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) δ)
+          (@MeasureTheory.Measure.real.{u_1}
+            (Fin b.pairs →
+              Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+            (@MeasurableSpace.pi.{0, u_1} (Fin b.pairs)
+              (fun a =>
+                Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+              fun a =>
+              @Prod.instMeasurableSpace.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι)
+                (RandNLA.RademacherModel.SignCube.{u_1} ι)
+                (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+            (@RandNLA.MatrixCertificate.checkingLaw.{u_1} ι inst b.pairs)
+            (@setOf.{u_1}
+              (Fin b.pairs →
+                Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+              fun ω =>
+              @LE.le.{0} Real Real.instLE (@RandNLA.MatrixCertificate.originalDelta.{u_1} ι inst m b)
+                (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                  (@RandNLA.MatrixCertificate.originalAverage.{u_1} ι inst m b ω)
+                  (@RandNLA.MatrixCertificate.originalRadius.{u_1} ι inst m b δ)))))
+        (@LE.le.{0} Real Real.instLE
+          (@MeasureTheory.Measure.real.{u_1}
+            (Fin b.pairs →
+              Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+            (@MeasurableSpace.pi.{0, u_1} (Fin b.pairs)
+              (fun a =>
+                Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+              fun a =>
+              @Prod.instMeasurableSpace.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι)
+                (RandNLA.RademacherModel.SignCube.{u_1} ι)
+                (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+            (@RandNLA.MatrixCertificate.checkingLaw.{u_1} ι inst b.pairs)
+            (@setOf.{u_1}
+              (Fin b.pairs →
+                Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+              fun ω =>
+              And
+                (@LE.le.{0} Real Real.instLE
+                  (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                    (@RandNLA.MatrixCertificate.originalAverage.{u_1} ι inst m b ω)
+                    (@RandNLA.MatrixCertificate.originalRadius.{u_1} ι inst m b δ))
+                  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+                (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+                  (@RandNLA.MatrixCertificate.originalDelta.{u_1} ι inst m b))))
+          δ)
+
+@RandNLA.MatrixCertificate.paid_known_norm_certificate.{u_1} : ∀ {ι : Type u_1} [inst : Fintype.{u_1} ι]
+  [DecidableEq.{u_1 + 1} ι] (m : @RandNLA.MatrixCertificate.FrozenModel.{u_1} ι inst) (b : RandNLA.PaidComparison)
+  (δ : Real),
+  @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) δ →
+    @LT.lt.{0} Real Real.instLT δ (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) →
+      And
+        (@LE.le.{0} Real Real.instLE
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) δ)
+          (@MeasureTheory.Measure.real.{u_1}
+            (Fin b.pairs →
+              Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+            (@MeasurableSpace.pi.{0, u_1} (Fin b.pairs)
+              (fun a =>
+                Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+              fun a =>
+              @Prod.instMeasurableSpace.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι)
+                (RandNLA.RademacherModel.SignCube.{u_1} ι)
+                (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+            (@RandNLA.MatrixCertificate.checkingLaw.{u_1} ι inst b.pairs)
+            (@setOf.{u_1}
+              (Fin b.pairs →
+                Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+              fun ω =>
+              @LE.le.{0} Real Real.instLE (@RandNLA.MatrixCertificate.paidDelta.{u_1} ι inst m b)
+                (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                  (@RandNLA.MatrixCertificate.paidAverage.{u_1} ι inst m b ω)
+                  (@RandNLA.MatrixCertificate.paidRadius.{u_1} ι inst m b δ)))))
+        (@LE.le.{0} Real Real.instLE
+          (@MeasureTheory.Measure.real.{u_1}
+            (Fin b.pairs →
+              Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+            (@MeasurableSpace.pi.{0, u_1} (Fin b.pairs)
+              (fun a =>
+                Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+              fun a =>
+              @Prod.instMeasurableSpace.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι)
+                (RandNLA.RademacherModel.SignCube.{u_1} ι)
+                (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+            (@RandNLA.MatrixCertificate.checkingLaw.{u_1} ι inst b.pairs)
+            (@setOf.{u_1}
+              (Fin b.pairs →
+                Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+              fun ω =>
+              And
+                (@LE.le.{0} Real Real.instLE
+                  (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                    (@RandNLA.MatrixCertificate.paidAverage.{u_1} ι inst m b ω)
+                    (@RandNLA.MatrixCertificate.paidRadius.{u_1} ι inst m b δ))
+                  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+                (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+                  (@RandNLA.MatrixCertificate.paidDelta.{u_1} ι inst m b))))
+          δ)
+
+@RandNLA.MatrixCertificate.known_norm_average_variance.{u_1} : ∀ {ι : Type u_1} [inst : Fintype.{u_1} ι]
+  [DecidableEq.{u_1 + 1} ι] (m : @RandNLA.MatrixCertificate.FrozenModel.{u_1} ι inst) (La Lref : Real) (n : Nat),
+  @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) n →
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) La →
+      @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) Lref →
+        @LE.le.{0} Real Real.instLE
+          (@ProbabilityTheory.variance.{u_1}
+            (Fin n →
+              Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+            (@MeasurableSpace.pi.{0, u_1} (Fin n)
+              (fun a =>
+                Prod.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι) (RandNLA.RademacherModel.SignCube.{u_1} ι))
+              fun a =>
+              @Prod.instMeasurableSpace.{u_1, u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι)
+                (RandNLA.RademacherModel.SignCube.{u_1} ι)
+                (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+                (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace))
+            (@RandNLA.MatrixCertificate.average.{u_1} ι inst (@RandNLA.MatrixCertificate.FrozenModel.Ha.{u_1} ι inst m)
+              (@RandNLA.MatrixCertificate.FrozenModel.H0.{u_1} ι inst m) La Lref n)
+            (@RandNLA.MatrixCertificate.checkingLaw.{u_1} ι inst n))
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+              (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                (@OfNat.ofNat.{0} Real (nat_lit 64) (@instOfNatAtLeastTwo.{0} Real (nat_lit 64) Real.instNatCast ⋯))
+                (@HPow.hPow.{0, 0, 0} Real Nat Real
+                  (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                  (@RandNLA.MatrixCertificate.FrozenModel.M.{u_1} ι inst m)
+                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+              (@HPow.hPow.{0, 0, 0} Real Nat Real
+                (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                  (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                    (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) La)
+                  (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                    (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) Lref))
+                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+            (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+              (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))
+              (@Nat.cast.{0} Real Real.instNatCast n)))
+
+@RandNLA.MatrixCertificate.FrozenModel.mk.{u_1} : {ι : Type u_1} →
+  [inst : Fintype.{u_1} ι] →
+    (A R0 Ra : Matrix.{u_1, u_1, 0} ι ι Real) →
+      (M : Real) →
+        @Eq.{u_1 + 1} (Matrix.{u_1, u_1, 0} ι ι Real) (@Matrix.transpose.{0, u_1, u_1} ι ι Real A) A →
+          @Eq.{u_1 + 1} (Matrix.{u_1, u_1, 0} ι ι Real) (@Matrix.transpose.{0, u_1, u_1} ι ι Real R0) R0 →
+            @Eq.{u_1 + 1} (Matrix.{u_1, u_1, 0} ι ι Real) (@Matrix.transpose.{0, u_1, u_1} ι ι Real Ra) Ra →
+              @Eq.{u_1 + 1} (Matrix.{u_1, u_1, 0} ι ι Real)
+                  (@HMul.hMul.{u_1, u_1, u_1} (Matrix.{u_1, u_1, 0} ι ι Real) (Matrix.{u_1, u_1, 0} ι ι Real)
+                    (Matrix.{u_1, u_1, 0} ι ι Real)
+                    (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.{0, u_1, u_1, u_1} ι ι ι Real inst Real.instMul
+                      Real.instAddCommMonoid)
+                    R0 R0)
+                  R0 →
+                @Eq.{u_1 + 1} (Matrix.{u_1, u_1, 0} ι ι Real)
+                    (@HMul.hMul.{u_1, u_1, u_1} (Matrix.{u_1, u_1, 0} ι ι Real) (Matrix.{u_1, u_1, 0} ι ι Real)
+                      (Matrix.{u_1, u_1, 0} ι ι Real)
+                      (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.{0, u_1, u_1, u_1} ι ι ι Real inst Real.instMul
+                        Real.instAddCommMonoid)
+                      Ra Ra)
+                    Ra →
+                  @Eq.{u_1 + 1} (Matrix.{u_1, u_1, 0} ι ι Real)
+                      (@HMul.hMul.{u_1, u_1, u_1} (Matrix.{u_1, u_1, 0} ι ι Real) (Matrix.{u_1, u_1, 0} ι ι Real)
+                        (Matrix.{u_1, u_1, 0} ι ι Real)
+                        (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.{0, u_1, u_1, u_1} ι ι ι Real inst Real.instMul
+                          Real.instAddCommMonoid)
+                        Ra R0)
+                      Ra →
+                    @LE.le.{0} Real Real.instLE
+                        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) M →
+                      @LE.le.{0} Real Real.instLE
+                          (@RandNLA.frobeniusSq.{u_1, u_1} ι ι inst inst
+                            (@HMul.hMul.{u_1, u_1, u_1} (Matrix.{u_1, u_1, 0} ι ι Real) (Matrix.{u_1, u_1, 0} ι ι Real)
+                              (Matrix.{u_1, u_1, 0} ι ι Real)
+                              (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.{0, u_1, u_1, u_1} ι ι ι Real inst
+                                Real.instMul Real.instAddCommMonoid)
+                              (@HMul.hMul.{u_1, u_1, u_1} (Matrix.{u_1, u_1, 0} ι ι Real)
+                                (Matrix.{u_1, u_1, 0} ι ι Real) (Matrix.{u_1, u_1, 0} ι ι Real)
+                                (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.{0, u_1, u_1, u_1} ι ι ι Real inst
+                                  Real.instMul Real.instAddCommMonoid)
+                                R0 A)
+                              R0))
+                          (@HPow.hPow.{0, 0, 0} Real Nat Real
+                            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                            M (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) →
+                        @RandNLA.MatrixCertificate.FrozenModel.{u_1} ι inst
+
+RandNLA.OriginalComparison.mk : (budget baselineConstruction committedConstruction normInformation pairs : Nat) →
+  @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) pairs →
+    @LE.le.{0} Nat instLENat baselineConstruction committedConstruction →
+      @LT.lt.{0} Nat instLTNat baselineConstruction budget →
+        @LT.lt.{0} Nat instLTNat
+            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) committedConstruction normInformation)
+              (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) pairs))
+            budget →
+          RandNLA.OriginalComparison
+
+RandNLA.PaidComparison.mk : (budget committedConstruction normInformation pairs : Nat) →
+  @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) pairs →
+    @LT.lt.{0} Nat instLTNat
+        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) committedConstruction normInformation)
+          (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) pairs))
+        budget →
+      RandNLA.PaidComparison
+
+@RandNLA.RademacherModel.quadraticForm_fourth_central_moment_le_fifteen.{u_1} : ∀ {ι : Type u_1}
+  [inst : Fintype.{u_1} ι] [DecidableEq.{u_1 + 1} ι] (H : Matrix.{u_1, u_1, 0} ι ι Real),
+  (∀ (i j : ι), @Eq.{1} Real (H i j) (H j i)) →
+    @LE.le.{0} Real Real.instLE
+      (@MeasureTheory.integral.{u_1, 0} (RandNLA.RademacherModel.SignCube.{u_1} ι) Real Real.normedAddCommGroup
+        (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real Real.normedAddCommGroup)
+          (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+        (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+        (@RandNLA.RademacherModel.cubeLaw.{u_1} ι inst) fun g =>
+        @HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+            (@RandNLA.RademacherModel.quadraticForm.{u_1} ι inst H g) (∑ i, H i i))
+          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@OfNat.ofNat.{0} Real (nat_lit 15) (@instOfNatAtLeastTwo.{0} Real (nat_lit 15) Real.instNatCast ⋯))
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+          (@ProbabilityTheory.variance.{u_1} (RandNLA.RademacherModel.SignCube.{u_1} ι)
+            (@MeasurableSpace.pi.{u_1, 0} ι (fun a => Bool) fun a => Bool.instMeasurableSpace)
+            (@RandNLA.RademacherModel.quadraticForm.{u_1} ι inst H) (@RandNLA.RademacherModel.cubeLaw.{u_1} ι inst))
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+

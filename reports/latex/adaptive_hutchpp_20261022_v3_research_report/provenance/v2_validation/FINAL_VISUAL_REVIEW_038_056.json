@@ -1,0 +1,260 @@
+{
+  "date": "2026-10-22",
+  "reviewer": "notation_late_audit",
+  "pdf_sha256": "b45ed64a999fed79609562d38570162afc6d3733da36c957d3f6f49e35107018",
+  "dpi": 150,
+  "page_count": 74,
+  "page_range": [
+    38,
+    56
+  ],
+  "scope_status": "PASS",
+  "unique_changed_pages_directly_reinspected": 13,
+  "repair_pages_directly_reinspected_again": [
+    53,
+    55
+  ],
+  "unchanged_prior_inspected_images_hash_verified": 6,
+  "pages": [
+    {
+      "page": 38,
+      "image": "validation/rendered_pages/page-038.jpg",
+      "image_sha256": "bbbb7794c4e32a578bf4be399917829ca63f7a9cd99e32af45e217417e596233",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Round-two image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": false,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Reflowed formal-status table continuation and closing paragraphs fit; public names and scoped assumptions remain legible."
+    },
+    {
+      "page": 39,
+      "image": "validation/rendered_pages/page-039.jpg",
+      "image_sha256": "da62b6aa81a995b0f8d30b8bf73a1d002879e0abc3b77aaf75f7bc93894d2ebb",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Round-two image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": false,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Reflowed related-work text, paired kernel, U-statistic identity and certified-range definition fit without overlap."
+    },
+    {
+      "page": 40,
+      "image": "validation/rendered_pages/page-040.jpg",
+      "image_sha256": "3af37be90ad5c743f686b9d81252d5fb96d11613bf5df8f19c2709da67187367",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Round-two image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": false,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Literature coefficient table and checking-study introduction are readable, with confidence limitations kept distinct."
+    },
+    {
+      "page": 41,
+      "image": "validation/rendered_pages/page-041.jpg",
+      "image_sha256": "40f709b677901c5121d13de74336b27365a6530fdc8fa7acf4df1db69682140d",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Round-two image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": false,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Study descriptions and repayment table fit; historical heuristic evidence and exact numerical scopes are clear."
+    },
+    {
+      "page": 42,
+      "image": "validation/rendered_pages/page-042.jpg",
+      "image_sha256": "6f3b6edca4ad28152c809ffcd7029763b9f07c7e93dd46088610b6f55145a6ca",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Round-two image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": false,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Saved-frontier formula and affordability table fit; shared checking-vector and finite-cohort averaging notation is explicit."
+    },
+    {
+      "page": 43,
+      "image": "validation/rendered_pages/page-043.jpg",
+      "image_sha256": "2279c7071acf6fc3e97cd1a5f88e37d0fbbb3e83b452348cab1ac935f56f3f0b",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Round-two image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": false,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Empirical minimizer hats and bridge-risk table fit after reflow; no population/empirical ambiguity."
+    },
+    {
+      "page": 44,
+      "image": "validation/rendered_pages/page-044.jpg",
+      "image_sha256": "6ec2d8ffee0cbde4153b82d8dc2bf6cd70332007c8162b52d84d0319397d7fa2",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Round-two image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": false,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Defined Ritz/gap notation, coordinate experiment and conditional-risk discussion are legible without clipping."
+    },
+    {
+      "page": 45,
+      "image": "validation/rendered_pages/page-045.jpg",
+      "image_sha256": "363b39a4a32f479087ba9d67cc7fd92e61cfd877f82338d99fa2b6e36a661bdd",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Round-two image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": false,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Within-action pair statistic and empirical heuristic rule are explicit, with no repeated passage or notation collision."
+    },
+    {
+      "page": 46,
+      "image": "validation/rendered_pages/page-046.jpg",
+      "image_sha256": "103b494aeef8292db50a3ae8507d0fc73c3efc0885cb9624bc156b06ff4d2273",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Initial image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": true,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Direct full-page inspection of Figure 3: all three panels, legends, annotations and caption are visible. Panel-specific MSE, Ritz-spectrum and signal-sketch meanings agree with the text."
+    },
+    {
+      "page": 47,
+      "image": "validation/rendered_pages/page-047.jpg",
+      "image_sha256": "96e891cc6a102d269a7d0fba5297f7999dd5f3c99172fe9bf27c8e2994b900a3",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Round-two image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": false,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Heuristic operating rates and paid-policy/pairing discussion fit with clearly distinguished estimands."
+    },
+    {
+      "page": 48,
+      "image": "validation/rendered_pages/page-048.jpg",
+      "image_sha256": "f4687dca58b2fbe9dc4ea4d2fde0c9dc271a8e725db716f8d600f572e6306080",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Initial image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": true,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Direct full-page inspection of Figure 4: method labels, legends, threshold labels, notes and long caption all fit. Decision rates are clearly distinguished from variance estimates and confidence guarantees."
+    },
+    {
+      "page": 49,
+      "image": "validation/rendered_pages/page-049.jpg",
+      "image_sha256": "4589d9ea4b70091d503c8d24dfed5bdda9b601e4dcc1741a7184e464d6da1d05",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Initial image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": true,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Direct full-page inspection of Figure 5: ECDF title, x/y labels, legends and explanatory notes fit. Rho_i and both averaged paid-risk/original-risk terms are defined in the caption. No overlap."
+    },
+    {
+      "page": 50,
+      "image": "validation/rendered_pages/page-050.jpg",
+      "image_sha256": "651e7063f650ce8dd8e3ea96fc57ffbf43854ce21639ddbffe85cf136574bb1d",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Round-two image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": false,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Exploratory Hessian section and table fit after reflow; operator and PSD scope remain explicit."
+    },
+    {
+      "page": 51,
+      "image": "validation/rendered_pages/page-051.jpg",
+      "image_sha256": "af33b4662818385128caacf3dc858e42014dbe9d9779f6cb6d007f793c464c23",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Initial image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": true,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Discussion is dense but readable and remains within margins. Coverage, acceptance, paid-policy MSE, cost limits and open history/execution obligations are separately explained."
+    },
+    {
+      "page": 52,
+      "image": "validation/rendered_pages/page-052.jpg",
+      "image_sha256": "a75ce7e0e2b3fc4ed68eb04e42a3e90d1612bdd73417350beca8e1103f3cad27",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Initial image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": true,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Population expected-risk objective is distinguished from fixed-action risk; the rank-dependent denominator remains inside expectation. R_q/H_q are canonical and Excess_b is distinct from Delta. Equations fit."
+    },
+    {
+      "page": 53,
+      "image": "validation/rendered_pages/page-053.jpg",
+      "image_sha256": "165ed3b433edabccc2ddca5b1f176b3c280bfd15b64849bac1c6750f10333a43",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Final repair image directly viewed",
+      "unchanged_from_initial_review": false,
+      "unchanged_from_round_two_render": false,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Historical-artwork crosswalk, cap table and exact rank-one formula fit. Both Fixed-Q artwork labels now have closing quotes. Cap excess and empirical hats remain distinct from Delta and population optimum."
+    },
+    {
+      "page": 54,
+      "image": "validation/rendered_pages/page-054.jpg",
+      "image_sha256": "e65187af113d6c24b1c9b7e4be8aef054e7bcd299e0df4711b067283ad2ab282",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Round-two image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": false,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Rounding now uses plain English without undefined c. Population versus empirical risk discussion remains clear and all text fits."
+    },
+    {
+      "page": 55,
+      "image": "validation/rendered_pages/page-055.jpg",
+      "image_sha256": "57db8cf59997de616121e9cfdd7996ffa9a5216c3226da5d88ce70fb2ab719a4",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Final repair image directly viewed",
+      "unchanged_from_initial_review": false,
+      "unchanged_from_round_two_render": false,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "U is defined before equation 16.1 in a grammatical introductory sentence. Power-spectrum display, stress-test table and qualifications fit without overlap."
+    },
+    {
+      "page": 56,
+      "image": "validation/rendered_pages/page-056.jpg",
+      "image_sha256": "3cbee5846828faebf46881fc5e2d2dded1f95a36673e04820d4018ed99c1a6b5",
+      "direct_visual_inspection": true,
+      "inspection_basis": "Initial image directly viewed; hash-identical to final",
+      "unchanged_from_initial_review": true,
+      "unchanged_from_round_two_render": true,
+      "layout": "PASS",
+      "passage_notation": "PASS",
+      "findings": "Direct full-page inspection of Figure 6: all seven panels, cell labels, legend, threshold note and caption are visible. Scientific notation is readable and finite-sample scope is explicit."
+    }
+  ],
+  "resolved_findings": [
+    "Removed undefined rounding-fraction c; plain-English nearest-integer rounding retained.",
+    "Defined orthogonal eigenvector matrix U before the spectral construction.",
+    "Repaired the U-introduction sentence before equation 16.1.",
+    "Closed both floor-indexed Fixed-Q artwork-label quotations."
+  ],
+  "unresolved_findings": [],
+  "scope_limits": [
+    "Read-only review apart from this record.",
+    "No new experiment, oracle query, data/figure edit or Lean build.",
+    "All nineteen pages are covered by direct image review and exact final-image hash comparison."
+  ]
+}

@@ -1,0 +1,28 @@
+Use the existing pinned Lean4.32.0 project; do not update dependencies.
+From the workspace's lean/ directory:
+
+  lake build -j 1 RandNLA.NegativeUExampleBridge
+
+The exact example is split into law, statistics, geometry, endpoint/policy and
+endpoint-bridge modules. This build compiles the actual source modules and
+their unchanged dependencies. The coverage and policy modules are separate
+new modules supplied by the other subprojects of this research task.
+
+The skill audit source ExampleSkillAudit.lean is a deterministic concatenation
+of the five example module sources with their import lines removed, preceded
+by imports of the unchanged FrozenEstimator and the new generic Coverage and
+Policy modules. It rechecks every example proof and prints all resulting exact
+signatures and transitive axiom sets. Reproduce from the workspace root:
+
+  /tmp/hutchpp-lean-audit-venv/bin/python \
+    /Users/chenyixin/.agents/skills/mathproof-skill/scripts/lean_check.py \
+    results/negative_u_lean_20261021_v1/ExampleSkillAudit.lean \
+    --project lean \
+    --require RandNLA.NegativeUExample.U_sep_covered_everywhere \
+    --require RandNLA.NegativeUExample.U_sep_acceptance_probability \
+    --require RandNLA.NegativeUExample.U_sep_complete_policy_mse_ratio
+
+Only exit0 and the PASS line establish checker success. All axioms must be
+among propext, Classical.choice and Quot.sound. Final logs are recorded beside
+this file. No stochastic experiment or executable oracle call is part of this
+verification; the only calculations are exact finite algebra/probability proofs.

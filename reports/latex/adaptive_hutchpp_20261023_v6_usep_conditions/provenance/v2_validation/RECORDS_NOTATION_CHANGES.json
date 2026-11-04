@@ -1,0 +1,157 @@
+{
+  "date": "2026-10-22",
+  "edition": "negative-u integrated notation v2",
+  "status": "DOCUMENTATION_UPDATED_ROOT_VALIDATION_COMPLETE",
+  "read_only_audit_preceded_edits": true,
+  "files": [
+    {
+      "path": "README.md",
+      "before_sha256": "e5a7a2e5479102a9aaa4f01454a552942974f8736559d3f62aa85d2f76637f1e",
+      "snapshot": "provenance/living_records_before/workspace/README.md",
+      "after_sha256": "88bb86d857ce21ee4f8215888bcc010b25dffc087a1fc5e7b9566a5c55cbba17"
+    },
+    {
+      "path": "deliverables/README.md",
+      "before_sha256": "706c00a58926c3542e3daf271e757332b4ebe86db56e257412c93889d2c55b8b",
+      "snapshot": "provenance/living_records_before/workspace/deliverables/README.md",
+      "after_sha256": "158073023efaa9eebf8876b879993e59cf038a8d0f77fd08f0515e224d9da7ba"
+    },
+    {
+      "path": "presentations/README.md",
+      "before_sha256": "a34568dfff6604ccf69a0cfa09267890ece703edb0e8bd8af128594f92a9af53",
+      "snapshot": "provenance/living_records_before/workspace/presentations/README.md",
+      "after_sha256": "0af17e3e59134125f11e91f768fca25b48a7614a4d1f5adc2a4f2ee33c19d6dc"
+    },
+    {
+      "path": "memory.md",
+      "before_sha256": "988f25c810f2aa8b4c77bcdfd1c21571dfaab706325120e18ee14cd6041ffc5d",
+      "snapshot": "provenance/living_records_before/workspace/memory.md",
+      "after_sha256": "e4469f999000c7b1235b21cd98f7bece974283900496a4a7734954664ffc33e9"
+    },
+    {
+      "path": "docs/README.md",
+      "before_sha256": "5f4cf2ea362d1963dfde05bfe79b8717891d24f8a7ebb10cf5bff9abb41f71f5",
+      "snapshot": "provenance/living_records_before/workspace/docs/README.md",
+      "after_sha256": "432e8fb6526e6ae6d2245ca38ebae6651a52d6894a8bbf4668443708a793bc26"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/README.md",
+      "before_sha256": "612c9ee34e23ac7d44b5fbefb6f5165101ac8c3bcfc1c86c0d0e9dae5444ff02",
+      "snapshot": "provenance/living_records_before/workspace/Hutch++/Matrix-vector_queries_estimation/README.md",
+      "after_sha256": "5aeb0ca08cd429395557424d2acc712ade867474024bf21880681be8a71c9576"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/CURRENT_STATE.md",
+      "before_sha256": "48051e0853d7668beb788203e70718ea60627d5539b433174cc8560d382edf1e",
+      "snapshot": "provenance/living_records_before/workspace/Hutch++/Matrix-vector_queries_estimation/CURRENT_STATE.md",
+      "after_sha256": "1229edc663bb309db3aa7eb56f72efe6fa33977692cd9d954ea13b38d37f2079"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/docs/proof_notation.md",
+      "before_sha256": "0bfa7fdbf52cd430bf7845804110194af7188ce71e92cff50ac6eab74bc73d0e",
+      "snapshot": "provenance/living_records_before/workspace/Hutch++/Matrix-vector_queries_estimation/docs/proof_notation.md",
+      "after_sha256": "a1418d64d50c13f81138ef0c463c6ee4cba680307d1edaf0998989c0634ef0ee"
+    },
+    {
+      "path": "lean/README.md",
+      "before_sha256": "e4a3e1031830b21368400daca3563cbe6580ed31af0e2f5beb511c97f16bce83",
+      "snapshot": "provenance/living_records_before/workspace/lean/README.md",
+      "after_sha256": "36f64cecfdf00320ccd2ab3c85bf0a17ef786364143a91bdc59c8d2b80fb6758"
+    },
+    {
+      "path": "lean/VALIDATION.md",
+      "before_sha256": "54dab0bbb9ff8ec57c73ba6a7aa53477a0a7adbfee7e4cc9019ab0e84b08b9fc",
+      "snapshot": "provenance/living_records_before/workspace/lean/VALIDATION.md",
+      "after_sha256": "0dc4299856c797b1f15331e49e86a38fd714b4c1cf5d8ae832037016455ed180"
+    },
+    {
+      "path": "lean/TRANSLATION_PLAN.md",
+      "before_sha256": "073726faa77d69e446cebb9b47f8fec09226e504f5e4550f7edb553bb93ff787",
+      "snapshot": "provenance/living_records_before/workspace/lean/TRANSLATION_PLAN.md",
+      "after_sha256": "a7bc2b671b6014ff27ea0b8383c467c160ce29ef537258d0b11c08f96b093d76"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/README.md",
+      "before_sha256": "88ddc1c626aeb853214e91e59131e05944885abca6894bac5edf4896ae1ab1bd",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/README.md",
+      "after_sha256": "b15ae8b7746133935ee0e3b0cebeb8eb59adca96aa8818c3a17e1b00e159c879"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/SOURCE_MAP.md",
+      "before_sha256": "971c7fbc848d5b2edb166b22db2151c0d1c10c8d214a288235c6a5ef20470f01",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/SOURCE_MAP.md",
+      "after_sha256": "4a04e3168afc742ab8374f69af0532b44b2d67df14b1f8818708a69fec7fe9b2"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/INTEGRATION_NOTES.md",
+      "before_sha256": "aff1ae7606f799182feed09a9fddccb834b8ae9d216ec110384ce7b96057c16d",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/INTEGRATION_NOTES.md",
+      "after_sha256": "4271e7eeb5d263db19cf7c096bc00930d44dedb9b7540c4ee646652867cc7cc7"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/CHANGELOG.md",
+      "before_sha256": "e3cfe48347cdd8383a6aa8f9066d42720d763350d11267de6c85ffa0b6e42d1f",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/CHANGELOG.md",
+      "after_sha256": "a53995303264e0a8e942ce34d15e1239e735f55fef26b951ede1e42af5f13b18"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/CLAIM_TO_SOURCE.md",
+      "before_sha256": "3110ed7b60a159c629d0da3bafb1e480d0f4af076460bc158a79e0df0e70d2e9",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/CLAIM_TO_SOURCE.md",
+      "after_sha256": "347de2fccfbeeeb0c738f70a6103aa21a52c2fdf752001f9686e1bc23795c691"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/CLAIM_TO_SOURCE.csv",
+      "before_sha256": "d6b0c6d71ba49c42144fe8cb09f67b272b2ea41b5b047ecd1997a14cb351acda",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/CLAIM_TO_SOURCE.csv",
+      "after_sha256": "ed10e1e8ddb2016578568add3971763d31c8a86ced1d471e34bb5fb364bf543c"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/STATEMENT_CROSSWALK.md",
+      "before_sha256": "31925e9d99cd7dc9ae856ae0cf001cf476f483a6ea4e691b877af20277d78d1e",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/STATEMENT_CROSSWALK.md",
+      "after_sha256": "c5838681a5a3b52ae507918d4da1a5d90475b94fd82fc150ea7bf98d1b6ef332"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/STATEMENT_LEAN_FIDELITY.md",
+      "before_sha256": "d66a1609617c29f96adae318ed638a487fd64fe5a8abe21f41d0bff2e7bdc991",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/STATEMENT_LEAN_FIDELITY.md",
+      "after_sha256": "47641005e5ecfb06401550cd5f302cb34d2b9d1c6cefcc77387bb17cf03c5950"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated_v2_notation/STATEMENT_LEAN_FIDELITY.csv",
+      "before_sha256": "120d1e5db8a4ddb7cc824e75a9b03f6167a6a07e1a29a3c472a02430f0f2d507",
+      "snapshot": "provenance/living_records_before/report_v1_metadata/STATEMENT_LEAN_FIDELITY.csv",
+      "after_sha256": "36d2f9c6be7aba6c58ab532c686a55e66a862f272a2f0ce2aca0bf76abec9c50"
+    }
+  ],
+  "new_metadata": [
+    "NOTATION_REGISTER.md",
+    "NOTATION_ERRATA_20261022.md"
+  ],
+  "claim_rows": 49,
+  "lean_signature_rows": 36,
+  "exact_public_signature_fields_preserved": true,
+  "legacy_math_fidelity": "semantic-equivalence review required, not byte identity",
+  "old_page_issue": "duplicate notation tables and inconsistent aliases; no physical-clipping assertion",
+  "historical_receipts": "provenance/v1_validation; unchanged v1 edition",
+  "tracker_owner": "root agent; not edited by this task",
+  "new_experiments": 0,
+  "new_oracle_queries": 0,
+  "new_Lean_builds": 0,
+  "final_page_review_claimed": false,
+  "metadata_checks": {
+    "exact_Lean_existing_fields_unchanged": true,
+    "public_signature_rows": 36,
+    "claim_IDs_and_primary_source_fields_unchanged": true,
+    "claim_rows": 49,
+    "dated_pointer_target_paths_exist": true,
+    "live_records_snapshotted": 11,
+    "existing_report_metadata_snapshotted": 9,
+    "snapshot_sha256_checked": true,
+    "check_phase": "documentation update; not final PDF validation"
+  },
+  "checkpoint_hash_scope": "Subtask edit checkpoint; final coordinated source/record hashes are in SOURCE_MANIFEST.json and RECORDS_FINAL_INVENTORY.json.",
+  "completion_reference": "validation/VALIDATION.json",
+  "root_completion_status": "PASS"
+}

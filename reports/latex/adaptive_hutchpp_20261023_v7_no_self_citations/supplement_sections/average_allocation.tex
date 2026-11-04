@@ -1,0 +1,120 @@
+\section{Average-case allocation}
+\label{sec:average-allocation}
+The allocation objective can be an average over a declared matrix population,
+rather than a guarantee for every matrix. Let $A$ be a nonzero real symmetric
+matrix drawn from that population, and let $\omega$ denote construction
+randomness. For attempted width $q$, the constructed orthonormal basis
+$Q_q=Q_q(A,\omega)$ has accepted rank $r_q\le q$. As before,
+$R_q=I-Q_qQ_q^\top$ and $H_q=R_qAR_q$. Define the normalized single-probe
+variance and population objective by
+\begin{equation}\label{eq:average-objective}
+\begin{aligned}
+v(A,\omega,q)&=\frac{2\|\off(H_q)\|_F^2}{\|A\|_F^2},\\
+J_m(q)&=\mathbb E_{A,\omega}
+ \left[\frac{v(A,\omega,q)}{m-q-r_q}\right].
+\end{aligned}
+\end{equation}
+Here $m$ is the query budget. Assume measurable quantities, positive integer
+final counts $m-q-r_q$ almost surely, and finite expectations at every declared
+width. Construction uses exactly the charged $q+r_q$ queries; additional
+construction or checking costs must be included before applying this objective.
+Final estimation uses fresh independent coordinate-Rademacher vectors,
+independent of construction conditional on $A$. The trace identity and variance
+calculation in Theorems~\ref{thm:T2}--\ref{thm:T3} give normalized conditional
+MSE $v(A,\omega,q)/(m-q-r_q)$, whose population average is $J_m(q)$.
+Normalization occurs separately for each matrix. When rank is
+random, its denominator stays inside the expectation.
+
+If $r_q=q$ almost surely at every width in the finite grid
+$\{0,\ldots,N\}$ and $2N<m$, set
+\begin{equation}\label{eq:average-full-rank}
+\overline V(q)=\mathbb E_{A,\omega}v(A,\omega,q),\qquad
+J_m(q)=\frac{\overline V(q)}{m-2q}.
+\end{equation}
+This is the full-rank, no-extra-cost specialization. Full observed ranks in a
+saved cohort do not establish the almost-sure rank assumption for its generator.
+
+\begin{theorem}[A global minimum from mean variance drops]
+\label{thm:average-mean-minimum}
+Under the specialization \eqref{eq:average-full-rank}, let
+\begin{equation}\label{eq:average-drops}
+d(q)=\overline V(q)-\overline V(q+1),\qquad 0\le q\le N-1.
+\end{equation}
+Suppose these mean drops are nonincreasing:
+$d(q+1)\le d(q)$ for $0\le q\le N-2$. If an integer $k$ satisfies
+$0<k<N$ and
+\begin{equation}\label{eq:average-adjacent-test}
+\boxed{d(k)\le\frac{2\overline V(k)}{m-2k}\le d(k-1),}
+\end{equation}
+then $J_m(k)\le J_m(q)$ for every integer $0\le q\le N$.
+No shape condition is imposed on an individual matrix or construction path.
+\end{theorem}
+\begin{proof}
+For $0\le q\le N-1$, define
+$B(q)=(m-2q)d(q)-2\overline V(q)$. Direct subtraction gives
+\begin{equation}\label{eq:average-risk-step}
+J_m(q+1)-J_m(q)
+=-\frac{B(q)}{(m-2q)(m-2q-2)}.
+\end{equation}
+Both denominator factors are positive because $q+1\le N$ and $2N<m$.
+For $0\le q\le N-2$, another subtraction gives
+\begin{equation}\label{eq:average-margin-step}
+B(q+1)-B(q)
+=(m-2q-2)[d(q+1)-d(q)]\le0.
+\end{equation}
+Thus $B$ is nonincreasing. The left inequality in
+\eqref{eq:average-adjacent-test} gives $B(k)\le0$. For the other side,
+$\overline V(k-1)=\overline V(k)+d(k-1)$ yields
+\begin{equation}\label{eq:average-left-margin}
+B(k-1)=(m-2k)d(k-1)-2\overline V(k)\ge0.
+\end{equation}
+Hence $B(q)\ge0$ for $q<k$ and $B(q)\le0$ for $q\ge k$ within its
+stated range. Equation~\eqref{eq:average-risk-step} shows that $J_m$ decreases
+weakly up to $k$ and increases weakly afterward. Summing the respective finite
+sequences of adjacent differences proves the comparison with every width.
+\end{proof}
+
+The hypothesis concerns only $\overline V$, so individual curves may have
+irregular gains or different minimizers. It does not assert that the required
+mean shape holds for a particular matrix population, or select a universal
+sketch fraction.
+
+\begin{proposition}[Uniform error transfers an observed near-minimum]
+\label{prop:average-uniform-transfer}
+For this statement, $\alpha$ and $k$ index declared feasible allocation policies,
+not the candidate action $a$ or the width in the preceding theorem. Let their
+nonempty finite set be $\mathcal A$, with correctly formed population risks
+$J(\alpha)$ and observed or reference values $\widehat J(\alpha)$. These risks
+may retain random ranks and all additional charged costs. Suppose, on one
+simultaneous event, for some $\varepsilon\ge0$,
+\begin{equation}\label{eq:average-uniform-error}
+|J(\alpha)-\widehat J(\alpha)|\le\varepsilon
+\qquad\text{for every }\alpha\in\mathcal A.
+\end{equation}
+If $k\in\mathcal A$ and the observed additive tolerance
+$\eta_{\rm alloc}\ge0$ satisfies
+$\widehat J(k)\le\widehat J(\alpha)+\eta_{\rm alloc}$ for every
+$\alpha\in\mathcal A$, then on that event
+\begin{equation}\label{eq:average-transfer}
+\boxed{J(k)\le J(\alpha)+\eta_{\rm alloc}+2\varepsilon
+\qquad\text{for every }\alpha\in\mathcal A.}
+\end{equation}
+\end{proposition}
+\begin{proof}
+The simultaneous error bound applies to both $k$ and each competing policy.
+For every $\alpha\in\mathcal A$,
+\[
+J(k)\le\widehat J(k)+\varepsilon
+\le\widehat J(\alpha)+\eta_{\rm alloc}+\varepsilon
+\le J(\alpha)+\eta_{\rm alloc}+2\varepsilon.
+\]
+No division by a risk or assumption on individual or mean curve shape is used.
+\end{proof}
+
+The tolerance $\eta_{\rm alloc}$ is additive allocation regret, distinct from
+the spectral floor $\eta$ used earlier. A statistical population guarantee
+requires the simultaneous event in \eqref{eq:average-uniform-error} to be
+established separately over the entire declared policy set. Pointwise intervals
+are insufficient. Neither the historical finite-path averages nor the separate
+three-policy fresh study establishes that all-policy uncertainty bound; no
+numerical population regret guarantee follows from the transfer alone.

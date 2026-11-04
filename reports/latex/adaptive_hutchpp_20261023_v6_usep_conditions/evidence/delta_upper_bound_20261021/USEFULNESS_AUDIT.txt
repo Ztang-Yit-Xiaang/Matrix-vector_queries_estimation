@@ -1,0 +1,82 @@
+PRESENTATION READINESS AND PRACTICAL USEFULNESS
+October 21, 2026
+
+Assessment
+The note supplies conditional upper confidence bounds for the signed difference
+Delta = sigma_a^2/ell_a - sigma_0^2/ell_0. This is a difference of conditional
+final-estimator MSEs, not the error of each realized trace estimate. The informal
+proofs have been audited; the complete new matrix/probability model is not yet
+Lean checked. A coverage theorem is suitable for a report with its assumptions.
+Useful allocation decisions and improvement of the full paid policy remain
+separate requirements.
+
+Concrete audit of the main all-pairs norm-envelope formula
+Let u=(e1+e2)/sqrt(2), A=uu^T+e3e3^T, Q0=e3, Qa=[e3,u]. The example can be
+embedded in any d>=3. Condition on these frozen bases. Then H0=uu^T, Ha=0,
+||H0||_F^2=1, X0 is 0 or 2 with equal probabilities, and Xa=0. Thus sigma0^2=1,
+sigmaa^2=0. These bases are also reachable on a positive-probability nested
+Rademacher sketch event: the first sketch has u^T g=0; the second has u^T g!=0.
+
+Use m=160, c0=2, cpre=4, s=16. The original baseline has ell0=158; either paid
+action has ell_a=140. The true difference is -1/158=-0.00632911392405. The
+sample variance of s observations in {0,2} is at most s/(s-1)=16/15. Therefore
+Delta_hat >= -16/(15*158)=-0.00675105485232 for every checking transcript.
+
+For the exact supplied envelope M0^2=1 and tail probability delta_Delta=.05,
+beta_s=14+2/15, the main formula has radius 0.0808940754654, about 12.78 times
+the true improvement. Its endpoint is at least 0.0741430206131>0 for every
+transcript. This main known-envelope formula never certifies Delta<=0 here.
+
+For the prior-free construction with theta=1/5 and delta_Delta=1/40, the
+advertised coverage is at least 0.953489427361. Each squared residual norm is
+0 or 2. Mhat_s^2 is therefore 0 if all checks miss u, and 10 otherwise. With a
+nonzero certificate the raw radius is 1.15897006539 and the capped endpoint is
+exactly 20/140=1/7. With a zero certificate its endpoint is 0. Hence U<0 never
+occurs; U<=0 occurs only with probability 2^-16=0.0000152587890625. This is
+specific to this norm-based formula, not an impossibility theorem for all bounds.
+If the paid fallback is used, its conditional risk relative to the original
+baseline is 158/140=79/70, about 12.86% higher. Checking costs matter even when
+false acceptance is controlled.
+
+The scalar-range bound gives an important counterpoint
+Write Noff=d(d-1)/2 and range_x=max_i X_xi-min_i X_xi. The alternative endpoint
+is Noff*range_a^2/ell_a - range_0^2/(4*Noff*ell_0), with coverage at least
+1-(3/4)^(s-1). At s=16 this is 0.986636538990.
+
+In the same perfect-removal example, range_a=0. Whenever both baseline values
+are observed, range_0=2 and the endpoint is -1/(Noff*158)<0. This event has
+probability 1-2^(1-16)=0.999969482422. At d=3 the endpoint is -0.00210970464135;
+at d=500 it is -0.0000000507343801527. Thus some useful acceptance is possible.
+Observing zero candidate range in general does not prove zero population
+variance: safety still relies on the stated coverage theorem.
+
+For a positive observed baseline range, strict negativity is equivalent to
+range_a/range_0 < sqrt(ell_a/ell_0)/(2*Noff). At d=500, Noff=124750, the threshold
+is 0.00000377280991199. The dimension factor makes ordinary partial improvements
+difficult to certify using this alternative. The perfect-removal example does
+not establish typical performance in the project's experiments.
+
+Report and slide scope
+Present: a conditional risk-difference certificate, its assumptions, named
+original/paid comparator, checking cost, and an explicit conservatism limitation.
+Do not infer: a useful general allocator, improved total MSE, a bound on each
+realized estimation error, or simultaneous validity across data-selected
+candidates/checking stages without additional error accounting. The historical
+heuristic checking experiments did not run this new certificate and cannot be
+reported as its empirical coverage validation. Taking the minimum of separately
+proved confidence bounds also requires a joint coverage argument/error budget.
+
+Next evidence needed
+Evaluate the exact chosen bound on a predeclared matched study: coverage against
+known conditional Delta, strict/nonstrict acceptance frequencies, and complete
+policy MSE against the original baseline after all construction/checking costs.
+Keep this separate from the fixed-allocation empirical gains. Until then, the
+bound is a defensible theoretical result and a conservatism finding, rather
+than demonstrated practical certified improvement.
+
+Validation
+Two independent mathematical reviews checked the norm-formula counterexample,
+the scalar-range exception, and all signs/counts. The numeric values are direct
+closed-form evaluations; no new simulation, bootstrap, oracle query, experiment,
+Lean declaration, or report/slide revision was performed. The existing proof
+PDF and source ZIP are unchanged; this audit is a separate companion file.

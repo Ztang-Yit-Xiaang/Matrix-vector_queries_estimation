@@ -1,0 +1,50 @@
+{
+  "scope": "exact frozen 3D coordinate-sign example with sixteen iid checks and independent fresh final probes",
+  "model_inputs": [
+    "no external mathematical hypotheses in concrete example theorems",
+    "explicit A,Q0,Qa,H0,Ha on Fin3 with exact real arithmetic",
+    "checking law constructed as Fin16 product of actual Fin3 coordinate-sign law",
+    "independent final law constructed as product with fresh coordinate-sign final array"
+  ],
+  "declared_counts": {
+    "total": 160,
+    "baseline_construction": 2,
+    "committed_construction": 4,
+    "checking": 16,
+    "original_final": 158,
+    "paid_final": 140
+  },
+  "derived_in_lean_targets": [
+    "orthonormal columns",
+    "A decomposition",
+    "baseline and candidate actual residuals",
+    "X0=2 iff first two coordinate signs equal, else0",
+    "actual marginal variances1 and0",
+    "fair high-event probability",
+    "ordinary sample variance count formula",
+    "coverage for every transcript",
+    "strict acceptance probability1-2^-15",
+    "unbiased selected estimator",
+    "actual selected joint squared-error integral1/4587520",
+    "ratio to original unchecked baseline79/2293760",
+    "specialized endpoint equals general U_sep"
+  ],
+  "not_claimed": [
+    "general useful acceptance",
+    "arbitrary prechecking history conditioning",
+    "oracle ledger execution refinement",
+    "floating point multiplication/QR/rounding verification",
+    "held-out practical rescue of complete development cohort",
+    "new stochastic experiments"
+  ],
+  "known_norm_prior_supplied": false,
+  "desired_moments_or_acceptance_supplied": false,
+  "status_note": "Consult checker/build logs for completion; this register describes targets and trust boundaries, not by itself evidence of successful compilation.",
+  "final_status": "LEAN-CHECKED: complete exact instance including general endpoint identity, exact probabilities and actual paid-policy MSE",
+  "final_evidence": [
+    "VALIDATION.json",
+    "PUBLIC_SIGNATURES.txt",
+    "signatures-and-axioms.log",
+    "BUILD_ARTIFACTS.json"
+  ]
+}

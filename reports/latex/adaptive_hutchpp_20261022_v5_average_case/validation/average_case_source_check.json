@@ -1,0 +1,398 @@
+{
+  "status": "PASS_WITH_REPORTED_ROUNDING_CORRECTION",
+  "date": "2026-10-22",
+  "reviewer": "independent report numerical/source audit",
+  "method": "Independent deterministic reconstruction using Python standard-library fractions.Fraction on exact saved decimal strings; no existing analysis code executed. Decimal is used only to print and round exact rational outputs. No stochastic experiments, bootstrap draws, matrix-vector oracle queries or Lean build.",
+  "source_tables": [
+    {
+      "path": "q_finding/results_20261019_v1/main/risk_curves_by_q.csv",
+      "sha256": "6b1c89ebc9f93e222084142c69a557e2dc6c5e14cb0d224cd5d2d80ba2de9bc2",
+      "bytes": 41533856,
+      "data_rows": 127394,
+      "column_count": 31,
+      "columns": [
+        "id",
+        "family",
+        "param",
+        "tail_floor",
+        "orientation",
+        "d",
+        "matrix_seed",
+        "split",
+        "group_id",
+        "trace",
+        "fro2",
+        "stable_rank",
+        "effective_rank",
+        "tail_energy",
+        "dominant_rank",
+        "rank_bound",
+        "sketch_trials",
+        "m",
+        "q",
+        "q_over_m",
+        "mean_exact_conditional_mse",
+        "mse_SE_across_sketches",
+        "mean_numerical_mse_uncertainty",
+        "frobenius_scaled_mse",
+        "trace_scaled_mse",
+        "trace_normalization_status",
+        "rank_min",
+        "rank_max",
+        "mean_accepted_rank",
+        "ell_min",
+        "ell_max"
+      ]
+    },
+    {
+      "path": "results/allocation_fraction_sweep_20261021_v1/fraction_sweep_summary.csv",
+      "sha256": "efcbbcdf47c078506c413102fa7c0de1fc62eb17cba58b72a4e78585acacab0d",
+      "bytes": 7474,
+      "data_rows": 50,
+      "column_count": 16,
+      "columns": [
+        "policy",
+        "requested_fraction",
+        "cases",
+        "matrices",
+        "groups",
+        "mean_normalized_mse",
+        "standard_mean_normalized_mse",
+        "ratio_of_mean_normalized_mses",
+        "reduction_vs_standard_pct",
+        "wins",
+        "losses",
+        "ties",
+        "q_m60",
+        "q_m96",
+        "q_m160",
+        "q_m256"
+      ]
+    }
+  ],
+  "source_hashes_match_saved_audit": true,
+  "raw_table_split_rows": {
+    "test": 53196,
+    "train": 74198
+  },
+  "selected_cohort": {
+    "split": "test",
+    "matrices": 186,
+    "matrix_budget_cases": 744,
+    "groups": 16,
+    "budgets": [
+      60,
+      96,
+      160,
+      256
+    ],
+    "test_rows_all_integer_widths": 53196,
+    "all_rank_min_rank_max_mean_accepted_rank_equal_q": true,
+    "all_ell_min_ell_max_equal_m_minus_2q_and_positive": true,
+    "unique_matrix_budget_width_keys": true,
+    "trial_count_metadata": {
+      "matrices_by_sketch_trials": {
+        "64": 178,
+        "256": 8
+      },
+      "test_rows_by_sketch_trials": {
+        "64": 50908,
+        "256": 2288
+      },
+      "each_matrix_has_one_consistent_trial_count": true
+    },
+    "weighting": "For each budget and width, arithmetic mean of 186 normalized saved per-matrix conditional-risk estimates, weight 1/186. Across the four budgets, 744 matrix-budget cases weighted equally (1/744); this is not equal group/family weighting, path-count weighting or an average of casewise risk ratios. Normalization is before averaging.",
+    "saved_normalized_column_max_relative_rounding_difference_from_mse_divided_by_fro2": {
+      "fraction": "1107107331220081/3158498836928548000000000000000",
+      "decimal": "3.505169349046450625724282003308285972847E-16"
+    }
+  },
+  "per_budget": [
+    {
+      "budget": 60,
+      "matrices": 186,
+      "integer_widths": 30,
+      "width_min": 0,
+      "width_max": 29,
+      "test_data_rows": 5580,
+      "mean_diminishing_gain_violation_count": 0,
+      "individual_curves_with_at_least_one_diminishing_gain_violation": 176,
+      "recorded_mean_minimizer_q": 8,
+      "all_minimizing_widths": [
+        8
+      ],
+      "rounded_24pct_q": 14,
+      "local_adjacent_condition_at_minimum": true,
+      "local_adjacent_condition_at_24pct": false,
+      "normalized_mean_risk_at_24pct": {
+        "fraction": "1314355362002747098271/93000000000000000000000",
+        "decimal": "0.01413285335486824836850537634408602150538"
+      },
+      "normalized_mean_minimum_risk": {
+        "fraction": "2420967321222918586637/186000000000000000000000",
+        "decimal": "0.01301595333990816444428494623655913978495"
+      },
+      "excess_24pct_above_integer_minimum_percent": {
+        "fraction": "20774340278257560990500/2420967321222918586637",
+        "decimal": "8.581008135113400312229956643300970669874"
+      },
+      "excess_percent_rounded_4dp": "8.5810",
+      "local_at_24pct": {
+        "previous_variance_drop": {
+          "fraction": "1531518197226703056527/93000000000000000000000",
+          "decimal": "0.01646793760458820490889247311827956989247"
+        },
+        "threshold_2V_over_remaining": {
+          "fraction": "1314355362002747098271/46500000000000000000000",
+          "decimal": "0.02826570670973649673701075268817204301075"
+        },
+        "next_variance_drop": {
+          "fraction": "1459755511220698743457/93000000000000000000000",
+          "decimal": "0.01569629581957740584362365591397849462366"
+        }
+      }
+    },
+    {
+      "budget": 96,
+      "matrices": 186,
+      "integer_widths": 48,
+      "width_min": 0,
+      "width_max": 47,
+      "test_data_rows": 8928,
+      "mean_diminishing_gain_violation_count": 0,
+      "individual_curves_with_at_least_one_diminishing_gain_violation": 181,
+      "recorded_mean_minimizer_q": 18,
+      "all_minimizing_widths": [
+        18
+      ],
+      "rounded_24pct_q": 23,
+      "local_adjacent_condition_at_minimum": true,
+      "local_adjacent_condition_at_24pct": false,
+      "normalized_mean_risk_at_24pct": {
+        "fraction": "311600608492777874933/46500000000000000000000",
+        "decimal": "0.006701088354683395159849462365591397849462"
+      },
+      "normalized_mean_minimum_risk": {
+        "fraction": "244116607813441252541/37200000000000000000000",
+        "decimal": "0.006562274403587130444650537634408602150538"
+      },
+      "excess_24pct_above_integer_minimum_percent": {
+        "fraction": "516387898078104740540/244116607813441252541",
+        "decimal": "2.115332925127071245846939836384502571427"
+      },
+      "excess_percent_rounded_4dp": "2.1153",
+      "local_at_24pct": {
+        "previous_variance_drop": {
+          "fraction": "3083047767980997193/290625000000000000000",
+          "decimal": "0.01060833640595611937376344086021505376344"
+        },
+        "threshold_2V_over_remaining": {
+          "fraction": "311600608492777874933/23250000000000000000000",
+          "decimal": "0.01340217670936679031969892473118279569892"
+        },
+        "next_variance_drop": {
+          "fraction": "9304271512391901209/930000000000000000000",
+          "decimal": "0.01000459302407731312795698924731182795699"
+        }
+      }
+    },
+    {
+      "budget": 160,
+      "matrices": 186,
+      "integer_widths": 80,
+      "width_min": 0,
+      "width_max": 79,
+      "test_data_rows": 14880,
+      "mean_diminishing_gain_violation_count": 0,
+      "individual_curves_with_at_least_one_diminishing_gain_violation": 185,
+      "recorded_mean_minimizer_q": 35,
+      "all_minimizing_widths": [
+        35
+      ],
+      "rounded_24pct_q": 38,
+      "local_adjacent_condition_at_minimum": true,
+      "local_adjacent_condition_at_24pct": false,
+      "normalized_mean_risk_at_24pct": {
+        "fraction": "8462153322703402950619/3100000000000000000000000",
+        "decimal": "0.002729726878291420306651290322580645161290"
+      },
+      "normalized_mean_minimum_risk": {
+        "fraction": "1265895302628768331799/465000000000000000000000",
+        "decimal": "0.002722355489524232971610752688172043010753"
+      },
+      "excess_24pct_above_integer_minimum_percent": {
+        "fraction": "342769577674211079385/1265895302628768331799",
+        "decimal": "0.2707724540587306288536732208554872046197"
+      },
+      "excess_percent_rounded_4dp": "0.2708",
+      "local_at_24pct": {
+        "previous_variance_drop": {
+          "fraction": "47421733478823816373727/9300000000000000000000000",
+          "decimal": "0.005099111126755249072443763440860215053763"
+        },
+        "threshold_2V_over_remaining": {
+          "fraction": "8462153322703402950619/1550000000000000000000000",
+          "decimal": "0.005459453756582840613302580645161290322581"
+        },
+        "next_variance_drop": {
+          "fraction": "2897434344275995419163/581250000000000000000000",
+          "decimal": "0.004984833280474830828667526881720430107527"
+        }
+      }
+    },
+    {
+      "budget": 256,
+      "matrices": 186,
+      "integer_widths": 128,
+      "width_min": 0,
+      "width_max": 127,
+      "test_data_rows": 23808,
+      "mean_diminishing_gain_violation_count": 0,
+      "individual_curves_with_at_least_one_diminishing_gain_violation": 186,
+      "recorded_mean_minimizer_q": 70,
+      "all_minimizing_widths": [
+        70
+      ],
+      "rounded_24pct_q": 61,
+      "local_adjacent_condition_at_minimum": true,
+      "local_adjacent_condition_at_24pct": false,
+      "normalized_mean_risk_at_24pct": {
+        "fraction": "19642285780616755911/20000000000000000000000",
+        "decimal": "0.00098211428903083779555"
+      },
+      "normalized_mean_minimum_risk": {
+        "fraction": "580602370086861437291/620000000000000000000000",
+        "decimal": "0.0009364554356239700601467741935483870967742"
+      },
+      "excess_24pct_above_integer_minimum_percent": {
+        "fraction": "2830848911225799595000/580602370086861437291",
+        "decimal": "4.875710222819600955523945922570231828709"
+      },
+      "excess_percent_rounded_4dp": "4.8757",
+      "local_at_24pct": {
+        "previous_variance_drop": {
+          "fraction": "222201328901216373829/62000000000000000000000",
+          "decimal": "0.003583892401632522158532258064516129032258"
+        },
+        "threshold_2V_over_remaining": {
+          "fraction": "19642285780616755911/10000000000000000000000",
+          "decimal": "0.0019642285780616755911"
+        },
+        "next_variance_drop": {
+          "fraction": "8456688743352425903/2480000000000000000000",
+          "decimal": "0.003409955138448558831854838709677419354839"
+        }
+      }
+    }
+  ],
+  "fraction_grid": {
+    "fraction_policy_rows": 49,
+    "summary_rows_including_standard": 50,
+    "all_policy_case_matrix_group_counts": [
+      744,
+      186,
+      16
+    ],
+    "minimum_percent": 17,
+    "rank_of_24pct": 13,
+    "recorded_risk24": {
+      "fraction": "12272891438436951/2000000000000000000",
+      "decimal": "0.0061364457192184755"
+    },
+    "recorded_minimum_risk": {
+      "fraction": "11855203730247921/2000000000000000000",
+      "decimal": "0.0059276018651239605"
+    },
+    "recorded_24pct_over_minimum": {
+      "fraction": "4090963812812317/3951734576749307",
+      "decimal": "1.035232436126198494203621479486674663767"
+    },
+    "recorded_24pct_excess_percent": {
+      "fraction": "13922923606301000/3951734576749307",
+      "decimal": "3.523243612619849420362147948667466376676"
+    },
+    "factor_1_03524_inequality_holds_exactly_for_each_of_49_saved_summary_decimals": true,
+    "factor_1_03524_inequality_also_holds_for_independently_reconstructed_raw_case_means": true,
+    "within_5pct_in_both_saved_summary_and_raw_reconstruction": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "max_abs_difference_between_raw_744_case_means_and_saved_summary": {
+      "value": {
+        "fraction": "4631423/372000000000000000000000",
+        "decimal": "1.245006182795698924731182795698924731183E-17"
+      },
+      "policy": "fraction_48pct"
+    },
+    "standard_q_by_budget": {
+      "60": 20,
+      "96": 32,
+      "160": 53,
+      "256": 85
+    },
+    "24pct_q_by_budget": {
+      "60": 14,
+      "96": 23,
+      "160": 38,
+      "256": 61
+    }
+  },
+  "rounding_erratum": {
+    "affected_documents": [
+      "results/allocation_average_case_20261022_v1/OUTCOME.md",
+      "UROP_TRACKER.md"
+    ],
+    "printed_value": "8.5811%",
+    "correct_exact_reconstructed_excess_percent": "8.581008135113400312229956643300970669874",
+    "correct_four_decimal_percent": "8.5810%",
+    "action": "Use 8.5810% in v5 and document erratum; preserve frozen OUTCOME, SAVED_AVERAGE_AUDIT and raw source tables unchanged. The audit JSON ratio already implies the corrected percentage."
+  },
+  "lean_saved_receipt_verification": {
+    "current_source": "lean/RandNLA/AllocationAverage.lean",
+    "snapshot": "results/allocation_average_case_20261022_v1/SOURCE_SNAPSHOT.lean",
+    "source_and_snapshot_and_validation_sha256": "8c14d9f5a45fd2f1f9f73df6e3a53413e85d6b0501a23518e1b8d188884557d5",
+    "current_source_and_snapshot_bytes_equal": true,
+    "saved_checker_status": "PASS",
+    "saved_checker_exit_code": 0,
+    "declarations_checked": 21,
+    "principal_authored_theorems": [
+      "meanRisk_eq",
+      "mean_gain_eq",
+      "mean_global_of_adjacent_margins",
+      "two_query_margin_left",
+      "two_query_margin_at",
+      "uniform_regret_transfer",
+      "relative_near_transfer"
+    ],
+    "principal_theorem_count": 7,
+    "all_saved_nonstandard_axiom_lists_empty": true,
+    "saved_axioms_union": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "stderr_bytes": 0,
+    "source_sorry_admit_axiom_tokens_outside_comments": false,
+    "new_lean_build_performed": false,
+    "precise_scope": "Finite weighted scalar mean-risk and mean-gain identities; interior global minimum under increasing common deterministic costs, positive remaining budgets, diminishing mean gains and adjacent mean-margin signs. Separate all-choice additive and relative-envelope transfer theorems quantify over arbitrary scalar function families and assume their uniform premises. No actual randomized matrix/range-finder pipeline, fresh-final matrix-to-scalar refinement, generator-level mean shape, almost-sure full-rank law, general measurable expectation or statistical simultaneous 49-policy guarantee is newly verified."
+  },
+  "scientific_limits": [
+    "All source numerical checks concern exact decimal records of finite-path estimates, not exact matrix/population risks.",
+    "Individual violation counts describe finite-path matrix curves and do not estimate the population fraction of construction-expected curves violating shape.",
+    "Mean shape and old grid minima were inspected after outcomes; no new independent selector validation is implied.",
+    "The separate fresh 96-matrix study compares only 17%, 24% and thirds and remains inconclusive for the primary 17%-24% comparison.",
+    "No data or claims for fractions 50%-99% are imputed; the full-rank positive-count study only permits 1%-49%."
+  ]
+}

@@ -1,0 +1,38 @@
+\section{Source map and provenance}
+\label{sec:sources}
+All paths below are relative to the research workspace. The machine-readable \texttt{chain\_manifest.json} records full paths, source hashes, result dependencies, and evidence categories. The original report and raw data remain unchanged.
+
+\begingroup\small\raggedright
+\def\UrlBreaks{\do\/\do\_\do\-\do\.}
+\begin{description}
+\item[{[R] Requested primary report.}]
+\path{deliverables/UROP_Final_Deliverables_20260924/report_v5/Final_Detailed_Report.pdf}.
+Thirty pages; title date October 15, 2026. Report page locators in this companion refer to this PDF. Current editable sections and stable-label map are under
+\path{Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20260919/}.
+The directory date predates the October revisions.
+
+\item[{[E1--E6] The report's saved empirical studies.}]
+Sources under \path{Hutch++/Matrix-vector_queries_estimation/results/}, particularly the rank-deficient risk bridge, exact coordinate-gate witness audit, direct Rademacher checking studies, paired-difference study, and Hessian benchmark. The report's \texttt{SOURCE\_MAP.md} and the manifest identify the exact files. Labels E1--E6 retain the active report's source-map numbering; Section \ref{sec:evidence} orders them by the visible experimental subsections.
+
+\item[{[E7] October 19 allocation investigation and follow-up.}]
+\path{q_finding/results_20261019_v1/main/RESULTS_REPORT.md},
+\path{q_finding/results_20261019_v1/ANALYTIC_RANK_ONE_CONTROL.md}, and
+\path{q_finding/empirical_q_bound_investigation_20261019_v2/EMPIRICAL_Q_BOUND_REPORT.md}.
+Saved full curves, held-out policy summaries, and the analytic rank-one model support the separately labeled continuation.
+
+\item[{[E8] Power-family quarter-cap stress.}]
+\path{q_finding/power_quarter_cap_stress_20261019_v3/POWER_QUARTER_CAP_REPORT.md}, with latest \texttt{final\_analysis/} curve/case tables. Designed configuration counts and finite-grid thresholds are not population confidence statements.
+
+\item[{[E9] Spectral-floor mechanism and validation.}]
+\path{results/spectral_floor_mechanism_20261019_v4/SPECTRAL_FLOOR_MECHANISM_REPORT.md},
+\texttt{MSE\_DECOMPOSITION.md}, and \texttt{NEXT\_THEORETICAL\_QUESTION.md}, with saved mechanism/validation/boundary tables. The ideal-Haar curve is an exact calculation in a different model; the recorded diagnostic failures motivate the missing distortion theorem.
+
+\item[{[E10] October 20 matched 24\% checking.}]
+\path{results/checking_24pct_baseline_20261020_v1/RESULTS.md}, with canonical \texttt{run\_verified/} data, frozen configuration, and saved path manifest. This reuses earlier seed contracts and is distinct from the report's $q=k$ comparison.
+
+\item[{[L] Lean source and checks.}]
+\path{lean/TRANSLATION_PLAN.md}, \texttt{VALIDATION.md}, \texttt{Audit.lean}, and
+\path{lean/RandNLA/Chain.lean}. Lean 4.32.0 and the existing mathlib/SLT commit pins are retained. The historical September source fingerprints are preserved; new source hashes are recorded separately.
+\end{description}
+\endgroup
+

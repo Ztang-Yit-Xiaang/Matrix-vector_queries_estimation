@@ -1,0 +1,219 @@
+{
+  "date": "2026-10-22",
+  "reviewer": "audit_related_artifacts",
+  "status": "PASS_VISUAL_REVIEW_NO_BLOCKING_DEFECTS",
+  "pdf": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261022_negative_u_integrated/main.pdf",
+  "pdf_sha256": "253d5561a5ef3b80e5a9090197561b46e6b76963ab27546aa5c3852e5d6ae47c",
+  "render_dpi": 150,
+  "assigned_pages": [
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+  ],
+  "supplementary_pages_revisited": [
+    41,
+    42,
+    43,
+    44
+  ],
+  "pages_viewed": [
+    {
+      "page": 58,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_058.jpg",
+      "image_sha256": "6187ce8ceb76e3c49bc6d3d6d04f206b089670a8798232f53a354fa4da4b937e",
+      "status": "PASS",
+      "note": "Figure6 heatmap labels, legend and caption readable; no clipping."
+    },
+    {
+      "page": 59,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_059.jpg",
+      "image_sha256": "79986cf8da7797d0272dda9dbce811c25729c953f90f8834188b4563a5ce9936",
+      "status": "PASS",
+      "note": "Preserved offline identity and derivation display cleanly; equation numbers inside margins."
+    },
+    {
+      "page": 60,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_060.jpg",
+      "image_sha256": "c80ddb7799bc02048466458f87779efaeede8417a5efb3247e988a4084f82013",
+      "status": "PASS",
+      "note": "Figure7 six panels and Table13 fully visible; captions readable."
+    },
+    {
+      "page": 61,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_061.jpg",
+      "image_sha256": "a932205f00b7a84e366b1a3bc2af45dec146cd7c1ec2db31d50668be0b9ec5d6",
+      "status": "PASS",
+      "note": "Two budget-comparison identities and Table14 readable; no overlap."
+    },
+    {
+      "page": 62,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_062.jpg",
+      "image_sha256": "182ea4925c5a02da6394090f9ccdb27ff73fe3194202e97f51ef2c3d343c7249",
+      "status": "PASS",
+      "note": "Figure8 four panels and caption readable with preserved scopes."
+    },
+    {
+      "page": 63,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_063.jpg",
+      "image_sha256": "ebc87a522ff8ec44f41c1baea259c21bfc61cd868f4eaf22d24230ea69eea860",
+      "status": "PASS",
+      "note": "Figure9 panels, caption and next section heading readable."
+    },
+    {
+      "page": 64,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_064.jpg",
+      "image_sha256": "487a58ad7283c07aaa5ff8cd8ccc31fa8b9967fd2ed5d1a442d88fec086d97a6",
+      "status": "PASS",
+      "note": "Haar formulas and Table15 within margins; caption complete."
+    },
+    {
+      "page": 65,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_065.jpg",
+      "image_sha256": "bc9272c5e19db2f9da9553b811ea5cf1b8c9ddd14f7d4960b0a78eb7ffb64e2d",
+      "status": "PASS",
+      "note": "Figure10, Table16 and explanatory text readable; no clipping."
+    },
+    {
+      "page": 66,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_066.jpg",
+      "image_sha256": "ace20078955360cf035f868a36d69d035529edc256c8f42713c2691add347348",
+      "status": "PASS",
+      "note": "Figure11, equation18.4 and text fully visible."
+    },
+    {
+      "page": 67,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_067.jpg",
+      "image_sha256": "5df4923a455b4e3fb119801ab913e05da47bd084f523c19edf8bbdf5ecd2e4e3",
+      "status": "PASS",
+      "note": "Discussion heading wraps normally; numbered list and boxed inequality readable."
+    },
+    {
+      "page": 68,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_068.jpg",
+      "image_sha256": "5a8bdc7d594beead1551f33d06f94ebc9cafc209af9498888dcbdd3d91614541",
+      "status": "PASS",
+      "note": "Continuation, future question and limitations readable; no overflow."
+    },
+    {
+      "page": 69,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_069.jpg",
+      "image_sha256": "f7b3c568612fe8ca888d7d98f0c208aab2c3f7c92a0859b738f13922c5c56c25",
+      "status": "PASS",
+      "note": "Short concluding paragraph followed by intentional whitespace before evidence section."
+    },
+    {
+      "page": 70,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_070.jpg",
+      "image_sha256": "97714798be3f5e347de7babaea33bc6200e94e940253735645d19f2901f80d0e",
+      "status": "PASS",
+      "note": "Evidence records and long portable paths fit with allowed line breaks."
+    },
+    {
+      "page": 71,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_071.jpg",
+      "image_sha256": "697c7c88ecb5313d9b42a2b8c1bf7a55c5e21eb92f700f0cc78e35f00d19698e",
+      "status": "PASS",
+      "note": "Evidence continuation and first part of Table17 readable; continuation break clean."
+    },
+    {
+      "page": 72,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_072.jpg",
+      "image_sha256": "31c3c274a4a96e8d356490393c69f22f09e4f14ea5da05ea409697b46eb095f6",
+      "status": "PASS",
+      "note": "Table17 continuation repeats headers and all rows fit."
+    },
+    {
+      "page": 73,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_073.jpg",
+      "image_sha256": "e4aaac4859ba9c079a73fb635d877a277e1b403bbeacc56b685897f5afda56bd",
+      "status": "PASS",
+      "note": "All12 bibliography entries readable; citations resolved."
+    },
+    {
+      "page": 74,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_074.jpg",
+      "image_sha256": "3e94d634d7544b04bd92f7501930f3a66567535e13c1a7248acf393444c3d91f",
+      "status": "PASS",
+      "note": "Moment identity, boxes and scale proposition readable; no overlapping mathematical content."
+    },
+    {
+      "page": 75,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_075.jpg",
+      "image_sha256": "29c6104499e442dc8622ce40de6de153c1cff522b84244535103d5ea30a2f732",
+      "status": "PASS",
+      "note": "Appendix continuation and provenance readable; no overflow."
+    },
+    {
+      "page": 76,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_076.jpg",
+      "image_sha256": "daaa23d7b6586faf33f784a59a9e99d48b6b33d9d22382b669c4829f7ed4f970",
+      "status": "PASS",
+      "note": "Integration provenance and portable ledger paths readable; clean final page."
+    },
+    {
+      "page": 41,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_041.jpg",
+      "image_sha256": "e3093f1edaf25c363bf5337c1f80a1f26a11793e27cba3876b641377e2359d58",
+      "status": "PASS",
+      "note": "Paired-kernel formulas, range statement and primary citations readable."
+    },
+    {
+      "page": 42,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_042.jpg",
+      "image_sha256": "6bc25af1eb8b59b352597a88c2d84f85378dfe3185a6e9cd9d0f6ee04d2591a9",
+      "status": "PASS",
+      "note": "Table4 now lies between complete paragraphs; previous split word removed."
+    },
+    {
+      "page": 43,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_043.jpg",
+      "image_sha256": "97fd9f54900db02bbad2b60003cffca94e2faea077abdab7b05d5bd67e4bc865",
+      "status": "PASS",
+      "note": "Table5 and cohort text readable; complete paragraph boundaries around float."
+    },
+    {
+      "page": 44,
+      "image": "deliverables/UROP_Final_Deliverables_20261022_Negative_U_Integrated/validation/rendered_pages/page_044.jpg",
+      "image_sha256": "46ef201f48b249504f214509044c669057ad7ce314381422ae7efe63c3ef7871",
+      "status": "PASS",
+      "note": "Table6 now lies between complete paragraphs; budget-proof text continuous."
+    }
+  ],
+  "checks": [
+    "Clipping and overlap",
+    "Figure panels, axis labels, legends and captions",
+    "Table headers, rows and page continuations",
+    "Equation displays and numbers",
+    "Citation and bibliography readability",
+    "Paragraph continuity around corrected floats",
+    "Finite-cohort and formal-status scope language"
+  ],
+  "issues": [],
+  "nonblocking_observations": [
+    {
+      "page": 73,
+      "note": "The three local unpublished records retain a full date in the publication note and a separate year field, so2026 appears twice. This is a bibliography-style redundancy, not a source or mathematical error."
+    }
+  ],
+  "limitations": [
+    "Read-only visual and communication review; not a new mathematical proof check, stochastic experiment, data replacement, oracle query or Lean build.",
+    "Pages outside the listed ranges are reviewed by other assigned agents."
+  ],
+  "manuscript_edits": 0
+}

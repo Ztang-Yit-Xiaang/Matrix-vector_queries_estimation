@@ -1,0 +1,64 @@
+\subsection{A conditional result for average allocation}
+\label{main:average-case}
+Now average over a declared population of nonzero symmetric matrices $A$
+and construction randomness $\omega$. At width $q$, write $Q_q$ for the
+accepted basis, $r_q$ for its rank and
+$H_q=(I-Q_qQ_q^\top)A(I-Q_qQ_q^\top)$. With fresh independent final
+coordinate-Rademacher probes and no costs beyond $q+r_q$,
+\begin{equation}\label{main:population-objective}
+v(A,\omega,q)=\frac{2\|\off(H_q)\|_F^2}{\|A\|_F^2},\qquad
+J_m(q)=\E\left[\frac{v(A,\omega,q)}{m-q-r_q}\right].
+\end{equation}
+Every final count must be positive. Random rank stays inside the
+expectation; normalization occurs before averaging.
+
+If $r_q=q$ almost surely on the grid, put
+\begin{equation}\label{main:mean-specialization}
+\overline V(q)=\E[v(A,\omega,q)],\quad
+J_m(q)=\frac{\overline V(q)}{m-2q},\quad
+d(q)=\overline V(q)-\overline V(q+1).
+\end{equation}
+On $q=0,\ldots,N$ with $2N<m$, suppose $d(0),\ldots,d(N-1)$
+are nonincreasing. An interior width $0<k<N$ then satisfies
+\begin{equation}\label{main:mean-marginal}
+d(k)\le\frac{2\overline V(k)}{m-2k}\le d(k-1)
+\quad\Longrightarrow\quad
+J_m(k)\le J_m(q)\quad(0\le q\le N).
+\end{equation}
+This is an assumption on the mean curve, not on each matrix.
+The supplement gives the full marginal proof.
+
+\paragraph{Recorded evidence.}
+All four historical recorded mean variance curves have diminishing gains.
+Their integer-width minima and rounded-24\% excess average MSEs are:
+\begin{center}\label{main:recorded-average}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Budget $m$ & 60 & 96 & 160 & 256\\
+Recorded best width & 8 & 18 & 35 & 70\\
+24\% excess over that minimum & 8.5810\% & 2.1153\% & 0.2708\% & 4.8757\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the separate percentage-policy aggregate, let $\widehat J(\alpha)$
+be its recorded mean over the 744 matrix--budget cases.
+Across the 49 feasible choices $\alpha=1\%,\ldots,49\%$,
+$\widehat J(24\%)\le1.03524\,\widehat J(\alpha)$ for every choice.
+The recorded minimum is 17\%; 11\%--24\% are within 5\% of it.
+These post-hoc minima are not validated selectors or population guarantees.
+The fresh study's inconclusive 17\%--24\% finding remains separate;
+50\%--99\% sketches were not evaluated in this full-rank comparison.
+
+\paragraph{The missing population step.}
+Let $J(\alpha)$ be the corresponding population mean for that budget mixture,
+$k$ a selected declared policy, and
+$\varepsilon,\eta_{\rm alloc}\ge0$ be error and near-minimum tolerances.
+A simultaneous bound
+$|J(\alpha)-\widehat J(\alpha)|\le\varepsilon$ for every policy,
+together with
+$\widehat J(k)\le\widehat J(\alpha)+\eta_{\rm alloc}$ for every policy,
+would imply
+\begin{equation}\label{main:uniform-population}
+J(k)\le J(\alpha)+\eta_{\rm alloc}+2\varepsilon
+\quad\text{for every policy }\alpha .
+\end{equation}
+The required simultaneous uncertainty bound has not been established.

@@ -1,0 +1,115 @@
+{
+  "method": "Exact rational arithmetic on recorded decimal values; not exact matrix risks or population confidence bounds.",
+  "sources": {
+    "q_finding/results_20261019_v1/main/risk_curves_by_q.csv": "6b1c89ebc9f93e222084142c69a557e2dc6c5e14cb0d224cd5d2d80ba2de9bc2",
+    "results/allocation_fraction_sweep_20261021_v1/fraction_sweep_summary.csv": "efcbbcdf47c078506c413102fa7c0de1fc62eb17cba58b72a4e78585acacab0d"
+  },
+  "all_recorded_ranks_full": true,
+  "per_budget": [
+    {
+      "m": 60,
+      "matrices": 186,
+      "integer_widths": 30,
+      "mean_diminishing_gain_violations_exact": [],
+      "individual_matrices_with_diminishing_gain_violations": 176,
+      "recorded_mean_optimal_q": 8,
+      "recorded_mean_optimal_fraction": 0.13333333333333333,
+      "q24": 14,
+      "mean24_over_integer_min": 1.085810081351134,
+      "local_condition_at_recorded_min": true,
+      "local_condition_at_24": false,
+      "local_values_at_24": {
+        "previous_mean_variance_drop": 0.016467937604588204,
+        "threshold": 0.028265706709736497,
+        "next_mean_variance_drop": 0.015696295819577405
+      },
+      "normalized_risk24": 0.014132853354868248,
+      "normalized_risk_integer_min": 0.013015953339908164
+    },
+    {
+      "m": 96,
+      "matrices": 186,
+      "integer_widths": 48,
+      "mean_diminishing_gain_violations_exact": [],
+      "individual_matrices_with_diminishing_gain_violations": 181,
+      "recorded_mean_optimal_q": 18,
+      "recorded_mean_optimal_fraction": 0.1875,
+      "q24": 23,
+      "mean24_over_integer_min": 1.0211533292512707,
+      "local_condition_at_recorded_min": true,
+      "local_condition_at_24": false,
+      "local_values_at_24": {
+        "previous_mean_variance_drop": 0.010608336405956119,
+        "threshold": 0.013402176709366791,
+        "next_mean_variance_drop": 0.010004593024077314
+      },
+      "normalized_risk24": 0.0067010883546833955,
+      "normalized_risk_integer_min": 0.006562274403587131
+    },
+    {
+      "m": 160,
+      "matrices": 186,
+      "integer_widths": 80,
+      "mean_diminishing_gain_violations_exact": [],
+      "individual_matrices_with_diminishing_gain_violations": 185,
+      "recorded_mean_optimal_q": 35,
+      "recorded_mean_optimal_fraction": 0.21875,
+      "q24": 38,
+      "mean24_over_integer_min": 1.0027077245405873,
+      "local_condition_at_recorded_min": true,
+      "local_condition_at_24": false,
+      "local_values_at_24": {
+        "previous_mean_variance_drop": 0.0050991111267552494,
+        "threshold": 0.005459453756582841,
+        "next_mean_variance_drop": 0.004984833280474831
+      },
+      "normalized_risk24": 0.0027297268782914205,
+      "normalized_risk_integer_min": 0.002722355489524233
+    },
+    {
+      "m": 256,
+      "matrices": 186,
+      "integer_widths": 128,
+      "mean_diminishing_gain_violations_exact": [],
+      "individual_matrices_with_diminishing_gain_violations": 186,
+      "recorded_mean_optimal_q": 70,
+      "recorded_mean_optimal_fraction": 0.2734375,
+      "q24": 61,
+      "mean24_over_integer_min": 1.048757102228196,
+      "local_condition_at_recorded_min": true,
+      "local_condition_at_24": false,
+      "local_values_at_24": {
+        "previous_mean_variance_drop": 0.0035838924016325224,
+        "threshold": 0.0019642285780616755,
+        "next_mean_variance_drop": 0.0034099551384485587
+      },
+      "normalized_risk24": 0.0009821142890308378,
+      "normalized_risk_integer_min": 0.00093645543562397
+    }
+  ],
+  "fraction_grid": {
+    "choices": 49,
+    "best_percent": 17,
+    "risk24": 0.0061364457192184755,
+    "best_recorded_risk": 0.0059276018651239605,
+    "risk24_over_recorded_min": 1.0352324361261984,
+    "certified_decimal_inequality": "recorded mean24 <= 1.03524 * recorded mean for EVERY fraction 1%-49%",
+    "within_5pct_best": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "rank24": 13
+  }
+}

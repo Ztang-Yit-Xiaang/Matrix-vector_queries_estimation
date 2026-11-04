@@ -1,5 +1,8 @@
 # Phase 1D: Rademacher Linear Projection Lower-Tail Analytic No-Go Report
 
+**Current-exposition notice — October 15, 2026:** The original frozen truncation–Bernstein derivation, threshold family and 0.81873 floor below are preserved. This is a floor on the construction's probability upper bound, not actual failure. Current manuscript T12 simplifies the component analysis to direct Cantelli: $\Pr(\bar V\le1-t)\le(K-1)/(K-1+st^2)\le14/(14+st^2)$, whose specified conservative upper bound exceeds 7/23 for $0<t<1,s\le32$. The sample-mean correction still prevents treating this as a full sample-variance certificate. See [the active proof](../docs/proof_rademacher_sample_variance_confidence.md). Old $h_1,h_2,T,\Delta_R$ are historical local notation; current exposition substitutes the components explicitly and uses $\Delta$.
+
+
 **Status:** `PROVED` analytic no-go for the worst-case scale-free truncation--Bernstein route on the nondegenerate Hoeffding linear component at $s \le 32$.
 
 ---

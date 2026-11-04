@@ -1,0 +1,124 @@
+{
+  "date": "2026-10-22",
+  "pdf_sha256": "23a410214b95c5d97d4cfb75dfae07c24557e4e366ebb38da40c8e6c702bb558",
+  "page_count": 63,
+  "dpi": 150,
+  "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+  "initial_receipt": "review_round1/VISUAL_REVIEW_016_031.json",
+  "prior_pdf_sha256": "6eab6132613c82f5ce754596aa5b0af36a33fbf6322c9a5da59d717e4b48ca02",
+  "pages": [
+    {
+      "page": 16,
+      "image_sha256": "b68cb387c55e07f0cfd465612643ff862ae58a31811a33e40c5fd65feef0eea2",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Capture proof and transition to risk estimation readable. Forward experiment reference resolves to12.2; generic residuals R,H are consistent."
+    },
+    {
+      "page": 17,
+      "image_sha256": "8325dc7c63a0e44bfe74f180fb6311f02c2684f0408092d9f8c3849516a4ca57",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Checking algorithm and explicit indexed sample-variance decomposition readable. No auxiliary generic kernel notation or internal test narrative."
+    },
+    {
+      "page": 18,
+      "image_sha256": "ece5910bd7b04c4eb4ce6000904209350be020f97ae59a61ec53a9b26eecf2f1",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Sample-variance proof and all-pairs contrast readable; covariance term and disjoint statistic distinction preserved."
+    },
+    {
+      "page": 19,
+      "image_sha256": "f5edab0c8024437ea4cf698645a1702a5b5f0bc485727dd10bb75c770eee8964",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Simultaneous acceptance and original-versus-paid fallback statements readable; full hats and positive count assumptions consistent."
+    },
+    {
+      "page": 20,
+      "image_sha256": "b98c08b95e2d9a0df15b48d13aff13a4f853a27bfe04e6cc9caef4e35d2dbff1",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Paid-fallback proof and exact-variability section transition legible; scientific boundary statements retained without internal records."
+    },
+    {
+      "page": 21,
+      "image_sha256": "59ba3c16d447a640165ab2c200d87efa5abfe5b9d573df0f665c92aea05097d4",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Conservative simultaneous radius and Cantelli formulas fit; mathematical references and generic local scalar target clear."
+    },
+    {
+      "page": 22,
+      "image_sha256": "acf349824d6e49356ffa27afb21d4073a24473f6ec9e8145bfabdd28967f5a00",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Component-bound conclusion and complete known-prior paired theorem statement legible, with radius on same page."
+    },
+    {
+      "page": 23,
+      "image_sha256": "263741772700d38620b6ea48b434bbc5e9a7153ae5660a82a72be8270e61fd7a",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Known-prior proof and Delta-section introduction legible. Fixed-model/history limitation remains scientific and does not cite a removed verification section."
+    },
+    {
+      "page": 24,
+      "image_sha256": "d1c851797216b2ee66a73a9d93169648f022b9991bda8d6bf726388be1d4b1ef",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Fixed comparison and mixed-covariance proof fit; prior definitions referenced rather than repeated. All-pairs supplied-envelope statement complete."
+    },
+    {
+      "page": 25,
+      "image_sha256": "227ebb3c4a3ea7da91dcafb0f103837ed19631a3a2676370eea61f9f177c630d",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "All-pairs bound proof, baseline norm definition and Paley\u2013Zygmund derivation legible; shared-batch statistic distinctions preserved."
+    },
+    {
+      "page": 26,
+      "image_sha256": "e262c4f10cd460ac6c2eccb5fb76561fbf8e538b049472f26dd790ea058c1a9b",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Observable endpoint, union-event proof, calibration and charged-input discussion legible; no source-audit receipts or stale formal-status reference."
+    },
+    {
+      "page": 27,
+      "image_sha256": "8a65495c5f0d31c863086ecd5baf606dc6568686aff4d0583b4ff94dfc3a839e",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Perfect-removal conservatism example and complete numerical radius calculation fit; separate .05 and1/40 calibrations and original158/paid140 explicit."
+    },
+    {
+      "page": 28,
+      "image_sha256": "e8a5d290a69b4c2412eb5686c92bc3a37a0a6b48ea511a11405f36030e20b859",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Scalar-range proposition/proof, observed widths and dimension penalty fit; action coefficient subscripts clear."
+    },
+    {
+      "page": 29,
+      "image_sha256": "f44625e169d77e5cff245255d291bdec0c0c4ebd7a5330d9587d60b3f8f25ee5",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Scalar limitation and new endpoint introduction legible; fixed-model and expected-risk distinction explicit, with no internal verification narrative."
+    },
+    {
+      "page": 30,
+      "image_sha256": "96db6114b58598060f4b282e22524eadff0c36ce56a0639125a4b8561de5c3a5",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Observable candidate norm, coverage/calibration and beginning of baseline proof readable; same checking product cost explained plainly."
+    },
+    {
+      "page": 31,
+      "image_sha256": "b97468e20a10f1ba80fcc419509f88c9fe7f09feb25821cc12cb26223187fbba",
+      "status": "PASS_SCOPED_VISUAL_AND_PASSAGE_REVIEW",
+      "inspection": "Direct 150dpi review retained after exact final-image hash comparison",
+      "note": "Candidate moment and union proofs, joint-event meaning and observable threshold fit. Scientific proof explanations remain; no audit/test-process discussion."
+    }
+  ],
+  "remaining_actionable_findings": []
+}

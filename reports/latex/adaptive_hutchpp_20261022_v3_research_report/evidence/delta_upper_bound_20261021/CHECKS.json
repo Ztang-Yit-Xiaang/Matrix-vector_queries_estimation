@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-21",
+  "pdf_pages": 5,
+  "pdf_sha256": "b64a4fcb98a438f9119c04f0d3387f9a8726a8a47bc7a277fd9abf436771fa35",
+  "tex_sha256": "4b11f2955272b9892089e0435b00b28d75df8edd58510b737c3f3929317d3631",
+  "terminal_compile": "success; final pass has no overflow, undefined references or rerun warnings",
+  "desktop_compile": "success",
+  "page_bounds": "all words within all page boundaries",
+  "independent_mathematical_audits": "three investigators; two full written-source reviews",
+  "proof_scope": "informal; not Lean checked",
+  "norm_failure_at_s16_theta_one_fifth": 0.021510572638518775,
+  "total_failure_with_delta_one_fortieth": 0.04651057263851878,
+  "paired_zero_event_at_s32": 0.1180670870212488,
+  "exhaustive_mathematical_sign_pair_check": {
+    "zero": 56,
+    "eight": 8,
+    "total": 64,
+    "random_sampling": false
+  },
+  "protected_report_and_evidence_inputs_unchanged": true,
+  "previous_companion_pdf_unchanged": true,
+  "new_matrix_vector_queries": 0,
+  "new_empirical_study": false,
+  "visual_review": "all five pages inspected; final counterexample notation pages reinspected after revision"
+}

@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "method": "exact rational arithmetic and 17 deterministic counts; no stochastic experiment",
+  "coverage_fraction": "7645151271685855039788622578547/8018076606094837188720703125000",
+  "coverage_decimal": 0.9534894273614812,
+  "Delta": "-1/158",
+  "known_envelope_radius": 0.08089407546539551,
+  "known_endpoint_lower_bound": 0.07414302061307483,
+  "perfect_removal_strict_acceptance": "32767/32768",
+  "perfect_removal_actual_policy_MSE": "1/4587520",
+  "perfect_removal_policy_baseline_ratio": "79/2293760",
+  "positive_class_acceptance_lower": "32767/32768",
+  "positive_class_policy_ratio_upper": "211167/1433743360",
+  "positive_class_retained_variance_fraction_upper": "1/10001",
+  "count_cases": [
+    {
+      "high_observation_count": 0,
+      "sample_variance": "0",
+      "U_sep": "0",
+      "strict_acceptance": false,
+      "mass": "1/65536"
+    },
+    {
+      "high_observation_count": 1,
+      "sample_variance": "1/4",
+      "U_sep": "-1/25280",
+      "strict_acceptance": true,
+      "mass": "1/4096"
+    },
+    {
+      "high_observation_count": 2,
+      "sample_variance": "7/15",
+      "U_sep": "-7/94800",
+      "strict_acceptance": true,
+      "mass": "15/8192"
+    },
+    {
+      "high_observation_count": 3,
+      "sample_variance": "13/20",
+      "U_sep": "-13/126400",
+      "strict_acceptance": true,
+      "mass": "35/4096"
+    },
+    {
+      "high_observation_count": 4,
+      "sample_variance": "4/5",
+      "U_sep": "-1/7900",
+      "strict_acceptance": true,
+      "mass": "455/16384"
+    },
+    {
+      "high_observation_count": 5,
+      "sample_variance": "11/12",
+      "U_sep": "-11/75840",
+      "strict_acceptance": true,
+      "mass": "273/4096"
+    },
+    {
+      "high_observation_count": 6,
+      "sample_variance": "1",
+      "U_sep": "-1/6320",
+      "strict_acceptance": true,
+      "mass": "1001/8192"
+    },
+    {
+      "high_observation_count": 7,
+      "sample_variance": "21/20",
+      "U_sep": "-21/126400",
+      "strict_acceptance": true,
+      "mass": "715/4096"
+    },
+    {
+      "high_observation_count": 8,
+      "sample_variance": "16/15",
+      "U_sep": "-1/5925",
+      "strict_acceptance": true,
+      "mass": "6435/32768"
+    },
+    {
+      "high_observation_count": 9,
+      "sample_variance": "21/20",
+      "U_sep": "-21/126400",
+      "strict_acceptance": true,
+      "mass": "715/4096"
+    },
+    {
+      "high_observation_count": 10,
+      "sample_variance": "1",
+      "U_sep": "-1/6320",
+      "strict_acceptance": true,
+      "mass": "1001/8192"
+    },
+    {
+      "high_observation_count": 11,
+      "sample_variance": "11/12",
+      "U_sep": "-11/75840",
+      "strict_acceptance": true,
+      "mass": "273/4096"
+    },
+    {
+      "high_observation_count": 12,
+      "sample_variance": "4/5",
+      "U_sep": "-1/7900",
+      "strict_acceptance": true,
+      "mass": "455/16384"
+    },
+    {
+      "high_observation_count": 13,
+      "sample_variance": "13/20",
+      "U_sep": "-13/126400",
+      "strict_acceptance": true,
+      "mass": "35/4096"
+    },
+    {
+      "high_observation_count": 14,
+      "sample_variance": "7/15",
+      "U_sep": "-7/94800",
+      "strict_acceptance": true,
+      "mass": "15/8192"
+    },
+    {
+      "high_observation_count": 15,
+      "sample_variance": "1/4",
+      "U_sep": "-1/25280",
+      "strict_acceptance": true,
+      "mass": "1/4096"
+    },
+    {
+      "high_observation_count": 16,
+      "sample_variance": "0",
+      "U_sep": "0",
+      "strict_acceptance": false,
+      "mass": "1/65536"
+    }
+  ]
+}

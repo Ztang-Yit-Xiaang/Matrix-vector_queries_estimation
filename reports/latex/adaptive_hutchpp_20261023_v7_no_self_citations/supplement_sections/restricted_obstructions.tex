@@ -1,0 +1,98 @@
+\section{Two restricted obstructions}
+\label{sec:restricted-obstructions}
+The following existing Delta-note results concern specified information
+models. Neither is an impossibility theorem for the observable endpoints
+above.
+
+\begin{proposition}[Nesting does not control coordinate-sign variance]
+\label{prop:delta-nesting-obstruction}
+Strictly nested residual projectors do not imply $\Delta\le0$ for coordinate
+Rademacher probes. There is no finite bound depending only on dimension
+and positive final counts, uniformly over unbounded PSD inputs.
+\end{proposition}
+\begin{proof}
+Take $d=2$, $A=tI_2$ with $t>0$, $Q_0$ empty, and
+$Q_a=(1,1)^\top/\sqrt2$. Then $R_aR_0=R_a$ and
+\[
+H_0=tI_2,\qquad
+H_a=\frac t2\begin{pmatrix}1&-1\\-1&1\end{pmatrix}.
+\]
+Consequently $\sigma_0^2=0$, $\sigma_a^2=t^2$, and
+$\Delta=t^2/\ell_a>0$. Sending $t$ to infinity defeats every scale-free
+constant depending only on $d,\ell_a,\ell_0$. The oracle products change
+with $t$, so this does not defeat a bound using those observable products.
+\end{proof}
+
+\subsection{When only disjoint contrasts and checking signs are retained}
+Here the bound may use only $D_1,\ldots,D_{s/2}$, the checking sign vectors,
+and the fixed bases and counts. Marginal scalar observations, their means
+and ranges, cached $AQ_x$, and full oracle products are excluded. The
+$D_j$ are the disjoint contrasts already defined in
+Section~\ref{sec:confidence}; $s$ is even.
+
+\begin{proposition}[A contrast-only obstruction]
+\label{prop:delta-contrast-only}
+For fixed $\ell_0/\ell_a\le9/2$, there are PSD matrices and strictly
+nested frozen projectors for which
+\[
+\Delta>0,\qquad
+\Pr\{D_1=\cdots=D_{s/2}=0\}=(7/8)^{s/2},
+\]
+while $\Delta$ is unbounded in scale. Consequently, at $s=32$, no
+deterministic everywhere-finite 95\% upper bound based only on this
+restricted information covers uniformly over that class.
+\end{proposition}
+\begin{proof}
+In $\mathbb R^3$ take the orthonormal vectors
+\[
+e=e_1,\qquad w=(e_2+e_3)/\sqrt2,\qquad z=(e_2-e_3)/\sqrt2,
+\]
+and put $u_+=(e+w)/\sqrt2$, $u_-=(e-w)/\sqrt2$.
+Use $Q_0$ empty and $Q_a=u_-$. For $t>0$, define
+\[
+A_t=t\left[
+ \left(3-\sqrt{2\ell_0/\ell_a}\right)ee^\top
+ +\left(1+\sqrt{2\ell_0/\ell_a}\right)ww^\top+zz^\top
+ \right].
+\]
+All eigenvalues are nonnegative by the ratio restriction. Compression
+gives $H_a=2tu_+u_+^\top+tzz^\top$.
+Set $\Delta_t=2t^2/\ell_a$ and, for one checking vector, define
+\[
+f(\widetilde g)=\widetilde g_1(\widetilde g_2+\widetilde g_3),
+\qquad v(\widetilde g)=\widetilde g_2\widetilde g_3.
+\]
+Subscripts here are coordinates of this single vector.
+Direct expansion of $X_x(\widetilde g)=\widetilde g^\top H_x\widetilde g$
+shows
+\[
+\frac{X_a-\mu_a}{\sqrt{\ell_a}}=\sqrt{\Delta_t}\,f(\widetilde g),
+\qquad
+\frac{X_0-\mu_0}{\sqrt{\ell_0}}=\sqrt{\Delta_t}\,v(\widetilde g).
+\]
+The functions are centered, with $\mathbb E f^2=2$ and
+$\mathbb E v^2=1$, so $\Delta=\Delta_t$.
+
+Let $\xi=\widetilde g_1\widetilde g_2$; then
+$f=\xi(1+v)$ and $(v,\xi)$ is uniform on $\{\pm1\}^2$.
+For a second independent probe, use primes for its $f,v,\xi$ values.
+The single-pair contrast simplifies to
+\[
+D=\frac{\Delta_t}{2}\big[(f-f')^2-(v-v')^2\big]
+ =\Delta_t(1+v)(1+v')(1-\xi\xi').
+\]
+Thus $D=8\Delta_t$ with probability $1/8$, and $D=0$ otherwise.
+Independence across the $s/2$ disjoint pairs proves the zero-contrast
+probability in the statement.
+
+There are finitely many checking sign arrays. An everywhere-finite
+deterministic bound on their zero-contrast inputs has a finite maximum;
+the bases and counts do not vary with $t$. Choose $t$ so that
+$\Delta_t$ exceeds that maximum. Coverage fails on the entire zero-contrast
+event, whose probability at $s=32$ is
+$(7/8)^{16}=0.1180670870\ldots>0.05$.
+\end{proof}
+The claim concerns general frozen nested actions, without asserting that
+these bases arise from a specified sign range finder. Full oracle products
+and caches reveal scale in this example. Retaining them avoids this
+restricted-information obstruction.

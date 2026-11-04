@@ -1,0 +1,79 @@
+{
+  "date": "2026-10-22",
+  "edition": "v3",
+  "files": [
+    {
+      "path": "README.md",
+      "snapshot": "provenance/v3_records_before/workspace/README.md",
+      "before_sha256": "d86cb5f1c0275afa9ce1c38befd7b45f08d288c1a10dd718973d3df6b64a68e8",
+      "after_sha256": "94206f79e08bc4ac4b9ee079f98d009fedf10c0b2e7696e542db7d815562fbfc"
+    },
+    {
+      "path": "memory.md",
+      "snapshot": "provenance/v3_records_before/workspace/memory.md",
+      "before_sha256": "6d23c2074de9535ee6ae3f992d7394432fb283f0854325ae75990eb91463e524",
+      "after_sha256": "83a6de8cf99cd428409c241220430b009f4b12bd270ea12af93fe3894accc19d"
+    },
+    {
+      "path": "deliverables/README.md",
+      "snapshot": "provenance/v3_records_before/workspace/deliverables/README.md",
+      "before_sha256": "09682581f843fe45fda62924970a075720eea2f96b72d1ea1a163f86403fd2a4",
+      "after_sha256": "b68ddd802d67109f076aef07f712baf0245c86869910f30e89b5260e1f0ab278"
+    },
+    {
+      "path": "presentations/README.md",
+      "snapshot": "provenance/v3_records_before/workspace/presentations/README.md",
+      "before_sha256": "0854eebd44e1cd6057218b2373b25b170f628d09b9cb202a9329e916231fc41b",
+      "after_sha256": "d4c8e53c767fcde0bf87fabc2746f7e95a1a0e23370fc1077736f2a5e54ee820"
+    },
+    {
+      "path": "docs/README.md",
+      "snapshot": "provenance/v3_records_before/workspace/docs/README.md",
+      "before_sha256": "f800fc417591330d9e033fefa889b74a7e3f5f9670068a9fa665ac39cce4dc62",
+      "after_sha256": "843abc7492b6ce58515e5d7b5def67ffd7840330e1fd9d605bf0d5e0f968256c"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/README.md",
+      "snapshot": "provenance/v3_records_before/workspace/Hutch++/Matrix-vector_queries_estimation/README.md",
+      "before_sha256": "e7b45cef36cfddcf5abd1baeb50e063953eb004ec4c8868ae3319e012a7458d8",
+      "after_sha256": "a2a99c5c77269368b1f562a26b42a6f27a3e82239db5d197b1ae639545c31214"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/CURRENT_STATE.md",
+      "snapshot": "provenance/v3_records_before/workspace/Hutch++/Matrix-vector_queries_estimation/CURRENT_STATE.md",
+      "before_sha256": "f126b7e2495c2fd5947b9691fa8fd467f4975b2c1be18b0884eba0f7d0badc2c",
+      "after_sha256": "cf248e63d293752e7cf53236b26f717434b32dd392ccf454d4fb9997aa67195e"
+    },
+    {
+      "path": "Hutch++/Matrix-vector_queries_estimation/docs/proof_notation.md",
+      "snapshot": "provenance/v3_records_before/workspace/Hutch++/Matrix-vector_queries_estimation/docs/proof_notation.md",
+      "before_sha256": "26724234ebdd923b42d02f65291d4bdc6ef2677573f691c4247c19f8cbba93d7",
+      "after_sha256": "72bf4885ebf8107850f3c5e7f4d384dfe958f417eb1fd4999320a714acf9a829"
+    },
+    {
+      "path": "lean/README.md",
+      "snapshot": "provenance/v3_records_before/workspace/lean/README.md",
+      "before_sha256": "286900146cb55974d0a97386502b8273b38c67b46f0d54880e275ecfd974af44",
+      "after_sha256": "41b60e05c918267c523e16b32fd57f06730f7ce46f7ca31962b2335eef0e1330"
+    },
+    {
+      "path": "lean/VALIDATION.md",
+      "snapshot": "provenance/v3_records_before/workspace/lean/VALIDATION.md",
+      "before_sha256": "f6a6290c8cb70b190dadde9c8f0e36cfdc3a13a68808bbe6bf7bcfba2a8a9a76",
+      "after_sha256": "cc1588b275522f14c560d3038789266785b310913d2fc3ec5256d181b183f138"
+    },
+    {
+      "path": "lean/TRANSLATION_PLAN.md",
+      "snapshot": "provenance/v3_records_before/workspace/lean/TRANSLATION_PLAN.md",
+      "before_sha256": "8db2a4bf0619560aec0e89030bb5416b9a08762c3e4fad6daf85f9f6207d4967",
+      "after_sha256": "673f132512fdf89879e85319cf4f3d9feb69aaa79d836d52c64eca1cbaca6ab6"
+    }
+  ],
+  "preserved_before_update": true,
+  "tracker": {
+    "path": "UROP_TRACKER.md",
+    "snapshot": "provenance/v3_records_before/workspace/UROP_TRACKER.md",
+    "before_sha256": "508beabce1b94ef5ea332d6171c7973633abbc4a97bb5df93aa59f2a25507fc7",
+    "after_sha256": "31d13349d8c9aa47cce3d39a837961700a8b1cbb50a058e1e5177054e1a019d5"
+  }
+}

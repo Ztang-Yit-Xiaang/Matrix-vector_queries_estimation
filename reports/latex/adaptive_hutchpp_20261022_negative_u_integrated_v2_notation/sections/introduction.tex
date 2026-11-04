@@ -1,0 +1,107 @@
+\section{Introduction}\label{sec:introduction}
+A valid upper bound can be too conservative to recognize an actual improvement.
+The new candidate-sensitive construction in this report has proved coverage and
+can be strictly negative in explicit favorable cases. Separate arguments
+establish detection and full paid-policy benefit in those cases.
+
+We estimate the trace of a matrix available through matrix--vector products.
+Hutch++ uses some queries to construct and evaluate a low-rank subspace, then
+uses fresh vectors to estimate the remaining trace. Under a fixed query budget,
+improving the subspace leaves fewer final observations. The decision therefore
+depends on the residual variance actually removed and the queries already spent.
+Meyer et al.~\cite{meyer2021} provide the underlying estimator and improved
+worst-case query complexity; adaptive allocation also has prior
+art~\cite{persson2022}. Neither adaptive allocation nor a roughly quarter-budget
+sketch is introduced here as a new general principle.
+
+\subsection{The comparison and its three questions}
+For the baseline action $0$ and candidate action $a$, let $\sigma_x^2$ denote
+the variance of one fresh coordinate-Rademacher residual observation and
+$\ell_x$ the number of independent final observations. The conditional final
+MSE is $\mathcal R_x=\sigma_x^2/\ell_x$. Our principal comparison is
+\[
+\Delta=\mathcal R_a-\mathcal R_0
+=\frac{\sigma_a^2}{\ell_a}-\frac{\sigma_0^2}{\ell_0}.
+\]
+Here $\ell_0=m-c_0>0$ belongs to the \emph{original unchecked baseline},
+where $m$ is the total budget and $c_0$ its construction cost. The paid
+candidate has $\ell_a=m-c_{\rm pre}-s>0$ after committed construction cost
+$c_{\rm pre}$ and $s$ checking queries. Rejection uses the baseline basis
+with this reduced paid count; it cannot recover spent queries.
+These definitions compare expected squared errors after independent final
+estimation. $\Delta$ is neither an observed error nor the MSE of a policy
+that sometimes accepts and sometimes rejects.
+
+Three questions must be answered separately:
+\begin{enumerate}
+\item \textbf{Coverage.} With what probability does an observable endpoint
+$U$ satisfy $\Delta\le U$?
+\item \textbf{Detection.} In a declared model, how often is $U<0$?
+\item \textbf{Complete paid-policy MSE.} After checking, acceptance or
+rejection, and independent final estimation, does the complete policy have
+smaller MSE than the original baseline?
+\end{enumerate}
+Coverage makes acceptance justified on its simultaneous favorable event.
+It alone proves neither frequent acceptance nor repayment of checking costs.
+
+\subsection{Mathematical development and contributions}
+The report develops one chain: query accounting, the residual trace identity,
+conditional single-probe variance, conditional final MSE, an estimated risk
+difference, a confidence endpoint, an acceptance decision, and complete
+paid-policy MSE. Section~\ref{sec:mathematical-chain} displays the whole chain
+before the detailed arguments. The \hyperref[sec:notation-register]{canonical notation register} fixes the
+notation and distinguishes the checking batch from the final batch.
+
+The 17 original results (T1--T15, the split result T5b, and the ideal
+marginal corollary) establish rank-aware accounting, probe-specific risk, marginal
+allocation conditions, capture mechanisms, sample-variance identities,
+paired comparisons, and the limits of particular confidence routes.
+Their stable identifiers are preserved even where section numbers change.
+Many ingredients are classical identities. Their role here is to make the
+decision and its information cost explicit, rather than to claim each
+identity as a new discovery.
+
+Section~\ref{sec:delta-bounds} integrates complete proofs of all-pairs
+risk-difference bounds, an observable norm certificate, and a same-batch
+union-event argument. Its worked example shows why a valid norm-based
+formula can fail even for perfect residual removal. The scalar-range
+alternative succeeds there but has a severe dimension penalty. These are
+route-specific conclusions, not an impossibility theorem for all bounds.
+
+Section~\ref{sec:negative-u} then gives a different, candidate-sensitive
+endpoint $U_{\rm sep}$. For fixed actions and a fixed finite sign model,
+16 checks give coverage at least $95.3489\%$ under the stated calibration.
+A three-dimensional perfect-removal example has strict acceptance probability
+$1-2^{-15}$ and complete-policy MSE equal to $79/2293760$ of the original
+baseline MSE. A five-dimensional class with a small positive residual has
+separate acceptance lower and paid-MSE upper bounds. These are deliberately
+favorable analytical models, not a claim of moderate-improvement detection.
+
+The existing Lean package checks the specified finite matrix/sign probability
+results and actual selected-estimator MSE statements. The report supplies
+mathematical proofs as well as exact declaration mappings
+(Section~\ref{sec:formal-status}). A general measurable random-history lift
+of the new endpoint, floating-point execution, and oracle-call accounting
+are outside that verification.
+
+\subsection{Evidence and scope}
+Historical experiments test fixed allocations, capture failures, and heuristic
+checking. They did not evaluate $U_{\rm sep}$ and do not empirically validate
+its coverage. Development studies assess how many checking queries saved
+actions could afford; their cohorts and limitations remain explicit
+(Section~\ref{sec:checking-development}). No new stochastic experiment is
+part of this revision.
+
+The offline continuation (Sections~\ref{sec:offline}--\ref{sec:integrated-discussion})
+asks how much sketch width is needed to approach the best expected MSE when
+selection information is supplied by an offline evaluator. A quarter-budget
+cap works on a restricted floor-shifted power-law grid, but smaller floors
+give reproducible failures. Exact floor-energy decompositions and matched-basis
+comparisons explain why spectral structure and actual capture both matter.
+These studies establish neither a universal cap nor a free online selector.
+
+The focused literature discussion in Section~\ref{sec:related-work} identifies
+prior allocation results and possible tighter paired confidence methods.
+Those methods require additional range, variance and joint-error arguments;
+they are future directions rather than ingredients secretly supplied to the
+completed $U_{\rm sep}$ proof. No untested comparative superiority is claimed.

@@ -1,0 +1,75 @@
+% Compile from this directory. The local PDF is built from these sources.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx,booktabs,longtable,array,float,tabularx}
+\usepackage{lmodern}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\MSE}{\operatorname{MSE}}
+\newcommand{\off}{\operatorname{off}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Exp}{\mathbb E}
+\newcommand{\pcap}{\widehat{\operatorname{Excess}}_{25}}
+\newcommand{\vcite}[1]{\cite{project2026}}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{bookmark}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{identity}[theorem]{Identity}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+\DeclareMathOperator{\rank}{rank}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\hutchpp}{Hutch\raisebox{.35ex}{\scriptsize++}}
+\newfloat{algorithm}{tbp}{loa}
+\floatname{algorithm}{Algorithm}
+\floatstyle{ruled}
+\restylefloat{algorithm}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{.2em}
+\setcounter{topnumber}{2}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\textfraction}{.08}
+\hypersetup{pdftitle={Adaptive Hutch++: Technical Supplement},
+ pdfauthor={Yit Xiaang Ztang},
+ pdfsubject={Complete supporting proofs for the concise research report, edition 5}}
+\title{Adaptive \hutchpp:\\Technical Supplement}
+\author{Yit Xiaang Ztang\\\small Faculty advisor: Prof.\ Swati Padmanabhan}
+\date{October 22, 2026}
+\begin{document}
+\maketitle
+This supplement gives the complete mathematical arguments supporting the
+concise research report. It is self-contained: query costs, probe laws,
+comparison risks and confidence parameters are defined below. Coverage,
+useful approval and complete paid-policy MSE retain their separate scopes.
+\setcounter{tocdepth}{1}
+\tableofcontents
+\clearpage
+\input{supplement_sections/preliminaries}
+\input{supplement_sections/allocation}
+\input{supplement_sections/capture}
+\input{supplement_sections/certification}
+\input{supplement_sections/confidence}
+\input{supplement_sections/delta_bounds}
+\input{supplement_sections/restricted_obstructions}
+\input{supplement_sections/negative_u}
+\input{supplement_sections/offline_allocation}
+\input{supplement_sections/bounded_u_literature}
+\input{supplement_sections/average_allocation}
+\appendix
+\input{supplement_sections/technical}
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,977 @@
+[
+  {
+    "name": "RandNLA.OriginalComparison",
+    "kind": "structure",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.OriginalComparison.checkingQueries",
+    "kind": "def",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.OriginalComparison.originalProbes",
+    "kind": "def",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.OriginalComparison.candidateProbes",
+    "kind": "def",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.OriginalComparison.checkingQueries_even",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.OriginalComparison.checkingQueries_at_least_two",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.OriginalComparison.originalProbes_pos",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.OriginalComparison.original_ledger",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.OriginalComparison.candidateProbes_pos",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.OriginalComparison.candidate_ledger",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.OriginalComparison.candidateProbes_lt_original",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.OriginalComparison.delta",
+    "kind": "def",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.PaidComparison",
+    "kind": "structure",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.PaidComparison.checkingQueries",
+    "kind": "def",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.PaidComparison.finalProbes",
+    "kind": "def",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.PaidComparison.checkingQueries_even",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.PaidComparison.checkingQueries_at_least_two",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.PaidComparison.finalProbes_pos",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.PaidComparison.ledger",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.PaidComparison.delta",
+    "kind": "def",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.OriginalComparison.asPaid",
+    "kind": "def",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.original_and_paid_count",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.original_minus_paid_delta",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.accept_and_harm_of_coverage",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ComparisonBudget.lean"
+  },
+  {
+    "name": "RandNLA.residualProjector",
+    "kind": "abbrev",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.frobeniusSq",
+    "kind": "def",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.frobeniusSq_nonneg",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.frobeniusSq_transpose",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.trace_transpose_mul_eq_frobeniusSq",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.offDiagonalSq",
+    "kind": "def",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.offDiagonalSq_nonneg",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.offDiagonalSq_le_frobeniusSq",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.offDiagonal_sum_le_frobeniusSq",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.frobeniusSq_projection_pythagoras",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.frobeniusSq_left_projection_le",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.frobeniusSq_right_projection_le",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.frobeniusSq_sandwich_projection_le",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.nested_projectors_reverse",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.nested_residual_sandwich",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.nested_residual_frobeniusSq_le",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.nested_residual_known_norm_bound",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.basis_residual_symmetric",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.basis_residual_idempotent",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.residual_symmetric",
+    "kind": "theorem",
+    "source": "lean/RandNLA/ResidualGeometry.lean"
+  },
+  {
+    "name": "RandNLA.frobeniusNorm",
+    "kind": "def",
+    "source": "lean/RandNLA/NormPrior.lean"
+  },
+  {
+    "name": "RandNLA.frobeniusNorm_sq",
+    "kind": "theorem",
+    "source": "lean/RandNLA/NormPrior.lean"
+  },
+  {
+    "name": "RandNLA.frobeniusNorm_le_iff",
+    "kind": "theorem",
+    "source": "lean/RandNLA/NormPrior.lean"
+  },
+  {
+    "name": "RandNLA.frobeniusNorm_sandwich_projection_le",
+    "kind": "theorem",
+    "source": "lean/RandNLA/NormPrior.lean"
+  },
+  {
+    "name": "RandNLA.nested_residual_frobeniusNorm_le",
+    "kind": "theorem",
+    "source": "lean/RandNLA/NormPrior.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.SignCube",
+    "kind": "abbrev",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.sign",
+    "kind": "def",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.signLaw",
+    "kind": "def",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.cubeLaw",
+    "kind": "def",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.sign_sq",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.sign_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.sign_power_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.independent_signs",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.integrable_cube",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.monomial_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.sign_product_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.four_sign_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm",
+    "kind": "def",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.offEntry",
+    "kind": "def",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.centeredForm",
+    "kind": "def",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.centeredForm_eq",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.centeredForm_second_moment",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm_variance",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.fourth_central_moment_eq_zero_of_variance_eq_zero",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherModel.lean"
+  },
+  {
+    "name": "RandNLA.pairStatistic",
+    "kind": "def",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.fourthCentralMoment",
+    "kind": "def",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairStatistic_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairStatistic_variance",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.fourthCentralMoment_eq_zero_of_variance_eq_zero",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairStatistic_ae_zero_of_variance_eq_zero",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairStatistic_variance_le_eight",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.variance_sub_le_eight_of_bounds",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairContrast",
+    "kind": "def",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairContrast_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairContrast_variance_le",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairContrast_variance_le_norm",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairBatchMean",
+    "kind": "def",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairBatchMean_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairBatchMean_variance",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairBatchMean_independent_coordinates",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairContrastBatch_variance_envelope",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairContrastBatch_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.pairContrastBatch_confidence",
+    "kind": "theorem",
+    "source": "lean/RandNLA/PairStatistics.lean"
+  },
+  {
+    "name": "RandNLA.finalProbeLaw",
+    "kind": "def",
+    "source": "lean/RandNLA/FrozenEstimator.lean"
+  },
+  {
+    "name": "RandNLA.frozenTraceEstimator",
+    "kind": "def",
+    "source": "lean/RandNLA/FrozenEstimator.lean"
+  },
+  {
+    "name": "RandNLA.frozenTraceEstimator_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/FrozenEstimator.lean"
+  },
+  {
+    "name": "RandNLA.frozenTraceEstimator_variance",
+    "kind": "theorem",
+    "source": "lean/RandNLA/FrozenEstimator.lean"
+  },
+  {
+    "name": "RandNLA.frozenTraceEstimator_mse",
+    "kind": "theorem",
+    "source": "lean/RandNLA/FrozenEstimator.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.incidenceCount",
+    "kind": "def",
+    "source": "lean/RandNLA/RademacherFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.sign_product_eq_incidence_monomial",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.indexed_sign_product_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.FourEdges",
+    "kind": "abbrev",
+    "source": "lean/RandNLA/RademacherFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.edgeEndpoint",
+    "kind": "def",
+    "source": "lean/RandNLA/RademacherFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.evenEdgeIncidence",
+    "kind": "def",
+    "source": "lean/RandNLA/RademacherFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.edge_sign_product_eq",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.edge_sign_product_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.evenEdgeFourthSum",
+    "kind": "def",
+    "source": "lean/RandNLA/RademacherFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm_fourth_power_expansion",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm_fourth_moment_eq_evenEdgeSum",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.zeroDiagonal",
+    "kind": "def",
+    "source": "lean/RandNLA/RademacherFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm_zeroDiagonal_eq_centered",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm_fourth_central_moment_eq_evenEdgeSum",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherFourth.lean"
+  },
+  {
+    "name": "RandNLA.frobeniusSq_mul_le",
+    "kind": "theorem",
+    "source": "lean/RandNLA/FourthAlgebra.lean"
+  },
+  {
+    "name": "RandNLA.three_matching_square_le",
+    "kind": "theorem",
+    "source": "lean/RandNLA/FourthAlgebra.lean"
+  },
+  {
+    "name": "RandNLA.distinctMatchingSq",
+    "kind": "def",
+    "source": "lean/RandNLA/WalshFourth.lean"
+  },
+  {
+    "name": "RandNLA.distinctMatchingSq_le_nine",
+    "kind": "theorem",
+    "source": "lean/RandNLA/WalshFourth.lean"
+  },
+  {
+    "name": "RandNLA.walshFourthExpression",
+    "kind": "def",
+    "source": "lean/RandNLA/WalshFourth.lean"
+  },
+  {
+    "name": "RandNLA.walshFourthExpression_le_fifteen",
+    "kind": "theorem",
+    "source": "lean/RandNLA/WalshFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.zeroDiagonal_symmetric",
+    "kind": "theorem",
+    "source": "lean/RandNLA/SharpFourthReduction.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.zeroDiagonal_diag",
+    "kind": "theorem",
+    "source": "lean/RandNLA/SharpFourthReduction.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.zeroDiagonal_frobeniusSq",
+    "kind": "theorem",
+    "source": "lean/RandNLA/SharpFourthReduction.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm_fourth_central_moment_le_fifteen_of_walsh_identity",
+    "kind": "theorem",
+    "source": "lean/RandNLA/SharpFourthReduction.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.MatrixFourthWalshIdentity",
+    "kind": "def",
+    "source": "lean/RandNLA/SharpFourthReduction.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm_fourth_central_moment_le_fifteen_of_coefficient_identity",
+    "kind": "theorem",
+    "source": "lean/RandNLA/SharpFourthReduction.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.walshCharacter",
+    "kind": "def",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.walshCharacter_eq_product",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.walshCharacter_empty",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.walshCharacter_pair",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.walshCharacter_four",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.walshCharacter_orthogonality",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.walshCharacter_orthogonal_of_card_ne",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.walshCharacter_mean_zero",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm_walsh_orthogonal",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm_four_sign_orthogonal",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.four_sign_product_gram",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.four_distinct_sign_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.distinctQuarticForm",
+    "kind": "def",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.distinctQuarticForm_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm_distinctQuarticForm_orthogonal",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quarticFiber",
+    "kind": "def",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.four_sign_distinctQuarticForm_inner",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.distinctQuarticForm_second_moment",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.walsh_polynomial_second_moment",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherSharpFourth.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.fourDistinct",
+    "kind": "def",
+    "source": "lean/RandNLA/QuadraticSquareDecomposition.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.rawDistinctQuartic",
+    "kind": "def",
+    "source": "lean/RandNLA/QuadraticSquareDecomposition.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.rawDistinctQuartic_eq_distinctQuarticForm",
+    "kind": "theorem",
+    "source": "lean/RandNLA/QuadraticSquareDecomposition.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm_square_decomposition",
+    "kind": "theorem",
+    "source": "lean/RandNLA/QuadraticSquareDecomposition.lean"
+  },
+  {
+    "name": "RandNLA.fourDistinct",
+    "kind": "def",
+    "source": "lean/RandNLA/QuarticCoefficient.lean"
+  },
+  {
+    "name": "RandNLA.fourSet",
+    "kind": "def",
+    "source": "lean/RandNLA/QuarticCoefficient.lean"
+  },
+  {
+    "name": "RandNLA.quarticFiberCoefficient",
+    "kind": "def",
+    "source": "lean/RandNLA/QuarticCoefficient.lean"
+  },
+  {
+    "name": "RandNLA.quarticFiberCoefficient_restrict",
+    "kind": "theorem",
+    "source": "lean/RandNLA/QuarticCoefficient.lean"
+  },
+  {
+    "name": "RandNLA.quarticFiberCoefficient_fourSet",
+    "kind": "theorem",
+    "source": "lean/RandNLA/QuarticCoefficient.lean"
+  },
+  {
+    "name": "RandNLA.matchingSum",
+    "kind": "def",
+    "source": "lean/RandNLA/QuarticCoefficient.lean"
+  },
+  {
+    "name": "RandNLA.weightedMatchingSum",
+    "kind": "def",
+    "source": "lean/RandNLA/QuarticCoefficient.lean"
+  },
+  {
+    "name": "RandNLA.three_mul_weightedMatchingSum",
+    "kind": "theorem",
+    "source": "lean/RandNLA/QuarticCoefficient.lean"
+  },
+  {
+    "name": "RandNLA.weightedMatchingSum_eq_third_distinctMatchingSq",
+    "kind": "theorem",
+    "source": "lean/RandNLA/QuarticCoefficient.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.rawDistinctQuartic_second_moment",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherFifteen.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm_fourth_moment_eq_walsh",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherFifteen.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.matrixFourthWalshIdentity",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherFifteen.lean"
+  },
+  {
+    "name": "RandNLA.RademacherModel.quadraticForm_fourth_central_moment_le_fifteen",
+    "kind": "theorem",
+    "source": "lean/RandNLA/RademacherFifteen.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.checkingLaw",
+    "kind": "def",
+    "source": "lean/RandNLA/MatrixCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.average",
+    "kind": "def",
+    "source": "lean/RandNLA/MatrixCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.delta",
+    "kind": "def",
+    "source": "lean/RandNLA/MatrixCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.average_measurable",
+    "kind": "theorem",
+    "source": "lean/RandNLA/MatrixCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.average_memLp",
+    "kind": "theorem",
+    "source": "lean/RandNLA/MatrixCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.average_mean",
+    "kind": "theorem",
+    "source": "lean/RandNLA/MatrixCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.quadratic_variance_eq_offDiagonal",
+    "kind": "theorem",
+    "source": "lean/RandNLA/MatrixCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.quadratic_variance_le_known_norm",
+    "kind": "theorem",
+    "source": "lean/RandNLA/MatrixCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.nested_variance_bounds",
+    "kind": "theorem",
+    "source": "lean/RandNLA/MatrixCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.average_variance_of_action_fourth",
+    "kind": "theorem",
+    "source": "lean/RandNLA/MatrixCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.known_norm_coverage_of_action_fourth",
+    "kind": "theorem",
+    "source": "lean/RandNLA/MatrixCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.FrozenModel",
+    "kind": "structure",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.FrozenModel.Ha",
+    "kind": "def",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.FrozenModel.H0",
+    "kind": "def",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.actionFourthBounds",
+    "kind": "def",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.actionFourthBounds_of_zero_variance",
+    "kind": "theorem",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.actionFourthBounds_of_zero_prior",
+    "kind": "theorem",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.originalAverage",
+    "kind": "def",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.originalDelta",
+    "kind": "def",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.originalRadius",
+    "kind": "def",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.paidAverage",
+    "kind": "def",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.paidDelta",
+    "kind": "def",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.paidRadius",
+    "kind": "def",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.original_coverage_and_joint_harm_of_action_fourth",
+    "kind": "theorem",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.paid_coverage_and_joint_harm_of_action_fourth",
+    "kind": "theorem",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.original_coverage_and_joint_harm_zero_prior",
+    "kind": "theorem",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.paid_coverage_and_joint_harm_zero_prior",
+    "kind": "theorem",
+    "source": "lean/RandNLA/BudgetCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.modelOfBases",
+    "kind": "def",
+    "source": "lean/RandNLA/BasisComparison.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.originalDelta_eq_fresh_mse_difference",
+    "kind": "theorem",
+    "source": "lean/RandNLA/BasisComparison.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.paidDelta_eq_fresh_mse_difference",
+    "kind": "theorem",
+    "source": "lean/RandNLA/BasisComparison.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.actionFourthBounds_of_coefficient_identity",
+    "kind": "theorem",
+    "source": "lean/RandNLA/MatrixClosure.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.original_coverage_and_joint_harm_of_coefficient_identity",
+    "kind": "theorem",
+    "source": "lean/RandNLA/MatrixClosure.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.paid_coverage_and_joint_harm_of_coefficient_identity",
+    "kind": "theorem",
+    "source": "lean/RandNLA/MatrixClosure.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.actionFourthBounds_proved",
+    "kind": "theorem",
+    "source": "lean/RandNLA/KnownNormCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.known_norm_average_variance",
+    "kind": "theorem",
+    "source": "lean/RandNLA/KnownNormCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.original_known_norm_certificate",
+    "kind": "theorem",
+    "source": "lean/RandNLA/KnownNormCertificate.lean"
+  },
+  {
+    "name": "RandNLA.MatrixCertificate.paid_known_norm_certificate",
+    "kind": "theorem",
+    "source": "lean/RandNLA/KnownNormCertificate.lean"
+  },
+  {
+    "name": "RandNLA.cantelli_centered_of_second_moment",
+    "kind": "theorem",
+    "source": "lean/RandNLA/CantelliCertificate.lean"
+  },
+  {
+    "name": "RandNLA.upper_confidence_of_variance_envelope",
+    "kind": "theorem",
+    "source": "lean/RandNLA/CantelliCertificate.lean"
+  },
+  {
+    "name": "RandNLA.norm_prior_confidence_of_variance_envelope",
+    "kind": "theorem",
+    "source": "lean/RandNLA/CantelliCertificate.lean"
+  }
+]

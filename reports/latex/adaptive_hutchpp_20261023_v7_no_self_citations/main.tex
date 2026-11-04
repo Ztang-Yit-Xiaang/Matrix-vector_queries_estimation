@@ -1,0 +1,88 @@
+% Compile from this directory. The local PDF is built from these sources.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx,booktabs,longtable,array,float,tabularx}
+\usepackage{lmodern}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\MSE}{\operatorname{MSE}}
+\newcommand{\off}{\operatorname{off}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Exp}{\mathbb E}
+\newcommand{\pcap}{\widehat{\operatorname{Excess}}_{25}}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{bookmark}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{identity}[theorem]{Identity}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+\DeclareMathOperator{\rank}{rank}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\hutchpp}{Hutch\raisebox{.35ex}{\scriptsize++}}
+\newfloat{algorithm}{tbp}{loa}
+\floatname{algorithm}{Algorithm}
+\floatstyle{ruled}
+\restylefloat{algorithm}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{.2em}
+\setcounter{topnumber}{2}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\textfraction}{.08}
+\hypersetup{pdftitle={Adaptive Hutch++: Query Allocation and the Cost of Checking},
+ pdfauthor={Yit Xiaang Ztang},
+ pdfsubject={Concise research report, edition 7: clarified confidence assumptions}}
+\title{Adaptive \hutchpp:\\Query Allocation and the Cost of Checking}
+\author{Yit Xiaang Ztang\\\small Faculty advisor: Prof.\ Swati Padmanabhan}
+\date{October 23, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Hutch++ spends matrix--vector queries both on constructing a subspace and on
+estimating the trace left outside it. A larger subspace helps only when the
+variance it removes repays the final observations lost. Checking a proposed
+allocation introduces another cost, which remains after rejection.
+This report connects that accounting to exact conditional MSE, an observable
+risk-difference bound and the MSE of the complete selection policy.
+A common-norm bound can miss even perfect residual removal. A candidate-sensitive
+endpoint has fixed-model coverage of at least 95.3489\% at 16 checks;
+separate examples establish frequent acceptance and complete paid-policy gains.
+Historical experiments show fixed-allocation improvements, rare capture failures
+and checking costs that can outweigh useful information. These experiments do
+not validate coverage of the new endpoint. Useful detection of moderate
+improvements and an affordable general adaptive procedure remain open.
+\end{abstract}
+
+We study a single question: when does spending more of a fixed query budget
+on a subspace, including the cost of checking it, improve the final trace
+estimate? The mathematical answer requires both variance reduction and the
+number of final observations left. The statistical answer additionally
+requires reliable information about that reduction.
+
+Hutch++ and adaptive allocation have prior art
+\cite{meyer2021,persson2022}. The contribution here is an explicit connection
+between the paid query ledger, the risk comparison, observable acceptance
+and the complete returned estimator.
+Complete supporting derivations and the legacy result identifiers are retained
+in a separate technical supplement.
+
+\input{concise/setup_allocation}
+\input{concise/risk_bounds}
+\input{concise/numerical_evidence}
+\input{concise/context_conclusion}
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "reviewer": "root",
+  "pdf_sha256": "1764a3972880fcb52c6939563080b320f7ff6980e5200d5c32915a596d3b2a8b",
+  "pages_viewed": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+  ],
+  "resolution_dpi": 150,
+  "method": "Every final JPEG viewed at readable resolution; earlier full mathematical/source and independent reviews",
+  "checks": [
+    "mixed covariance and all-pairs displays",
+    "norm certificate and same-batch union",
+    "different known/observable calibrations",
+    "scalar-range proof and dimension penalty",
+    "coverage/detection/policy MSE distinctions",
+    "matrix and sign derivations",
+    "positive-class inequality directions",
+    "formal-status table continuation and signatures",
+    "literature kernel normalization"
+  ],
+  "blocking_issues": [],
+  "page_render_sha256": {
+    "27": "3cd6267feda66ae4cc63212a981cd5b7edf32f868b4d99789133719d9f11f21e",
+    "28": "c09c6a99130a4b3e79b2bfefc7bc26604c0f2c1c08f3e2f93847f9ea1faf90f8",
+    "29": "4c6139cfca3f4b783b99380fe3ad2d2fb2868aa016f0ae0cfa0103ce2465731e",
+    "30": "d8d5a59f640b01f45ef69380f20bccc60401bdaa2e5d300de88731198e01b60a",
+    "31": "3ca7078cf474bc33b6873baf79eaddf8b1fb9a29499a14740f2e405dc1ae89b4",
+    "32": "2af5113db54b63c0a3385a211ef69445bc4cd273549b3fd681b25da6d0250cac",
+    "33": "9b5ae6ef6c756ab7288db4493b3b08b0a0104caf38f0aa63082146ea6c9f9908",
+    "34": "28fdf9899d623798725c97e3b5a477f9e21fd734a13d7938220bdd96eaee1333",
+    "35": "8826ffac7878ab2edce4f3326a552ccc47029ab411205266a323969b8bcb5726",
+    "36": "8beb59c32a6e7bb6f5777a56410b2a575474b3dc4851171c3c4aa8253b892ec4",
+    "37": "ae4b3afd802f3bb9c4bc2ea3dc274e67480b91c0a194fe688496205e375774ea",
+    "38": "49899deffb935497e45f79c249ec1498ec3a0971da38ff69daec620e0fdd9e0c",
+    "39": "29387c997f56d462a625ca809347fec5a1d15022154e28ef93dea669104329df",
+    "40": "ef0c3e0542351cd9875ad5c32c7bc4c7dcb387c72ed7338c82de7cba52720d0a",
+    "41": "4ab8636ee137e353eeefb2ac82dbbdc1cde054ec8cfdb052850048428cf1c040"
+  }
+}

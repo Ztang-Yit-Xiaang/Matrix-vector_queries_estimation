@@ -1,0 +1,140 @@
+{
+  "date": "2026-10-21",
+  "target": "measurable random-prechecking-history lift of the actual known-prior matrix checking certificate",
+  "source_versions": {
+    "T13": {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261019_integrated/sections/confidence.tex",
+      "sha256": "aadbfd0352d075c17366c8897aedabed3e00714cbf375bfa95d5258374a7ee79"
+    },
+    "T14": {
+      "path": "Hutch++/Matrix-vector_queries_estimation/reports/latex/adaptive_hutchpp_20261019_integrated/sections/technical.tex",
+      "sha256": "e7fc20fcdcd5935614db0b826e530cb528f4f25d37f9c20f51ec60ea885affd4"
+    },
+    "integrated_pdf": {
+      "path": "deliverables/UROP_Final_Deliverables_20261019_Integrated/Final_Detailed_Report_Integrated_20261019.pdf",
+      "sha256": "bdbabd3e22085b0fa4e8c4680bc1b0c175fb27577da74fa6efa86a16901479dd"
+    },
+    "report_v5_pdf": {
+      "path": "deliverables/UROP_Final_Deliverables_20260924/report_v5/Final_Detailed_Report.pdf",
+      "sha256": "8ecddff8ab64654a4c38ada02100ca6e7dfa8a0aa2ebe996857d08a57d878d0f"
+    },
+    "separate_observable_norm_version": {
+      "path": "deliverables/Delta_Upper_Bound_20261021/Delta_Upper_Bound_20261021.pdf",
+      "sha256": "b64a4fcb98a438f9119c04f0d3387f9a8726a8a47bc7a277fd9abf436771fa35"
+    }
+  },
+  "source_numbers": {
+    "T13": "Theorem 6.3",
+    "T14": "Lemma A.1 (constant15 consequence used by T13)"
+  },
+  "constant_chain_unchanged": [
+    "actual quadratic fourth moment <=15 variance^2",
+    "two-observation pair variance <=8 variance^2",
+    "shared-action pair contrast variance <=32 M0^4 C^2",
+    "s=2n independent queries/pairs => average variance <=64 M0^4 C^2/s",
+    "radius=8 M0^2 C sqrt((1-delta)/(s delta))"
+  ],
+  "historical_constants_not_used": [
+    81,
+    41,
+    164,
+    328
+  ],
+  "previous_completion": {
+    "public_import": "lean/RandNLA/MatrixConfidence.lean",
+    "assumption_register": "results/matrix_certificate_lean_20261021/ASSUMPTION_REGISTER.json",
+    "register_sha256": "74c5062c310d086ed038e8e4e8c4887a5d026122caa5fdfee5749555f9984c7f",
+    "known_norm_source_sha256": "652db4add01f3208457413b91fc59d668a3b2e60f0fc9cea395d3eb6e6bd03d3",
+    "scope": "fixed-model actual moments, geometry, budgets, fresh-final fixed-model MSE, checking coverage and joint harmful acceptance"
+  },
+  "supplied_inputs": {
+    "history_space": [
+      "arbitrary measurable H",
+      "probability law nu on H",
+      "fixed finite matrix coordinate type iota; empty type permitted"
+    ],
+    "model_history": [
+      "m:H->FrozenModel iota",
+      "every history has symmetric A, symmetric idempotent nested R0,Ra and valid finite M>=0",
+      "sum(H0_ij^2)<=M(h)^2 holds for every h",
+      "all A,R0,Ra coordinates and M are measurable in h"
+    ],
+    "budget_history": [
+      "b:H->OriginalComparison OR b:H->PaidComparison",
+      "all raw natural cost fields and pair count measurable in h",
+      "record enforces positive n and positive final counts at every h",
+      "construction counts all actual union calls, and norm acquisition is separately charged in this interface"
+    ],
+    "confidence_history": [
+      "measurable delta:H->R",
+      "0<delta(h)<1 for every h",
+      "constant-delta corollaries provided"
+    ],
+    "actual_procedure_transport": [
+      "probability space (alpha,P)",
+      "measurable complete pre-checking history X:alpha->H",
+      "measurable checking stream Y:alpha->PairStream iota",
+      "IndepFun X Y P",
+      "P.map Y=streamLaw iota"
+    ]
+  },
+  "constructed_and_derived": [
+    "countable product stream law of independent Rademacher probe pairs",
+    "every finite prefix exactly preserves finite checkingLaw, including n=0 as law identity",
+    "history-dependent n uses prechecking choice and has no global deterministic cap",
+    "product construction proves history/checking independence",
+    "regular conditional stream law is constant streamLaw almost everywhere",
+    "model coordinates, exact variances, Delta, radius and variable-n average are measurable",
+    "actual coverage and joint harmful-acceptance events are measurable",
+    "actual matrix certificate supplies every history section tail; no tail assumption in concrete theorem",
+    "conditional expectation of actual event indicator given history equals section probability",
+    "conditional coverage>=1-delta(h); conditional accept-and-harm<=delta(h)",
+    "unconditional coverage>=1-E(delta(H)); unconditional accept-and-harm<=E(delta(H))",
+    "same conclusions transported to an existing procedure from explicit freshness inputs",
+    "No global integrability/boundedness of the model coordinates, norm prior or radius is required; event indicators are integrable and delta is bounded in (0,1)."
+  ],
+  "conditional_probability_meaning": {
+    "conditioning_sigma_algebra": "MeasurableSpace H.comap Prod.fst, or .comap X on actual procedure",
+    "conditioned_on_acceptance": false,
+    "joint_harm_event": "upper endpoint<=0 AND true comparison Delta>0",
+    "conditional_statement": "almost everywhere in the complete prechecking history; no pointwise claim about a chosen version on null histories"
+  },
+  "comparison_counts": {
+    "s": "2*n",
+    "report_c_pre": "committedConstruction+normInformation",
+    "paid_candidate": "m-committedConstruction-normInformation-2*n",
+    "original_reference": "m-baselineConstruction",
+    "two_paid_actions": "both m-committedConstruction-normInformation-2*n"
+  },
+  "known_prior_semantics": {
+    "M_may_depend_on_random_prechecking_history": true,
+    "M_may_depend_on_this_checking_stream": false,
+    "validity": "pointwise supplied structural prior, not a probabilistic same-batch norm certificate",
+    "probabilistic_prior_extension": "requires its own validity event and joint failure accounting"
+  },
+  "standard_borel_requirements": {
+    "history_H": "none beyond measurable space",
+    "generic_conditional_stream_Omega": "standard Borel and nonempty",
+    "actual_PairStream_iota": "these instances follow for the countable stream of finite Boolean probes"
+  },
+  "newer_all_pairs_observable_norm_version_imported": false,
+  "final_interfaces": [
+    "RandNLA.HistoryCertificate.original_history_certificate",
+    "RandNLA.HistoryCertificate.paid_history_certificate",
+    "RandNLA.HistoryCertificate.original_history_fixed_confidence",
+    "RandNLA.HistoryCertificate.paid_history_fixed_confidence",
+    "RandNLA.HistoryCertificate.original_procedure_certificate",
+    "RandNLA.HistoryCertificate.paid_procedure_certificate"
+  ],
+  "first_remaining_obligation_for_stated_history_checking_lift": null,
+  "outside_this_completion": [
+    "construct the post-check selected fresh-final estimator and derive its conditional unbiasedness/MSE as a random-history process",
+    "refine executable QR/oracle calls into the supplied geometric and paid ledger records",
+    "simultaneous multi-candidate/repeated-check error allocation; a fresh single-stage theorem alone is not a family guarantee",
+    "cheap valid norm acquisition",
+    "useful acceptance and full paid-policy expected-risk repayment",
+    "T14 trace-form expansion 48/-96/+32 or spectral refinement 3+12*kappa^2",
+    "separately versioned all-pairs/same-batch norm certificate"
+  ],
+  "scientific_first_missing_premise_for_useful_adaptation": "sufficient useful acceptance or direct complete-policy expected-risk improvement after all paid costs; confidence safety alone supplies neither"
+}

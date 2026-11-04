@@ -1,0 +1,212 @@
+\section{Realized-risk estimation and conditional safety}\label{sec:certification}
+Use the checking observations, sample variances and risk difference in the
+canonical register. Throughout this section, condition on $\mathcal F$,
+which fixes both actions, the checking count $s\ge2$ and the positive final
+counts. The common checking vectors $\widetilde g_i$ have the stipulated
+conditionally iid coordinate-Rademacher law. All probabilities and moments
+in this section use that conditional model. The later information
+$\mathcal G$ includes the decision; final vectors $g_j$ are drawn separately
+and independently after that decision.
+
+Algorithm~\ref{alg:diagnostic} computes both actions' observations from the
+same paid products $A\widetilde g_i$. Their cached basis products $AQ_x$
+must already exist and be charged to construction. Sharing a check across
+actions saves queries, but does not make the resulting action estimates
+independent.
+
+\begin{algorithm}[H]
+\caption{Common-probe risk diagnostic for preconstructed actions}\label{alg:diagnostic}
+\textbf{Input:} cached $Q_x,AQ_x$ for every action $x$, fixed positive $\ell_x$, and integer $s\ge2$.\\
+\textbf{Output:} sample-variance risk estimates; not a confidence certificate.
+\begin{enumerate}
+\item Draw $s$ fresh coordinate-Rademacher probes $\widetilde g_i$, independent of the fixed actions.
+\item Query $A\widetilde g_i$ once per probe; share each result across all actions.
+\item For each $x,i$, compute $h_{x,i}=\widetilde g_i-Q_xQ_x^\top\widetilde g_i$ and
+$X_{x,i}=h_{x,i}^\top[A\widetilde g_i-AQ_x(Q_x^\top\widetilde g_i)]$.
+\item Return $\widehat\sigma_{x,s}^{\,2}/\ell_x$ for each action.
+\end{enumerate}
+\textbf{Cost:} exactly $s$ new oracle queries; cached products were paid during construction.
+Certification probes are not reused as final residual probes.
+\end{algorithm}
+\begin{lemma}[Exact sample-variance moments and Hoeffding decomposition]\label{thm:T7}
+For a fixed action $x$, the observations $X_{x,1},\ldots,X_{x,s}$ are iid
+under the conditional checking law, with mean $\mu_x$, variance
+$\sigma_x^2$ and finite fourth central moment
+$\mu_{4,x}=\mathbb E[(X_{x,i}-\mu_x)^4\mid\mathcal F]$.
+For $s\ge2$, write $\overline X_x=s^{-1}\sum_{i=1}^sX_{x,i}$. Then
+\begin{equation}
+\begin{aligned}
+\widehat\sigma_{x,s}^{\,2}
+&=\frac1{s-1}\sum_{i=1}^s(X_{x,i}-\overline X_x)^2\\
+&=\frac1{s(s-1)}\sum_{i<j}(X_{x,i}-X_{x,j})^2.
+\end{aligned}
+\end{equation}
+Its centered form has two explicit components:
+\begin{equation}
+\boxed{\begin{aligned}
+\widehat\sigma_{x,s}^{\,2}-\sigma_x^2
+&=\frac1s\sum_{i=1}^s\big[(X_{x,i}-\mu_x)^2-\sigma_x^2\big]\\
+&\quad-\frac{2}{s(s-1)}\sum_{i<j}
+ (X_{x,i}-\mu_x)(X_{x,j}-\mu_x).
+\end{aligned}}
+\end{equation}
+The first sum measures fluctuations in individual squared deviations.
+The second is the pair interaction; averaging over either partner gives
+zero. Their means and covariance are zero, so
+\begin{equation}
+\mathbb E\widehat\sigma_{x,s}^{\,2}=\sigma_x^2,\qquad
+\operatorname{Var}(\widehat\sigma_{x,s}^{\,2})
+=\frac{\mu_{4,x}-\sigma_x^4}{s}
+ +\frac{2\sigma_x^4}{s(s-1)}.
+\end{equation}
+For $\sigma_x^2>0$, its actual kurtosis is
+$K_x=\mu_{4,x}/\sigma_x^4$, giving the equivalent identity
+\begin{equation}
+\boxed{\operatorname{Var}(\widehat\sigma_{x,s}^{\,2})
+=\frac{\sigma_x^4}{s}\left(K_x-1+\frac{2}{s-1}\right).}
+\end{equation}
+Here $K_x$ is the observation's actual kurtosis, not a chosen numerical
+envelope. The same identity holds for any iid scalar observations with a
+finite fourth moment; the action index only identifies the present law.
+\end{lemma}
+\begin{proof}
+The deterministic identity
+$\sum_{i<j}(X_{x,i}-X_{x,j})^2
+=s\sum_i(X_{x,i}-\overline X_x)^2$ gives the all-pairs formula.
+To obtain the decomposition directly, center each observation at $\mu_x$,
+expand its square, and use
+\begin{equation}
+s^2(\overline X_x-\mu_x)^2
+=\sum_i(X_{x,i}-\mu_x)^2
+ +2\sum_{i<j}(X_{x,i}-\mu_x)(X_{x,j}-\mu_x).
+\end{equation}
+Substitution in the defining sample variance gives the two displayed
+components.
+
+Each component has mean zero. A cross term between them, or between two
+distinct pair products, contains an independent centered observation to
+its first power and therefore vanishes. The first component has variance
+$(\mu_{4,x}-\sigma_x^4)/s$. There are $s(s-1)/2$ pair products in the second,
+each of variance $\sigma_x^4$; multiplying by its squared coefficient gives
+$2\sigma_x^4/[s(s-1)]$. Adding the uncorrelated component variances proves
+the identity. Substituting $\mu_{4,x}=K_x\sigma_x^4$ gives its kurtosis form.
+\end{proof}
+
+\textbf{Interpretation.} The first component generally remains, although
+special distributions make it vanish. A theorem for completely degenerate
+U-statistics cannot bound the full sample variance without controlling
+this component. When $\sigma_x^2=0$, the observation is constant almost
+surely and the sample variance is exactly zero; no kurtosis ratio is needed.
+The identity does not make $K_x$ observable. Section~\ref{sec:confidence}
+states a known upper bound whenever a numerical radius requires one.
+An empirical kurtosis estimate alone cannot supply that guarantee.
+
+\begin{proposition}[Direct common-probe risk differences]\label{thm:T8}
+Candidate and baseline are frozen before the common iid certification probes, and their denominators are fixed and positive.
+
+The statistic
+
+\begin{equation}
+\widehat\Delta=\frac{\widehat\sigma_{a,s}^{\,2}}{\ell_a}
+-\frac{\widehat\sigma_{0,s}^{\,2}}{\ell_0}
+\end{equation}
+
+is unbiased for $\Delta=\sigma_a^2/\ell_a-\sigma_0^2/\ell_0$. Its common-probe, order-two representation uses every unordered pair:
+
+\begin{equation}
+\widehat\Delta=\frac1{s(s-1)}\sum_{i<j}
+\left[\frac{(X_{a,i}-X_{a,j})^2}{\ell_a}
+-\frac{(X_{0,i}-X_{0,j})^2}{\ell_0}\right].
+\end{equation}
+Its variance satisfies
+\begin{equation}
+\begin{aligned}
+\operatorname{Var}(\widehat\Delta)
+&=\frac{\operatorname{Var}(\widehat\sigma_{a,s}^{\,2})}{\ell_a^2}
++\frac{\operatorname{Var}(\widehat\sigma_{0,s}^{\,2})}{\ell_0^2}\\
+&\quad-\frac{2\operatorname{Cov}(\widehat\sigma_{a,s}^{\,2},\widehat\sigma_{0,s}^{\,2})}{\ell_a\ell_0}.
+\end{aligned}
+\end{equation}
+
+\end{proposition}
+\begin{proof}
+Apply Lemma~\ref{thm:T7} separately to each action and use linearity of expectation; independence between actions is unnecessary. Subtract their U-statistic kernels to obtain the paired representation. Expansion of the centered square gives the variance identity.
+
+\end{proof}
+
+\textbf{Interpretation.} Pairing reduces variance relative to independent observations with the same marginals exactly when the covariance is positive. It is not guaranteed merely by sharing probes. The all-pairs statistic $\widehat\Delta$ here and the disjoint-pair statistic $\overline D$ in Section~\ref{sec:confidence} have the same target but are different estimators.
+
+\begin{proposition}[Simultaneous bounds imply safe acceptance]\label{thm:T9}
+On an event $\mathcal E$ of probability at least $1-\delta_{\rm joint}$, every action in a fixed finite pre-certification candidate set satisfies $L_x\le\mathcal R_x\le U_x$. The baseline belongs to the set. Selection is measurable.
+
+Any accepted action satisfying $U_a\le L_0$ has $\mathcal R_a\le\mathcal R_0$ on $\mathcal E$. If no candidate passes and the baseline is still feasible with the same risk used in the bounds, choosing it preserves this comparison.
+
+\end{proposition}
+\begin{proof}
+On the single simultaneous event, the selected action obeys
+
+\begin{equation}
+\mathcal R_a\le U_a\le L_0\le\mathcal R_0.
+\end{equation}
+
+If the action is the unchanged feasible baseline, the inequality holds with equality.
+
+\end{proof}
+
+\textbf{Why simultaneity matters.} The action is chosen using the estimates. Separate pointwise coverage statements without a joint event do not justify substituting a selected index. A union bound over candidates or preregistered stages supplies a valid joint event if the allocated failure probabilities sum to $\delta_{\rm joint}$. That also handles a random selected stage; it does not require an optional-stopping assertion.
+
+\textbf{Directed variance form.} Suppose the available simultaneous event states
+
+\begin{equation}
+\sigma_a^2\le\frac{\widehat\sigma_{a,s}^{\,2}}{1-\varepsilon_{a,-}},\qquad
+\sigma_0^2\ge\frac{\widehat\sigma_{0,s}^{\,2}}{1+\varepsilon_{0,+}},
+\end{equation}
+
+Here $0\le\varepsilon_{a,-}<1$ and $0\le\varepsilon_{0,+}<\infty$. A sufficient condition for safe acceptance on this event is
+\begin{equation}
+\boxed{\widehat\sigma_{a,s}^{\,2}\le
+\frac{1-\varepsilon_{a,-}}{1+\varepsilon_{0,+}}
+\frac{\ell_a}{\ell_0}\widehat\sigma_{0,s}^{\,2}.}
+\end{equation}
+
+This follows by dividing the two valid bounds by their positive denominators and chaining inequalities. Only the candidate-underestimation radius must be below one algebraically. A very large baseline-overestimation radius is weak but not undefined.
+
+For a candidate-first policy compared with the original unstarted baseline, the counts in this condition are $\ell_a=\ell_{\rm paid}=m-c_{\rm pre}-s$ and $\ell_0=m-c_0$. Thus certification costs enter the candidate's denominator. Returning to the baseline basis after paying these costs instead uses $\ell_{\rm paid}$, as Proposition~\ref{thm:T10} explains.
+
+The confidence statement bounds $\Pr(\text{accept and harmful})$ by $\delta_{\rm joint}$. It does \textbf{not} automatically bound $\Pr(\text{harmful}\mid\text{accept})$ by the same number. Conditioning on a possibly rare acceptance event changes the probability statement. Nor does accepted-action safety prove whole-policy safety when abstention has a cost.
+
+\begin{proposition}[Paid fallback is not the original baseline]\label{thm:T10}
+Original baseline construction costs $c_0$, whereas candidate-first construction costs $c_{\rm pre}$ and certification costs $s$. Both residual budgets are positive:
+
+\begin{equation}
+\ell_0=m-c_0,\qquad \ell_{\rm paid}=m-c_{\rm pre}-s.
+\end{equation}
+
+Returning to exactly the baseline basis after paying extra costs changes its risk from $\sigma_0^2/\ell_0$ to $\sigma_0^2/\ell_{\rm paid}$. For $\sigma_0^2>0$, the ratio is
+
+\begin{equation}
+\boxed{\frac{\sigma_0^2/\ell_{\rm paid}}{\mathcal R_0}
+=\frac{\ell_0}{\ell_{\rm paid}}.}
+\end{equation}
+
+A candidate with positive baseline variance improves net risk exactly when
+
+\begin{equation}
+\frac{\sigma_a^2}{\sigma_0^2}<\frac{\ell_{\rm paid}}{\ell_0}.
+\end{equation}
+
+\end{proposition}
+\begin{proof}
+Theorem~\ref{thm:T3} applies after all sunk decisions and costs are fixed. The returned basis has the same numerator, but fewer final probes whenever $c_{\rm pre}+s>c_0$. Taking the ratio proves the first identity; cross-multiplying positive denominators proves the second.
+
+\end{proof}
+
+If baseline risk is zero, ratios are undefined and no candidate strictly improves it; compare risks directly. Even selecting the smaller numerator cannot refund construction or certification. Useful risk information therefore need not yield a beneficial complete policy.
+
+Section~\ref{sec:delta-bounds} develops the all-pairs statistic
+$\widehat\Delta$ further, keeping it distinct from $\overline D$.
+Section~\ref{sec:negative-u} then proves coverage for a different observable
+endpoint and establishes detection and complete paid-policy MSE separately.
+Its selected-policy theorem uses fresh final randomness and charges the
+same paid final count after both acceptance and rejection; it does not
+infer complete-policy improvement from Proposition~\ref{thm:T9} alone.

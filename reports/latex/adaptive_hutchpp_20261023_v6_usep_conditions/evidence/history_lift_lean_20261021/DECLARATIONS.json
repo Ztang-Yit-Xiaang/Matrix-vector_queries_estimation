@@ -1,0 +1,464 @@
+[
+  {
+    "name": "RandNLA.HistoryCertificate.PairStream",
+    "lean_name": "RandNLA.HistoryCertificate.PairStream",
+    "kind": "abbrev",
+    "source": "lean/RandNLA/FreshStream.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.streamLaw",
+    "lean_name": "RandNLA.HistoryCertificate.streamLaw",
+    "kind": "def",
+    "source": "lean/RandNLA/FreshStream.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.prefix",
+    "lean_name": "RandNLA.HistoryCertificate.\u00abprefix\u00bb",
+    "kind": "def",
+    "source": "lean/RandNLA/FreshStream.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.measurable_prefix",
+    "lean_name": "RandNLA.HistoryCertificate.measurable_prefix",
+    "kind": "theorem",
+    "source": "lean/RandNLA/FreshStream.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.finRangeEquiv",
+    "lean_name": "RandNLA.HistoryCertificate.finRangeEquiv",
+    "kind": "def",
+    "source": "lean/RandNLA/FreshStream.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.prefix_measurePreserving",
+    "lean_name": "RandNLA.HistoryCertificate.prefix_measurePreserving",
+    "kind": "theorem",
+    "source": "lean/RandNLA/FreshStream.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.prefix_map",
+    "lean_name": "RandNLA.HistoryCertificate.prefix_map",
+    "kind": "theorem",
+    "source": "lean/RandNLA/FreshStream.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.prefix_real_preimage",
+    "lean_name": "RandNLA.HistoryCertificate.prefix_real_preimage",
+    "kind": "theorem",
+    "source": "lean/RandNLA/FreshStream.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.original_stream_certificate",
+    "lean_name": "RandNLA.HistoryCertificate.original_stream_certificate",
+    "kind": "theorem",
+    "source": "lean/RandNLA/FreshStream.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paid_stream_certificate",
+    "lean_name": "RandNLA.HistoryCertificate.paid_stream_certificate",
+    "kind": "theorem",
+    "source": "lean/RandNLA/FreshStream.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.historySigma",
+    "lean_name": "RandNLA.HistoryCertificate.historySigma",
+    "kind": "def",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.eventSection",
+    "lean_name": "RandNLA.HistoryCertificate.eventSection",
+    "kind": "def",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.history_stream_independent",
+    "lean_name": "RandNLA.HistoryCertificate.history_stream_independent",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.measurable_eventSection",
+    "lean_name": "RandNLA.HistoryCertificate.measurable_eventSection",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.event_probability_integral",
+    "lean_name": "RandNLA.HistoryCertificate.event_probability_integral",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.integrable_section_probability",
+    "lean_name": "RandNLA.HistoryCertificate.integrable_section_probability",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.event_probability_le_of_sections",
+    "lean_name": "RandNLA.HistoryCertificate.event_probability_le_of_sections",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.le_event_probability_of_sections",
+    "lean_name": "RandNLA.HistoryCertificate.le_event_probability_of_sections",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.event_probability_le_integral_of_sections",
+    "lean_name": "RandNLA.HistoryCertificate.event_probability_le_integral_of_sections",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.integral_le_event_probability_of_sections",
+    "lean_name": "RandNLA.HistoryCertificate.integral_le_event_probability_of_sections",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.fresh_stream_condDistrib",
+    "lean_name": "RandNLA.HistoryCertificate.fresh_stream_condDistrib",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.conditional_event_probability",
+    "lean_name": "RandNLA.HistoryCertificate.conditional_event_probability",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.conditional_event_probability_le",
+    "lean_name": "RandNLA.HistoryCertificate.conditional_event_probability_le",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.le_conditional_event_probability",
+    "lean_name": "RandNLA.HistoryCertificate.le_conditional_event_probability",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.conditional_event_probability_le_of_sections",
+    "lean_name": "RandNLA.HistoryCertificate.conditional_event_probability_le_of_sections",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.le_conditional_event_probability_of_sections",
+    "lean_name": "RandNLA.HistoryCertificate.le_conditional_event_probability_of_sections",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryKernel.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.ModelHistoryMeasurable",
+    "lean_name": "RandNLA.HistoryCertificate.ModelHistoryMeasurable",
+    "kind": "structure",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.OriginalHistoryMeasurable",
+    "lean_name": "RandNLA.HistoryCertificate.OriginalHistoryMeasurable",
+    "kind": "structure",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.PaidHistoryMeasurable",
+    "lean_name": "RandNLA.HistoryCertificate.PaidHistoryMeasurable",
+    "kind": "structure",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.ModelHistoryMeasurable.Ha",
+    "lean_name": "RandNLA.HistoryCertificate.ModelHistoryMeasurable.Ha",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.ModelHistoryMeasurable.H0",
+    "lean_name": "RandNLA.HistoryCertificate.ModelHistoryMeasurable.H0",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.OriginalHistoryMeasurable.originalProbes",
+    "lean_name": "RandNLA.HistoryCertificate.OriginalHistoryMeasurable.originalProbes",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.OriginalHistoryMeasurable.candidateProbes",
+    "lean_name": "RandNLA.HistoryCertificate.OriginalHistoryMeasurable.candidateProbes",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.PaidHistoryMeasurable.finalProbes",
+    "lean_name": "RandNLA.HistoryCertificate.PaidHistoryMeasurable.finalProbes",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.measurable_history_quadraticForm",
+    "lean_name": "RandNLA.HistoryCertificate.measurable_history_quadraticForm",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.ModelHistoryMeasurable.candidateVariance",
+    "lean_name": "RandNLA.HistoryCertificate.ModelHistoryMeasurable.candidateVariance",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.ModelHistoryMeasurable.baselineVariance",
+    "lean_name": "RandNLA.HistoryCertificate.ModelHistoryMeasurable.baselineVariance",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.measurable_nat_dispatch",
+    "lean_name": "RandNLA.HistoryCertificate.measurable_nat_dispatch",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.originalHistoryAverage",
+    "lean_name": "RandNLA.HistoryCertificate.originalHistoryAverage",
+    "kind": "def",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.originalHistoryDelta",
+    "lean_name": "RandNLA.HistoryCertificate.originalHistoryDelta",
+    "kind": "def",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.originalHistoryRadius",
+    "lean_name": "RandNLA.HistoryCertificate.originalHistoryRadius",
+    "kind": "def",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paidHistoryAverage",
+    "lean_name": "RandNLA.HistoryCertificate.paidHistoryAverage",
+    "kind": "def",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paidHistoryDelta",
+    "lean_name": "RandNLA.HistoryCertificate.paidHistoryDelta",
+    "kind": "def",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paidHistoryRadius",
+    "lean_name": "RandNLA.HistoryCertificate.paidHistoryRadius",
+    "kind": "def",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.original_history_average_measurable",
+    "lean_name": "RandNLA.HistoryCertificate.original_history_average_measurable",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paid_history_average_measurable",
+    "lean_name": "RandNLA.HistoryCertificate.paid_history_average_measurable",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.original_history_delta_measurable",
+    "lean_name": "RandNLA.HistoryCertificate.original_history_delta_measurable",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paid_history_delta_measurable",
+    "lean_name": "RandNLA.HistoryCertificate.paid_history_delta_measurable",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.original_history_radius_measurable",
+    "lean_name": "RandNLA.HistoryCertificate.original_history_radius_measurable",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paid_history_radius_measurable",
+    "lean_name": "RandNLA.HistoryCertificate.paid_history_radius_measurable",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.original_coverage_event_measurable",
+    "lean_name": "RandNLA.HistoryCertificate.original_coverage_event_measurable",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paid_coverage_event_measurable",
+    "lean_name": "RandNLA.HistoryCertificate.paid_coverage_event_measurable",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.original_joint_harm_event_measurable",
+    "lean_name": "RandNLA.HistoryCertificate.original_joint_harm_event_measurable",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paid_joint_harm_event_measurable",
+    "lean_name": "RandNLA.HistoryCertificate.paid_joint_harm_event_measurable",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryMeasurability.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.fresh_joint_map",
+    "lean_name": "RandNLA.HistoryCertificate.fresh_joint_map",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryTransfer.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.fresh_joint_measurePreserving",
+    "lean_name": "RandNLA.HistoryCertificate.fresh_joint_measurePreserving",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryTransfer.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.fresh_event_probability",
+    "lean_name": "RandNLA.HistoryCertificate.fresh_event_probability",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryTransfer.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.fresh_event_probability_integral",
+    "lean_name": "RandNLA.HistoryCertificate.fresh_event_probability_integral",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryTransfer.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.fresh_event_probability_le_of_sections",
+    "lean_name": "RandNLA.HistoryCertificate.fresh_event_probability_le_of_sections",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryTransfer.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.le_fresh_event_probability_of_sections",
+    "lean_name": "RandNLA.HistoryCertificate.le_fresh_event_probability_of_sections",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryTransfer.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.fresh_condDistrib",
+    "lean_name": "RandNLA.HistoryCertificate.fresh_condDistrib",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryTransfer.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.fresh_conditional_event_probability",
+    "lean_name": "RandNLA.HistoryCertificate.fresh_conditional_event_probability",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryTransfer.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.fresh_conditional_event_probability_le",
+    "lean_name": "RandNLA.HistoryCertificate.fresh_conditional_event_probability_le",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryTransfer.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.le_fresh_conditional_event_probability",
+    "lean_name": "RandNLA.HistoryCertificate.le_fresh_conditional_event_probability",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryTransfer.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.originalHistoryCoverage",
+    "lean_name": "RandNLA.HistoryCertificate.originalHistoryCoverage",
+    "kind": "def",
+    "source": "lean/RandNLA/HistoryCertificate.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.originalHistoryJointHarm",
+    "lean_name": "RandNLA.HistoryCertificate.originalHistoryJointHarm",
+    "kind": "def",
+    "source": "lean/RandNLA/HistoryCertificate.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paidHistoryCoverage",
+    "lean_name": "RandNLA.HistoryCertificate.paidHistoryCoverage",
+    "kind": "def",
+    "source": "lean/RandNLA/HistoryCertificate.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paidHistoryJointHarm",
+    "lean_name": "RandNLA.HistoryCertificate.paidHistoryJointHarm",
+    "kind": "def",
+    "source": "lean/RandNLA/HistoryCertificate.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.original_history_section_certificate",
+    "lean_name": "RandNLA.HistoryCertificate.original_history_section_certificate",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryCertificate.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paid_history_section_certificate",
+    "lean_name": "RandNLA.HistoryCertificate.paid_history_section_certificate",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryCertificate.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.integrable_history_confidence",
+    "lean_name": "RandNLA.HistoryCertificate.integrable_history_confidence",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryCertificate.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.original_history_certificate",
+    "lean_name": "RandNLA.HistoryCertificate.original_history_certificate",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryCertificate.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paid_history_certificate",
+    "lean_name": "RandNLA.HistoryCertificate.paid_history_certificate",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryCertificate.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.original_history_fixed_confidence",
+    "lean_name": "RandNLA.HistoryCertificate.original_history_fixed_confidence",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryCertificate.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paid_history_fixed_confidence",
+    "lean_name": "RandNLA.HistoryCertificate.paid_history_fixed_confidence",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryCertificate.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.original_procedure_certificate",
+    "lean_name": "RandNLA.HistoryCertificate.original_procedure_certificate",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryProcedure.lean"
+  },
+  {
+    "name": "RandNLA.HistoryCertificate.paid_procedure_certificate",
+    "lean_name": "RandNLA.HistoryCertificate.paid_procedure_certificate",
+    "kind": "theorem",
+    "source": "lean/RandNLA/HistoryProcedure.lean"
+  }
+]
