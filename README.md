@@ -1,10 +1,18 @@
 # Adaptive Hutch++ trace estimation research
 
-## Current research report — 2026-10-22 (v5, average-case addition)
+## December 12, 2026 · Workshop acceptance
 
-The [concise report](../../deliverables/UROP_Final_Deliverables_20261022_v5_Average_Case/Adaptive_Hutchpp_Concise_Report_20261022_v5.pdf) and [technical supplement](../../deliverables/UROP_Final_Deliverables_20261022_v5_Average_Case/Adaptive_Hutchpp_Technical_Supplement_20261022_v5.pdf) add the conditional average-allocation result with minimal expansion. The [editable source](reports/latex/adaptive_hutchpp_20261022_v5_average_case/README.md) and [evidence companion](reports/latex/adaptive_hutchpp_20261022_v5_average_case/AVERAGE_CASE_EVIDENCE.md) distinguish mean-shape assumptions, recorded averages, missing population uncertainty and the existing finite-scalar Lean scope.
+**When Does Checking a Subspace Improve Hutch++ Trace Estimation?** was accepted to the **2nd MATH4AI Workshop at AAAI-27**. The paper asks when it pays to spend some of a fixed matrix–vector query budget checking the subspace before estimating the remaining trace.
 
-Earlier editions, data, figures and proof interfaces remain preserved. No new experiment, bootstrap, oracle query or Lean build was run. Earlier current-version pointers below are historical where superseded. The [tracker](../../UROP_TRACKER.md) remains the scientific source of truth.
+## Research reports
+
+The October 2026 [concise report](reports/latex/adaptive_hutchpp_20261022_v5_average_case/main.pdf) and [technical supplement](reports/latex/adaptive_hutchpp_20261022_v5_average_case/supplement.pdf) document the average-allocation analysis. The [source](reports/latex/adaptive_hutchpp_20261022_v5_average_case/README.md) and [evidence notes](reports/latex/adaptive_hutchpp_20261022_v5_average_case/AVERAGE_CASE_EVIDENCE.md) describe the assumptions and limitations. These earlier reports predate the workshop acceptance.
+
+## Related work with Swati Padmanabhan
+
+The [leverage-score sampling notebook](notebooks/leverage_score_algorithms.ipynb) compares SVD-based sampling, repeated halving, refinement sampling and a generic row sampler. It measures how well each sketch preserves the Gram matrix. This is a separate experiment from the Hutch++ paper.
+
+Run the notebook in Jupyter with NumPy, pandas and scikit-learn. The last cell fetches the Wine Quality, Airfoil Self-Noise and California Housing datasets and runs five seeds. The saved table comes from the original notebook.
 
 
 This repository contains the Hutch++ research track from the UROP Summer 2026 project with Swati Padmanabhan. It studies adaptive matrix-vector query allocation, realized Gaussian/Rademacher residual risk, and the limits of finite-sample risk certification.
